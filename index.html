@@ -386,7 +386,7 @@ function newGame(mode,seed){const r=mode==="daily"?rng("hardness-"+today):mode==
 function pips(){return `<div class="pips" aria-label="Prompt ${G.i+1} of ${ROUNDS}">${G.qs.map((_,j)=>`<i class="${j<G.i?"done":j===G.i?"on":""}"></i>`).join("")}</div>`;}
 function total(){return G.res.reduce((s,x)=>s+x.pts,0);}
 function resetTok(){tok.className="tok";tok.style.top="8px";bands.forEach(b=>b.classList.remove("hit"));}
-function ask(remaining=SECS*1000,previous=""){checking=false;resetTok();const P=PROMPTS[G.qs[G.i]];
+function ask(roundDeadline=performance.now()+SECS*1000,previous=""){checking=false;resetTok();const P=PROMPTS[G.qs[G.i]];
   card.innerHTML=`<div class="bar">${pips()}<span>Score <b>${total()}</b></span></div>
   <div class="timer"><div id="tb"></div></div>
   <h2 class="q">${esc(P.q)}</h2><p class="hint">${esc(P.hint||"One answer. Rarer is better.")}</p>
@@ -396,8 +396,8 @@ function ask(remaining=SECS*1000,previous=""){checking=false;resetTok();const P=
   const inp=document.getElementById("ans");inp.value=previous;inp.focus();if(previous)inp.select();
   document.getElementById("f").addEventListener("submit",e=>{e.preventDefault();if(inp.value.trim())answer(inp.value.trim());});
   document.getElementById("pass").addEventListener("click",()=>answer(""));
-  deadline=performance.now()+remaining;clearInterval(timerId);const tb=document.getElementById("tb");
-  tb.style.transform=`scaleX(${remaining/(SECS*1000)})`;
+  deadline=roundDeadline;clearInterval(timerId);const tb=document.getElementById("tb");
+  tb.style.transform=`scaleX(${Math.max(0,deadline-performance.now())/(SECS*1000)})`;
   timerId=setInterval(()=>{const left=(deadline-performance.now())/1000;tb.style.transform=`scaleX(${Math.max(0,left/SECS)})`;if(left<=0)answer(inp.value.trim(),true);},100);}
 const UNL={n:"Unlisted",p:50};const tierOf=ti=>ti<0?UNL:TIERS[ti];
 async function judgeUnlisted(prompt,answer){
@@ -423,7 +423,7 @@ async function answer(raw,timeout){
   const exact=raw?judge(P,raw):null;
   const suggestions=raw&&!exact?suggest(P,raw):[];
   const corrected=!exact&&suggestions.length===1;
-  let hit=corrected?suggestions[0]:exact,validated=false;
+  let hit=corrected?suggestions[0]:exact;
   if(raw&&!hit){
     checking=true;
     const input=document.getElementById("ans"),status=document.getElementById("answer-status");
@@ -434,11 +434,12 @@ async function answer(raw,timeout){
     checking=false;
     input.readOnly=false;
     if(verdict==="valid"){
-      hit={name:raw,ti:-1};validated=true;
+      hit={name:raw,ti:-1};
     }else if(verdict==="invalid"){
       if(!timeout&&performance.now()<deadline){
-        status.textContent="That answer doesn’t fit. Try another.";
-        input.focus();input.select();
+        status.textContent="Invalid";
+        input.value="";
+        input.focus();
         return;
       }
       raw="";timeout=true;
@@ -447,25 +448,24 @@ async function answer(raw,timeout){
   clearInterval(timerId);
   const remaining=timeout?0:Math.max(0,deadline-performance.now());
   const pts=hit?tierOf(hit.ti).p:0;
-  G.res.push({q:P.q,raw,hit,pts,corrected,validated});
+  G.res.push({q:P.q,raw,hit,pts,corrected});
   tok.textContent=raw||(timeout?"…did not halt":"pass");
   requestAnimationFrame(()=>{tok.classList.add("show");if(hit)drop(hit.ti<0?2:hit.ti);else tok.classList.add("bad");});
   index(P);const deeper=shuffle(P.list.filter(x=>x.ti>=3&&(!hit||x.name!==hit.name)),Math.random).slice(0,3).map(x=>x.name);
   reveal(P,G.res[G.res.length-1],timeout,deeper,hit?[]:suggestions,remaining);}
 function drop(ti){const b=bands[ti];tok.classList.remove("bad");tok.style.top=(b.offsetTop+b.offsetHeight/2-tok.offsetHeight/2)+"px";setTimeout(()=>b.classList.add("hit"),900);}
-function reveal(P,r,timeout,deeper,suggestions=[],remaining=0){const {raw,hit,pts,corrected,validated}=r;const unresolved=!!raw&&!hit;const common=(P.list.find(x=>x.ti===0)||{name:"?"}).name;const last=G.i===ROUNDS-1;
+function reveal(P,r,timeout,deeper,suggestions=[],remaining=0){const {raw,hit,pts,corrected}=r;const unresolved=!!raw&&!hit;const common=(P.list.find(x=>x.ti===0)||{name:"?"}).name;const last=G.i===ROUNDS-1;
   card.innerHTML=`<div class="bar">${pips()}<span>Score <b>${total()}</b></span></div>
   <div class="timer"><div style="transform:scaleX(0)"></div></div>
   <h2 class="q">${esc(P.q)}</h2>
   <div class="reveal ${hit?"":"bad"}">
-   ${hit?`<div class="big">“${esc(hit.name)}” · ${tierOf(hit.ti).n} · +${pts}</div>${hit.ti<0?`<p>${validated?"Accepted as a valid unlisted answer.":"Accepted on your word."}</p>`:corrected?`<p>Matched from “${esc(raw)}”.</p>`:""}`:
-     `<div class="big">${raw?`“${esc(raw)}” · unlisted`:timeout?"Time ran out · +0":"Passed · +0"}</div><p>${unresolved?(remaining>0?"Try again, or claim it if it is valid.":"Time ran out. You can still claim a valid answer."):"Plenty of people said "+esc(common)+"."}</p>`}
+   ${hit?`<div class="big">“${esc(hit.name)}” · ${tierOf(hit.ti).n} · +${pts}</div>${hit.ti<0?`<p>Accepted as a valid unlisted answer.</p>`:corrected?`<p>Matched from “${esc(raw)}”.</p>`:""}`:
+     `<div class="big">${raw?`“${esc(raw)}” · unlisted`:timeout?"Time ran out · +0":"Passed · +0"}</div><p>${unresolved?(remaining>0?"Couldn’t verify this answer.":"Time ran out."):"Plenty of people said "+esc(common)+"."}</p>`}
    ${!unresolved&&deeper.length?`<p>Deep cuts: ${deeper.map(esc).join(", ")}.</p>`:""}
    ${suggestions.length?`<p>Did you mean?</p><div class="row">${suggestions.map((s,i)=>`<button id="suggest-${i}" type="button">${esc(s.name)}</button>`).join("")}</div>`:""}
   </div><div class="grow"></div>
   <div class="row">${unresolved?`
-    <button class="go" id="retry" type="button">${remaining>0?"Try again":"Pass (time ran out)"}</button>
-    <button id="claim" type="button">Accept valid answer (+50)</button>`
+    <button class="go" id="retry" type="button">${remaining>0?"Try again":"Pass (time ran out)"}</button>`
     :`<button class="go" id="next">${last?"See results":"Next prompt"}</button>`}</div>`;
   guard=performance.now()+350;
   if(unresolved){
@@ -473,7 +473,7 @@ function reveal(P,r,timeout,deeper,suggestions=[],remaining=0){const {raw,hit,pt
     retry.addEventListener("click",()=>{
       if(performance.now()<guard)return;
       const timeLeft=Math.max(0,deadline-performance.now());
-      if(remaining>0&&timeLeft>0){G.res.pop();ask(timeLeft,raw);}
+      if(remaining>0&&timeLeft>0){G.res.pop();ask(deadline,raw);}
       else{r.raw="";reveal(P,r,true,deeper);}
     });
   }else{
@@ -482,8 +482,7 @@ function reveal(P,r,timeout,deeper,suggestions=[],remaining=0){const {raw,hit,pt
   }
   suggestions.forEach((s,i)=>document.getElementById("suggest-"+i).addEventListener("click",()=>{
     r.hit=s;r.pts=tierOf(s.ti).p;drop(s.ti);reveal(P,r,timeout,deeper.filter(name=>name!==s.name));
-  }));
-  const cl=document.getElementById("claim");if(cl)cl.addEventListener("click",()=>{r.hit={name:raw,ti:-1};r.pts=UNL.p;drop(2);reveal(P,r,timeout,deeper);});}
+  }));}
 function shareText(g){return `Hardness ${g.mode==="daily"?today:g.mode==="demo"?"demo "+g.seed:"unlimited"} · ${g.res.reduce((s,x)=>s+x.pts,0)}/${ROUNDS*100}\n`+g.res.map(x=>x.hit?(x.hit.ti<0?"?":BLOCKS[x.hit.ti]):"✗").join("");}
 function finish(){resetTok();const t=total();if(G.mode==="daily")store.set("hardness-"+today,G);
   const best=store.get("hardness-best")||0;if(t>best)store.set("hardness-best",t);

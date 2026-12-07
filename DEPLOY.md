@@ -13,4 +13,4 @@ GitHub Pages serves the game. A Cloudflare Worker checks guesses the local match
 3. In GitHub, go to **Settings → Secrets and variables → Actions → Variables** and set `HARDNESS_JUDGE_URL` to the Worker URL ending in `/api/judge`. This URL is public. Keep the Groq key in Cloudflare only.
 4. Run **Deploy Hardness** from the repository's **Actions** tab. The workflow publishes only `index.html`, `questions.json`, and the generated judge configuration.
 
-Without a configured judge, the static game still works and offers the existing claim option. The same fallback is used when Groq is unavailable, uncertain, or rate-limited. No answer text is stored by the Worker.
+Without a configured judge, the static game still scores answers in its answer bank. Unverified answers earn zero points when Groq is unavailable, uncertain, or rate-limited. No answer text is stored by the Worker.
