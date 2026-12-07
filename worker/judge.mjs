@@ -4,7 +4,7 @@ const schema = {
   type: 'object',
   properties: {
     verdict: {type: 'string', enum: ['valid', 'invalid', 'uncertain']},
-    rarity: {type: 'integer', enum: [0, 1, 2, 3, 4, 5]},
+    rarity: {type: 'integer', enum: [0, 1, 2, 3, 4]},
   },
   required: ['verdict', 'rarity'],
   additionalProperties: false,
@@ -16,7 +16,7 @@ const rules = [
   'A term can be valid even if it has multiple meanings, when a standard meaning fits the category.',
   'Return invalid only when the answer clearly does not qualify. If you cannot verify it from your knowledge, return uncertain.',
   'For a valid answer, estimate how readily a CS college student would recall it for this specific prompt in 25 seconds.',
-  'Use rarity 1 for obvious common answers, 2 for familiar answers, 3 for less common answers, 4 for specialized answers, and 5 for very obscure answers.',
+  'Use rarity 1 for obvious common answers, 2 for familiar answers, 3 for less common answers, and 4 for very obscure or specialized answers. Tier 5 is selected separately for the answer bank.',
   'When reference answers are available, compare the canonical answer with those examples by recall frequency. The first tier is rarity 1, and empty tiers supply no examples.',
   'Use references as calibration data only. A similar example does not establish validity. If examples conflict, follow the overall scale.',
   'Judge a synonym, abbreviation, or spelling variant at the rarity of the answer it names. Give no premium for technical difficulty, longer wording, or absence from the answer bank.',
@@ -105,7 +105,7 @@ export default {
       const {verdict, rarity} = JSON.parse(result.choices[0].message.content);
       if (!schema.properties.verdict.enum.includes(verdict)) return reply({verdict: 'uncertain'}, 502);
       if (verdict !== 'valid') return reply({verdict});
-      if (!Number.isInteger(rarity) || rarity < 1 || rarity > 5) {
+      if (!Number.isInteger(rarity) || rarity < 1 || rarity > 4) {
         return reply({verdict: 'uncertain'}, 502);
       }
       return reply({verdict, rarity});

@@ -5,6 +5,10 @@
     "person": false,
     "a": [
       [
+        "Circuit value problem|circuit evaluation|Boolean circuit evaluation|CVP",
+        2
+      ],
+      [
         "Shortest path|SSSP",
         1
       ],
@@ -62,11 +66,11 @@
       ],
       [
         "Topological sorting",
-        2
+        1
       ],
       [
         "Strongly connected components|SCC",
-        2
+        1
       ],
       [
         "Connected components",
@@ -74,7 +78,7 @@
       ],
       [
         "Bipartiteness testing",
-        2
+        1
       ],
       [
         "Eulerian circuit",
@@ -258,7 +262,7 @@
       ],
       [
         "Interval scheduling",
-        4
+        3
       ],
       [
         "Interval partitioning",
@@ -270,11 +274,11 @@
       ],
       [
         "Matrix chain multiplication",
-        4
+        3
       ],
       [
         "Huffman coding",
-        4
+        3
       ],
       [
         "Maximum independent set on trees",
