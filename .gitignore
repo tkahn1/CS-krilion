@@ -1,3 +1,4 @@
 .deploy/
 .wrangler/
 .dev.vars
+/worker/rarity-anchors.json

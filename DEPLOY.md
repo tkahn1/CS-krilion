@@ -1,6 +1,6 @@
 # Deploy Hardness
 
-GitHub Pages serves the game. A Cloudflare Worker checks guesses the local matcher cannot resolve. It uses Groq's `openai/gpt-oss-20b` with structured verdicts. For valid unlisted answers, the judge returns a rarity from 1 (common) to 5 (very obscure). These tiers award 10, 30, 60, 85, or 100 points. Explicit rejections leave the player on the same question with the original countdown still running.
+GitHub Pages serves the game. A Cloudflare Worker checks guesses the local matcher cannot resolve. It uses Groq's `openai/gpt-oss-20b` with structured verdicts. For valid unlisted answers, the judge returns a rarity from 1 (common) to 5 (very obscure). These tiers award 10, 30, 60, 85, or 100 points. Wrangler builds a small set of reference answers from each prompt’s listed tiers to calibrate the judge. Explicit rejections leave the player on the same question with the original countdown still running.
 
 1. Create a public GitHub repository and push this project to its `main` branch. In that repository, choose **Settings → Pages → Source → GitHub Actions**.
 2. Create a Groq API key. In this directory, run `npx wrangler login` and then `npx wrangler deploy`. Set the Worker secrets using the interactive prompts below. The site origin is the GitHub Pages hostname with `https://` and without the repository path or trailing slash, for example `https://octocat.github.io`.
