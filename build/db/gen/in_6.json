@@ -1,0 +1,22 @@
+[
+ {
+  "q": "Name a model of computation",
+  "hint": "Machines, calculi, systems.",
+  "person": false
+ },
+ {
+  "q": "Name a TCS conference",
+  "hint": "Acronyms are fine.",
+  "person": false
+ },
+ {
+  "q": "Name a package manager",
+  "hint": "Any language or OS.",
+  "person": false
+ },
+ {
+  "q": "Name a network or distributed protocol",
+  "hint": "Consensus protocols count.",
+  "person": false
+ }
+]

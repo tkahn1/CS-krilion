@@ -1,0 +1,3562 @@
+[
+ {
+  "q": "Name a character encoding",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "UTF-8",
+    1
+   ],
+   [
+    "ASCII|US-ASCII",
+    1
+   ],
+   [
+    "UTF-16",
+    1
+   ],
+   [
+    "Latin-1|ISO-8859-1",
+    1
+   ],
+   [
+    "Windows-1252|CP1252",
+    1
+   ],
+   [
+    "EBCDIC|Extended Binary Coded Decimal Interchange Code",
+    1
+   ],
+   [
+    "UTF-32",
+    2
+   ],
+   [
+    "UTF-7",
+    2
+   ],
+   [
+    "UTF-16LE",
+    2
+   ],
+   [
+    "UTF-16BE",
+    2
+   ],
+   [
+    "UTF-32LE",
+    2
+   ],
+   [
+    "UTF-32BE",
+    2
+   ],
+   [
+    "UCS-2",
+    2
+   ],
+   [
+    "UCS-4",
+    2
+   ],
+   [
+    "Shift JIS|SJIS",
+    2
+   ],
+   [
+    "Big5",
+    2
+   ],
+   [
+    "GB18030",
+    2
+   ],
+   [
+    "GBK",
+    2
+   ],
+   [
+    "GB2312",
+    2
+   ],
+   [
+    "EUC-JP",
+    2
+   ],
+   [
+    "EUC-KR",
+    2
+   ],
+   [
+    "KOI8-R",
+    2
+   ],
+   [
+    "MacRoman|Macintosh Roman",
+    2
+   ],
+   [
+    "IBM CP437|Code page 437",
+    2
+   ],
+   [
+    "ISO-8859-2|Latin-2",
+    3
+   ],
+   [
+    "ISO-8859-3|Latin-3",
+    3
+   ],
+   [
+    "ISO-8859-4|Latin-4",
+    3
+   ],
+   [
+    "ISO-8859-5",
+    3
+   ],
+   [
+    "ISO-8859-6",
+    3
+   ],
+   [
+    "ISO-8859-7",
+    3
+   ],
+   [
+    "ISO-8859-8",
+    3
+   ],
+   [
+    "ISO-8859-9|Latin-5",
+    3
+   ],
+   [
+    "ISO-8859-10|Latin-6",
+    3
+   ],
+   [
+    "ISO-8859-11",
+    3
+   ],
+   [
+    "ISO-8859-13|Latin-7",
+    3
+   ],
+   [
+    "ISO-8859-14|Latin-8",
+    3
+   ],
+   [
+    "ISO-8859-15|Latin-9",
+    3
+   ],
+   [
+    "ISO-8859-16|Latin-10",
+    3
+   ],
+   [
+    "Windows-1250|CP1250",
+    3
+   ],
+   [
+    "Windows-1251|CP1251",
+    3
+   ],
+   [
+    "Windows-1253|CP1253",
+    3
+   ],
+   [
+    "Windows-1254|CP1254",
+    3
+   ],
+   [
+    "Windows-1255|CP1255",
+    3
+   ],
+   [
+    "Windows-1256|CP1256",
+    3
+   ],
+   [
+    "Windows-1257|CP1257",
+    3
+   ],
+   [
+    "Windows-1258|CP1258",
+    3
+   ],
+   [
+    "Windows-874",
+    3
+   ],
+   [
+    "Windows-31J|CP932",
+    3
+   ],
+   [
+    "Windows-949|UHC",
+    3
+   ],
+   [
+    "Windows-950|CP950",
+    3
+   ],
+   [
+    "KOI8-U",
+    3
+   ],
+   [
+    "KOI8-T",
+    3
+   ],
+   [
+    "TIS-620",
+    3
+   ],
+   [
+    "ISO-2022-JP",
+    3
+   ],
+   [
+    "ISO-2022-KR",
+    3
+   ],
+   [
+    "ISO-2022-CN",
+    3
+   ],
+   [
+    "HZ-GB-2312",
+    3
+   ],
+   [
+    "EUC-TW",
+    3
+   ],
+   [
+    "Johab|CP1361",
+    3
+   ],
+   [
+    "ISCII",
+    3
+   ],
+   [
+    "TSCII",
+    3
+   ],
+   [
+    "VISCII",
+    3
+   ],
+   [
+    "IBM CP850",
+    4
+   ],
+   [
+    "IBM CP852",
+    4
+   ],
+   [
+    "IBM CP855",
+    4
+   ],
+   [
+    "IBM CP857",
+    4
+   ],
+   [
+    "IBM CP858",
+    4
+   ],
+   [
+    "IBM CP860",
+    4
+   ],
+   [
+    "IBM CP861",
+    4
+   ],
+   [
+    "IBM CP862",
+    4
+   ],
+   [
+    "IBM CP863",
+    4
+   ],
+   [
+    "IBM CP864",
+    4
+   ],
+   [
+    "IBM CP865",
+    4
+   ],
+   [
+    "IBM CP866",
+    4
+   ],
+   [
+    "IBM CP869",
+    4
+   ],
+   [
+    "IBM CP737",
+    4
+   ],
+   [
+    "IBM CP775",
+    4
+   ],
+   [
+    "IBM CP720",
+    4
+   ],
+   [
+    "IBM CP1125",
+    4
+   ],
+   [
+    "IBM CP1006",
+    4
+   ],
+   [
+    "IBM CP424",
+    4
+   ],
+   [
+    "IBM CP037",
+    4
+   ],
+   [
+    "IBM CP273",
+    4
+   ],
+   [
+    "IBM CP277",
+    4
+   ],
+   [
+    "IBM CP278",
+    4
+   ],
+   [
+    "IBM CP280",
+    4
+   ],
+   [
+    "IBM CP284",
+    4
+   ],
+   [
+    "IBM CP285",
+    4
+   ],
+   [
+    "IBM CP297",
+    4
+   ],
+   [
+    "IBM CP500",
+    4
+   ],
+   [
+    "IBM CP870",
+    4
+   ],
+   [
+    "IBM CP875",
+    4
+   ],
+   [
+    "IBM CP1026",
+    4
+   ],
+   [
+    "IBM CP1047",
+    4
+   ],
+   [
+    "IBM CP1140",
+    4
+   ],
+   [
+    "IBM CP1141",
+    4
+   ],
+   [
+    "IBM CP1142",
+    4
+   ],
+   [
+    "IBM CP1143",
+    4
+   ],
+   [
+    "IBM CP1144",
+    4
+   ],
+   [
+    "IBM CP1145",
+    4
+   ],
+   [
+    "IBM CP1146",
+    4
+   ],
+   [
+    "IBM CP1147",
+    4
+   ],
+   [
+    "IBM CP1148",
+    4
+   ],
+   [
+    "IBM CP1149",
+    4
+   ],
+   [
+    "Mac Cyrillic",
+    5
+   ],
+   [
+    "Mac Greek",
+    5
+   ],
+   [
+    "Mac Turkish",
+    5
+   ],
+   [
+    "Mac Icelandic",
+    5
+   ],
+   [
+    "Mac Croatian",
+    5
+   ],
+   [
+    "Mac Romanian",
+    5
+   ],
+   [
+    "Mac Central Europe",
+    5
+   ],
+   [
+    "Mac Ukrainian",
+    5
+   ],
+   [
+    "Mac Arabic",
+    5
+   ],
+   [
+    "Mac Hebrew",
+    5
+   ],
+   [
+    "HP Roman-8",
+    5
+   ],
+   [
+    "NeXTSTEP encoding",
+    5
+   ],
+   [
+    "DEC Multinational Character Set|DEC MCS",
+    5
+   ],
+   [
+    "AmigaPL",
+    5
+   ],
+   [
+    "Atari ST character set",
+    5
+   ],
+   [
+    "PETSCII",
+    5
+   ],
+   [
+    "ATASCII",
+    5
+   ],
+   [
+    "ZX Spectrum character set",
+    5
+   ],
+   [
+    "ZX81 character set",
+    5
+   ],
+   [
+    "BBC Micro character set",
+    5
+   ],
+   [
+    "Acorn RISC OS Latin1",
+    5
+   ],
+   [
+    "Teletext character set",
+    5
+   ],
+   [
+    "Baudot code|ITA1",
+    5
+   ],
+   [
+    "ITA2|International Telegraph Alphabet No. 2",
+    5
+   ],
+   [
+    "CCIR 476",
+    5
+   ],
+   [
+    "Sixbit|DEC SIXBIT",
+    5
+   ],
+   [
+    "BCDIC",
+    5
+   ],
+   [
+    "FIELDATA",
+    5
+   ],
+   [
+    "ISO 646",
+    5
+   ],
+   [
+    "ISO 646-GB|BS 4730",
+    5
+   ],
+   [
+    "ISO 646-FR",
+    5
+   ],
+   [
+    "ISO 646-DE|DIN 66003",
+    5
+   ],
+   [
+    "ISO 646-SE",
+    5
+   ],
+   [
+    "ISO 646-IT",
+    5
+   ],
+   [
+    "ISO 646-ES",
+    5
+   ],
+   [
+    "ISO 646-PT",
+    5
+   ],
+   [
+    "ISO 646-NO",
+    5
+   ],
+   [
+    "JIS X 0201",
+    5
+   ],
+   [
+    "JIS X 0208",
+    5
+   ],
+   [
+    "JIS X 0212",
+    5
+   ],
+   [
+    "JIS X 0213",
+    5
+   ],
+   [
+    "Shift JIS-2004",
+    5
+   ],
+   [
+    "EUC-JIS-2004",
+    5
+   ],
+   [
+    "Big5-HKSCS",
+    5
+   ],
+   [
+    "Big5-2003",
+    5
+   ],
+   [
+    "CNS 11643",
+    5
+   ],
+   [
+    "KS X 1001|KS C 5601",
+    5
+   ],
+   [
+    "KS X 1002",
+    5
+   ],
+   [
+    "GB 12345",
+    5
+   ],
+   [
+    "CESU-8",
+    5
+   ],
+   [
+    "Modified UTF-8|MUTF-8",
+    5
+   ],
+   [
+    "WTF-8",
+    5
+   ],
+   [
+    "UTF-EBCDIC",
+    5
+   ],
+   [
+    "SCSU|Standard Compression Scheme for Unicode",
+    5
+   ],
+   [
+    "BOCU-1",
+    5
+   ],
+   [
+    "UTF-1",
+    5
+   ],
+   [
+    "UTF-9",
+    5
+   ],
+   [
+    "UTF-18",
+    5
+   ],
+   [
+    "UTF-7-IMAP|Modified UTF-7",
+    5
+   ],
+   [
+    "Punycode",
+    5
+   ],
+   [
+    "ANSEL",
+    5
+   ],
+   [
+    "MARC-8",
+    5
+   ],
+   [
+    "ISO 5426",
+    5
+   ],
+   [
+    "ISO 6937",
+    5
+   ],
+   [
+    "ISO 2033",
+    5
+   ],
+   [
+    "KOI7",
+    5
+   ],
+   [
+    "MIK",
+    5
+   ],
+   [
+    "MAZOVIA",
+    5
+   ],
+   [
+    "Kamenický encoding|KEYBCS2",
+    5
+   ],
+   [
+    "YUSCII",
+    5
+   ],
+   [
+    "Iran System encoding",
+    5
+   ],
+   [
+    "ARMSCII-7",
+    5
+   ],
+   [
+    "ARMSCII-8",
+    5
+   ],
+   [
+    "ARMSCII-8A",
+    5
+   ],
+   [
+    "GEOSTD8|Georgian Standard 8",
+    5
+   ],
+   [
+    "Georgian Academy",
+    5
+   ],
+   [
+    "Georgian PS",
+    5
+   ],
+   [
+    "TCVN 5712|TCVN3",
+    5
+   ],
+   [
+    "VPS encoding",
+    5
+   ],
+   [
+    "VIQR|Vietnamese Quoted-Readable",
+    5
+   ],
+   [
+    "TAM",
+    5
+   ],
+   [
+    "TAB Tamil",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a build tool",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Make",
+    1
+   ],
+   [
+    "CMake",
+    1
+   ],
+   [
+    "GNU Make|gmake",
+    1
+   ],
+   [
+    "Gradle",
+    1
+   ],
+   [
+    "Apache Maven|Maven",
+    1
+   ],
+   [
+    "Ninja",
+    1
+   ],
+   [
+    "Bazel",
+    1
+   ],
+   [
+    "Ant|Apache Ant",
+    2
+   ],
+   [
+    "MSBuild",
+    2
+   ],
+   [
+    "Webpack",
+    2
+   ],
+   [
+    "Vite",
+    2
+   ],
+   [
+    "Gulp",
+    2
+   ],
+   [
+    "Grunt",
+    2
+   ],
+   [
+    "Cargo",
+    2
+   ],
+   [
+    "Go build",
+    2
+   ],
+   [
+    "dotnet build",
+    2
+   ],
+   [
+    "Xcodebuild",
+    2
+   ],
+   [
+    "SCons",
+    2
+   ],
+   [
+    "Meson",
+    3
+   ],
+   [
+    "Autoconf",
+    3
+   ],
+   [
+    "Automake",
+    3
+   ],
+   [
+    "Libtool",
+    3
+   ],
+   [
+    "GNU Build System|Autotools",
+    3
+   ],
+   [
+    "Qmake",
+    3
+   ],
+   [
+    "Qbs",
+    3
+   ],
+   [
+    "Premake",
+    3
+   ],
+   [
+    "Genie",
+    3
+   ],
+   [
+    "Buck",
+    3
+   ],
+   [
+    "Buck2",
+    3
+   ],
+   [
+    "Pants",
+    3
+   ],
+   [
+    "Please|Please Build",
+    3
+   ],
+   [
+    "Build2",
+    3
+   ],
+   [
+    "B2|Boost.Build",
+    3
+   ],
+   [
+    "Tup",
+    3
+   ],
+   [
+    "Waf",
+    3
+   ],
+   [
+    "Rake",
+    3
+   ],
+   [
+    "Cake Build",
+    3
+   ],
+   [
+    "FAKE|F# Make",
+    3
+   ],
+   [
+    "Shake",
+    3
+   ],
+   [
+    "Just",
+    3
+   ],
+   [
+    "Task|Go Task",
+    3
+   ],
+   [
+    "Invoke",
+    3
+   ],
+   [
+    "tox",
+    3
+   ],
+   [
+    "Nox",
+    3
+   ],
+   [
+    "Poetry",
+    3
+   ],
+   [
+    "Hatch",
+    3
+   ],
+   [
+    "Flit",
+    3
+   ],
+   [
+    "setuptools",
+    3
+   ],
+   [
+    "PDM",
+    3
+   ],
+   [
+    "uv",
+    3
+   ],
+   [
+    "PyBuilder",
+    3
+   ],
+   [
+    "Python Build|build",
+    3
+   ],
+   [
+    "Rollup",
+    4
+   ],
+   [
+    "Parcel",
+    4
+   ],
+   [
+    "esbuild",
+    4
+   ],
+   [
+    "Rspack",
+    4
+   ],
+   [
+    "Rsbuild",
+    4
+   ],
+   [
+    "Turbopack",
+    4
+   ],
+   [
+    "swc",
+    4
+   ],
+   [
+    "Babel",
+    4
+   ],
+   [
+    "tsc|TypeScript Compiler",
+    4
+   ],
+   [
+    "Bun Build",
+    4
+   ],
+   [
+    "Browserify",
+    4
+   ],
+   [
+    "RequireJS Optimizer|r.js",
+    4
+   ],
+   [
+    "Brunch",
+    4
+   ],
+   [
+    "FuseBox",
+    4
+   ],
+   [
+    "Snowpack",
+    4
+   ],
+   [
+    "PostCSS",
+    4
+   ],
+   [
+    "Sass",
+    4
+   ],
+   [
+    "Lightning CSS",
+    4
+   ],
+   [
+    "GCC",
+    4
+   ],
+   [
+    "Clang",
+    4
+   ],
+   [
+    "LLD",
+    4
+   ],
+   [
+    "gold linker",
+    4
+   ],
+   [
+    "GNU ld",
+    4
+   ],
+   [
+    "Mold linker",
+    4
+   ],
+   [
+    "Mach-O ld",
+    4
+   ],
+   [
+    "Emscripten",
+    4
+   ],
+   [
+    "ccache",
+    4
+   ],
+   [
+    "Sccache",
+    4
+   ],
+   [
+    "distcc",
+    4
+   ],
+   [
+    "Icecream|Icecc",
+    4
+   ],
+   [
+    "IncrediBuild",
+    4
+   ],
+   [
+    "FASTBuild",
+    4
+   ],
+   [
+    "Makepp",
+    4
+   ],
+   [
+    "BSD Make|bmake",
+    4
+   ],
+   [
+    "NMAKE",
+    4
+   ],
+   [
+    "jom",
+    4
+   ],
+   [
+    "dmake",
+    4
+   ],
+   [
+    "mk|Plan 9 mk",
+    4
+   ],
+   [
+    "Redo",
+    4
+   ],
+   [
+    "Jam|Perforce Jam",
+    4
+   ],
+   [
+    "FT Jam",
+    4
+   ],
+   [
+    "Nextflow",
+    5
+   ],
+   [
+    "Snakemake",
+    5
+   ],
+   [
+    "Luigi",
+    5
+   ],
+   [
+    "Dagger",
+    5
+   ],
+   [
+    "Tekton",
+    5
+   ],
+   [
+    "Earthly",
+    5
+   ],
+   [
+    "BuildKit",
+    5
+   ],
+   [
+    "Kaniko",
+    5
+   ],
+   [
+    "Buildah",
+    5
+   ],
+   [
+    "Podman Build",
+    5
+   ],
+   [
+    "Docker Buildx",
+    5
+   ],
+   [
+    "ko|ko build",
+    5
+   ],
+   [
+    "Jib",
+    5
+   ],
+   [
+    "Cloud Native Buildpacks|CNB",
+    5
+   ],
+   [
+    "Paketo Buildpacks",
+    5
+   ],
+   [
+    "Nix",
+    5
+   ],
+   [
+    "Guix",
+    5
+   ],
+   [
+    "BitBake",
+    5
+   ],
+   [
+    "OpenEmbedded",
+    5
+   ],
+   [
+    "Yocto Project",
+    5
+   ],
+   [
+    "Buildroot",
+    5
+   ],
+   [
+    "PTXdist",
+    5
+   ],
+   [
+    "OpenWrt Build System",
+    5
+   ],
+   [
+    "Portage",
+    5
+   ],
+   [
+    "EasyBuild",
+    5
+   ],
+   [
+    "Spack",
+    5
+   ],
+   [
+    "vcpkg",
+    5
+   ],
+   [
+    "Conan",
+    5
+   ],
+   [
+    "Carthage",
+    5
+   ],
+   [
+    "CocoaPods",
+    5
+   ],
+   [
+    "Swift Package Manager|SwiftPM",
+    5
+   ],
+   [
+    "Leiningen",
+    5
+   ],
+   [
+    "tools.build",
+    5
+   ],
+   [
+    "Boot|Clojure Boot",
+    5
+   ],
+   [
+    "Shadow CLJS",
+    5
+   ],
+   [
+    "SBT|Scala Build Tool",
+    5
+   ],
+   [
+    "Mill",
+    5
+   ],
+   [
+    "Bloop",
+    5
+   ],
+   [
+    "Apache Ivy",
+    5
+   ],
+   [
+    "Maven Wrapper",
+    5
+   ],
+   [
+    "Kobalt",
+    5
+   ],
+   [
+    "Gant",
+    5
+   ],
+   [
+    "Buildr",
+    5
+   ],
+   [
+    "Buildkite",
+    5
+   ],
+   [
+    "TeamCity",
+    5
+   ],
+   [
+    "Jenkins",
+    5
+   ],
+   [
+    "Buildbot",
+    5
+   ],
+   [
+    "Travis CI",
+    5
+   ],
+   [
+    "CircleCI",
+    5
+   ],
+   [
+    "GitHub Actions",
+    5
+   ],
+   [
+    "GitLab CI",
+    5
+   ],
+   [
+    "Drone CI",
+    5
+   ],
+   [
+    "Woodpecker CI",
+    5
+   ],
+   [
+    "Azure Pipelines",
+    5
+   ],
+   [
+    "Bamboo",
+    5
+   ],
+   [
+    "GOCD",
+    5
+   ],
+   [
+    "Concourse CI",
+    5
+   ],
+   [
+    "Zuul",
+    5
+   ],
+   [
+    "NAnt",
+    5
+   ],
+   [
+    "psake",
+    5
+   ],
+   [
+    "Nuke Build",
+    5
+   ],
+   [
+    "FinalBuilder",
+    5
+   ],
+   [
+    "PlatformIO",
+    5
+   ],
+   [
+    "ESP-IDF build system",
+    5
+   ],
+   [
+    "GN|Generate Ninja",
+    5
+   ],
+   [
+    "GYP|Generate Your Projects",
+    5
+   ],
+   [
+    "Samu|Samurai",
+    5
+   ],
+   [
+    "Zig Build",
+    5
+   ],
+   [
+    "DUB",
+    5
+   ],
+   [
+    "Dune",
+    5
+   ],
+   [
+    "ocamlbuild",
+    5
+   ],
+   [
+    "OMake",
+    5
+   ],
+   [
+    "Topkg",
+    5
+   ],
+   [
+    "Jbuilder",
+    5
+   ],
+   [
+    "Rebar3",
+    5
+   ],
+   [
+    "Mix|Elixir Mix",
+    5
+   ],
+   [
+    "Cabal",
+    5
+   ],
+   [
+    "Stack|Haskell Stack",
+    5
+   ],
+   [
+    "Fpm|Fortran Package Manager",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a testing framework",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "JUnit",
+    1
+   ],
+   [
+    "pytest",
+    1
+   ],
+   [
+    "Jest",
+    1
+   ],
+   [
+    "Mocha",
+    1
+   ],
+   [
+    "Selenium",
+    1
+   ],
+   [
+    "Cypress",
+    1
+   ],
+   [
+    "Playwright",
+    1
+   ],
+   [
+    "unittest|PyUnit",
+    2
+   ],
+   [
+    "NUnit",
+    2
+   ],
+   [
+    "xUnit.net|xUnit",
+    2
+   ],
+   [
+    "TestNG",
+    2
+   ],
+   [
+    "RSpec",
+    2
+   ],
+   [
+    "PHPUnit",
+    2
+   ],
+   [
+    "Vitest",
+    2
+   ],
+   [
+    "Jasmine",
+    2
+   ],
+   [
+    "Catch2",
+    2
+   ],
+   [
+    "GoogleTest|GTest",
+    2
+   ],
+   [
+    "Robot Framework",
+    2
+   ],
+   [
+    "Cucumber",
+    2
+   ],
+   [
+    "Go testing",
+    2
+   ],
+   [
+    "AVA",
+    3
+   ],
+   [
+    "Tape",
+    3
+   ],
+   [
+    "Tap|node-tap",
+    3
+   ],
+   [
+    "Node Test Runner|node:test",
+    3
+   ],
+   [
+    "QUnit",
+    3
+   ],
+   [
+    "Karma",
+    3
+   ],
+   [
+    "WebdriverIO",
+    3
+   ],
+   [
+    "Protractor",
+    3
+   ],
+   [
+    "Puppeteer",
+    3
+   ],
+   [
+    "TestCafe",
+    3
+   ],
+   [
+    "Nightwatch",
+    3
+   ],
+   [
+    "Capybara",
+    3
+   ],
+   [
+    "Minitest",
+    3
+   ],
+   [
+    "Test::Unit",
+    3
+   ],
+   [
+    "Spock",
+    3
+   ],
+   [
+    "JUnit Jupiter",
+    3
+   ],
+   [
+    "JUnit Vintage",
+    3
+   ],
+   [
+    "Specs2",
+    3
+   ],
+   [
+    "ScalaTest",
+    3
+   ],
+   [
+    "MUnit",
+    3
+   ],
+   [
+    "Kotest|KotlinTest",
+    3
+   ],
+   [
+    "Spek",
+    3
+   ],
+   [
+    "Robolectric",
+    3
+   ],
+   [
+    "Espresso",
+    3
+   ],
+   [
+    "UI Automator",
+    3
+   ],
+   [
+    "XCTest",
+    3
+   ],
+   [
+    "Swift Testing",
+    3
+   ],
+   [
+    "Quick",
+    3
+   ],
+   [
+    "SnapshotTesting",
+    3
+   ],
+   [
+    "EarlGrey",
+    3
+   ],
+   [
+    "Detox",
+    3
+   ],
+   [
+    "Appium",
+    3
+   ],
+   [
+    "Maestro",
+    3
+   ],
+   [
+    "Calabash",
+    3
+   ],
+   [
+    "KIF|Keep It Functional",
+    3
+   ],
+   [
+    "Cavy",
+    3
+   ],
+   [
+    "Flutter Test",
+    3
+   ],
+   [
+    "Flutter Integration Test",
+    3
+   ],
+   [
+    "Bats|Bash Automated Testing System",
+    3
+   ],
+   [
+    "ShellSpec",
+    3
+   ],
+   [
+    "nose",
+    4
+   ],
+   [
+    "nose2",
+    4
+   ],
+   [
+    "doctest",
+    4
+   ],
+   [
+    "Behave",
+    4
+   ],
+   [
+    "Lettuce",
+    4
+   ],
+   [
+    "Radish",
+    4
+   ],
+   [
+    "pytest-bdd",
+    4
+   ],
+   [
+    "Freshen",
+    4
+   ],
+   [
+    "Ward",
+    4
+   ],
+   [
+    "Testify",
+    4
+   ],
+   [
+    "Green",
+    4
+   ],
+   [
+    "Tavern",
+    4
+   ],
+   [
+    "Twisted Trial",
+    4
+   ],
+   [
+    "Testtools",
+    4
+   ],
+   [
+    "Django Test Framework",
+    4
+   ],
+   [
+    "Ginkgo",
+    4
+   ],
+   [
+    "Goblin",
+    4
+   ],
+   [
+    "GoConvey",
+    4
+   ],
+   [
+    "Check.v1|gocheck",
+    4
+   ],
+   [
+    "Rapid",
+    4
+   ],
+   [
+    "QuickCheck",
+    4
+   ],
+   [
+    "Hedgehog",
+    4
+   ],
+   [
+    "Hspec",
+    4
+   ],
+   [
+    "HUnit",
+    4
+   ],
+   [
+    "Tasty",
+    4
+   ],
+   [
+    "SmallCheck",
+    4
+   ],
+   [
+    "LeanCheck",
+    4
+   ],
+   [
+    "ScalaCheck",
+    4
+   ],
+   [
+    "JUnit Quickcheck",
+    4
+   ],
+   [
+    "jqwik",
+    4
+   ],
+   [
+    "QuickTheories",
+    4
+   ],
+   [
+    "Kotest Property Testing",
+    4
+   ],
+   [
+    "Erlang EUnit",
+    4
+   ],
+   [
+    "Common Test",
+    4
+   ],
+   [
+    "PropEr",
+    4
+   ],
+   [
+    "Triq",
+    4
+   ],
+   [
+    "ExUnit",
+    4
+   ],
+   [
+    "StreamData",
+    4
+   ],
+   [
+    "Rust Test Harness|libtest",
+    4
+   ],
+   [
+    "Proptest",
+    4
+   ],
+   [
+    "quickcheck Rust",
+    4
+   ],
+   [
+    "rstest",
+    4
+   ],
+   [
+    "Test Kitchen",
+    4
+   ],
+   [
+    "InSpec",
+    4
+   ],
+   [
+    "Serverspec",
+    4
+   ],
+   [
+    "Pester",
+    5
+   ],
+   [
+    "MSTest",
+    5
+   ],
+   [
+    "TUnit",
+    5
+   ],
+   [
+    "Fixie",
+    5
+   ],
+   [
+    "MbUnit",
+    5
+   ],
+   [
+    "Gallio",
+    5
+   ],
+   [
+    "Machine.Specifications|MSpec",
+    5
+   ],
+   [
+    "Gauge",
+    5
+   ],
+   [
+    "SpecFlow",
+    5
+   ],
+   [
+    "Reqnroll",
+    5
+   ],
+   [
+    "LightBDD",
+    5
+   ],
+   [
+    "FitNesse",
+    5
+   ],
+   [
+    "JBehave",
+    5
+   ],
+   [
+    "Serenity BDD",
+    5
+   ],
+   [
+    "Concordion",
+    5
+   ],
+   [
+    "Karate",
+    5
+   ],
+   [
+    "REST Assured",
+    5
+   ],
+   [
+    "WireMock",
+    5
+   ],
+   [
+    "Hoverfly",
+    5
+   ],
+   [
+    "Gatling",
+    5
+   ],
+   [
+    "k6",
+    5
+   ],
+   [
+    "JMeter",
+    5
+   ],
+   [
+    "Locust",
+    5
+   ],
+   [
+    "Artillery",
+    5
+   ],
+   [
+    "NBomber",
+    5
+   ],
+   [
+    "Siege",
+    5
+   ],
+   [
+    "wrk",
+    5
+   ],
+   [
+    "Vegeta",
+    5
+   ],
+   [
+    "Tsung",
+    5
+   ],
+   [
+    "GoReplay",
+    5
+   ],
+   [
+    "Taurus",
+    5
+   ],
+   [
+    "AFL++",
+    5
+   ],
+   [
+    "libFuzzer",
+    5
+   ],
+   [
+    "Honggfuzz",
+    5
+   ],
+   [
+    "Echidna",
+    5
+   ],
+   [
+    "Foundry Forge",
+    5
+   ],
+   [
+    "Hardhat",
+    5
+   ],
+   [
+    "Brownie",
+    5
+   ],
+   [
+    "Truffle",
+    5
+   ],
+   [
+    "Waffle",
+    5
+   ],
+   [
+    "JsVerify",
+    5
+   ],
+   [
+    "fast-check",
+    5
+   ],
+   [
+    "Verify.NET",
+    5
+   ],
+   [
+    "ApprovalTests",
+    5
+   ],
+   [
+    "Testcontainers",
+    5
+   ],
+   [
+    "TestFX",
+    5
+   ],
+   [
+    "SikuliX",
+    5
+   ],
+   [
+    "WinAppDriver",
+    5
+   ],
+   [
+    "FlaUI",
+    5
+   ],
+   [
+    "White UI Automation",
+    5
+   ],
+   [
+    "Squish",
+    5
+   ],
+   [
+    "Ranorex",
+    5
+   ],
+   [
+    "TestComplete",
+    5
+   ],
+   [
+    "UFT One|QTP",
+    5
+   ],
+   [
+    "Katalon Studio",
+    5
+   ],
+   [
+    "Leapwork",
+    5
+   ],
+   [
+    "Testim",
+    5
+   ],
+   [
+    "mabl",
+    5
+   ],
+   [
+    "TestProject",
+    5
+   ],
+   [
+    "Taiko",
+    5
+   ],
+   [
+    "CodeceptJS",
+    5
+   ],
+   [
+    "Behat",
+    5
+   ],
+   [
+    "Pest",
+    5
+   ],
+   [
+    "Codeception",
+    5
+   ],
+   [
+    "PHPSpec",
+    5
+   ],
+   [
+    "Atoum",
+    5
+   ],
+   [
+    "ParaTest",
+    5
+   ],
+   [
+    "CMocka",
+    5
+   ],
+   [
+    "CUnit",
+    5
+   ],
+   [
+    "Check|Check unit testing framework",
+    5
+   ],
+   [
+    "Unity Test Framework|ThrowTheSwitch Unity",
+    5
+   ],
+   [
+    "CppUTest",
+    5
+   ],
+   [
+    "Boost.Test",
+    5
+   ],
+   [
+    "doctest C++",
+    5
+   ],
+   [
+    "Criterion",
+    5
+   ],
+   [
+    "CppUnit",
+    5
+   ],
+   [
+    "CxxTest",
+    5
+   ],
+   [
+    "Qt Test|QTestLib",
+    5
+   ],
+   [
+    "Test::More",
+    5
+   ],
+   [
+    "Test2",
+    5
+   ],
+   [
+    "Test::Simple",
+    5
+   ],
+   [
+    "Busted",
+    5
+   ],
+   [
+    "LuaUnit",
+    5
+   ],
+   [
+    "Lunatest",
+    5
+   ],
+   [
+    "Plenary.nvim Test Harness",
+    5
+   ],
+   [
+    "DUnit",
+    5
+   ],
+   [
+    "DUnitX",
+    5
+   ],
+   [
+    "FPCUnit",
+    5
+   ],
+   [
+    "MTest",
+    5
+   ],
+   [
+    "MATLAB Unit Test Framework",
+    5
+   ],
+   [
+    "RUnit",
+    5
+   ],
+   [
+    "testthat",
+    5
+   ],
+   [
+    "tinytest",
+    5
+   ],
+   [
+    "svUnit",
+    5
+   ],
+   [
+    "Fortran pFUnit",
+    5
+   ],
+   [
+    "FRUIT",
+    5
+   ],
+   [
+    "funit",
+    5
+   ],
+   [
+    "OUnit|OUnit2",
+    5
+   ],
+   [
+    "Alcotest",
+    5
+   ],
+   [
+    "QCheck",
+    5
+   ],
+   [
+    "ppx_expect",
+    5
+   ],
+   [
+    "ppx_inline_test",
+    5
+   ],
+   [
+    "OCaml Crowbar",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a message queue or event-streaming platform",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Apache Kafka|Kafka",
+    1
+   ],
+   [
+    "RabbitMQ",
+    1
+   ],
+   [
+    "Amazon SQS|Simple Queue Service",
+    1
+   ],
+   [
+    "Redis Streams",
+    1
+   ],
+   [
+    "Google Cloud Pub/Sub|Google Pub/Sub",
+    1
+   ],
+   [
+    "NATS",
+    1
+   ],
+   [
+    "Apache Pulsar|Pulsar",
+    2
+   ],
+   [
+    "ActiveMQ Classic|ActiveMQ",
+    2
+   ],
+   [
+    "Azure Service Bus",
+    2
+   ],
+   [
+    "Confluent Cloud",
+    2
+   ],
+   [
+    "Amazon Kinesis Data Streams|Kinesis",
+    2
+   ],
+   [
+    "IBM MQ|WebSphere MQ",
+    2
+   ],
+   [
+    "ZeroMQ|0MQ|ØMQ",
+    2
+   ],
+   [
+    "Redpanda",
+    2
+   ],
+   [
+    "Amazon SNS|Simple Notification Service",
+    2
+   ],
+   [
+    "ActiveMQ Artemis|Artemis",
+    3
+   ],
+   [
+    "Azure Event Hubs",
+    3
+   ],
+   [
+    "AWS MSK|Amazon Managed Streaming for Apache Kafka",
+    3
+   ],
+   [
+    "NATS JetStream",
+    3
+   ],
+   [
+    "Redis Pub/Sub",
+    3
+   ],
+   [
+    "Amazon MQ",
+    3
+   ],
+   [
+    "Celery",
+    3
+   ],
+   [
+    "Sidekiq",
+    3
+   ],
+   [
+    "Resque",
+    3
+   ],
+   [
+    "BullMQ",
+    3
+   ],
+   [
+    "Beanstalkd",
+    3
+   ],
+   [
+    "Gearman",
+    3
+   ],
+   [
+    "NSQ",
+    3
+   ],
+   [
+    "Disque",
+    3
+   ],
+   [
+    "IronMQ",
+    3
+   ],
+   [
+    "TIBCO EMS|Enterprise Message Service",
+    3
+   ],
+   [
+    "Solace PubSub+",
+    3
+   ],
+   [
+    "Oracle Advanced Queuing|Oracle AQ",
+    3
+   ],
+   [
+    "Oracle Transactional Event Queues|TxEventQ",
+    3
+   ],
+   [
+    "WebLogic JMS",
+    3
+   ],
+   [
+    "IBM Event Streams",
+    3
+   ],
+   [
+    "SAP Event Mesh",
+    3
+   ],
+   [
+    "Salesforce Platform Events",
+    3
+   ],
+   [
+    "Pusher Channels",
+    3
+   ],
+   [
+    "Ably",
+    3
+   ],
+   [
+    "PubNub",
+    3
+   ],
+   [
+    "EMQX",
+    3
+   ],
+   [
+    "Eclipse Mosquitto",
+    3
+   ],
+   [
+    "HiveMQ",
+    3
+   ],
+   [
+    "ActiveMQ Apollo",
+    3
+   ],
+   [
+    "HornetQ",
+    3
+   ],
+   [
+    "Apache Qpid Broker-J",
+    4
+   ],
+   [
+    "Apache Qpid Dispatch Router",
+    4
+   ],
+   [
+    "Qpid C++ Broker",
+    4
+   ],
+   [
+    "Red Hat AMQ Broker",
+    4
+   ],
+   [
+    "Red Hat AMQ Streams",
+    4
+   ],
+   [
+    "RabbitMQ Streams",
+    4
+   ],
+   [
+    "Azure Queue Storage",
+    4
+   ],
+   [
+    "CloudAMQP",
+    4
+   ],
+   [
+    "Aiven for Apache Kafka",
+    4
+   ],
+   [
+    "Upstash Kafka",
+    4
+   ],
+   [
+    "WarpStream",
+    4
+   ],
+   [
+    "AutoMQ",
+    4
+   ],
+   [
+    "StreamNative Cloud",
+    4
+   ],
+   [
+    "Centrifugo",
+    4
+   ],
+   [
+    "Eclipse Amlen|IBM MessageSight",
+    4
+   ],
+   [
+    "Eclipse Kapua",
+    4
+   ],
+   [
+    "VerneMQ",
+    4
+   ],
+   [
+    "Moquette",
+    4
+   ],
+   [
+    "NanoMQ",
+    4
+   ],
+   [
+    "rumqttd",
+    4
+   ],
+   [
+    "Mochi MQTT",
+    4
+   ],
+   [
+    "HBMQTT",
+    4
+   ],
+   [
+    "Aedes",
+    4
+   ],
+   [
+    "Apache RocketMQ|RocketMQ",
+    4
+   ],
+   [
+    "Alibaba Cloud Message Queue for Apache RocketMQ",
+    4
+   ],
+   [
+    "Tencent Cloud CKafka",
+    4
+   ],
+   [
+    "Huawei Cloud Distributed Message Service",
+    4
+   ],
+   [
+    "Tarantool Queue",
+    4
+   ],
+   [
+    "pg-boss",
+    4
+   ],
+   [
+    "Graphile Worker",
+    4
+   ],
+   [
+    "Que|Que Ruby",
+    4
+   ],
+   [
+    "Oban",
+    4
+   ],
+   [
+    "Delayed Job",
+    4
+   ],
+   [
+    "GoodJob",
+    4
+   ],
+   [
+    "Dramatiq",
+    4
+   ],
+   [
+    "Huey",
+    4
+   ],
+   [
+    "RQ|Redis Queue",
+    4
+   ],
+   [
+    "Taskiq",
+    4
+   ],
+   [
+    "SAQ|Simple Async Queue",
+    4
+   ],
+   [
+    "Faktory",
+    4
+   ],
+   [
+    "Hangfire",
+    4
+   ],
+   [
+    "Quartz.NET",
+    4
+   ],
+   [
+    "Rebus",
+    4
+   ],
+   [
+    "MassTransit",
+    4
+   ],
+   [
+    "Brighter",
+    4
+   ],
+   [
+    "EasyNetQ",
+    4
+   ],
+   [
+    "Watermill",
+    4
+   ],
+   [
+    "Asynq",
+    4
+   ],
+   [
+    "Machinery",
+    4
+   ],
+   [
+    "River Queue",
+    4
+   ],
+   [
+    "Apache Flume",
+    5
+   ],
+   [
+    "Apache NiFi",
+    5
+   ],
+   [
+    "Apache Flink",
+    5
+   ],
+   [
+    "Apache Beam",
+    5
+   ],
+   [
+    "Google Cloud Dataflow",
+    5
+   ],
+   [
+    "Kafka Streams",
+    5
+   ],
+   [
+    "ksqlDB",
+    5
+   ],
+   [
+    "Materialize",
+    5
+   ],
+   [
+    "RisingWave",
+    5
+   ],
+   [
+    "Timeplus",
+    5
+   ],
+   [
+    "Bytewax",
+    5
+   ],
+   [
+    "Quix Streams",
+    5
+   ],
+   [
+    "Apache Samza",
+    5
+   ],
+   [
+    "Apache Storm",
+    5
+   ],
+   [
+    "Heron",
+    5
+   ],
+   [
+    "Spark Structured Streaming",
+    5
+   ],
+   [
+    "Hazelcast Jet",
+    5
+   ],
+   [
+    "Siddhi",
+    5
+   ],
+   [
+    "Akka Streams",
+    5
+   ],
+   [
+    "Alpakka Kafka",
+    5
+   ],
+   [
+    "Pravega",
+    5
+   ],
+   [
+    "Apache BookKeeper",
+    5
+   ],
+   [
+    "Apache DistributedLog",
+    5
+   ],
+   [
+    "Wallaroo",
+    5
+   ],
+   [
+    "Benthos|Redpanda Connect",
+    5
+   ],
+   [
+    "Logstash",
+    5
+   ],
+   [
+    "Fluentd",
+    5
+   ],
+   [
+    "Vector",
+    5
+   ],
+   [
+    "StreamSets",
+    5
+   ],
+   [
+    "Apache Camel",
+    5
+   ],
+   [
+    "Apache EventMesh",
+    5
+   ],
+   [
+    "Knative Eventing",
+    5
+   ],
+   [
+    "Dapr Pub/Sub",
+    5
+   ],
+   [
+    "KubeMQ",
+    5
+   ],
+   [
+    "EventStoreDB|KurrentDB",
+    5
+   ],
+   [
+    "Axon Server",
+    5
+   ],
+   [
+    "Marten",
+    5
+   ],
+   [
+    "Restate",
+    5
+   ],
+   [
+    "Temporal",
+    5
+   ],
+   [
+    "Inngest",
+    5
+   ],
+   [
+    "EventBridge|Amazon EventBridge",
+    5
+   ],
+   [
+    "RedisGears",
+    5
+   ],
+   [
+    "Encore Pub/Sub",
+    5
+   ],
+   [
+    "OpenMessaging DLedger",
+    5
+   ],
+   [
+    "LiveJournal TheSchwartz",
+    5
+   ],
+   [
+    "IBM MQ Light|IBM MQ Light API",
+    5
+   ],
+   [
+    "MSMQ|Microsoft Message Queuing",
+    5
+   ],
+   [
+    "SwiftMQ",
+    5
+   ],
+   [
+    "GaragemQ",
+    5
+   ],
+   [
+    "LavínMQ",
+    5
+   ],
+   [
+    "RMQTT",
+    5
+   ],
+   [
+    "MQTTnet Server",
+    5
+   ],
+   [
+    "Apache Kafka on Heroku|Heroku Kafka",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a networking hardware device",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Router",
+    1
+   ],
+   [
+    "Network switch|Switch",
+    1
+   ],
+   [
+    "Modem",
+    1
+   ],
+   [
+    "Wireless access point|WAP",
+    1
+   ],
+   [
+    "Network interface card|NIC|Network interface controller|Network adapter",
+    1
+   ],
+   [
+    "Ethernet hub|Hub",
+    1
+   ],
+   [
+    "Firewall appliance|Hardware firewall",
+    1
+   ],
+   [
+    "Network bridge|Bridge",
+    2
+   ],
+   [
+    "Repeater",
+    2
+   ],
+   [
+    "Wi-Fi extender|Range extender",
+    2
+   ],
+   [
+    "Gateway",
+    2
+   ],
+   [
+    "Load balancer",
+    2
+   ],
+   [
+    "Network tap|TAP",
+    2
+   ],
+   [
+    "Media converter",
+    2
+   ],
+   [
+    "Optical network terminal|ONT",
+    2
+   ],
+   [
+    "Cable modem",
+    2
+   ],
+   [
+    "DSL modem",
+    2
+   ],
+   [
+    "Wireless controller|WLC",
+    2
+   ],
+   [
+    "PoE injector",
+    2
+   ],
+   [
+    "PoE switch",
+    2
+   ],
+   [
+    "Patch panel",
+    2
+   ],
+   [
+    "Managed switch",
+    3
+   ],
+   [
+    "Unmanaged switch",
+    3
+   ],
+   [
+    "Layer 3 switch|Multilayer switch",
+    3
+   ],
+   [
+    "Layer 2 switch",
+    3
+   ],
+   [
+    "Core switch",
+    3
+   ],
+   [
+    "Distribution switch",
+    3
+   ],
+   [
+    "Access switch",
+    3
+   ],
+   [
+    "Top-of-rack switch|ToR switch",
+    3
+   ],
+   [
+    "Aggregation switch",
+    3
+   ],
+   [
+    "Spine switch",
+    3
+   ],
+   [
+    "Leaf switch",
+    3
+   ],
+   [
+    "Chassis switch",
+    3
+   ],
+   [
+    "Stackable switch",
+    3
+   ],
+   [
+    "Industrial Ethernet switch",
+    3
+   ],
+   [
+    "KVM over IP switch|IP KVM",
+    3
+   ],
+   [
+    "Wireless bridge",
+    3
+   ],
+   [
+    "Mesh Wi-Fi node",
+    3
+   ],
+   [
+    "Powerline network adapter|HomePlug adapter",
+    3
+   ],
+   [
+    "MoCA adapter",
+    3
+   ],
+   [
+    "USB Ethernet adapter",
+    3
+   ],
+   [
+    "USB Wi-Fi adapter",
+    3
+   ],
+   [
+    "Cellular router",
+    3
+   ],
+   [
+    "Mobile hotspot|MiFi",
+    3
+   ],
+   [
+    "Satellite modem",
+    3
+   ],
+   [
+    "Microwave radio",
+    3
+   ],
+   [
+    "Point-to-point wireless bridge",
+    3
+   ],
+   [
+    "Spectrum analyzer",
+    3
+   ],
+   [
+    "Wireless packet capture adapter",
+    3
+   ],
+   [
+    "Serial device server",
+    3
+   ],
+   [
+    "Terminal server|Console server",
+    3
+   ],
+   [
+    "Ethernet-to-serial converter",
+    3
+   ],
+   [
+    "Serial-to-fiber converter",
+    3
+   ],
+   [
+    "Network printer server|Print server",
+    3
+   ],
+   [
+    "VPN concentrator",
+    3
+   ],
+   [
+    "Security gateway",
+    3
+   ],
+   [
+    "Secure web gateway appliance",
+    3
+   ],
+   [
+    "IDS appliance|Intrusion detection appliance",
+    3
+   ],
+   [
+    "IPS appliance|Intrusion prevention appliance",
+    3
+   ],
+   [
+    "Unified threat management appliance|UTM appliance",
+    3
+   ],
+   [
+    "Edge router",
+    4
+   ],
+   [
+    "Core router",
+    4
+   ],
+   [
+    "Border router",
+    4
+   ],
+   [
+    "Service provider edge router|PE router",
+    4
+   ],
+   [
+    "Customer edge router|CE router",
+    4
+   ],
+   [
+    "SD-WAN edge appliance",
+    4
+   ],
+   [
+    "WAN optimization appliance",
+    4
+   ],
+   [
+    "Bandwidth management appliance",
+    4
+   ],
+   [
+    "Broadband network gateway|BNG",
+    4
+   ],
+   [
+    "Broadband remote access server|BRAS",
+    4
+   ],
+   [
+    "Cable modem termination system|CMTS",
+    4
+   ],
+   [
+    "Converged cable access platform|CCAP",
+    4
+   ],
+   [
+    "DSL access multiplexer|DSLAM",
+    4
+   ],
+   [
+    "Optical line terminal|OLT",
+    4
+   ],
+   [
+    "Optical network unit|ONU",
+    4
+   ],
+   [
+    "Optical add-drop multiplexer|OADM",
+    4
+   ],
+   [
+    "Reconfigurable optical add-drop multiplexer|ROADM",
+    4
+   ],
+   [
+    "Optical line amplifier",
+    4
+   ],
+   [
+    "Erbium-doped fiber amplifier|EDFA",
+    4
+   ],
+   [
+    "Optical transponder",
+    4
+   ],
+   [
+    "Optical muxponder",
+    4
+   ],
+   [
+    "WDM multiplexer",
+    4
+   ],
+   [
+    "DWDM demultiplexer",
+    4
+   ],
+   [
+    "CWDM multiplexer",
+    4
+   ],
+   [
+    "Optical splitter",
+    4
+   ],
+   [
+    "Fiber patch panel",
+    4
+   ],
+   [
+    "Fiber distribution hub",
+    4
+   ],
+   [
+    "Optical cross-connect|OXC",
+    4
+   ],
+   [
+    "Fibre Channel switch|FC switch|Fiber Channel switch",
+    4
+   ],
+   [
+    "Fibre Channel host bus adapter|FC HBA",
+    4
+   ],
+   [
+    "InfiniBand switch",
+    4
+   ],
+   [
+    "InfiniBand host channel adapter|HCA",
+    4
+   ],
+   [
+    "SmartNIC",
+    4
+   ],
+   [
+    "Data processing unit|DPU",
+    4
+   ],
+   [
+    "Network processing unit|NPU",
+    4
+   ],
+   [
+    "Packet broker|Network packet broker",
+    4
+   ],
+   [
+    "Bypass switch",
+    4
+   ],
+   [
+    "WAN emulator",
+    4
+   ],
+   [
+    "Network protocol analyzer",
+    4
+   ],
+   [
+    "Cable certifier",
+    4
+   ],
+   [
+    "Time-domain reflectometer|TDR",
+    4
+   ],
+   [
+    "Optical time-domain reflectometer|OTDR",
+    4
+   ],
+   [
+    "SFP transceiver",
+    5
+   ],
+   [
+    "SFP+ transceiver",
+    5
+   ],
+   [
+    "QSFP+ transceiver",
+    5
+   ],
+   [
+    "QSFP28 transceiver",
+    5
+   ],
+   [
+    "QSFP-DD transceiver",
+    5
+   ],
+   [
+    "OSFP transceiver",
+    5
+   ],
+   [
+    "CFP transceiver",
+    5
+   ],
+   [
+    "GBIC|Gigabit interface converter",
+    5
+   ],
+   [
+    "XFP transceiver",
+    5
+   ],
+   [
+    "XENPAK transceiver",
+    5
+   ],
+   [
+    "X2 transceiver",
+    5
+   ],
+   [
+    "1000BASE-T transceiver",
+    5
+   ],
+   [
+    "40GBASE-SR4 transceiver",
+    5
+   ],
+   [
+    "100GBASE-LR4 transceiver",
+    5
+   ],
+   [
+    "400GBASE-DR4 transceiver",
+    5
+   ],
+   [
+    "Ethernet AUI transceiver|MAU",
+    5
+   ],
+   [
+    "MAU token ring|Multistation access unit",
+    5
+   ],
+   [
+    "FDDI concentrator",
+    5
+   ],
+   [
+    "FDDI dual attachment station",
+    5
+   ],
+   [
+    "ATM switch",
+    5
+   ],
+   [
+    "Frame relay switch",
+    5
+   ],
+   [
+    "ISDN terminal adapter",
+    5
+   ],
+   [
+    "ISDN NT1",
+    5
+   ],
+   [
+    "CSU/DSU",
+    5
+   ],
+   [
+    "T1 multiplexer",
+    5
+   ],
+   [
+    "SONET add-drop multiplexer|SONET ADM",
+    5
+   ],
+   [
+    "SDH add-drop multiplexer|SDH ADM",
+    5
+   ],
+   [
+    "Digital cross-connect system|DCS",
+    5
+   ],
+   [
+    "MPLS provider router|P router",
+    5
+   ],
+   [
+    "Pseudowire gateway",
+    5
+   ],
+   [
+    "Session border controller|SBC",
+    5
+   ],
+   [
+    "VoIP gateway",
+    5
+   ],
+   [
+    "Analog telephone adaptor|ATA",
+    5
+   ],
+   [
+    "IP PBX",
+    5
+   ],
+   [
+    "SIP desk phone",
+    5
+   ],
+   [
+    "Telephony interface card",
+    5
+   ],
+   [
+    "Video conferencing endpoint",
+    5
+   ],
+   [
+    "Time server|NTP appliance",
+    5
+   ],
+   [
+    "PTP grandmaster",
+    5
+   ],
+   [
+    "PTP boundary clock",
+    5
+   ],
+   [
+    "Packet generator",
+    5
+   ],
+   [
+    "GPS-disciplined network clock",
+    5
+   ],
+   [
+    "Hardware network encryptor",
+    5
+   ],
+   [
+    "MACsec-capable switch",
+    5
+   ],
+   [
+    "SSL accelerator",
+    5
+   ],
+   [
+    "Hardware security module|HSM",
+    5
+   ],
+   [
+    "Gigabit Ethernet surge protector",
+    5
+   ],
+   [
+    "PoE splitter",
+    5
+   ],
+   [
+    "PoE extender",
+    5
+   ],
+   [
+    "Remote PHY device|RPD",
+    5
+   ],
+   [
+    "Wireless mesh gateway",
+    5
+   ],
+   [
+    "Wi-Fi hotspot gateway",
+    5
+   ],
+   [
+    "LoRaWAN gateway",
+    5
+   ],
+   [
+    "Zigbee coordinator",
+    5
+   ],
+   [
+    "Thread border router",
+    5
+   ],
+   [
+    "Bluetooth gateway",
+    5
+   ],
+   [
+    "Z-Wave controller",
+    5
+   ],
+   [
+    "BACnet router",
+    5
+   ],
+   [
+    "PROFINET switch",
+    5
+   ],
+   [
+    "EtherCAT junction",
+    5
+   ],
+   [
+    "CAN Ethernet gateway",
+    5
+   ],
+   [
+    "Modbus TCP gateway",
+    5
+   ],
+   [
+    "IEC 61850 Ethernet switch",
+    5
+   ]
+  ]
+ }
+]

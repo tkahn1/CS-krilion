@@ -1,0 +1,44 @@
+[
+ {
+  "q": "Name a loss function",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a large language model",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a CPU microarchitecture concept",
+  "hint": "Pipelining, branch prediction...",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name an operating systems concept",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a database concept",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name an SQL keyword",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a blockchain or cryptocurrency concept",
+  "hint": "",
+  "g": 1,
+  "person": false
+ }
+]

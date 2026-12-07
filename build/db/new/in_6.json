@@ -1,0 +1,27 @@
+[
+ {
+  "q": "Name a computer science award or prize",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a computer science textbook",
+  "hint": "Title, author or nickname (CLRS, the Dragon Book...).",
+  "person": false
+ },
+ {
+  "q": "Name a concept from computability theory",
+  "hint": "Degrees, hierarchies, reductions.",
+  "person": false
+ },
+ {
+  "q": "Name a scheduling algorithm or scheduling problem",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a concurrency primitive",
+  "hint": "Locks, semaphores, barriers...",
+  "person": false
+ }
+]

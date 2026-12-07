@@ -1,0 +1,32 @@
+[
+ {
+  "q": "Name a query language",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a hypervisor or virtualization technology",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a CPU or GPU model",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a supercomputer",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name an image processing filter or technique",
+  "hint": "",
+  "g": 1,
+  "person": false
+ }
+]

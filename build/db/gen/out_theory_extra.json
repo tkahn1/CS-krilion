@@ -1,0 +1,1060 @@
+[
+  {
+    "q": "Name a shortest-path algorithm",
+    "a": [
+      [
+        "0-1 BFS|Zero-one breadth-first search",
+        2
+      ],
+      [
+        "Bidirectional breadth-first search|Bidirectional BFS",
+        2
+      ],
+      [
+        "D’Esopo-Pape algorithm|Pape algorithm",
+        2
+      ],
+      [
+        "Fringe search",
+        2
+      ],
+      [
+        "Simplified memory-bounded A*|SMA*",
+        2
+      ],
+      [
+        "Recursive best-first search|RBFS",
+        2
+      ],
+      [
+        "Memory-bounded A*|MA*",
+        2
+      ],
+      [
+        "Anytime Dynamic A*|AD*",
+        3
+      ],
+      [
+        "Explicit Estimation Search|EES",
+        3
+      ],
+      [
+        "Lazy Theta*",
+        3
+      ],
+      [
+        "Incremental Phi*",
+        3
+      ],
+      [
+        "Field D*",
+        3
+      ],
+      [
+        "Block A*",
+        3
+      ],
+      [
+        "ENLSVG|Edge N-level sparse visibility graph",
+        3
+      ],
+      [
+        "Anya",
+        3
+      ],
+      [
+        "Hierarchical pathfinding A*|HPA*",
+        3
+      ],
+      [
+        "Arc flags shortest-path routing",
+        3
+      ],
+      [
+        "Highway hierarchies",
+        3
+      ],
+      [
+        "Highway-node routing",
+        3
+      ],
+      [
+        "Reach-based routing",
+        3
+      ],
+      [
+        "Customizable contraction hierarchies|CCH",
+        3
+      ],
+      [
+        "PHAST|Parallel Hardware-Accelerated Shortest Path Trees",
+        4
+      ],
+      [
+        "Restricted PHAST|RPHAST",
+        4
+      ],
+      [
+        "Core-ALT",
+        4
+      ],
+      [
+        "Exact shortest paths via path doubling",
+        4
+      ],
+      [
+        "Zwick's APSP algorithm",
+        4
+      ],
+      [
+        "Chan's APSP algorithm",
+        4
+      ],
+      [
+        "Williams's APSP algorithm",
+        4
+      ],
+      [
+        "Goldberg-Radzik algorithm",
+        4
+      ],
+      [
+        "Yen's improvement to Bellman-Ford|Yen Bellman-Ford",
+        4
+      ],
+      [
+        "Gallo-Pallottino shortest path algorithm",
+        4
+      ],
+      [
+        "Martin's k-shortest paths algorithm",
+        4
+      ],
+      [
+        "Suurballe’s algorithm",
+        4
+      ],
+      [
+        "Suurballe–Tarjan algorithm",
+        4
+      ],
+      [
+        "Bhandari algorithm for disjoint paths",
+        4
+      ],
+      [
+        "Hassin's restricted shortest path approximation algorithm",
+        4
+      ],
+      [
+        "Demetrescu-Italiano dynamic APSP",
+        4
+      ],
+      [
+        "Even-Shiloach decremental shortest paths",
+        4
+      ],
+      [
+        "Ramalingam-Reps incremental shortest-path algorithm",
+        5
+      ],
+      [
+        "King's fully dynamic APSP",
+        5
+      ],
+      [
+        "Fakcharoenphol-Rao planar shortest paths|FR-Dijkstra",
+        5
+      ],
+      [
+        "Henzinger-Klein-Rao-Subramanian planar shortest paths|HKRS",
+        5
+      ],
+      [
+        "Klein's multiple-source shortest paths algorithm|Klein MSSP",
+        5
+      ],
+      [
+        "Cabello-Chambers multiple-source shortest paths",
+        5
+      ],
+      [
+        "Hershberger-Suri Euclidean shortest path algorithm",
+        5
+      ],
+      [
+        "Mitchell-Mount-Papadimitriou geodesic algorithm|MMP",
+        5
+      ],
+      [
+        "Chen-Han geodesic algorithm",
+        5
+      ],
+      [
+        "Continuous Dijkstra",
+        5
+      ],
+      [
+        "Min-plus transitive closure",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a max-flow or matching algorithm",
+    "a": [
+      [
+        "Blossom V|Kolmogorov Blossom V",
+        2
+      ],
+      [
+        "Blossom IV",
+        2
+      ],
+      [
+        "Edmonds weighted blossom algorithm",
+        2
+      ],
+      [
+        "Gabow's weighted matching algorithm",
+        2
+      ],
+      [
+        "Gabow–Tarjan matching scaling algorithm",
+        2
+      ],
+      [
+        "Duan–Pettie approximate weighted matching",
+        2
+      ],
+      [
+        "Pettie–Sanders approximate weighted matching",
+        2
+      ],
+      [
+        "Preis approximate weighted matching",
+        3
+      ],
+      [
+        "Drake–Hougardy matching algorithm",
+        3
+      ],
+      [
+        "Path-growing matching algorithm|PGA",
+        3
+      ],
+      [
+        "Local ratio weighted matching",
+        3
+      ],
+      [
+        "Matrix-inverse matching algorithm",
+        3
+      ],
+      [
+        "Rabin–Vazirani maximum matching",
+        3
+      ],
+      [
+        "Irving's stable roommates algorithm|Irving algorithm",
+        3
+      ],
+      [
+        "Irving–Leather rotation algorithm",
+        3
+      ],
+      [
+        "Gusfield-Irving stable marriage enumeration",
+        3
+      ],
+      [
+        "McVitie-Wilson stable marriage algorithm",
+        3
+      ],
+      [
+        "Dynamic trees max flow|Sleator-Tarjan max flow",
+        4
+      ],
+      [
+        "FIFO push-relabel",
+        4
+      ],
+      [
+        "Highest-label push-relabel",
+        4
+      ],
+      [
+        "Lowest-label push-relabel",
+        4
+      ],
+      [
+        "Partial augment-relabel",
+        4
+      ],
+      [
+        "Ahuja–Orlin excess scaling algorithm",
+        4
+      ],
+      [
+        "Ahuja–Orlin–Tarjan excess scaling with dynamic trees",
+        4
+      ],
+      [
+        "Goldberg–Rao binary blocking flow algorithm",
+        4
+      ],
+      [
+        "Goldberg–Tarjan wave algorithm",
+        4
+      ],
+      [
+        "Dinic with dynamic trees",
+        4
+      ],
+      [
+        "Chen–Kyng–Liu–Peng–Probst Gutenberg–Sachdeva max flow|Almost-linear time max flow",
+        4
+      ],
+      [
+        "Karger–Levine max flow",
+        4
+      ],
+      [
+        "Lee–Sidford interior-point max flow",
+        4
+      ],
+      [
+        "Van den Brand et al. deterministic max flow",
+        4
+      ],
+      [
+        "Borradaile–Klein planar max flow",
+        4
+      ],
+      [
+        "Borradaile et al. planar multiple-source multiple-sink max flow",
+        4
+      ],
+      [
+        "Hassin's planar maximum flow algorithm",
+        4
+      ],
+      [
+        "Itai–Shiloach planar flow algorithm",
+        4
+      ],
+      [
+        "Surplus scaling algorithm",
+        5
+      ],
+      [
+        "Minimum mean cycle canceling",
+        5
+      ],
+      [
+        "Double scaling min cost flow",
+        5
+      ],
+      [
+        "Relaxation algorithm for min-cost flow",
+        5
+      ],
+      [
+        "Tardos minimum-cost circulation algorithm",
+        5
+      ],
+      [
+        "Orlin's strongly polynomial minimum cost flow",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a self-balancing search tree",
+    "a": [
+      [
+        "Fractal tree index",
+        2
+      ],
+      [
+        "Counted B-tree",
+        2
+      ],
+      [
+        "Foster B-tree",
+        2
+      ],
+      [
+        "Copy-on-write B-tree",
+        3
+      ],
+      [
+        "MVBT|Multiversion B-tree",
+        3
+      ],
+      [
+        "SB-tree|String B-tree",
+        3
+      ],
+      [
+        "Hilbert R-tree",
+        3
+      ],
+      [
+        "Priority R-tree",
+        3
+      ],
+      [
+        "X-tree",
+        3
+      ],
+      [
+        "SS-tree",
+        3
+      ],
+      [
+        "SR-tree",
+        3
+      ],
+      [
+        "K-D-B-tree",
+        4
+      ],
+      [
+        "Dynamically balanced k-d tree",
+        4
+      ],
+      [
+        "Chromatic tree",
+        4
+      ],
+      [
+        "Relaxed AVL tree",
+        4
+      ],
+      [
+        "Relaxed red-black tree",
+        4
+      ],
+      [
+        "Relaxed B-tree",
+        4
+      ],
+      [
+        "Adams weight-balanced tree|Adams tree",
+        4
+      ],
+      [
+        "Size-balanced tree|SBT",
+        4
+      ],
+      [
+        "Weight-balanced B-tree",
+        4
+      ],
+      [
+        "Leaf-oriented red-black tree",
+        4
+      ],
+      [
+        "Zip-zip tree",
+        4
+      ]
+    ]
+  },
+  {
+    "q": "Name a heap or priority queue",
+    "a": [
+      [
+        "Interval heap",
+        2
+      ],
+      [
+        "Deap",
+        2
+      ],
+      [
+        "Diamond deque",
+        2
+      ],
+      [
+        "Symmetric min-max heap|SMMH",
+        2
+      ],
+      [
+        "Min-max fine heap",
+        2
+      ],
+      [
+        "Twin heap",
+        2
+      ],
+      [
+        "Min-max-pair heap",
+        3
+      ],
+      [
+        "Min-max-median heap",
+        3
+      ],
+      [
+        "Brodal–Okasaki heap",
+        3
+      ],
+      [
+        "Strict Fibonacci heap",
+        3
+      ],
+      [
+        "Thin heap",
+        3
+      ],
+      [
+        "Thick heap",
+        3
+      ],
+      [
+        "Quake heap",
+        3
+      ],
+      [
+        "Skew binomial heap",
+        3
+      ],
+      [
+        "Lazy binomial heap",
+        3
+      ],
+      [
+        "Bootstrapped skew binomial heap",
+        3
+      ],
+      [
+        "Implicit binomial heap",
+        3
+      ],
+      [
+        "Implicit k-ary heap",
+        3
+      ],
+      [
+        "Beap|Bi-parental heap",
+        3
+      ],
+      [
+        "Weak queue",
+        3
+      ],
+      [
+        "Two-pass pairing heap",
+        3
+      ],
+      [
+        "Multi-pass pairing heap",
+        4
+      ],
+      [
+        "Forward pairing heap",
+        4
+      ],
+      [
+        "Auxiliary two-pass pairing heap",
+        4
+      ],
+      [
+        "Smooth heap",
+        4
+      ],
+      [
+        "Slim heap",
+        4
+      ],
+      [
+        "Winner tree",
+        4
+      ],
+      [
+        "Replacement selection tournament",
+        4
+      ],
+      [
+        "Two-level radix heap",
+        4
+      ],
+      [
+        "Multilevel bucket queue",
+        4
+      ],
+      [
+        "Hierarchical heap",
+        4
+      ],
+      [
+        "Ladder queue",
+        4
+      ],
+      [
+        "Van Emde Boas priority queue|vEB priority queue",
+        4
+      ],
+      [
+        "Y-fast trie priority queue",
+        4
+      ],
+      [
+        "Fusion-tree priority queue",
+        5
+      ],
+      [
+        "Funnel heap",
+        5
+      ],
+      [
+        "Buffer heap",
+        5
+      ],
+      [
+        "External-memory priority queue",
+        5
+      ],
+      [
+        "Concurrent skip-list priority queue",
+        5
+      ],
+      [
+        "Skip-list priority queue",
+        5
+      ],
+      [
+        "Linden–Jonsson priority queue",
+        5
+      ],
+      [
+        "SprayList",
+        5
+      ],
+      [
+        "MultiQueue relaxed priority queue",
+        5
+      ],
+      [
+        "Binary heap with handles|Indexed priority queue",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a greedy algorithm",
+    "a": [
+      [
+        "First-fit decreasing bin packing",
+        2
+      ],
+      [
+        "Best-fit decreasing bin packing",
+        2
+      ],
+      [
+        "Next-fit bin packing",
+        2
+      ],
+      [
+        "Next-fit decreasing bin packing",
+        2
+      ],
+      [
+        "Worst-fit bin packing",
+        2
+      ],
+      [
+        "Harmonic bin packing",
+        2
+      ],
+      [
+        "Refined first-fit bin packing",
+        2
+      ],
+      [
+        "Online maximum bipartite matching ranking algorithm|KVV Ranking algorithm",
+        3
+      ],
+      [
+        "Greedy maximum coverage",
+        3
+      ],
+      [
+        "Greedy budgeted maximum coverage",
+        3
+      ],
+      [
+        "Greedy submodular maximization",
+        3
+      ],
+      [
+        "Stochastic greedy submodular maximization",
+        3
+      ],
+      [
+        "Continuous greedy",
+        3
+      ],
+      [
+        "Double greedy for unconstrained submodular maximization",
+        3
+      ],
+      [
+        "Matroid greedy",
+        3
+      ],
+      [
+        "Greedy matroid basis algorithm",
+        3
+      ],
+      [
+        "Edmonds greedy polymatroid optimization",
+        3
+      ],
+      [
+        "Greedy graph coloring|Sequential coloring",
+        3
+      ],
+      [
+        "Smallest-last graph coloring|Matula–Beck algorithm",
+        3
+      ],
+      [
+        "Greedy edge coloring",
+        4
+      ],
+      [
+        "Graham scan",
+        4
+      ],
+      [
+        "Andrew monotone chain",
+        4
+      ],
+      [
+        "Melkman convex hull algorithm",
+        4
+      ],
+      [
+        "Greedy triangulation",
+        4
+      ],
+      [
+        "Greedy spanner construction",
+        4
+      ],
+      [
+        "Greedy shortest common superstring",
+        4
+      ],
+      [
+        "Farthest insertion TSP",
+        4
+      ],
+      [
+        "Nearest insertion TSP",
+        4
+      ],
+      [
+        "Cheapest insertion TSP",
+        4
+      ],
+      [
+        "Multiple-fragment TSP algorithm|Greedy TSP edge heuristic",
+        4
+      ],
+      [
+        "Moore–Hodgson scheduling",
+        4
+      ],
+      [
+        "Smith's rule|Weighted shortest processing time|WSPT",
+        4
+      ],
+      [
+        "Lawler's precedence-constrained scheduling algorithm",
+        4
+      ],
+      [
+        "Longest processing time scheduling|LPT",
+        5
+      ],
+      [
+        "Graham list scheduling",
+        5
+      ],
+      [
+        "Egyptian fraction greedy algorithm|Fibonacci–Sylvester algorithm",
+        5
+      ],
+      [
+        "Canonical Zeckendorf expansion",
+        5
+      ],
+      [
+        "Greedy refueling",
+        5
+      ],
+      [
+        "Package-merge algorithm",
+        5
+      ],
+      [
+        "FGK adaptive Huffman|Faller–Gallager–Knuth algorithm",
+        5
+      ],
+      [
+        "Vitter adaptive Huffman algorithm",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a divide-and-conquer algorithm",
+    "a": [
+      [
+        "Cooley–Tukey radix-2 FFT",
+        2
+      ],
+      [
+        "Split-radix FFT",
+        2
+      ],
+      [
+        "Fürer multiplication",
+        2
+      ],
+      [
+        "Harvey–van der Hoeven integer multiplication",
+        3
+      ],
+      [
+        "Newton reciprocal refinement",
+        3
+      ],
+      [
+        "Divide-and-conquer integer square root",
+        3
+      ],
+      [
+        "Burnikel–Ziegler division",
+        3
+      ],
+      [
+        "Cantor–Kaltofen polynomial multiplication",
+        3
+      ],
+      [
+        "Half-gcd algorithm|HGCD",
+        3
+      ],
+      [
+        "Divide-and-conquer extended Euclidean algorithm",
+        3
+      ],
+      [
+        "Subquadratic polynomial gcd",
+        3
+      ],
+      [
+        "Subproduct-tree multipoint evaluation",
+        3
+      ],
+      [
+        "Fast polynomial interpolation by subproduct tree",
+        3
+      ],
+      [
+        "Chinese remainder theorem via product trees",
+        3
+      ],
+      [
+        "Recursive LU factorization",
+        3
+      ],
+      [
+        "Recursive Cholesky factorization",
+        3
+      ],
+      [
+        "Recursive QR factorization",
+        3
+      ],
+      [
+        "Recursive triangular solve",
+        3
+      ],
+      [
+        "Recursive triangular matrix inversion",
+        3
+      ],
+      [
+        "Strassen–Winograd matrix multiplication",
+        4
+      ],
+      [
+        "Bini matrix multiplication",
+        4
+      ],
+      [
+        "Coppersmith–Winograd matrix multiplication",
+        4
+      ],
+      [
+        "Recursive matrix transpose",
+        4
+      ],
+      [
+        "Divide-and-conquer tridiagonal eigensolver|Cuppen's algorithm",
+        4
+      ],
+      [
+        "Divide-and-conquer SVD",
+        4
+      ],
+      [
+        "Gu–Eisenstat divide-and-conquer bidiagonal SVD",
+        4
+      ],
+      [
+        "Divide and conquer Delaunay triangulation|Guibas–Stolfi algorithm",
+        4
+      ],
+      [
+        "Kirkpatrick–Seidel convex hull algorithm|Ultimate planar convex hull",
+        4
+      ],
+      [
+        "Chan's convex hull algorithm",
+        4
+      ],
+      [
+        "Preparata–Hong convex hull algorithm",
+        4
+      ],
+      [
+        "Divide-and-conquer Voronoi diagram|Shamos–Hoey Voronoi algorithm",
+        4
+      ],
+      [
+        "Range tree construction",
+        4
+      ],
+      [
+        "Segment tree construction",
+        5
+      ],
+      [
+        "k-d tree construction",
+        5
+      ],
+      [
+        "BSP tree construction",
+        5
+      ],
+      [
+        "Quadtree construction",
+        5
+      ],
+      [
+        "AABB tree construction",
+        5
+      ],
+      [
+        "Bounding volume hierarchy construction|BVH construction",
+        5
+      ],
+      [
+        "Hirschberg's algorithm",
+        5
+      ],
+      [
+        "Myers linear-space diff algorithm",
+        5
+      ],
+      [
+        "Fast doubling Fibonacci algorithm",
+        5
+      ],
+      [
+        "Dual-pivot quicksort|Yaroslavskiy quicksort",
+        5
+      ],
+      [
+        "Three-way quicksort|Bentley–McIlroy quicksort",
+        5
+      ],
+      [
+        "Parallel quicksort",
+        5
+      ],
+      [
+        "Samplesort",
+        5
+      ],
+      [
+        "Parallel prefix scan|Blelloch scan",
+        5
+      ],
+      [
+        "Divide-and-conquer dynamic programming optimization",
+        5
+      ],
+      [
+        "CDQ divide and conquer|CDQ",
+        5
+      ],
+      [
+        "Offline dynamic connectivity via segment tree and rollback DSU",
+        5
+      ],
+      [
+        "Centroid decomposition",
+        5
+      ],
+      [
+        "Separator recursion for planar graphs",
+        5
+      ],
+      [
+        "Tournament method for min and max",
+        5
+      ],
+      [
+        "Tournament algorithm for second-largest element",
+        5
+      ],
+      [
+        "Fast zeta transform",
+        5
+      ],
+      [
+        "Fast subset convolution",
+        5
+      ],
+      [
+        "Fast Möbius transform",
+        5
+      ],
+      [
+        "Divide-and-conquer silhouette skyline algorithm",
+        5
+      ],
+      [
+        "Divide-and-conquer count of range sums",
+        5
+      ],
+      [
+        "Divide-and-conquer counting reverse pairs",
+        5
+      ],
+      [
+        "Bentley divide-and-conquer multidimensional search",
+        5
+      ]
+    ]
+  }
+]

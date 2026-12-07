@@ -1,0 +1,32 @@
+[
+ {
+  "q": "Name a machine learning dataset or benchmark",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a search engine",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a game engine",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a piece of programmer slang or jargon",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a software architecture or API style",
+  "hint": "",
+  "g": 1,
+  "person": false
+ }
+]

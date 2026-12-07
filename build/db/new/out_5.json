@@ -1,0 +1,2761 @@
+[
+ {
+  "q": "Name a formal verification tool or technique",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Model checking",
+    1
+   ],
+   [
+    "Hoare logic",
+    1
+   ],
+   [
+    "Symbolic execution",
+    1
+   ],
+   [
+    "Abstract interpretation",
+    1
+   ],
+   [
+    "TLA+",
+    1
+   ],
+   [
+    "Alloy",
+    1
+   ],
+   [
+    "SPIN",
+    1
+   ],
+   [
+    "CBMC",
+    1
+   ],
+   [
+    "Dafny",
+    1
+   ],
+   [
+    "Frama-C",
+    1
+   ],
+   [
+    "NuSMV",
+    1
+   ],
+   [
+    "UPPAAL",
+    1
+   ],
+   [
+    "PRISM",
+    1
+   ],
+   [
+    "Why3",
+    1
+   ],
+   [
+    "KeY",
+    1
+   ],
+   [
+    "Viper",
+    1
+   ],
+   [
+    "VeriFast",
+    2
+   ],
+   [
+    "Kani",
+    2
+   ],
+   [
+    "ESBMC",
+    2
+   ],
+   [
+    "CPAchecker",
+    2
+   ],
+   [
+    "Ultimate Automizer",
+    2
+   ],
+   [
+    "KLEE",
+    2
+   ],
+   [
+    "Boolector",
+    2
+   ],
+   [
+    "Z3",
+    2
+   ],
+   [
+    "cvc5",
+    2
+   ],
+   [
+    "SAL",
+    2
+   ],
+   [
+    "PVS",
+    2
+   ],
+   [
+    "ACL2",
+    2
+   ],
+   [
+    "Coq|Rocq",
+    2
+   ],
+   [
+    "Isabelle",
+    2
+   ],
+   [
+    "Lean",
+    2
+   ],
+   [
+    "F*",
+    2
+   ],
+   [
+    "EasyCrypt",
+    2
+   ],
+   [
+    "Cryptol",
+    2
+   ],
+   [
+    "SAW|Software Analysis Workbench",
+    2
+   ],
+   [
+    "Yosys",
+    2
+   ],
+   [
+    "SymbiYosys",
+    2
+   ],
+   [
+    "EBMC",
+    2
+   ],
+   [
+    "ABC",
+    2
+   ],
+   [
+    "JasperGold",
+    3
+   ],
+   [
+    "VC Formal",
+    3
+   ],
+   [
+    "Questa Formal",
+    3
+   ],
+   [
+    "OneSpin",
+    3
+   ],
+   [
+    "Storm",
+    3
+   ],
+   [
+    "MRMC",
+    3
+   ],
+   [
+    "CADP",
+    3
+   ],
+   [
+    "mCRL2",
+    3
+   ],
+   [
+    "FDR|Failures Divergence Refinement",
+    3
+   ],
+   [
+    "PAT|Process Analysis Toolkit",
+    3
+   ],
+   [
+    "MCMAS",
+    3
+   ],
+   [
+    "Mocha",
+    3
+   ],
+   [
+    "Murphi",
+    3
+   ],
+   [
+    "Apalache",
+    3
+   ],
+   [
+    "TLC",
+    3
+   ],
+   [
+    "Rodin",
+    3
+   ],
+   [
+    "ProB",
+    3
+   ],
+   [
+    "Atelier B",
+    3
+   ],
+   [
+    "Event-B",
+    3
+   ],
+   [
+    "B method",
+    3
+   ],
+   [
+    "Z notation",
+    3
+   ],
+   [
+    "Vienna Development Method|VDM",
+    3
+   ],
+   [
+    "Overture",
+    3
+   ],
+   [
+    "VDMTools",
+    3
+   ],
+   [
+    "SMT solving",
+    3
+   ],
+   [
+    "SAT solving",
+    3
+   ],
+   [
+    "Bounded model checking|BMC",
+    3
+   ],
+   [
+    "Statistical model checking",
+    3
+   ],
+   [
+    "Symbolic model checking",
+    3
+   ],
+   [
+    "Explicit-state model checking",
+    3
+   ],
+   [
+    "Probabilistic model checking",
+    3
+   ],
+   [
+    "Runtime verification",
+    3
+   ],
+   [
+    "Deductive verification",
+    3
+   ],
+   [
+    "Equivalence checking",
+    3
+   ],
+   [
+    "Sequential equivalence checking",
+    3
+   ],
+   [
+    "Combinational equivalence checking",
+    3
+   ],
+   [
+    "Invariant generation",
+    3
+   ],
+   [
+    "Predicate abstraction",
+    3
+   ],
+   [
+    "Counterexample-guided abstraction refinement|CEGAR",
+    4
+   ],
+   [
+    "Interpolation-based model checking",
+    4
+   ],
+   [
+    "Craig interpolation",
+    4
+   ],
+   [
+    "IC3|Property directed reachability|PDR",
+    4
+   ],
+   [
+    "k-induction",
+    4
+   ],
+   [
+    "Inductive invariants",
+    4
+   ],
+   [
+    "Loop invariants",
+    4
+   ],
+   [
+    "Ranking functions",
+    4
+   ],
+   [
+    "Lexicographic ranking functions",
+    4
+   ],
+   [
+    "Size-change termination",
+    4
+   ],
+   [
+    "Separation logic",
+    4
+   ],
+   [
+    "Concurrent separation logic",
+    4
+   ],
+   [
+    "Dynamic logic",
+    4
+   ],
+   [
+    "Temporal logic",
+    4
+   ],
+   [
+    "Linear temporal logic|LTL",
+    4
+   ],
+   [
+    "Computation tree logic|CTL",
+    4
+   ],
+   [
+    "Fixed-point iteration",
+    4
+   ],
+   [
+    "Mu-calculus",
+    4
+   ],
+   [
+    "Partial order reduction",
+    4
+   ],
+   [
+    "Symmetry reduction",
+    4
+   ],
+   [
+    "Cone of influence reduction",
+    4
+   ],
+   [
+    "Assume-guarantee reasoning",
+    4
+   ],
+   [
+    "Compositional verification",
+    4
+   ],
+   [
+    "Type-state analysis",
+    4
+   ],
+   [
+    "Dependent types",
+    4
+   ],
+   [
+    "Refinement types",
+    4
+   ],
+   [
+    "Liquid Haskell",
+    4
+   ],
+   [
+    "Liquid Types",
+    4
+   ],
+   [
+    "Weakest precondition calculus",
+    4
+   ],
+   [
+    "Strongest postcondition",
+    4
+   ],
+   [
+    "Proof-carrying code",
+    4
+   ],
+   [
+    "Relational verification",
+    4
+   ],
+   [
+    "Self-composition",
+    4
+   ],
+   [
+    "Hyperproperty model checking",
+    4
+   ],
+   [
+    "Translation validation",
+    4
+   ],
+   [
+    "Control-flow analysis",
+    4
+   ],
+   [
+    "Dataflow analysis",
+    4
+   ],
+   [
+    "Interval analysis",
+    4
+   ],
+   [
+    "Octagon abstract domain",
+    5
+   ],
+   [
+    "Polyhedral abstract domain",
+    5
+   ],
+   [
+    "Widening and narrowing",
+    5
+   ],
+   [
+    "CEGIS|Counterexample-guided inductive synthesis",
+    5
+   ],
+   [
+    "SeaHorn",
+    5
+   ],
+   [
+    "Horn clause solving",
+    5
+   ],
+   [
+    "Eldarica",
+    5
+   ],
+   [
+    "Spacer",
+    5
+   ],
+   [
+    "SMACK",
+    5
+   ],
+   [
+    "Boogie",
+    5
+   ],
+   [
+    "Corral",
+    5
+   ],
+   [
+    "VCC",
+    5
+   ],
+   [
+    "HAVOC",
+    5
+   ],
+   [
+    "HyperLTL",
+    5
+   ],
+   [
+    "Signal temporal logic|STL",
+    5
+   ],
+   [
+    "KeYmaera X",
+    5
+   ],
+   [
+    "Differential dynamic logic",
+    5
+   ],
+   [
+    "SpaceEx",
+    5
+   ],
+   [
+    "Flow*",
+    5
+   ],
+   [
+    "dReach",
+    5
+   ],
+   [
+    "HyTech",
+    5
+   ],
+   [
+    "PHAVer",
+    5
+   ],
+   [
+    "VerCors",
+    5
+   ],
+   [
+    "Silicon",
+    5
+   ],
+   [
+    "Carbon",
+    5
+   ],
+   [
+    "Nagini",
+    5
+   ],
+   [
+    "Prusti",
+    5
+   ],
+   [
+    "Creusot",
+    5
+   ],
+   [
+    "RefinedRust",
+    5
+   ],
+   [
+    "Verus",
+    5
+   ],
+   [
+    "Goblint",
+    5
+   ],
+   [
+    "Astrée",
+    5
+   ],
+   [
+    "Infer|Meta Infer",
+    5
+   ],
+   [
+    "IKOS",
+    5
+   ],
+   [
+    "Mopsa",
+    5
+   ],
+   [
+    "Kind 2",
+    5
+   ],
+   [
+    "JKind",
+    5
+   ],
+   [
+    "Pono",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a proof assistant or automated theorem prover",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Coq|Rocq",
+    1
+   ],
+   [
+    "Lean",
+    1
+   ],
+   [
+    "Isabelle",
+    1
+   ],
+   [
+    "Agda",
+    1
+   ],
+   [
+    "HOL Light",
+    1
+   ],
+   [
+    "HOL4",
+    1
+   ],
+   [
+    "ACL2",
+    1
+   ],
+   [
+    "Metamath",
+    1
+   ],
+   [
+    "PVS",
+    1
+   ],
+   [
+    "Mizar",
+    1
+   ],
+   [
+    "Arend",
+    1
+   ],
+   [
+    "F*",
+    2
+   ],
+   [
+    "Dafny",
+    2
+   ],
+   [
+    "KeY",
+    2
+   ],
+   [
+    "Why3",
+    2
+   ],
+   [
+    "Nuprl",
+    2
+   ],
+   [
+    "Twelf",
+    2
+   ],
+   [
+    "Abella",
+    2
+   ],
+   [
+    "Beluga",
+    2
+   ],
+   [
+    "BoxProver",
+    2
+   ],
+   [
+    "Carnap",
+    2
+   ],
+   [
+    "Jape",
+    2
+   ],
+   [
+    "PhoX",
+    2
+   ],
+   [
+    "Matita",
+    2
+   ],
+   [
+    "Lego",
+    2
+   ],
+   [
+    "Plastic",
+    2
+   ],
+   [
+    "Alfa",
+    2
+   ],
+   [
+    "Yarrow",
+    2
+   ],
+   [
+    "Epigram",
+    3
+   ],
+   [
+    "Cedille",
+    3
+   ],
+   [
+    "Andromeda",
+    3
+   ],
+   [
+    "RedPRL",
+    3
+   ],
+   [
+    "Axiom|Axiom theorem prover",
+    3
+   ],
+   [
+    "Athena",
+    3
+   ],
+   [
+    "Teyjus",
+    3
+   ],
+   [
+    "Lambda Prolog",
+    3
+   ],
+   [
+    "ELPI",
+    3
+   ],
+   [
+    "Minlog",
+    3
+   ],
+   [
+    "Isabelle/HOL",
+    3
+   ],
+   [
+    "Isabelle/ZF",
+    3
+   ],
+   [
+    "Isabelle/Pure",
+    3
+   ],
+   [
+    "Isabelle/UTP",
+    3
+   ],
+   [
+    "ProofPower|ProofPower HOL|ProofPower Z",
+    3
+   ],
+   [
+    "HOL Zero",
+    3
+   ],
+   [
+    "LISA|LISA proof assistant",
+    3
+   ],
+   [
+    "Vampire",
+    3
+   ],
+   [
+    "E|E theorem prover",
+    3
+   ],
+   [
+    "SPASS",
+    3
+   ],
+   [
+    "Prover9",
+    3
+   ],
+   [
+    "Otter",
+    3
+   ],
+   [
+    "Waldmeister",
+    3
+   ],
+   [
+    "iProver",
+    3
+   ],
+   [
+    "Leo-III",
+    3
+   ],
+   [
+    "LEO-II",
+    3
+   ],
+   [
+    "Satallax",
+    3
+   ],
+   [
+    "Zipperposition",
+    4
+   ],
+   [
+    "TPS|Theorem Proving System",
+    4
+   ],
+   [
+    "Theorema",
+    4
+   ],
+   [
+    "SNARK",
+    4
+   ],
+   [
+    "SETHEO",
+    4
+   ],
+   [
+    "leanCoP",
+    4
+   ],
+   [
+    "MleanCoP",
+    4
+   ],
+   [
+    "nanoCoP",
+    4
+   ],
+   [
+    "Connect++|Connect plus plus",
+    4
+   ],
+   [
+    "GKC",
+    4
+   ],
+   [
+    "PyRes",
+    4
+   ],
+   [
+    "Geo|Geo theorem prover",
+    4
+   ],
+   [
+    "Gandalf|Gandalf theorem prover",
+    4
+   ],
+   [
+    "Bliksem",
+    4
+   ],
+   [
+    "leanTAP",
+    4
+   ],
+   [
+    "Metis|Metis theorem prover",
+    4
+   ],
+   [
+    "Meson",
+    4
+   ],
+   [
+    "Twee",
+    4
+   ],
+   [
+    "Proverif",
+    4
+   ],
+   [
+    "Tamarin prover|Tamarin",
+    4
+   ],
+   [
+    "Scyther|Scyther tool",
+    4
+   ],
+   [
+    "EasyCrypt",
+    4
+   ],
+   [
+    "CryptoVerif",
+    4
+   ],
+   [
+    "VeriFast",
+    4
+   ],
+   [
+    "Viper",
+    4
+   ],
+   [
+    "KIV",
+    4
+   ],
+   [
+    "KeYmaera X",
+    4
+   ],
+   [
+    "KeYmaera",
+    4
+   ],
+   [
+    "KeY-Hoare",
+    5
+   ],
+   [
+    "Dedukti",
+    5
+   ],
+   [
+    "Lambdapi",
+    5
+   ],
+   [
+    "Kontroli",
+    5
+   ],
+   [
+    "MM0|Metamath Zero",
+    5
+   ],
+   [
+    "MMJ2",
+    5
+   ],
+   [
+    "Metamath Proof Explorer",
+    5
+   ],
+   [
+    "Peano|Peano theorem prover",
+    5
+   ],
+   [
+    "AProVE",
+    5
+   ],
+   [
+    "CeTA",
+    5
+   ],
+   [
+    "Maude",
+    5
+   ],
+   [
+    "CafeOBJ",
+    5
+   ],
+   [
+    "OBJ3",
+    5
+   ],
+   [
+    "Imandra",
+    5
+   ],
+   [
+    "Z3",
+    5
+   ],
+   [
+    "cvc5",
+    5
+   ],
+   [
+    "CVC4",
+    5
+   ],
+   [
+    "Yices",
+    5
+   ],
+   [
+    "Alt-Ergo",
+    5
+   ],
+   [
+    "veriT",
+    5
+   ],
+   [
+    "SMTInterpol",
+    5
+   ],
+   [
+    "Princess",
+    5
+   ],
+   [
+    "ProofPeer",
+    5
+   ],
+   [
+    "Runestone|Runestone proof assistant",
+    5
+   ],
+   [
+    "Holbert",
+    5
+   ],
+   [
+    "DProver",
+    5
+   ],
+   [
+    "Ivy|Ivy verifier",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a famous computer science paper",
+  "hint": "Title or common nickname.",
+  "person": false,
+  "a": [
+   [
+    "Computing Machinery and Intelligence|Turing test paper",
+    1
+   ],
+   [
+    "On Computable Numbers, with an Application to the Entscheidungsproblem|On Computable Numbers",
+    1
+   ],
+   [
+    "A Mathematical Theory of Communication|Shannon 1948",
+    1
+   ],
+   [
+    "Can Programming Be Liberated from the von Neumann Style?",
+    1
+   ],
+   [
+    "Go To Statement Considered Harmful|GOTO considered harmful",
+    1
+   ],
+   [
+    "A Relational Model of Data for Large Shared Data Banks|Codd 1970",
+    1
+   ],
+   [
+    "A Method for Obtaining Digital Signatures and Public-Key Cryptosystems|RSA paper",
+    1
+   ],
+   [
+    "New Directions in Cryptography|Diffie Hellman 1976",
+    1
+   ],
+   [
+    "The Complexity of Theorem-Proving Procedures|Cook 1971",
+    1
+   ],
+   [
+    "Reducibility Among Combinatorial Problems|Karp 1972",
+    2
+   ],
+   [
+    "Probabilistic Checkable Proofs: A New Characterization of NP|PCP theorem",
+    2
+   ],
+   [
+    "Proof Verification and the Hardness of Approximation|Arora Lund Motwani Sudan Szegedy",
+    2
+   ],
+   [
+    "Interactive Proofs and the Hardness of Approximating Cliques|Feige Goldwasser Lovasz Safra Szegedy",
+    2
+   ],
+   [
+    "Algebrization: A New Barrier in Complexity Theory",
+    2
+   ],
+   [
+    "Natural Proofs|Razborov Rudich",
+    2
+   ],
+   [
+    "Relativizations of the P =? NP Question|Baker Gill Solovay",
+    2
+   ],
+   [
+    "IP = PSPACE|Shamir IP PSPACE",
+    2
+   ],
+   [
+    "How to Play Any Mental Game|GMW paper",
+    2
+   ],
+   [
+    "The Knowledge Complexity of Interactive Proof Systems|GMR zero knowledge paper",
+    2
+   ],
+   [
+    "How to Construct Random Functions|GGM PRF paper",
+    2
+   ],
+   [
+    "Pseudorandom Generators under Uniform Assumptions",
+    2
+   ],
+   [
+    "Hardness vs Randomness|Nisan Wigderson",
+    2
+   ],
+   [
+    "P = BPP if E Requires Exponential Circuits|Impagliazzo Wigderson 1997",
+    3
+   ],
+   [
+    "A Personal View of Average-Case Complexity|Impagliazzo five worlds",
+    3
+   ],
+   [
+    "Lower Bounds for the Size of Circuits of Bounded Depth|Hastad switching lemma paper",
+    3
+   ],
+   [
+    "Superconcentrators|Valiant superconcentrators",
+    3
+   ],
+   [
+    "The Complexity of Computing the Permanent|Valiant permanent paper",
+    3
+   ],
+   [
+    "A Theory of the Learnable|Valiant PAC paper",
+    3
+   ],
+   [
+    "A Decision Procedure for Quantification Theory with Equality|Davis Putnam 1960",
+    3
+   ],
+   [
+    "A Machine Program for Theorem-Proving|Davis Logemann Loveland 1962",
+    3
+   ],
+   [
+    "A Machine-Oriented Logic Based on the Resolution Principle|Robinson resolution paper",
+    3
+   ],
+   [
+    "Guarded Commands, Nondeterminacy and Formal Derivation of Programs",
+    3
+   ],
+   [
+    "An Axiomatic Basis for Computer Programming|Hoare logic paper",
+    3
+   ],
+   [
+    "Assigning Meanings to Programs|Floyd 1967",
+    3
+   ],
+   [
+    "A Structural Approach to Operational Semantics|Plotkin SOS",
+    3
+   ],
+   [
+    "Recursive Functions of Symbolic Expressions and Their Computation by Machine, Part I|Lisp paper",
+    3
+   ],
+   [
+    "An Algorithm for the Machine Calculation of Complex Fourier Series|Cooley Tukey FFT paper",
+    3
+   ],
+   [
+    "A Note on Two Problems in Connexion with Graphs|Dijkstra 1959",
+    3
+   ],
+   [
+    "The Hungarian Method for the Assignment Problem|Kuhn Hungarian method paper",
+    3
+   ],
+   [
+    "Maximum Flow Through a Network|Ford Fulkerson 1956",
+    3
+   ],
+   [
+    "Shortest Augmenting Paths for Dense and Sparse Linear Assignment Problems|Jonker Volgenant paper",
+    3
+   ],
+   [
+    "Paths, Trees, and Flowers|Edmonds blossom paper",
+    3
+   ],
+   [
+    "Greedy Algorithm for Approximating the Set Covering Problem|Chvatal set cover paper",
+    3
+   ],
+   [
+    "A Linear-Time Algorithm for Testing the Truth of Certain Quantified Boolean Formulas|Aspvall Plass Tarjan 2SAT",
+    4
+   ],
+   [
+    "Quicksort|Hoare Quicksort paper",
+    4
+   ],
+   [
+    "Time, Clocks, and the Ordering of Events in a Distributed System|Lamport logical clocks",
+    4
+   ],
+   [
+    "The Byzantine Generals Problem|Byzantine generals paper",
+    4
+   ],
+   [
+    "Impossibility of Distributed Consensus with One Faulty Process|FLP impossibility",
+    4
+   ],
+   [
+    "The Part-Time Parliament|Paxos paper",
+    4
+   ],
+   [
+    "In Search of an Understandable Consensus Algorithm|Raft paper",
+    4
+   ],
+   [
+    "End-to-End Arguments in System Design|End-to-end argument paper",
+    4
+   ],
+   [
+    "A Protocol for Packet Network Intercommunication|Cerf Kahn 1974",
+    4
+   ],
+   [
+    "Ethernet: Distributed Packet Switching for Local Computer Networks|Ethernet paper",
+    4
+   ],
+   [
+    "The UNIX Time-Sharing System|Unix paper",
+    4
+   ],
+   [
+    "The Structure of the THE Multiprogramming System|THE multiprogramming paper",
+    4
+   ],
+   [
+    "On the Criteria To Be Used in Decomposing Systems into Modules|Parnas modularity paper",
+    4
+   ],
+   [
+    "The PageRank Citation Ranking: Bringing Order to the Web|PageRank paper",
+    4
+   ],
+   [
+    "The Anatomy of a Large-Scale Hypertextual Web Search Engine|Google search paper",
+    4
+   ],
+   [
+    "The Google File System|GFS paper",
+    4
+   ],
+   [
+    "MapReduce: Simplified Data Processing on Large Clusters|MapReduce paper",
+    4
+   ],
+   [
+    "Bigtable: A Distributed Storage System for Structured Data|Bigtable paper",
+    4
+   ],
+   [
+    "Dynamo: Amazon’s Highly Available Key-value Store|Dynamo paper",
+    4
+   ],
+   [
+    "Spanner: Google's Globally-Distributed Database|Spanner paper",
+    4
+   ],
+   [
+    "Bitcoin: A Peer-to-Peer Electronic Cash System|Bitcoin white paper",
+    4
+   ],
+   [
+    "Attention Is All You Need|Transformer paper",
+    4
+   ],
+   [
+    "ImageNet Classification with Deep Convolutional Neural Networks|AlexNet paper",
+    5
+   ],
+   [
+    "Deep Residual Learning for Image Recognition|ResNet paper",
+    5
+   ],
+   [
+    "Generative Adversarial Nets|GAN paper",
+    5
+   ],
+   [
+    "Auto-Encoding Variational Bayes|VAE paper",
+    5
+   ],
+   [
+    "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding|BERT paper",
+    5
+   ],
+   [
+    "Language Models are Few-Shot Learners|GPT-3 paper",
+    5
+   ],
+   [
+    "Distilling the Knowledge in a Neural Network|Knowledge distillation paper",
+    5
+   ],
+   [
+    "Mastering the Game of Go with Deep Neural Networks and Tree Search|AlphaGo paper",
+    5
+   ],
+   [
+    "Playing Atari with Deep Reinforcement Learning|DQN paper",
+    5
+   ],
+   [
+    "Learning Representations by Back-Propagating Errors|Rumelhart Hinton Williams paper",
+    5
+   ],
+   [
+    "A Fast Learning Algorithm for Deep Belief Nets|Deep belief nets paper",
+    5
+   ],
+   [
+    "Long Short-Term Memory|LSTM paper",
+    5
+   ],
+   [
+    "Neural Machine Translation by Jointly Learning to Align and Translate|Bahdanau attention paper",
+    5
+   ],
+   [
+    "Sequence to Sequence Learning with Neural Networks|Seq2Seq paper",
+    5
+   ],
+   [
+    "Support-Vector Networks|SVM paper",
+    5
+   ],
+   [
+    "Random Forests|Breiman Random Forests",
+    5
+   ],
+   [
+    "A Decision-Theoretic Generalization of On-Line Learning and an Application to Boosting|AdaBoost paper",
+    5
+   ],
+   [
+    "Learnability and the Vapnik-Chervonenkis Dimension|Blumer Ehrenfeucht Haussler Warmuth",
+    5
+   ],
+   [
+    "Least Squares Quantization in PCM|Lloyd k-means paper",
+    5
+   ],
+   [
+    "A Density-Based Algorithm for Discovering Clusters in Large Spatial Databases with Noise|DBSCAN paper",
+    5
+   ],
+   [
+    "The Strength of Weak Learnability|Schapire boosting paper",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a complexity theorist",
+  "hint": "Surname is enough.",
+  "person": true,
+  "a": [
+   [
+    "Stephen Cook",
+    1
+   ],
+   [
+    "Leonid Levin",
+    1
+   ],
+   [
+    "Richard Karp",
+    1
+   ],
+   [
+    "Juris Hartmanis",
+    1
+   ],
+   [
+    "Richard Stearns",
+    1
+   ],
+   [
+    "Leslie Valiant",
+    1
+   ],
+   [
+    "Michael Sipser",
+    1
+   ],
+   [
+    "Sanjeev Arora",
+    1
+   ],
+   [
+    "Boaz Barak",
+    1
+   ],
+   [
+    "Oded Goldreich",
+    1
+   ],
+   [
+    "Avi Wigderson",
+    1
+   ],
+   [
+    "Noam Nisan",
+    1
+   ],
+   [
+    "Shafi Goldwasser",
+    1
+   ],
+   [
+    "Silvio Micali",
+    1
+   ],
+   [
+    "Lance Fortnow",
+    1
+   ],
+   [
+    "Scott Aaronson",
+    1
+   ],
+   [
+    "Ryan Williams",
+    2
+   ],
+   [
+    "Russell Impagliazzo",
+    2
+   ],
+   [
+    "Alexander Razborov",
+    2
+   ],
+   [
+    "Steven Rudich",
+    2
+   ],
+   [
+    "Johan Hastad",
+    2
+   ],
+   [
+    "Madhu Sudan",
+    2
+   ],
+   [
+    "Prasad Raghavendra",
+    2
+   ],
+   [
+    "Subhash Khot",
+    2
+   ],
+   [
+    "Dana Moshkovitz",
+    2
+   ],
+   [
+    "Irit Dinur",
+    2
+   ],
+   [
+    "Uri Feige",
+    2
+   ],
+   [
+    "László Babai",
+    2
+   ],
+   [
+    "Ran Raz",
+    2
+   ],
+   [
+    "Anup Rao",
+    2
+   ],
+   [
+    "Emanuele Viola",
+    2
+   ],
+   [
+    "Salil Vadhan",
+    2
+   ],
+   [
+    "Luca Trevisan",
+    2
+   ],
+   [
+    "Omer Reingold",
+    2
+   ],
+   [
+    "Amnon Ta-Shma",
+    2
+   ],
+   [
+    "Moni Naor",
+    2
+   ],
+   [
+    "Noga Alon",
+    2
+   ],
+   [
+    "Sasha Sherstov|Alexander Sherstov",
+    2
+   ],
+   [
+    "Mark Braverman",
+    2
+   ],
+   [
+    "Toniann Pitassi",
+    2
+   ],
+   [
+    "Paul Beame",
+    3
+   ],
+   [
+    "Jan Krajicek",
+    3
+   ],
+   [
+    "Pavel Pudlak",
+    3
+   ],
+   [
+    "Samuel Buss",
+    3
+   ],
+   [
+    "Albert Atserias",
+    3
+   ],
+   [
+    "Jakob Nordström",
+    3
+   ],
+   [
+    "Stefan Dantchev",
+    3
+   ],
+   [
+    "Emil Jeřábek",
+    3
+   ],
+   [
+    "Benjamin Rossman",
+    3
+   ],
+   [
+    "Eric Allender",
+    3
+   ],
+   [
+    "Harry Buhrman",
+    3
+   ],
+   [
+    "Jack Lutz",
+    3
+   ],
+   [
+    "Robert Robere",
+    3
+   ],
+   [
+    "Shachar Lovett",
+    3
+   ],
+   [
+    "Valentine Kabanets",
+    3
+   ],
+   [
+    "Jin-Yi Cai",
+    3
+   ],
+   [
+    "Lane Hemaspaandra",
+    3
+   ],
+   [
+    "Edith Hemaspaandra",
+    3
+   ],
+   [
+    "Manindra Agrawal",
+    3
+   ],
+   [
+    "V. Arvind",
+    3
+   ],
+   [
+    "Giorgio Ausiello",
+    3
+   ],
+   [
+    "David Zuckerman",
+    3
+   ],
+   [
+    "Xin Li",
+    3
+   ],
+   [
+    "Chin Ho Lee",
+    3
+   ],
+   [
+    "Jonathan Katz",
+    3
+   ],
+   [
+    "Lijie Chen",
+    3
+   ],
+   [
+    "Ronen Shaltiel",
+    3
+   ],
+   [
+    "Amir Shpilka",
+    3
+   ],
+   [
+    "Zeev Dvir",
+    3
+   ],
+   [
+    "Shubhangi Saraf",
+    3
+   ],
+   [
+    "Neeraj Kayal",
+    3
+   ],
+   [
+    "Nitin Saxena",
+    3
+   ],
+   [
+    "Chandan Saha",
+    3
+   ],
+   [
+    "Pavel Hrubes",
+    3
+   ],
+   [
+    "Siddharth Bhandari",
+    3
+   ],
+   [
+    "Joshua Grochow",
+    3
+   ],
+   [
+    "Abhishek Bhrushundi",
+    3
+   ],
+   [
+    "Arkadev Chattopadhyay",
+    3
+   ],
+   [
+    "Michael Forbes",
+    3
+   ],
+   [
+    "Mrinal Kumar",
+    3
+   ],
+   [
+    "Alexander Golovnev",
+    4
+   ],
+   [
+    "Mika Göös",
+    4
+   ],
+   [
+    "Troy Lee",
+    4
+   ],
+   [
+    "Rahul Jain",
+    4
+   ],
+   [
+    "Anurag Anshu",
+    4
+   ],
+   [
+    "Ronald de Wolf",
+    4
+   ],
+   [
+    "Andris Ambainis",
+    4
+   ],
+   [
+    "John Watrous",
+    4
+   ],
+   [
+    "Umesh Vazirani",
+    4
+   ],
+   [
+    "Thomas Vidick",
+    4
+   ],
+   [
+    "Henry Yuen",
+    4
+   ],
+   [
+    "Ashley Montanaro",
+    4
+   ],
+   [
+    "Richard Cleve",
+    4
+   ],
+   [
+    "Stephanie Wehner",
+    4
+   ],
+   [
+    "Peter Shor",
+    4
+   ],
+   [
+    "Dorit Aharonov",
+    4
+   ],
+   [
+    "Julia Kempe",
+    4
+   ],
+   [
+    "Sandy Irani",
+    4
+   ],
+   [
+    "Sevag Gharibian",
+    4
+   ],
+   [
+    "Tsuyoshi Ito",
+    4
+   ],
+   [
+    "John Wright",
+    4
+   ],
+   [
+    "Igor Carboni Oliveira|Igor Oliveira",
+    4
+   ],
+   [
+    "Marco Carmosino",
+    4
+   ],
+   [
+    "Raymond Pich",
+    4
+   ],
+   [
+    "Dmitry Gavinsky",
+    4
+   ],
+   [
+    "Daniel Kane",
+    4
+   ],
+   [
+    "Yuri Gurevich",
+    4
+   ],
+   [
+    "Neil Immerman",
+    4
+   ],
+   [
+    "Moshe Vardi",
+    4
+   ],
+   [
+    "Phokion Kolaitis",
+    4
+   ],
+   [
+    "Martin Grohe",
+    4
+   ],
+   [
+    "Anuj Dawar",
+    4
+   ],
+   [
+    "Moritz Müller",
+    4
+   ],
+   [
+    "Jörg Flum",
+    4
+   ],
+   [
+    "Yijia Chen",
+    4
+   ],
+   [
+    "Dániel Marx",
+    4
+   ],
+   [
+    "Rodney Downey",
+    4
+   ],
+   [
+    "Michael Fellows",
+    4
+   ],
+   [
+    "Rolf Niedermeier",
+    4
+   ],
+   [
+    "Bart Jansen",
+    4
+   ],
+   [
+    "Stefan Kratsch",
+    5
+   ],
+   [
+    "Saket Saurabh",
+    5
+   ],
+   [
+    "Marek Cygan",
+    5
+   ],
+   [
+    "Marcin Pilipczuk",
+    5
+   ],
+   [
+    "Michal Pilipczuk",
+    5
+   ],
+   [
+    "Dániel Lokshtanov",
+    5
+   ],
+   [
+    "Virginia Vassilevska Williams",
+    5
+   ],
+   [
+    "Amir Abboud",
+    5
+   ],
+   [
+    "Arturs Backurs",
+    5
+   ],
+   [
+    "Karl Bringmann",
+    5
+   ],
+   [
+    "Barna Saha",
+    5
+   ],
+   [
+    "Krzysztof Onak",
+    5
+   ],
+   [
+    "Michael Saks",
+    5
+   ],
+   [
+    "Mario Szegedy",
+    5
+   ],
+   [
+    "Andrew Yao",
+    5
+   ],
+   [
+    "Christos Papadimitriou",
+    5
+   ],
+   [
+    "Mihalis Yannakakis",
+    5
+   ],
+   [
+    "Dick Lipton|Richard Lipton",
+    5
+   ],
+   [
+    "Manuel Blum",
+    5
+   ],
+   [
+    "János Simon",
+    5
+   ],
+   [
+    "Walter Ruzzo",
+    5
+   ],
+   [
+    "Martin Tompa",
+    5
+   ],
+   [
+    "Joel Seiferas",
+    5
+   ],
+   [
+    "Seinosuke Toda",
+    5
+   ],
+   [
+    "Hisao Tamaki",
+    5
+   ],
+   [
+    "Osamu Watanabe",
+    5
+   ],
+   [
+    "Ravi Kannan",
+    5
+   ],
+   [
+    "Joan Feigenbaum",
+    5
+   ],
+   [
+    "Joachim von zur Gathen",
+    5
+   ],
+   [
+    "Gerhard Woeginger",
+    5
+   ],
+   [
+    "Hubie Chen",
+    5
+   ],
+   [
+    "Marco Gaboardi",
+    5
+   ],
+   [
+    "Sophie Laplante",
+    5
+   ],
+   [
+    "Frédéric Magniez",
+    5
+   ],
+   [
+    "Jérémie Roland",
+    5
+   ],
+   [
+    "Iordanis Kerenidis",
+    5
+   ],
+   [
+    "Anil Ada",
+    5
+   ],
+   [
+    "Andreas Krebs",
+    5
+   ],
+   [
+    "Bruno Durand",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a cryptographer",
+  "hint": "Surname is enough.",
+  "person": true,
+  "a": [
+   [
+    "Whitfield Diffie",
+    1
+   ],
+   [
+    "Martin Hellman",
+    1
+   ],
+   [
+    "Ralph Merkle",
+    1
+   ],
+   [
+    "Ron Rivest",
+    1
+   ],
+   [
+    "Adi Shamir",
+    1
+   ],
+   [
+    "Leonard Adleman",
+    1
+   ],
+   [
+    "Claude Shannon",
+    1
+   ],
+   [
+    "Bruce Schneier",
+    1
+   ],
+   [
+    "Shafi Goldwasser",
+    1
+   ],
+   [
+    "Silvio Micali",
+    1
+   ],
+   [
+    "Oded Goldreich",
+    1
+   ],
+   [
+    "Moni Naor",
+    1
+   ],
+   [
+    "Dan Boneh",
+    1
+   ],
+   [
+    "Victor Shoup",
+    1
+   ],
+   [
+    "David Chaum",
+    1
+   ],
+   [
+    "Taher Elgamal",
+    1
+   ],
+   [
+    "Neal Koblitz",
+    1
+   ],
+   [
+    "Victor Miller",
+    1
+   ],
+   [
+    "Daniel J. Bernstein|DJB",
+    2
+   ],
+   [
+    "Tanja Lange",
+    2
+   ],
+   [
+    "Peter Schwabe",
+    2
+   ],
+   [
+    "Joan Daemen",
+    2
+   ],
+   [
+    "Vincent Rijmen",
+    2
+   ],
+   [
+    "Ronald Cramer",
+    2
+   ],
+   [
+    "Ivan Damgård",
+    2
+   ],
+   [
+    "Mihir Bellare",
+    2
+   ],
+   [
+    "Phillip Rogaway",
+    2
+   ],
+   [
+    "Hugo Krawczyk",
+    2
+   ],
+   [
+    "Ran Canetti",
+    2
+   ],
+   [
+    "Yehuda Lindell",
+    2
+   ],
+   [
+    "Benny Pinkas",
+    2
+   ],
+   [
+    "Tal Rabin",
+    2
+   ],
+   [
+    "Michael Rabin",
+    2
+   ],
+   [
+    "David Pointcheval",
+    2
+   ],
+   [
+    "Jean-Jacques Quisquater",
+    2
+   ],
+   [
+    "Serge Vaudenay",
+    2
+   ],
+   [
+    "Orr Dunkelman",
+    2
+   ],
+   [
+    "Eli Biham",
+    2
+   ],
+   [
+    "Lars Knudsen",
+    2
+   ],
+   [
+    "Kaisa Nyberg",
+    2
+   ],
+   [
+    "Tetsu Iwata",
+    2
+   ],
+   [
+    "Kazumaro Aoki",
+    2
+   ],
+   [
+    "Mitsuru Matsui",
+    2
+   ],
+   [
+    "Masayuki Kanda",
+    2
+   ],
+   [
+    "Toru Akishita",
+    3
+   ],
+   [
+    "Anne Canteaut",
+    3
+   ],
+   [
+    "Christina Boura",
+    3
+   ],
+   [
+    "Maria Naya-Plasencia",
+    3
+   ],
+   [
+    "Aline Gouget",
+    3
+   ],
+   [
+    "Maria Eichlseder",
+    3
+   ],
+   [
+    "Jooyoung Lee",
+    3
+   ],
+   [
+    "Dmitry Khovratovich",
+    3
+   ],
+   [
+    "Alex Biryukov",
+    3
+   ],
+   [
+    "Christian Rechberger",
+    3
+   ],
+   [
+    "Bart Preneel",
+    3
+   ],
+   [
+    "Hans Dobbertin",
+    3
+   ],
+   [
+    "Xiaoyun Wang",
+    3
+   ],
+   [
+    "Hongbo Yu",
+    3
+   ],
+   [
+    "Marc Stevens",
+    3
+   ],
+   [
+    "Florian Mendel",
+    3
+   ],
+   [
+    "Martin Schläffer",
+    3
+   ],
+   [
+    "Jean-Philippe Aumasson",
+    3
+   ],
+   [
+    "Samuel Neves",
+    3
+   ],
+   [
+    "Zooko Wilcox-O'Hearn|Zooko",
+    3
+   ],
+   [
+    "Matthew Green",
+    3
+   ],
+   [
+    "Ian Miers",
+    3
+   ],
+   [
+    "Alessandro Chiesa",
+    3
+   ],
+   [
+    "Eli Ben-Sasson",
+    3
+   ],
+   [
+    "Eran Tromer",
+    3
+   ],
+   [
+    "Ittai Abraham",
+    3
+   ],
+   [
+    "Benedikt Bünz",
+    3
+   ],
+   [
+    "Srinath Setty",
+    3
+   ],
+   [
+    "Ariel Gabizon",
+    3
+   ],
+   [
+    "Mary Maller",
+    3
+   ],
+   [
+    "Helger Lipmaa",
+    3
+   ],
+   [
+    "Jens Groth",
+    3
+   ],
+   [
+    "Amit Sahai",
+    3
+   ],
+   [
+    "Brent Waters",
+    3
+   ],
+   [
+    "Craig Gentry",
+    3
+   ],
+   [
+    "Oded Regev",
+    3
+   ],
+   [
+    "Chris Peikert",
+    3
+   ],
+   [
+    "Vinod Vaikuntanathan",
+    3
+   ],
+   [
+    "Damien Stehlé",
+    3
+   ],
+   [
+    "Vadim Lyubashevsky",
+    3
+   ],
+   [
+    "Léo Ducas",
+    3
+   ],
+   [
+    "Nicolas Sendrier",
+    3
+   ],
+   [
+    "Robert McEliece",
+    3
+   ],
+   [
+    "Jacques Stern",
+    4
+   ],
+   [
+    "Jean-Pierre Tillich",
+    4
+   ],
+   [
+    "Rafael Dowsley",
+    4
+   ],
+   [
+    "Falko Strenzke",
+    4
+   ],
+   [
+    "Daniel Augot",
+    4
+   ],
+   [
+    "Pierre-Alain Fouque",
+    4
+   ],
+   [
+    "Louis Goubin",
+    4
+   ],
+   [
+    "François-Xavier Standaert",
+    4
+   ],
+   [
+    "Stefan Mangard",
+    4
+   ],
+   [
+    "Elisabeth Oswald",
+    4
+   ],
+   [
+    "Paul Kocher",
+    4
+   ],
+   [
+    "Joshua Jaffe",
+    4
+   ],
+   [
+    "Benjamin Jun",
+    4
+   ],
+   [
+    "David Cash",
+    4
+   ],
+   [
+    "Eike Kiltz",
+    4
+   ],
+   [
+    "Dennis Hofheinz",
+    4
+   ],
+   [
+    "Tibor Jager",
+    4
+   ],
+   [
+    "Carmit Hazay",
+    4
+   ],
+   [
+    "Jesper Buus Nielsen",
+    4
+   ],
+   [
+    "Claudio Orlandi",
+    4
+   ],
+   [
+    "Yuval Ishai",
+    4
+   ],
+   [
+    "Eyal Kushilevitz",
+    4
+   ],
+   [
+    "Rafail Ostrovsky",
+    4
+   ],
+   [
+    "Amitabh Saxena",
+    4
+   ],
+   [
+    "Jonathan Katz",
+    4
+   ],
+   [
+    "Nigel Smart",
+    4
+   ],
+   [
+    "Kenneth Paterson",
+    4
+   ],
+   [
+    "Juan Garay",
+    4
+   ],
+   [
+    "Anna Lysyanskaya",
+    4
+   ],
+   [
+    "Kristin Lauter",
+    4
+   ],
+   [
+    "Alice Silverberg",
+    4
+   ],
+   [
+    "Steven Galbraith",
+    4
+   ],
+   [
+    "David Jao",
+    4
+   ],
+   [
+    "Luca De Feo",
+    4
+   ],
+   [
+    "Wouter Castryck",
+    4
+   ],
+   [
+    "Benjamin Wesolowski",
+    4
+   ],
+   [
+    "Craig Costello",
+    4
+   ],
+   [
+    "Patrick Longa",
+    4
+   ],
+   [
+    "Joppe Bos",
+    4
+   ],
+   [
+    "Michael Naehrig",
+    4
+   ],
+   [
+    "Mike Hamburg",
+    4
+   ],
+   [
+    "Nadia Heninger",
+    4
+   ],
+   [
+    "Hovav Shacham",
+    4
+   ],
+   [
+    "David Wagner",
+    5
+   ],
+   [
+    "John Kelsey",
+    5
+   ],
+   [
+    "Niels Ferguson",
+    5
+   ],
+   [
+    "Stefan Lucks",
+    5
+   ],
+   [
+    "Colin Percival",
+    5
+   ],
+   [
+    "Thomas Pornin",
+    5
+   ],
+   [
+    "Moti Yung",
+    5
+   ],
+   [
+    "Adam Young",
+    5
+   ],
+   [
+    "Markus Jakobsson",
+    5
+   ],
+   [
+    "Ueli Maurer",
+    5
+   ],
+   [
+    "Shai Halevi",
+    5
+   ],
+   [
+    "Benny Applebaum",
+    5
+   ],
+   [
+    "Gil Segev",
+    5
+   ],
+   [
+    "Guy N. Rothblum",
+    5
+   ],
+   [
+    "Justin Thaler",
+    5
+   ],
+   [
+    "Daniel Wichs",
+    5
+   ],
+   [
+    "Susan Hohenberger",
+    5
+   ],
+   [
+    "Allison Lewko",
+    5
+   ],
+   [
+    "Mark Zhandry",
+    5
+   ],
+   [
+    "Dominique Unruh",
+    5
+   ],
+   [
+    "Serge Fehr",
+    5
+   ],
+   [
+    "Nicolas Kunz-Jacques",
+    5
+   ],
+   [
+    "Tatsuaki Okamoto",
+    5
+   ],
+   [
+    "Kazue Sako",
+    5
+   ],
+   [
+    "Masayuki Abe",
+    5
+   ],
+   [
+    "Jung Hee Cheon",
+    5
+   ],
+   [
+    "Seung Geol Choi",
+    5
+   ],
+   [
+    "Hyang-Sook Lee",
+    5
+   ],
+   [
+    "Gilles Brassard",
+    5
+   ],
+   [
+    "Charles Bennett",
+    5
+   ],
+   [
+    "Artur Ekert",
+    5
+   ],
+   [
+    "Peter Shor",
+    5
+   ],
+   [
+    "Michele Mosca",
+    5
+   ],
+   [
+    "Louis Salvail",
+    5
+   ],
+   [
+    "Tomoyuki Morimae",
+    5
+   ],
+   [
+    "Thomas Vidick",
+    5
+   ],
+   [
+    "Stephanie Wehner",
+    5
+   ],
+   [
+    "Anne Broadbent",
+    5
+   ],
+   [
+    "Prabhanjan Ananth",
+    5
+   ],
+   [
+    "Dakshita Khurana",
+    5
+   ],
+   [
+    "Nir Bitansky",
+    5
+   ],
+   [
+    "Rafael Pass",
+    5
+   ],
+   [
+    "Benny Chor",
+    5
+   ]
+  ]
+ }
+]

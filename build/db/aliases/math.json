@@ -1,0 +1,1559 @@
+[
+  {
+    "q": "Name a complexity class",
+    "name": "Polynomial time",
+    "aliases": [
+      "Ptime",
+      "P-time"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "Nondeterministic polynomial time",
+    "aliases": [
+      "Nondeterministic polytime"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "Polynomial space",
+    "aliases": [
+      "PSPACE"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "Exponential time",
+    "aliases": [
+      "EXP"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "Randomized polynomial time",
+    "aliases": [
+      "BPP"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "Quantum polynomial time",
+    "aliases": [
+      "BQP"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "Zero-error probabilistic polynomial time",
+    "aliases": [
+      "ZPP"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "Logarithmic space",
+    "aliases": [
+      "Logspace"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "Nondeterministic logspace",
+    "aliases": [
+      "NL"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "Arthur-Merlin",
+    "aliases": [
+      "AM"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "Merlin-Arthur",
+    "aliases": [
+      "MA"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "Sharp P",
+    "aliases": [
+      "#P",
+      "sharp-P"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "Co-NP complete",
+    "aliases": [
+      "coNP-complete"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "NP-complete",
+    "aliases": [
+      "NPC"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "NP-hard",
+    "aliases": [
+      "NP hard"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "NP-intermediate",
+    "aliases": [
+      "NPI"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "Recursively enumerable",
+    "aliases": [
+      "RE"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "Context-free languages",
+    "aliases": [
+      "CFL"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "Context-sensitive languages",
+    "aliases": [
+      "CSL"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "Decidable",
+    "aliases": [
+      "Turing-decidable"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "Undecidable",
+    "aliases": [
+      "Turing-undecidable"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "FPT",
+    "aliases": [
+      "fixed-parameter tractable"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "W[1]",
+    "aliases": [
+      "W-1"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "W[2]",
+    "aliases": [
+      "W-2"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "FPTAS",
+    "aliases": [
+      "fully polynomial-time approximation scheme"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "EPTAS",
+    "aliases": [
+      "efficient PTAS"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "Polynomial size formulas",
+    "aliases": [
+      "poly-size formulas"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "Subexponential time",
+    "aliases": [
+      "subexponential"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "AlternatingP",
+    "aliases": [
+      "AP"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "Alternating logspace",
+    "aliases": [
+      "AL"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "Primitive recursive functions",
+    "aliases": [
+      "primitive recursive"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "Linear space",
+    "aliases": [
+      "linear-space"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "Boolean-hierarchy",
+    "aliases": [
+      "Boolean hierarchy"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "Unique-SAT",
+    "aliases": [
+      "UNIQUE-SAT"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "Promise-BPP",
+    "aliases": [
+      "PromiseBPP"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "Statistical zero knowledge",
+    "aliases": [
+      "SZK"
+    ]
+  },
+  {
+    "q": "Name a complexity class",
+    "name": "Perfect zero knowledge",
+    "aliases": [
+      "perfect ZK"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Quantum Fourier transform",
+    "aliases": [
+      "QFT"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Quantum approximate optimization algorithm",
+    "aliases": [
+      "QAOA"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Variational quantum eigensolver (VQE)",
+    "aliases": [
+      "VQE",
+      "variational quantum eigensolver"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Quantum linear systems",
+    "aliases": [
+      "quantum linear systems algorithm"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Quantum discrete logarithm",
+    "aliases": [
+      "quantum discrete log"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Order finding",
+    "aliases": [
+      "quantum order finding"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Quantum order finding",
+    "aliases": [
+      "order-finding algorithm"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Quantum period finding",
+    "aliases": [
+      "period finding"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Kitaev's phase estimation",
+    "aliases": [
+      "Kitaev phase estimation"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Amplitude amplification",
+    "aliases": [
+      "Grover amplification"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Amplitude estimation",
+    "aliases": [
+      "quantum amplitude estimation"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Quantum Hamiltonian simulation",
+    "aliases": [
+      "Hamiltonian simulation"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Quantum signal processing",
+    "aliases": [
+      "QSP"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Quantum eigenvalue transformation",
+    "aliases": [
+      "QET"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Block encoding",
+    "aliases": [
+      "block-encoding"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Quantum principal component analysis",
+    "aliases": [
+      "qPCA"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Quantum support vector machine",
+    "aliases": [
+      "quantum SVM"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Quantum neural network",
+    "aliases": [
+      "QNN"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Quantum generative adversarial network",
+    "aliases": [
+      "QGAN"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Quantum state tomography",
+    "aliases": [
+      "QST"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Shadow tomography",
+    "aliases": [
+      "quantum shadow tomography"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Quantum process tomography",
+    "aliases": [
+      "QPT"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Adiabatic quantum computation",
+    "aliases": [
+      "AQC"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Quantum minimum finding",
+    "aliases": [
+      "Dürr-Høyer minimum search"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Quantum matrix inversion",
+    "aliases": [
+      "quantum matrix inversion algorithm"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Element distinctness",
+    "aliases": [
+      "element distinctness problem"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Boson sampling",
+    "aliases": [
+      "boson-sampling"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Gaussian boson sampling",
+    "aliases": [
+      "GBS"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "IQP",
+    "aliases": [
+      "instantaneous quantum polynomial-time"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "DQC1",
+    "aliases": [
+      "one-clean-qubit model"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Quantum walk",
+    "aliases": [
+      "quantum walks"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Quantum approximate optimization algorithm for max-cut",
+    "aliases": [
+      "QAOA for Max-Cut"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Quantum singular value transformation",
+    "aliases": [
+      "QSVT"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Quantum walk search",
+    "aliases": [
+      "quantum-walk search"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Quantum teleportation protocol",
+    "aliases": [
+      "quantum teleportation"
+    ]
+  },
+  {
+    "q": "Name a graph algorithm",
+    "name": "Breadth-first search",
+    "aliases": [
+      "BFS"
+    ]
+  },
+  {
+    "q": "Name a graph algorithm",
+    "name": "Depth-first search",
+    "aliases": [
+      "DFS"
+    ]
+  },
+  {
+    "q": "Name a graph algorithm",
+    "name": "Strongly connected components",
+    "aliases": [
+      "SCC decomposition"
+    ]
+  },
+  {
+    "q": "Name a graph algorithm",
+    "name": "Graph coloring",
+    "aliases": [
+      "graph colouring"
+    ]
+  },
+  {
+    "q": "Name a graph algorithm",
+    "name": "PageRank",
+    "aliases": [
+      "Google PageRank"
+    ]
+  },
+  {
+    "q": "Name a graph algorithm",
+    "name": "Union-find",
+    "aliases": [
+      "disjoint-set union",
+      "DSU"
+    ]
+  },
+  {
+    "q": "Name a theorem from combinatorics or graph theory",
+    "name": "Hall's marriage theorem",
+    "aliases": [
+      "Hall theorem"
+    ]
+  },
+  {
+    "q": "Name a theorem from combinatorics or graph theory",
+    "name": "Cayley's formula",
+    "aliases": [
+      "Cayley tree formula"
+    ]
+  },
+  {
+    "q": "Name a theorem from combinatorics or graph theory",
+    "name": "Ramsey's theorem",
+    "aliases": [
+      "Ramsey theorem"
+    ]
+  },
+  {
+    "q": "Name a theorem from combinatorics or graph theory",
+    "name": "Turán's theorem",
+    "aliases": [
+      "Turan theorem"
+    ]
+  },
+  {
+    "q": "Name a theorem from combinatorics or graph theory",
+    "name": "Mantel's theorem",
+    "aliases": [
+      "Mantel theorem"
+    ]
+  },
+  {
+    "q": "Name a theorem from combinatorics or graph theory",
+    "name": "Lovász local lemma",
+    "aliases": [
+      "LLL"
+    ]
+  },
+  {
+    "q": "Name a theorem from combinatorics or graph theory",
+    "name": "Sperner's theorem",
+    "aliases": [
+      "Sperner theorem"
+    ]
+  },
+  {
+    "q": "Name a theorem from combinatorics or graph theory",
+    "name": "Tutte's theorem",
+    "aliases": [
+      "Tutte theorem"
+    ]
+  },
+  {
+    "q": "Name a theorem from combinatorics or graph theory",
+    "name": "Four color theorem",
+    "aliases": [
+      "four-colour theorem"
+    ]
+  },
+  {
+    "q": "Name a theorem from combinatorics or graph theory",
+    "name": "Five color theorem",
+    "aliases": [
+      "five-colour theorem"
+    ]
+  },
+  {
+    "q": "Name a theorem from combinatorics or graph theory",
+    "name": "Euler's formula",
+    "aliases": [
+      "Euler formula for planar graphs"
+    ]
+  },
+  {
+    "q": "Name a mathematical transform",
+    "name": "Fourier transform",
+    "aliases": [
+      "FT"
+    ]
+  },
+  {
+    "q": "Name a mathematical transform",
+    "name": "Discrete Fourier transform",
+    "aliases": [
+      "DFT"
+    ]
+  },
+  {
+    "q": "Name a mathematical transform",
+    "name": "Fast Fourier transform",
+    "aliases": [
+      "FFT"
+    ]
+  },
+  {
+    "q": "Name a mathematical transform",
+    "name": "Discrete cosine transform",
+    "aliases": [
+      "DCT"
+    ]
+  },
+  {
+    "q": "Name a mathematical transform",
+    "name": "Discrete wavelet transform",
+    "aliases": [
+      "DWT"
+    ]
+  },
+  {
+    "q": "Name a mathematical transform",
+    "name": "Z-transform",
+    "aliases": [
+      "Z transform"
+    ]
+  },
+  {
+    "q": "Name a mathematical transform",
+    "name": "Laplace transform",
+    "aliases": [
+      "Laplace"
+    ]
+  },
+  {
+    "q": "Name a mathematical transform",
+    "name": "Mellin transform",
+    "aliases": [
+      "Mellin"
+    ]
+  },
+  {
+    "q": "Name a mathematical transform",
+    "name": "Hilbert transform",
+    "aliases": [
+      "Hilbert"
+    ]
+  },
+  {
+    "q": "Name a mathematical transform",
+    "name": "Radon transform",
+    "aliases": [
+      "Radon"
+    ]
+  },
+  {
+    "q": "Name a mathematical transform",
+    "name": "Walsh transform",
+    "aliases": [
+      "Walsh-Hadamard transform"
+    ]
+  },
+  {
+    "q": "Name a mathematical transform",
+    "name": "Haar wavelet transform",
+    "aliases": [
+      "Haar transform"
+    ]
+  },
+  {
+    "q": "Name a mathematical transform",
+    "name": "Short-time Fourier transform",
+    "aliases": [
+      "STFT"
+    ]
+  },
+  {
+    "q": "Name a mathematical transform",
+    "name": "Legendre transform",
+    "aliases": [
+      "Legendre"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Bipartite graph",
+    "aliases": [
+      "bigraph"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Complete graph",
+    "aliases": [
+      "clique graph"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Tree",
+    "aliases": [
+      "connected acyclic graph"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Forest",
+    "aliases": [
+      "acyclic graph"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Planar graph",
+    "aliases": [
+      "plane graph (embedded planar graph)"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Chordal graph",
+    "aliases": [
+      "triangulated graph"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Interval graph",
+    "aliases": [
+      "interval graph family"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Perfect graph",
+    "aliases": [
+      "Berge graph"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Comparability graph",
+    "aliases": [
+      "poset comparability graph"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Permutation graph",
+    "aliases": [
+      "permutation diagram graph"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Cograph",
+    "aliases": [
+      "complement-reducible graph"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Series-parallel graph",
+    "aliases": [
+      "SP graph"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Cactus graph",
+    "aliases": [
+      "cactus graph"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Outerplanar graph",
+    "aliases": [
+      "outer-planar graph"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Split graph",
+    "aliases": [
+      "split graph"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Threshold graph",
+    "aliases": [
+      "threshold graph"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Strongly regular graph",
+    "aliases": [
+      "SRG"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Line graph",
+    "aliases": [
+      "edge graph"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Circular-arc graph",
+    "aliases": [
+      "circular arc graph"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Unit disk graph",
+    "aliases": [
+      "unit-disk graph"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Chordal bipartite graph",
+    "aliases": [
+      "weakly chordal bipartite graph"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Expander graph",
+    "aliases": [
+      "expander"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Hypercube graph",
+    "aliases": [
+      "n-cube graph"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Johnson graph",
+    "aliases": [
+      "J(n,k)"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Kneser graph",
+    "aliases": [
+      "KG(n,k)"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Treewidth",
+    "aliases": [
+      "tree-width"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Pathwidth",
+    "aliases": [
+      "path-width"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Clique number",
+    "aliases": [
+      "clique number omega"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Chromatic number",
+    "aliases": [
+      "chromatic number chi"
+    ]
+  },
+  {
+    "q": "Name a famous named graph",
+    "name": "Petersen graph",
+    "aliases": [
+      "Petersen"
+    ]
+  },
+  {
+    "q": "Name a famous named graph",
+    "name": "Paley graph",
+    "aliases": [
+      "Paley graph"
+    ]
+  },
+  {
+    "q": "Name a famous named graph",
+    "name": "Clebsch graph",
+    "aliases": [
+      "Clebsch graph"
+    ]
+  },
+  {
+    "q": "Name a famous named graph",
+    "name": "Heawood graph",
+    "aliases": [
+      "Heawood graph"
+    ]
+  },
+  {
+    "q": "Name a famous named graph",
+    "name": "Desargues graph",
+    "aliases": [
+      "Desargues graph"
+    ]
+  },
+  {
+    "q": "Name a famous named graph",
+    "name": "Shrikhande graph",
+    "aliases": [
+      "Shrikhande graph"
+    ]
+  },
+  {
+    "q": "Name a famous named graph",
+    "name": "Frucht graph",
+    "aliases": [
+      "Frucht graph"
+    ]
+  },
+  {
+    "q": "Name a famous named graph",
+    "name": "Tutte graph",
+    "aliases": [
+      "Tutte-Coxeter graph"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Linear programming duality",
+    "aliases": [
+      "LP duality"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Complementary slackness",
+    "aliases": [
+      "complementary slackness conditions"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Total unimodularity",
+    "aliases": [
+      "TU"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Integrality gap",
+    "aliases": [
+      "integrality-gap"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Max-flow min-cut theorem",
+    "aliases": [
+      "max-flow min-cut"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Farkas lemma",
+    "aliases": [
+      "Farkas’ lemma"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "LP relaxation",
+    "aliases": [
+      "linear programming relaxation"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Integer linear programming",
+    "aliases": [
+      "ILP"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Mixed integer linear programming",
+    "aliases": [
+      "MILP"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Branch and bound",
+    "aliases": [
+      "branch-and-bound"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Branch and cut",
+    "aliases": [
+      "branch-and-cut"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Dantzig–Wolfe decomposition",
+    "aliases": [
+      "Dantzig-Wolfe"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Benders decomposition",
+    "aliases": [
+      "Benders’ decomposition"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Lagrangian relaxation",
+    "aliases": [
+      "Lagrangian dual relaxation"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Primal-dual method",
+    "aliases": [
+      "primal-dual algorithm"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Randomized rounding",
+    "aliases": [
+      "randomised rounding"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Dependent rounding",
+    "aliases": [
+      "dependent randomized rounding"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Continuous greedy",
+    "aliases": [
+      "continuous-greedy algorithm"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Lovász extension",
+    "aliases": [
+      "Lovasz extension"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Submodular minimization",
+    "aliases": [
+      "submodular function minimization"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Matroid intersection",
+    "aliases": [
+      "matroid intersection problem"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Birkhoff–von Neumann theorem",
+    "aliases": [
+      "Birkhoff-von Neumann"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Hall marriage theorem",
+    "aliases": [
+      "Hall’s theorem"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Kőnig theorem",
+    "aliases": [
+      "Konig theorem"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Tutte 1-factor theorem",
+    "aliases": [
+      "Tutte one-factor theorem"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Tutte–Berge formula",
+    "aliases": [
+      "Tutte-Berge formula"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Menger theorem",
+    "aliases": [
+      "Menger’s theorem"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Lasserre hierarchy",
+    "aliases": [
+      "Sum-of-squares hierarchy"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Sherali–Adams hierarchy",
+    "aliases": [
+      "SA hierarchy"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Lovász–Schrijver hierarchy",
+    "aliases": [
+      "LS hierarchy"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Semidefinite relaxation",
+    "aliases": [
+      "SDP relaxation"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Fractional packing",
+    "aliases": [
+      "fractional packing LP"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Fractional covering",
+    "aliases": [
+      "fractional covering LP"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "Hadamard gate",
+    "aliases": [
+      "H gate"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "Pauli-X gate",
+    "aliases": [
+      "X gate",
+      "bit-flip gate"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "Pauli-Y gate",
+    "aliases": [
+      "Y gate"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "Pauli-Z gate",
+    "aliases": [
+      "Z gate",
+      "phase-flip gate"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "CNOT gate",
+    "aliases": [
+      "controlled-NOT",
+      "CX gate"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "CZ gate",
+    "aliases": [
+      "controlled-Z gate"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "Toffoli gate",
+    "aliases": [
+      "CCNOT gate",
+      "controlled-controlled-NOT"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "SWAP gate",
+    "aliases": [
+      "swap operator"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "T gate",
+    "aliases": [
+      "pi/8 gate"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "Phase gate",
+    "aliases": [
+      "S gate"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "Quantum Fourier transform",
+    "aliases": [
+      "QFT"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "Quantum approximate optimization algorithm",
+    "aliases": [
+      "QAOA"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "Variational quantum eigensolver",
+    "aliases": [
+      "VQE"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "Quantum phase estimation",
+    "aliases": [
+      "QPE"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "Quantum error correction",
+    "aliases": [
+      "QEC"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "Quantum error mitigation",
+    "aliases": [
+      "QEM"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "Quantum error detection",
+    "aliases": [
+      "QED"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "Quantum volume",
+    "aliases": [
+      "QV"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "Quantum key distribution",
+    "aliases": [
+      "QKD"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "Quantum machine learning",
+    "aliases": [
+      "QML"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "Quantum neural network",
+    "aliases": [
+      "QNN"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "Quantum random number generator",
+    "aliases": [
+      "QRNG"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "Quantum singular value transformation",
+    "aliases": [
+      "QSVT"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "Quantum Turing machine",
+    "aliases": [
+      "QTM"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "Quantum supremacy",
+    "aliases": [
+      "quantum advantage (sampling supremacy)"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "Density matrix",
+    "aliases": [
+      "density operator"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "Computational basis",
+    "aliases": [
+      "standard basis"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "No-cloning theorem",
+    "aliases": [
+      "no-cloning principle"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "No-deleting theorem",
+    "aliases": [
+      "no-deleting principle"
+    ]
+  },
+  {
+    "q": "Name a quantum computing concept or quantum gate",
+    "name": "Fault tolerance",
+    "aliases": [
+      "fault-tolerant quantum computing"
+    ]
+  },
+  {
+    "q": "Name a random graph model",
+    "name": "Erdős–Rényi",
+    "aliases": [
+      "Erdos-Renyi",
+      "G(n,p) model",
+      "G(n,m) model"
+    ]
+  },
+  {
+    "q": "Name a random graph model",
+    "name": "Barabási–Albert",
+    "aliases": [
+      "Barabasi-Albert model"
+    ]
+  },
+  {
+    "q": "Name a random graph model",
+    "name": "Watts–Strogatz",
+    "aliases": [
+      "Watts-Strogatz model"
+    ]
+  },
+  {
+    "q": "Name a random graph model",
+    "name": "Stochastic block model",
+    "aliases": [
+      "SBM"
+    ]
+  },
+  {
+    "q": "Name a random graph model",
+    "name": "Configuration model",
+    "aliases": [
+      "configuration graph model"
+    ]
+  },
+  {
+    "q": "Name a random graph model",
+    "name": "Random geometric graph",
+    "aliases": [
+      "RGG"
+    ]
+  },
+  {
+    "q": "Name a random graph model",
+    "name": "Exponential random graph model",
+    "aliases": [
+      "ERGM"
+    ]
+  },
+  {
+    "q": "Name a random graph model",
+    "name": "Chung–Lu model",
+    "aliases": [
+      "Chung-Lu"
+    ]
+  },
+  {
+    "q": "Name a random graph model",
+    "name": "R-MAT",
+    "aliases": [
+      "Recursive Matrix model"
+    ]
+  },
+  {
+    "q": "Name a random graph model",
+    "name": "Newman–Watts model",
+    "aliases": [
+      "Newman-Watts small-world model"
+    ]
+  },
+  {
+    "q": "Name a random graph model",
+    "name": "Degree-corrected stochastic block model",
+    "aliases": [
+      "DCSBM"
+    ]
+  },
+  {
+    "q": "Name a random graph model",
+    "name": "Norros–Reittu model",
+    "aliases": [
+      "NR model"
+    ]
+  },
+  {
+    "q": "Name a random graph model",
+    "name": "Holme–Kim model",
+    "aliases": [
+      "Holme-Kim preferential attachment model"
+    ]
+  },
+  {
+    "q": "Name a random graph model",
+    "name": "Mixed membership stochastic block model",
+    "aliases": [
+      "MMSB"
+    ]
+  },
+  {
+    "q": "Name a random graph model",
+    "name": "Geometric inhomogeneous random graph",
+    "aliases": [
+      "GIRG"
+    ]
+  },
+  {
+    "q": "Name a random graph model",
+    "name": "Random k-out graph",
+    "aliases": [
+      "k-out model"
+    ]
+  },
+  {
+    "q": "Name a random graph model",
+    "name": "Random regular graph",
+    "aliases": [
+      "uniform random d-regular graph"
+    ]
+  },
+  {
+    "q": "Name a random graph model",
+    "name": "Random recursive tree",
+    "aliases": [
+      "RRT"
+    ]
+  }
+]

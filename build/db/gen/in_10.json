@@ -1,0 +1,22 @@
+[
+ {
+  "q": "Name a lower-bound technique or barrier",
+  "hint": "Techniques and also the barriers that block them.",
+  "person": false
+ },
+ {
+  "q": "Name a computational geometry algorithm or problem",
+  "hint": "Hulls, sweeps, diagrams, searching, optimization.",
+  "person": false
+ },
+ {
+  "q": "Name a proof system or logic from proof complexity or logic in CS",
+  "hint": "Proof systems, program logics, temporal logics.",
+  "person": false
+ },
+ {
+  "q": "Name a complexity measure or resource",
+  "hint": "Something you can measure or bound for algorithms, functions or problems.",
+  "person": false
+ }
+]

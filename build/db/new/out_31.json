@@ -1,0 +1,4490 @@
+[
+  {
+    "q": "Name a distributed storage system",
+    "hint": "Distributed file, object, or block storage systems count.",
+    "g": 1,
+    "person": false,
+    "a": [
+      [
+        "Ceph",
+        1
+      ],
+      [
+        "Hadoop Distributed File System|HDFS",
+        1
+      ],
+      [
+        "Google File System|GFS",
+        1
+      ],
+      [
+        "Amazon S3|Simple Storage Service",
+        1
+      ],
+      [
+        "GlusterFS",
+        1
+      ],
+      [
+        "MinIO",
+        1
+      ],
+      [
+        "OpenStack Swift",
+        1
+      ],
+      [
+        "Lustre",
+        1
+      ],
+      [
+        "Azure Blob Storage",
+        1
+      ],
+      [
+        "Google Cloud Storage|GCS",
+        1
+      ],
+      [
+        "SeaweedFS",
+        2
+      ],
+      [
+        "MooseFS",
+        2
+      ],
+      [
+        "BeeGFS",
+        2
+      ],
+      [
+        "IBM Storage Scale|GPFS",
+        2
+      ],
+      [
+        "OrangeFS|PVFS2",
+        2
+      ],
+      [
+        "JuiceFS",
+        2
+      ],
+      [
+        "Alluxio|Tachyon",
+        2
+      ],
+      [
+        "Amazon EFS|Elastic File System",
+        2
+      ],
+      [
+        "Amazon FSx for Lustre",
+        2
+      ],
+      [
+        "Amazon EBS|Elastic Block Store",
+        2
+      ],
+      [
+        "Azure Files",
+        2
+      ],
+      [
+        "Azure NetApp Files",
+        2
+      ],
+      [
+        "Google Cloud Filestore",
+        2
+      ],
+      [
+        "Backblaze B2",
+        2
+      ],
+      [
+        "Wasabi",
+        2
+      ],
+      [
+        "Apache Ozone",
+        2
+      ],
+      [
+        "OpenIO",
+        2
+      ],
+      [
+        "Storj",
+        2
+      ],
+      [
+        "IPFS|InterPlanetary File System",
+        2
+      ],
+      [
+        "Filecoin",
+        2
+      ],
+      [
+        "Sia",
+        2
+      ],
+      [
+        "Tahoe-LAFS",
+        2
+      ],
+      [
+        "NetApp ONTAP",
+        2
+      ],
+      [
+        "Dell PowerScale|Isilon OneFS",
+        2
+      ],
+      [
+        "Pure Storage FlashBlade",
+        2
+      ],
+      [
+        "Colossus",
+        3
+      ],
+      [
+        "Amazon S3 Glacier",
+        3
+      ],
+      [
+        "Google Persistent Disk",
+        3
+      ],
+      [
+        "Azure Managed Disks",
+        3
+      ],
+      [
+        "OpenStack Cinder",
+        3
+      ],
+      [
+        "CephFS",
+        3
+      ],
+      [
+        "Ceph RADOS|Reliable Autonomic Distributed Object Store|RADOS",
+        3
+      ],
+      [
+        "Ceph RBD|RADOS Block Device",
+        3
+      ],
+      [
+        "LINSTOR",
+        3
+      ],
+      [
+        "Longhorn",
+        3
+      ],
+      [
+        "Portworx",
+        3
+      ],
+      [
+        "OpenEBS",
+        3
+      ],
+      [
+        "Vitastor",
+        3
+      ],
+      [
+        "Sheepdog",
+        3
+      ],
+      [
+        "VMware vSAN",
+        3
+      ],
+      [
+        "Nutanix Distributed Storage Fabric|Nutanix DSF",
+        3
+      ],
+      [
+        "VAST Data Universal Storage",
+        3
+      ],
+      [
+        "WekaFS|WEKA",
+        3
+      ],
+      [
+        "Quobyte",
+        3
+      ],
+      [
+        "XtreemFS",
+        3
+      ],
+      [
+        "RozoFS",
+        3
+      ],
+      [
+        "QFS|Quantcast File System",
+        3
+      ],
+      [
+        "Kosmos File System|KFS",
+        3
+      ],
+      [
+        "dCache",
+        3
+      ],
+      [
+        "EOS",
+        3
+      ],
+      [
+        "XRootD",
+        3
+      ],
+      [
+        "CernVM-FS|CVMFS",
+        3
+      ],
+      [
+        "DataDirect Networks EXAScaler",
+        3
+      ],
+      [
+        "AFS|Andrew File System",
+        4
+      ],
+      [
+        "Coda",
+        4
+      ],
+      [
+        "OpenAFS",
+        4
+      ],
+      [
+        "DCE DFS",
+        4
+      ],
+      [
+        "InterMezzo",
+        4
+      ],
+      [
+        "Gfarm",
+        4
+      ],
+      [
+        "Irods|Integrated Rule-Oriented Data System",
+        4
+      ],
+      [
+        "Disk Pool Manager|DPM",
+        4
+      ],
+      [
+        "Chirp",
+        4
+      ],
+      [
+        "POHMELFS",
+        4
+      ],
+      [
+        "LizardFS",
+        4
+      ],
+      [
+        "LeoFS",
+        4
+      ],
+      [
+        "Riak CS",
+        4
+      ],
+      [
+        "Scality RING",
+        4
+      ],
+      [
+        "Red Hat OpenShift Data Foundation",
+        4
+      ],
+      [
+        "ELASTIFILE",
+        4
+      ],
+      [
+        "StorPool",
+        4
+      ],
+      [
+        "Panasas PanFS|PanFS",
+        4
+      ],
+      [
+        "NetApp StorageGRID",
+        4
+      ],
+      [
+        "EMC Atmos",
+        4
+      ],
+      [
+        "Hitachi Content Platform|HCP",
+        4
+      ],
+      [
+        "Caringo Swarm",
+        4
+      ],
+      [
+        "Cloudian HyperStore",
+        4
+      ],
+      [
+        "Zenko",
+        4
+      ],
+      [
+        "Garage object storage",
+        4
+      ],
+      [
+        "GFS2|Global File System 2",
+        4
+      ],
+      [
+        "Oracle Cluster File System 2|OCFS2",
+        4
+      ],
+      [
+        "Veritas Cluster File System|CFS",
+        4
+      ],
+      [
+        "Frangipani",
+        5
+      ],
+      [
+        "Petal",
+        5
+      ],
+      [
+        "Farsite",
+        5
+      ],
+      [
+        "OceanStore",
+        5
+      ],
+      [
+        "FICUS",
+        5
+      ],
+      [
+        "Pangaea file system",
+        5
+      ],
+      [
+        "Ivy distributed file system",
+        5
+      ],
+      [
+        "WheelFS",
+        5
+      ],
+      [
+        "Amoeba Bullet server",
+        5
+      ],
+      [
+        "Sprite file system",
+        5
+      ],
+      [
+        "Zebra striped network file system",
+        5
+      ],
+      [
+        "xFS serverless network file system",
+        5
+      ],
+      [
+        "Ursa Minor",
+        5
+      ],
+      [
+        "Pond",
+        5
+      ],
+      [
+        "Tectonic file system",
+        5
+      ],
+      [
+        "Haystack",
+        5
+      ],
+      [
+        "f4 warm BLOB storage",
+        5
+      ],
+      [
+        "Pelican archival storage",
+        5
+      ],
+      [
+        "Windows Azure Storage",
+        5
+      ],
+      [
+        "Elliptics",
+        5
+      ],
+      [
+        "MogileFS",
+        5
+      ],
+      [
+        "Manta object storage",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "hint": "Think about how bytes and metadata are laid out, cached, and recovered.",
+    "g": 1,
+    "person": false,
+    "a": [
+      [
+        "Block",
+        1
+      ],
+      [
+        "Inode",
+        1
+      ],
+      [
+        "Directory entry|Dentry",
+        1
+      ],
+      [
+        "Journaling",
+        1
+      ],
+      [
+        "Copy-on-write|COW",
+        1
+      ],
+      [
+        "RAID",
+        1
+      ],
+      [
+        "Caching",
+        1
+      ],
+      [
+        "Snapshot",
+        1
+      ],
+      [
+        "Compression",
+        1
+      ],
+      [
+        "Deduplication",
+        1
+      ],
+      [
+        "Wear leveling",
+        1
+      ],
+      [
+        "Partition",
+        1
+      ],
+      [
+        "Extent",
+        2
+      ],
+      [
+        "Superblock",
+        2
+      ],
+      [
+        "Mount point",
+        2
+      ],
+      [
+        "Sparse file",
+        2
+      ],
+      [
+        "Allocation bitmap",
+        2
+      ],
+      [
+        "Indirect block",
+        2
+      ],
+      [
+        "Hard link",
+        2
+      ],
+      [
+        "Symbolic link|Symlink",
+        2
+      ],
+      [
+        "File descriptor",
+        2
+      ],
+      [
+        "Free space tracking",
+        2
+      ],
+      [
+        "TRIM",
+        2
+      ],
+      [
+        "Read ahead",
+        2
+      ],
+      [
+        "Writeback cache",
+        2
+      ],
+      [
+        "Write-through cache",
+        2
+      ],
+      [
+        "Page cache",
+        2
+      ],
+      [
+        "Buffer cache",
+        2
+      ],
+      [
+        "Block group",
+        2
+      ],
+      [
+        "Object storage",
+        2
+      ],
+      [
+        "File locking",
+        2
+      ],
+      [
+        "Parity",
+        2
+      ],
+      [
+        "Mirroring",
+        2
+      ],
+      [
+        "Striping",
+        2
+      ],
+      [
+        "Atomic rename",
+        2
+      ],
+      [
+        "Checksumming",
+        2
+      ],
+      [
+        "Bad block remapping",
+        2
+      ],
+      [
+        "Logical volume",
+        2
+      ],
+      [
+        "Storage pool",
+        2
+      ],
+      [
+        "Mount namespace",
+        2
+      ],
+      [
+        "Log-structured file system|LFS",
+        3
+      ],
+      [
+        "Write-ahead logging|WAL",
+        3
+      ],
+      [
+        "Write amplification",
+        3
+      ],
+      [
+        "Read amplification",
+        3
+      ],
+      [
+        "Garbage collection",
+        3
+      ],
+      [
+        "Flash translation layer|FTL",
+        3
+      ],
+      [
+        "Address translation",
+        3
+      ],
+      [
+        "Copy-on-write tree",
+        3
+      ],
+      [
+        "Redirect-on-write snapshot",
+        3
+      ],
+      [
+        "Incremental snapshot",
+        3
+      ],
+      [
+        "Crash consistency",
+        3
+      ],
+      [
+        "Ordered journaling",
+        3
+      ],
+      [
+        "Data journaling",
+        3
+      ],
+      [
+        "Metadata journaling",
+        3
+      ],
+      [
+        "Delayed allocation",
+        3
+      ],
+      [
+        "Preallocation",
+        3
+      ],
+      [
+        "Extent tree",
+        3
+      ],
+      [
+        "Free space tree",
+        3
+      ],
+      [
+        "Extent status tree",
+        3
+      ],
+      [
+        "Inline data",
+        3
+      ],
+      [
+        "Inline directory",
+        3
+      ],
+      [
+        "Block suballocation",
+        3
+      ],
+      [
+        "Tail packing",
+        3
+      ],
+      [
+        "Reflink",
+        3
+      ],
+      [
+        "Clone range",
+        3
+      ],
+      [
+        "Data scrubbing",
+        3
+      ],
+      [
+        "End-to-end checksum",
+        3
+      ],
+      [
+        "Copy-on-read",
+        3
+      ],
+      [
+        "Unwritten extent",
+        3
+      ],
+      [
+        "Extent-based allocation",
+        3
+      ],
+      [
+        "File fragmentation",
+        3
+      ],
+      [
+        "Defragmentation",
+        3
+      ],
+      [
+        "Journaling checkpoint",
+        3
+      ],
+      [
+        "Log replay",
+        3
+      ],
+      [
+        "Orphan list",
+        3
+      ],
+      [
+        "Inode table",
+        3
+      ],
+      [
+        "Directory hash indexing",
+        3
+      ],
+      [
+        "Metadata caching",
+        3
+      ],
+      [
+        "Extended attribute|Xattr",
+        3
+      ],
+      [
+        "Volume management",
+        3
+      ],
+      [
+        "Thin provisioning",
+        3
+      ],
+      [
+        "Overprovisioning",
+        3
+      ],
+      [
+        "Short stroking",
+        3
+      ],
+      [
+        "Data tiering",
+        3
+      ],
+      [
+        "Erasure coding",
+        3
+      ],
+      [
+        "Replication",
+        3
+      ],
+      [
+        "Log cleaning",
+        4
+      ],
+      [
+        "Soft updates",
+        4
+      ],
+      [
+        "Soft updates journaling|SUJ",
+        4
+      ],
+      [
+        "Cylinder group",
+        4
+      ],
+      [
+        "Allocation group",
+        4
+      ],
+      [
+        "Extent hint",
+        4
+      ],
+      [
+        "Directory linear hashing",
+        4
+      ],
+      [
+        "Hashed B-tree directory|HTree",
+        4
+      ],
+      [
+        "Metadata update intent",
+        4
+      ],
+      [
+        "Transactional object set",
+        4
+      ],
+      [
+        "Intent log",
+        4
+      ],
+      [
+        "ZFS intent log|ZIL",
+        4
+      ],
+      [
+        "Separate intent log device|SLOG",
+        4
+      ],
+      [
+        "Adaptive replacement cache|ARC",
+        4
+      ],
+      [
+        "Level 2 adaptive replacement cache|L2ARC",
+        4
+      ],
+      [
+        "Metaslab",
+        4
+      ],
+      [
+        "Spacemap",
+        4
+      ],
+      [
+        "Ditto block",
+        4
+      ],
+      [
+        "Birth transaction group|Birth TXG",
+        4
+      ],
+      [
+        "Log spacemap",
+        4
+      ],
+      [
+        "Dynamic striping",
+        4
+      ],
+      [
+        "RAID write hole",
+        4
+      ],
+      [
+        "Full-stripe write",
+        4
+      ],
+      [
+        "Parity logging",
+        4
+      ],
+      [
+        "Declustered parity",
+        4
+      ],
+      [
+        "Predictive failure analysis",
+        4
+      ],
+      [
+        "Read disturb",
+        4
+      ],
+      [
+        "Program-erase cycle|P/E cycle",
+        4
+      ],
+      [
+        "Flash erase block",
+        4
+      ],
+      [
+        "Flash page",
+        4
+      ],
+      [
+        "Zoned namespace|ZNS",
+        4
+      ],
+      [
+        "Shingled magnetic recording|SMR",
+        4
+      ],
+      [
+        "Host-managed SMR",
+        4
+      ],
+      [
+        "Zone append",
+        4
+      ],
+      [
+        "Logical block addressing|LBA",
+        4
+      ],
+      [
+        "Backreference",
+        5
+      ],
+      [
+        "Forward reference",
+        5
+      ],
+      [
+        "Reflink-aware defragmentation",
+        5
+      ],
+      [
+        "Unaligned direct I/O",
+        5
+      ],
+      [
+        "Ordered extent",
+        5
+      ],
+      [
+        "Block pointer aggregation",
+        5
+      ],
+      [
+        "Block reference count",
+        5
+      ],
+      [
+        "Deduplication table",
+        5
+      ],
+      [
+        "Hierarchical storage management|HSM",
+        5
+      ],
+      [
+        "Offline data",
+        5
+      ],
+      [
+        "HSM stub",
+        5
+      ],
+      [
+        "Metadata root",
+        5
+      ],
+      [
+        "Merkle-tree verification",
+        5
+      ],
+      [
+        "Integrity stream",
+        5
+      ],
+      [
+        "Write anywhere file layout|WAFL",
+        5
+      ],
+      [
+        "Buffer head",
+        5
+      ],
+      [
+        "Folio",
+        5
+      ],
+      [
+        "DAX|Direct access",
+        5
+      ],
+      [
+        "Persistent memory mapping",
+        5
+      ],
+      [
+        "Atomic write unit",
+        5
+      ],
+      [
+        "Protection information|PI",
+        5
+      ],
+      [
+        "Vnode",
+        5
+      ],
+      [
+        "VFS|Virtual file system",
+        5
+      ],
+      [
+        "Dentry cache",
+        5
+      ],
+      [
+        "Lookup intent",
+        5
+      ],
+      [
+        "Silly rename",
+        5
+      ],
+      [
+        "Close-to-open consistency",
+        5
+      ],
+      [
+        "Delegation recall",
+        5
+      ],
+      [
+        "Layout recall",
+        5
+      ],
+      [
+        "Copy offload",
+        5
+      ],
+      [
+        "Server-side copy",
+        5
+      ],
+      [
+        "SCSI UNMAP",
+        5
+      ],
+      [
+        "Write same",
+        5
+      ],
+      [
+        "Force unit access|FUA",
+        5
+      ],
+      [
+        "Flush barrier",
+        5
+      ],
+      [
+        "Storage firmware garbage collection",
+        5
+      ],
+      [
+        "Sequential read prefetch",
+        5
+      ],
+      [
+        "Hot cold separation",
+        5
+      ],
+      [
+        "Dynamic wear leveling",
+        5
+      ],
+      [
+        "Static wear leveling",
+        5
+      ],
+      [
+        "Erasure-coded stripe",
+        5
+      ],
+      [
+        "Reed–Solomon parity",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a kernel or kernel architecture",
+    "hint": "Give a real kernel, research prototype, or architecture category.",
+    "g": 1,
+    "person": false,
+    "a": [
+      [
+        "Linux",
+        1
+      ],
+      [
+        "Windows NT kernel|NT kernel",
+        1
+      ],
+      [
+        "XNU",
+        1
+      ],
+      [
+        "Monolithic kernel",
+        1
+      ],
+      [
+        "Microkernel",
+        1
+      ],
+      [
+        "Hybrid kernel",
+        1
+      ],
+      [
+        "Unix kernel",
+        1
+      ],
+      [
+        "FreeBSD kernel",
+        2
+      ],
+      [
+        "OpenBSD kernel",
+        2
+      ],
+      [
+        "NetBSD kernel",
+        2
+      ],
+      [
+        "DragonFly BSD kernel",
+        2
+      ],
+      [
+        "GNU Mach",
+        2
+      ],
+      [
+        "Mach",
+        2
+      ],
+      [
+        "illumos kernel",
+        2
+      ],
+      [
+        "Solaris kernel|SunOS kernel",
+        2
+      ],
+      [
+        "MINIX 3 kernel",
+        2
+      ],
+      [
+        "QNX Neutrino microkernel|Neutrino",
+        2
+      ],
+      [
+        "Zircon",
+        2
+      ],
+      [
+        "FreeRTOS kernel",
+        2
+      ],
+      [
+        "Zephyr kernel",
+        2
+      ],
+      [
+        "Real-time kernel",
+        2
+      ],
+      [
+        "Exokernel",
+        2
+      ],
+      [
+        "Nanokernel",
+        2
+      ],
+      [
+        "Unikernel",
+        2
+      ],
+      [
+        "Multikernel",
+        2
+      ],
+      [
+        "L4 microkernel|L4",
+        3
+      ],
+      [
+        "seL4",
+        3
+      ],
+      [
+        "Fiasco.OC",
+        3
+      ],
+      [
+        "Pistachio microkernel",
+        3
+      ],
+      [
+        "L4Ka::Hazelnut",
+        3
+      ],
+      [
+        "OKL4",
+        3
+      ],
+      [
+        "NOVA microhypervisor",
+        3
+      ],
+      [
+        "Genode base-hw",
+        3
+      ],
+      [
+        "Redox kernel",
+        3
+      ],
+      [
+        "Haiku kernel",
+        3
+      ],
+      [
+        "NewOS kernel",
+        3
+      ],
+      [
+        "ReactOS kernel",
+        3
+      ],
+      [
+        "Plan 9 kernel",
+        3
+      ],
+      [
+        "Inferno kernel",
+        3
+      ],
+      [
+        "Bell Labs Research Unix kernel",
+        3
+      ],
+      [
+        "Xv6 kernel|xv6",
+        3
+      ],
+      [
+        "Pintos kernel",
+        3
+      ],
+      [
+        "Nachos instructional kernel",
+        3
+      ],
+      [
+        "OS/161 kernel",
+        3
+      ],
+      [
+        "NuttX kernel",
+        3
+      ],
+      [
+        "RTEMS kernel",
+        3
+      ],
+      [
+        "ThreadX kernel|Eclipse ThreadX|Azure RTOS ThreadX",
+        3
+      ],
+      [
+        "VxWorks kernel",
+        3
+      ],
+      [
+        "INTEGRITY kernel",
+        3
+      ],
+      [
+        "PikeOS microkernel",
+        3
+      ],
+      [
+        "µC/OS-II|MicroC OS II",
+        3
+      ],
+      [
+        "µC/OS-III|MicroC OS III",
+        3
+      ],
+      [
+        "Tock kernel",
+        3
+      ],
+      [
+        "RIOT kernel",
+        3
+      ],
+      [
+        "Contiki kernel",
+        3
+      ],
+      [
+        "ChibiOS/RT",
+        3
+      ],
+      [
+        "TOPPERS ASP kernel",
+        3
+      ],
+      [
+        "Nucleus RTOS kernel",
+        3
+      ],
+      [
+        "EmbOS kernel",
+        3
+      ],
+      [
+        "K42 kernel",
+        4
+      ],
+      [
+        "IBM z/OS kernel",
+        4
+      ],
+      [
+        "IBM i Licensed Internal Code|LIC",
+        4
+      ],
+      [
+        "AIX kernel",
+        4
+      ],
+      [
+        "HP-UX kernel",
+        4
+      ],
+      [
+        "IRIX kernel",
+        4
+      ],
+      [
+        "Tru64 UNIX kernel",
+        4
+      ],
+      [
+        "Ultrix kernel",
+        4
+      ],
+      [
+        "OpenVMS executive|VMS kernel",
+        4
+      ],
+      [
+        "Barrelfish",
+        4
+      ],
+      [
+        "Singularity OS kernel",
+        4
+      ],
+      [
+        "Midori kernel",
+        4
+      ],
+      [
+        "Verve kernel",
+        4
+      ],
+      [
+        "JX operating system kernel",
+        4
+      ],
+      [
+        "JNode kernel",
+        4
+      ],
+      [
+        "Nokia EKA1|Symbian EKA1",
+        4
+      ],
+      [
+        "Nokia EKA2|Symbian EKA2",
+        4
+      ],
+      [
+        "LynxOS kernel",
+        4
+      ],
+      [
+        "LynxSecure separation kernel",
+        4
+      ],
+      [
+        "Muen separation kernel",
+        4
+      ],
+      [
+        "Akaros kernel",
+        4
+      ],
+      [
+        "Aegis exokernel|Aegis",
+        4
+      ],
+      [
+        "Xok",
+        4
+      ],
+      [
+        "Nemesis kernel",
+        4
+      ],
+      [
+        "SPIN kernel",
+        4
+      ],
+      [
+        "Vino kernel",
+        4
+      ],
+      [
+        "Fluke kernel",
+        4
+      ],
+      [
+        "Choices kernel",
+        4
+      ],
+      [
+        "Amoeba kernel",
+        4
+      ],
+      [
+        "Spring microkernel",
+        4
+      ],
+      [
+        "Chorus kernel|ChorusOS kernel",
+        4
+      ],
+      [
+        "LynxOS-178 kernel",
+        4
+      ],
+      [
+        "Coyotos kernel",
+        4
+      ],
+      [
+        "EROS kernel",
+        5
+      ],
+      [
+        "KeyKOS kernel",
+        5
+      ],
+      [
+        "CapROS kernel",
+        5
+      ],
+      [
+        "HelenOS SPARTAN kernel",
+        5
+      ],
+      [
+        "Managarm kernel",
+        5
+      ],
+      [
+        "SerenityOS kernel",
+        5
+      ],
+      [
+        "ToaruOS kernel",
+        5
+      ],
+      [
+        "Sortix kernel",
+        5
+      ],
+      [
+        "TempleOS kernel",
+        5
+      ],
+      [
+        "FUZIX kernel",
+        5
+      ],
+      [
+        "MirageOS unikernel",
+        5
+      ],
+      [
+        "Unikraft",
+        5
+      ],
+      [
+        "OSv kernel",
+        5
+      ],
+      [
+        "IncludeOS",
+        5
+      ],
+      [
+        "Hermit kernel|RustyHermit",
+        5
+      ],
+      [
+        "HermiTux",
+        5
+      ],
+      [
+        "Nanos unikernel",
+        5
+      ],
+      [
+        "gVisor Sentry",
+        5
+      ],
+      [
+        "Drawbridge library OS",
+        5
+      ],
+      [
+        "Graphene library OS|Graphene-SGX",
+        5
+      ],
+      [
+        "Gramine",
+        5
+      ],
+      [
+        "Library OS|Library operating system",
+        5
+      ],
+      [
+        "Capability kernel",
+        5
+      ],
+      [
+        "Separation kernel",
+        5
+      ],
+      [
+        "Composable kernel",
+        5
+      ],
+      [
+        "Modular kernel",
+        5
+      ],
+      [
+        "Time-sharing kernel",
+        5
+      ],
+      [
+        "Preemptible kernel",
+        5
+      ],
+      [
+        "Denali isolation kernel",
+        5
+      ],
+      [
+        "Quest-V separation kernel",
+        5
+      ],
+      [
+        "Quest RTOS kernel",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a systems tracing, profiling, or observability tool",
+    "hint": "Tools for logs, metrics, traces, and low-level measurements count.",
+    "g": 1,
+    "person": false,
+    "a": [
+      [
+        "strace",
+        1
+      ],
+      [
+        "DTrace",
+        1
+      ],
+      [
+        "perf|Linux perf",
+        1
+      ],
+      [
+        "Wireshark",
+        1
+      ],
+      [
+        "tcpdump",
+        1
+      ],
+      [
+        "Prometheus",
+        1
+      ],
+      [
+        "Grafana",
+        1
+      ],
+      [
+        "OpenTelemetry|OTel",
+        1
+      ],
+      [
+        "Valgrind",
+        1
+      ],
+      [
+        "top",
+        1
+      ],
+      [
+        "htop",
+        1
+      ],
+      [
+        "gprof",
+        1
+      ],
+      [
+        "Datadog",
+        1
+      ],
+      [
+        "Splunk",
+        1
+      ],
+      [
+        "bpftrace",
+        2
+      ],
+      [
+        "BCC|BPF Compiler Collection",
+        2
+      ],
+      [
+        "ftrace",
+        2
+      ],
+      [
+        "trace-cmd",
+        2
+      ],
+      [
+        "SystemTap",
+        2
+      ],
+      [
+        "LTTng|Linux Trace Toolkit Next Generation",
+        2
+      ],
+      [
+        "ktrace",
+        2
+      ],
+      [
+        "kdump",
+        2
+      ],
+      [
+        "truss",
+        2
+      ],
+      [
+        "Process Monitor|Procmon",
+        2
+      ],
+      [
+        "Process Explorer|Procexp",
+        2
+      ],
+      [
+        "Windows Performance Recorder|WPR",
+        2
+      ],
+      [
+        "Windows Performance Analyzer|WPA",
+        2
+      ],
+      [
+        "ETW|Event Tracing for Windows",
+        2
+      ],
+      [
+        "xperf",
+        2
+      ],
+      [
+        "Instruments",
+        2
+      ],
+      [
+        "Activity Monitor",
+        2
+      ],
+      [
+        "atop",
+        2
+      ],
+      [
+        "glances",
+        2
+      ],
+      [
+        "vmstat",
+        2
+      ],
+      [
+        "iostat",
+        2
+      ],
+      [
+        "mpstat",
+        2
+      ],
+      [
+        "pidstat",
+        2
+      ],
+      [
+        "sar",
+        2
+      ],
+      [
+        "dstat",
+        2
+      ],
+      [
+        "ss",
+        2
+      ],
+      [
+        "netstat",
+        2
+      ],
+      [
+        "iftop",
+        2
+      ],
+      [
+        "nethogs",
+        2
+      ],
+      [
+        "mtr",
+        2
+      ],
+      [
+        "traceroute",
+        2
+      ],
+      [
+        "snoop",
+        2
+      ],
+      [
+        "Prometheus Node Exporter",
+        2
+      ],
+      [
+        "Jaeger",
+        2
+      ],
+      [
+        "Zipkin",
+        2
+      ],
+      [
+        "Grafana Loki",
+        2
+      ],
+      [
+        "Grafana Tempo",
+        2
+      ],
+      [
+        "Elastic APM",
+        2
+      ],
+      [
+        "Kibana",
+        2
+      ],
+      [
+        "CloudWatch",
+        2
+      ],
+      [
+        "New Relic",
+        2
+      ],
+      [
+        "Dynatrace",
+        2
+      ],
+      [
+        "Sentry",
+        2
+      ],
+      [
+        "Honeycomb",
+        2
+      ],
+      [
+        "dtruss",
+        2
+      ],
+      [
+        "Callgrind",
+        3
+      ],
+      [
+        "Cachegrind",
+        3
+      ],
+      [
+        "Massif",
+        3
+      ],
+      [
+        "Helgrind",
+        3
+      ],
+      [
+        "DRD",
+        3
+      ],
+      [
+        "Memcheck",
+        3
+      ],
+      [
+        "KCachegrind",
+        3
+      ],
+      [
+        "gperftools",
+        3
+      ],
+      [
+        "pprof",
+        3
+      ],
+      [
+        "async-profiler",
+        3
+      ],
+      [
+        "Java Flight Recorder|JFR",
+        3
+      ],
+      [
+        "JDK Mission Control|JMC",
+        3
+      ],
+      [
+        "JProfiler",
+        3
+      ],
+      [
+        "YourKit",
+        3
+      ],
+      [
+        "VisualVM",
+        3
+      ],
+      [
+        "JStack",
+        3
+      ],
+      [
+        "jmap",
+        3
+      ],
+      [
+        "Arthas",
+        3
+      ],
+      [
+        "Intel VTune Profiler|VTune",
+        3
+      ],
+      [
+        "Intel PCM|Processor Counter Monitor",
+        3
+      ],
+      [
+        "LIKWID",
+        3
+      ],
+      [
+        "PAPI|Performance API",
+        3
+      ],
+      [
+        "OProfile",
+        3
+      ],
+      [
+        "NVIDIA Nsight Systems|NSys",
+        3
+      ],
+      [
+        "NVIDIA Nsight Compute|NCU",
+        3
+      ],
+      [
+        "ROCprofiler",
+        3
+      ],
+      [
+        "ROCm Omnitrace",
+        3
+      ],
+      [
+        "rocprof",
+        3
+      ],
+      [
+        "Scalene",
+        3
+      ],
+      [
+        "Py-spy",
+        3
+      ],
+      [
+        "Austin Python profiler",
+        3
+      ],
+      [
+        "Pyinstrument",
+        3
+      ],
+      [
+        "yappi",
+        3
+      ],
+      [
+        "cProfile",
+        3
+      ],
+      [
+        "line_profiler",
+        3
+      ],
+      [
+        "Memray",
+        3
+      ],
+      [
+        "memory_profiler",
+        3
+      ],
+      [
+        "rbspy",
+        3
+      ],
+      [
+        "stackprof",
+        3
+      ],
+      [
+        "FlameGraph",
+        3
+      ],
+      [
+        "FlameScope",
+        3
+      ],
+      [
+        "SpeedScope",
+        3
+      ],
+      [
+        "Inferno flamegraphs",
+        3
+      ],
+      [
+        "Parca",
+        3
+      ],
+      [
+        "Pixie",
+        3
+      ],
+      [
+        "Pyroscope",
+        3
+      ],
+      [
+        "AMD uProf|uProf",
+        3
+      ],
+      [
+        "blktrace",
+        4
+      ],
+      [
+        "blkparse",
+        4
+      ],
+      [
+        "btt",
+        4
+      ],
+      [
+        "iosnoop",
+        4
+      ],
+      [
+        "biolatency",
+        4
+      ],
+      [
+        "biosnoop",
+        4
+      ],
+      [
+        "fileslower",
+        4
+      ],
+      [
+        "opensnoop",
+        4
+      ],
+      [
+        "execsnoop",
+        4
+      ],
+      [
+        "tcplife",
+        4
+      ],
+      [
+        "tcptop",
+        4
+      ],
+      [
+        "tcpprobe",
+        4
+      ],
+      [
+        "tcpconnect",
+        4
+      ],
+      [
+        "tcpretrans",
+        4
+      ],
+      [
+        "offcputime",
+        4
+      ],
+      [
+        "runqlat",
+        4
+      ],
+      [
+        "runqslower",
+        4
+      ],
+      [
+        "hardirqs",
+        4
+      ],
+      [
+        "softirqs",
+        4
+      ],
+      [
+        "funccount",
+        4
+      ],
+      [
+        "profile-bpfcc",
+        4
+      ],
+      [
+        "funclatency",
+        4
+      ],
+      [
+        "uflow",
+        4
+      ],
+      [
+        "bpfmon",
+        4
+      ],
+      [
+        "bpftool",
+        4
+      ],
+      [
+        "Pahole",
+        4
+      ],
+      [
+        "KernelShark",
+        4
+      ],
+      [
+        "uftrace",
+        4
+      ],
+      [
+        "Pernosco",
+        4
+      ],
+      [
+        "rr debugger",
+        4
+      ],
+      [
+        "KGDB",
+        4
+      ],
+      [
+        "KDB",
+        4
+      ],
+      [
+        "crash utility",
+        4
+      ],
+      [
+        "drgn",
+        4
+      ],
+      [
+        "Sysdig",
+        4
+      ],
+      [
+        "Falco",
+        4
+      ],
+      [
+        "Tetragon",
+        4
+      ],
+      [
+        "Hubble|Cilium Hubble",
+        4
+      ],
+      [
+        "Retis",
+        4
+      ],
+      [
+        "Pktmon",
+        4
+      ],
+      [
+        "Network Monitor|Microsoft Network Monitor",
+        4
+      ],
+      [
+        "Pktvisor",
+        4
+      ],
+      [
+        "Zeek",
+        4
+      ],
+      [
+        "ntopng",
+        4
+      ],
+      [
+        "Suricata",
+        4
+      ],
+      [
+        "Arkime",
+        4
+      ],
+      [
+        "Netdata",
+        4
+      ],
+      [
+        "Collectd",
+        4
+      ],
+      [
+        "Telegraf",
+        4
+      ],
+      [
+        "Vector observability agent",
+        4
+      ],
+      [
+        "Fluent Bit",
+        4
+      ],
+      [
+        "Fluentd",
+        4
+      ],
+      [
+        "Logstash",
+        4
+      ],
+      [
+        "OpenSearch",
+        4
+      ],
+      [
+        "VictoriaMetrics",
+        4
+      ],
+      [
+        "Thanos",
+        4
+      ],
+      [
+        "Cortex metrics",
+        4
+      ],
+      [
+        "Grafana Mimir",
+        4
+      ],
+      [
+        "Kapacitor",
+        4
+      ],
+      [
+        "InfluxDB",
+        4
+      ],
+      [
+        "Zabbix",
+        4
+      ],
+      [
+        "Nagios",
+        4
+      ],
+      [
+        "Icinga",
+        4
+      ],
+      [
+        "Checkmk",
+        4
+      ],
+      [
+        "bpftrace tracepoint",
+        5
+      ],
+      [
+        "VizTracer",
+        5
+      ],
+      [
+        "Tracy profiler",
+        5
+      ],
+      [
+        "Optick",
+        5
+      ],
+      [
+        "Perfetto",
+        5
+      ],
+      [
+        "Systrace|Android Systrace",
+        5
+      ],
+      [
+        "Simpleperf",
+        5
+      ],
+      [
+        "arm Streamline",
+        5
+      ],
+      [
+        "Radeon GPU Profiler|RGP",
+        5
+      ],
+      [
+        "NVIDIA nvprof",
+        5
+      ],
+      [
+        "CUPTI|CUDA Profiling Tools Interface",
+        5
+      ],
+      [
+        "oprofile operf|operf",
+        5
+      ],
+      [
+        "Samply",
+        5
+      ],
+      [
+        "Blackfire",
+        5
+      ],
+      [
+        "Xdebug profiler",
+        5
+      ],
+      [
+        "WinDbg Time Travel Debugging|TTD",
+        5
+      ],
+      [
+        "UIforETW",
+        5
+      ],
+      [
+        "PerfView",
+        5
+      ],
+      [
+        "dotnet-trace",
+        5
+      ],
+      [
+        "dotnet-counters",
+        5
+      ],
+      [
+        "dotnet-dump",
+        5
+      ],
+      [
+        "dotnet-monitor",
+        5
+      ],
+      [
+        "Babeltrace",
+        5
+      ],
+      [
+        "Barectf",
+        5
+      ],
+      [
+        "Trace Compass",
+        5
+      ],
+      [
+        "Dapper",
+        5
+      ],
+      [
+        "Canopy distributed tracing",
+        5
+      ],
+      [
+        "Magpie distributed tracing",
+        5
+      ],
+      [
+        "X-Trace",
+        5
+      ],
+      [
+        "Pivot Tracing",
+        5
+      ],
+      [
+        "Pinpoint APM",
+        5
+      ],
+      [
+        "SkyWalking",
+        5
+      ],
+      [
+        "SigNoz",
+        5
+      ],
+      [
+        "Uptrace",
+        5
+      ],
+      [
+        "Quickwit",
+        5
+      ],
+      [
+        "Grafana Alloy",
+        5
+      ],
+      [
+        "eBPF Exporter",
+        5
+      ],
+      [
+        "OTel Collector|OpenTelemetry Collector",
+        5
+      ],
+      [
+        "OpenTelemetry eBPF Instrumentation|OBI",
+        5
+      ],
+      [
+        "Grafana Beyla",
+        5
+      ],
+      [
+        "Coroot",
+        5
+      ],
+      [
+        "Better Stack",
+        5
+      ],
+      [
+        "GroundWork Monitor",
+        5
+      ],
+      [
+        "Monit",
+        5
+      ],
+      [
+        "Munin",
+        5
+      ],
+      [
+        "Ganglia",
+        5
+      ],
+      [
+        "Observium",
+        5
+      ],
+      [
+        "LibreNMS",
+        5
+      ],
+      [
+        "SmokePing",
+        5
+      ],
+      [
+        "p0f",
+        5
+      ],
+      [
+        "Argus network flow monitor",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "hint": "Think about what a network operator might measure or diagnose.",
+    "g": 1,
+    "person": false,
+    "a": [
+      [
+        "Latency",
+        1
+      ],
+      [
+        "Round-trip time|RTT",
+        1
+      ],
+      [
+        "Bandwidth",
+        1
+      ],
+      [
+        "Throughput",
+        1
+      ],
+      [
+        "Packet loss",
+        1
+      ],
+      [
+        "Jitter",
+        1
+      ],
+      [
+        "Congestion",
+        1
+      ],
+      [
+        "Timeout",
+        1
+      ],
+      [
+        "Retransmission",
+        1
+      ],
+      [
+        "Bit error rate|BER",
+        1
+      ],
+      [
+        "Goodput",
+        2
+      ],
+      [
+        "One-way delay",
+        2
+      ],
+      [
+        "Packet reordering",
+        2
+      ],
+      [
+        "Duplicate packets",
+        2
+      ],
+      [
+        "Burst loss",
+        2
+      ],
+      [
+        "Out-of-order delivery",
+        2
+      ],
+      [
+        "Fragmentation",
+        2
+      ],
+      [
+        "MTU mismatch",
+        2
+      ],
+      [
+        "Packet drops",
+        2
+      ],
+      [
+        "Queue depth",
+        2
+      ],
+      [
+        "Queue delay",
+        2
+      ],
+      [
+        "Link utilization",
+        2
+      ],
+      [
+        "Application response time",
+        2
+      ],
+      [
+        "Connection setup time",
+        2
+      ],
+      [
+        "DNS lookup latency",
+        2
+      ],
+      [
+        "Bufferbloat",
+        2
+      ],
+      [
+        "Head-of-line blocking|HOL blocking",
+        2
+      ],
+      [
+        "Tail latency",
+        2
+      ],
+      [
+        "Latency percentile",
+        2
+      ],
+      [
+        "Black hole routing",
+        2
+      ],
+      [
+        "Routing loop",
+        2
+      ],
+      [
+        "Route flapping",
+        2
+      ],
+      [
+        "Link flap",
+        2
+      ],
+      [
+        "Broadcast storm",
+        2
+      ],
+      [
+        "TCP reset",
+        2
+      ],
+      [
+        "Connection refusal",
+        2
+      ],
+      [
+        "Checksum error",
+        2
+      ],
+      [
+        "CRC error",
+        2
+      ],
+      [
+        "Frame loss",
+        2
+      ],
+      [
+        "Network partition",
+        2
+      ],
+      [
+        "Packet corruption",
+        2
+      ],
+      [
+        "Propagation delay",
+        3
+      ],
+      [
+        "Transmission delay",
+        3
+      ],
+      [
+        "Processing delay",
+        3
+      ],
+      [
+        "Serialization delay",
+        3
+      ],
+      [
+        "End-to-end delay",
+        3
+      ],
+      [
+        "Smoothed round-trip time|SRTT",
+        3
+      ],
+      [
+        "Round-trip time variance|RTTVAR",
+        3
+      ],
+      [
+        "Retransmission timeout|RTO",
+        3
+      ],
+      [
+        "Bandwidth-delay product|BDP",
+        3
+      ],
+      [
+        "Congestion window|CWND",
+        3
+      ],
+      [
+        "Receive window|RWND",
+        3
+      ],
+      [
+        "Window scaling",
+        3
+      ],
+      [
+        "Receiver advertised window",
+        3
+      ],
+      [
+        "Zero window",
+        3
+      ],
+      [
+        "Delayed ACK",
+        3
+      ],
+      [
+        "Duplicate acknowledgment|Duplicate ACK",
+        3
+      ],
+      [
+        "Congestion collapse",
+        3
+      ],
+      [
+        "Self-clocking",
+        3
+      ],
+      [
+        "Slow start threshold|SSTHRESH",
+        3
+      ],
+      [
+        "Packet pacing",
+        3
+      ],
+      [
+        "Reordering depth",
+        3
+      ],
+      [
+        "Retransmission rate",
+        3
+      ],
+      [
+        "Fast retransmit",
+        3
+      ],
+      [
+        "Spurious retransmission",
+        3
+      ],
+      [
+        "Selective acknowledgment|SACK",
+        3
+      ],
+      [
+        "Explicit congestion notification|ECN",
+        3
+      ],
+      [
+        "Congestion experienced marking|CE marking",
+        3
+      ],
+      [
+        "Reassembly failure",
+        3
+      ],
+      [
+        "Path MTU black hole",
+        3
+      ],
+      [
+        "Asymmetric routing",
+        3
+      ],
+      [
+        "ECMP hash imbalance",
+        3
+      ],
+      [
+        "Microburst",
+        3
+      ],
+      [
+        "Incast",
+        3
+      ],
+      [
+        "Outcast",
+        3
+      ],
+      [
+        "Oversubscription ratio",
+        3
+      ],
+      [
+        "Flow completion time|FCT",
+        3
+      ],
+      [
+        "Packet-per-second rate|PPS",
+        3
+      ],
+      [
+        "Frames per second",
+        3
+      ],
+      [
+        "Reassembly timeout",
+        3
+      ],
+      [
+        "Jain's fairness index",
+        4
+      ],
+      [
+        "Link saturation",
+        4
+      ],
+      [
+        "Traffic matrix",
+        4
+      ],
+      [
+        "Bisection bandwidth",
+        4
+      ],
+      [
+        "Packet delay variation|PDV",
+        4
+      ],
+      [
+        "Interpacket arrival time",
+        4
+      ],
+      [
+        "Packet dispersion",
+        4
+      ],
+      [
+        "Available bandwidth",
+        4
+      ],
+      [
+        "Residual bandwidth",
+        4
+      ],
+      [
+        "Burst size",
+        4
+      ],
+      [
+        "Token bucket depth",
+        4
+      ],
+      [
+        "Burst tolerance",
+        4
+      ],
+      [
+        "Congestion marking rate",
+        4
+      ],
+      [
+        "Loss event rate",
+        4
+      ],
+      [
+        "MOS|Mean opinion score",
+        4
+      ],
+      [
+        "R-value",
+        4
+      ],
+      [
+        "RTP jitter",
+        4
+      ],
+      [
+        "Skew",
+        4
+      ],
+      [
+        "Clock offset",
+        4
+      ],
+      [
+        "Path stretch",
+        4
+      ],
+      [
+        "Hop count",
+        4
+      ],
+      [
+        "Hop latency",
+        4
+      ],
+      [
+        "Time to first byte|TTFB",
+        4
+      ],
+      [
+        "Time to last byte|TTLB",
+        4
+      ],
+      [
+        "DNS SERVFAIL",
+        4
+      ],
+      [
+        "DNS NXDOMAIN",
+        4
+      ],
+      [
+        "DNS misconfiguration",
+        4
+      ],
+      [
+        "BGP convergence time",
+        4
+      ],
+      [
+        "Route churn",
+        4
+      ],
+      [
+        "BGP path hunting",
+        4
+      ],
+      [
+        "RIB size",
+        4
+      ],
+      [
+        "FIB size",
+        4
+      ],
+      [
+        "ARP cache miss",
+        4
+      ],
+      [
+        "Neighbor discovery timeout",
+        4
+      ],
+      [
+        "Spanning-tree reconvergence",
+        4
+      ],
+      [
+        "Duplex mismatch",
+        4
+      ],
+      [
+        "Collisions",
+        4
+      ],
+      [
+        "Late collisions",
+        4
+      ],
+      [
+        "Giant frame",
+        4
+      ],
+      [
+        "Runt frame",
+        4
+      ],
+      [
+        "Jabber frame",
+        4
+      ],
+      [
+        "Alignment error",
+        4
+      ],
+      [
+        "Errored seconds|ES",
+        5
+      ],
+      [
+        "Severely errored seconds|SES",
+        5
+      ],
+      [
+        "Packet error ratio|PER",
+        5
+      ],
+      [
+        "Uncorrectable codeword",
+        5
+      ],
+      [
+        "Pre-FEC bit error rate",
+        5
+      ],
+      [
+        "Post-FEC bit error rate",
+        5
+      ],
+      [
+        "Eye diagram opening",
+        5
+      ],
+      [
+        "Optical power",
+        5
+      ],
+      [
+        "Optical signal-to-noise ratio|OSNR",
+        5
+      ],
+      [
+        "RSSI|Received signal strength indication",
+        5
+      ],
+      [
+        "Received channel power indicator|RCPI",
+        5
+      ],
+      [
+        "Channel occupancy",
+        5
+      ],
+      [
+        "Retry rate",
+        5
+      ],
+      [
+        "Hidden node problem",
+        5
+      ],
+      [
+        "Exposed node problem",
+        5
+      ],
+      [
+        "Capture effect",
+        5
+      ],
+      [
+        "Clear channel assessment threshold|CCA threshold",
+        5
+      ],
+      [
+        "Access-point association failure",
+        5
+      ],
+      [
+        "WLAN roaming delay",
+        5
+      ],
+      [
+        "Spectrum interference",
+        5
+      ],
+      [
+        "Near-far problem",
+        5
+      ],
+      [
+        "Buffer-underrun count",
+        5
+      ],
+      [
+        "RX ring overrun",
+        5
+      ],
+      [
+        "TCP persist timer",
+        5
+      ],
+      [
+        "ACK compression",
+        5
+      ],
+      [
+        "ACK thinning",
+        5
+      ],
+      [
+        "ACK decimation",
+        5
+      ],
+      [
+        "TCP global synchronization",
+        5
+      ],
+      [
+        "SYN backlog saturation",
+        5
+      ],
+      [
+        "Time-wait socket count",
+        5
+      ],
+      [
+        "Retransmission ambiguity",
+        5
+      ],
+      [
+        "Queuing discipline overlimit",
+        5
+      ],
+      [
+        "ECN bleaching",
+        5
+      ],
+      [
+        "Queue starvation",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "hint": "Consistency, fault tolerance, coordination, and deployment mechanisms count.",
+    "g": 1,
+    "person": false,
+    "a": [
+      [
+        "Consensus",
+        1
+      ],
+      [
+        "Replication",
+        1
+      ],
+      [
+        "Sharding",
+        1
+      ],
+      [
+        "Failover",
+        1
+      ],
+      [
+        "Leader election",
+        1
+      ],
+      [
+        "Heartbeat",
+        1
+      ],
+      [
+        "Eventual consistency",
+        1
+      ],
+      [
+        "Strong consistency",
+        1
+      ],
+      [
+        "Load balancing",
+        1
+      ],
+      [
+        "Caching",
+        1
+      ],
+      [
+        "Quorum",
+        1
+      ],
+      [
+        "Retry",
+        1
+      ],
+      [
+        "Linearizability",
+        2
+      ],
+      [
+        "Serializability",
+        2
+      ],
+      [
+        "Causal consistency",
+        2
+      ],
+      [
+        "Sequential consistency",
+        2
+      ],
+      [
+        "Read-your-writes consistency",
+        2
+      ],
+      [
+        "At-least-once delivery",
+        2
+      ],
+      [
+        "At-most-once delivery",
+        2
+      ],
+      [
+        "Exactly-once delivery",
+        2
+      ],
+      [
+        "Idempotency",
+        2
+      ],
+      [
+        "Two-phase commit|2PC",
+        2
+      ],
+      [
+        "Paxos",
+        2
+      ],
+      [
+        "Raft",
+        2
+      ],
+      [
+        "Gossip",
+        2
+      ],
+      [
+        "Leaderless replication",
+        2
+      ],
+      [
+        "Primary-backup replication",
+        2
+      ],
+      [
+        "State machine replication|SMR",
+        2
+      ],
+      [
+        "Log replication",
+        2
+      ],
+      [
+        "Read replica",
+        2
+      ],
+      [
+        "Vector clock",
+        2
+      ],
+      [
+        "Lamport timestamp",
+        2
+      ],
+      [
+        "Consistent hashing",
+        2
+      ],
+      [
+        "Distributed lock",
+        2
+      ],
+      [
+        "Lease",
+        2
+      ],
+      [
+        "Circuit breaker",
+        2
+      ],
+      [
+        "Exponential backoff",
+        2
+      ],
+      [
+        "Jitter",
+        2
+      ],
+      [
+        "Rate limiting",
+        2
+      ],
+      [
+        "Sticky session",
+        2
+      ],
+      [
+        "Blue-green deployment",
+        2
+      ],
+      [
+        "Canary deployment",
+        2
+      ],
+      [
+        "Rolling update",
+        2
+      ],
+      [
+        "Service discovery",
+        2
+      ],
+      [
+        "Health check",
+        2
+      ],
+      [
+        "Service mesh",
+        2
+      ],
+      [
+        "Reverse proxy",
+        2
+      ],
+      [
+        "Asynchronous replication",
+        3
+      ],
+      [
+        "Synchronous replication",
+        3
+      ],
+      [
+        "Chain replication",
+        3
+      ],
+      [
+        "Semi-synchronous replication",
+        3
+      ],
+      [
+        "Quorum replication",
+        3
+      ],
+      [
+        "Write quorum",
+        3
+      ],
+      [
+        "Read quorum",
+        3
+      ],
+      [
+        "Sloppy quorum",
+        3
+      ],
+      [
+        "Hinted handoff",
+        3
+      ],
+      [
+        "Read repair",
+        3
+      ],
+      [
+        "Anti-entropy",
+        3
+      ],
+      [
+        "Merkle tree reconciliation",
+        3
+      ],
+      [
+        "Version vector",
+        3
+      ],
+      [
+        "Dotted version vector",
+        3
+      ],
+      [
+        "Hybrid logical clock|HLC",
+        3
+      ],
+      [
+        "TrueTime",
+        3
+      ],
+      [
+        "Clock uncertainty",
+        3
+      ],
+      [
+        "Clock synchronization",
+        3
+      ],
+      [
+        "Clock skew",
+        3
+      ],
+      [
+        "Logical clock",
+        3
+      ],
+      [
+        "Total order broadcast|Atomic broadcast",
+        3
+      ],
+      [
+        "Reliable broadcast",
+        3
+      ],
+      [
+        "Causal broadcast",
+        3
+      ],
+      [
+        "FIFO broadcast",
+        3
+      ],
+      [
+        "Uniform reliable broadcast",
+        3
+      ],
+      [
+        "Failure detector",
+        3
+      ],
+      [
+        "Perfect failure detector",
+        3
+      ],
+      [
+        "Eventually perfect failure detector",
+        3
+      ],
+      [
+        "Phi accrual failure detection",
+        3
+      ],
+      [
+        "Membership protocol",
+        3
+      ],
+      [
+        "Viewstamped replication|VR",
+        3
+      ],
+      [
+        "Multi-Paxos",
+        3
+      ],
+      [
+        "Fast Paxos",
+        3
+      ],
+      [
+        "Flexible Paxos",
+        3
+      ],
+      [
+        "Generalized Paxos",
+        3
+      ],
+      [
+        "EPaxos",
+        3
+      ],
+      [
+        "Byzantine fault tolerance|BFT",
+        3
+      ],
+      [
+        "Practical Byzantine fault tolerance|PBFT",
+        3
+      ],
+      [
+        "HotStuff",
+        3
+      ],
+      [
+        "Zab|ZooKeeper Atomic Broadcast",
+        3
+      ],
+      [
+        "Virtual synchrony",
+        3
+      ],
+      [
+        "Fencing token",
+        3
+      ],
+      [
+        "Session stickiness",
+        3
+      ],
+      [
+        "Monotonic read consistency",
+        3
+      ],
+      [
+        "Monotonic write consistency",
+        3
+      ],
+      [
+        "Writes-follow-reads consistency",
+        3
+      ],
+      [
+        "Bounded staleness",
+        3
+      ],
+      [
+        "Asymmetric network partition",
+        4
+      ],
+      [
+        "Split brain",
+        4
+      ],
+      [
+        "Lease expiration",
+        4
+      ],
+      [
+        "Fencing",
+        4
+      ],
+      [
+        "Witness node",
+        4
+      ],
+      [
+        "Quorum intersection",
+        4
+      ],
+      [
+        "Joint consensus",
+        4
+      ],
+      [
+        "Snapshot installation",
+        4
+      ],
+      [
+        "Checkpointing",
+        4
+      ],
+      [
+        "Log compaction",
+        4
+      ],
+      [
+        "Write-ahead log|WAL",
+        4
+      ],
+      [
+        "Zombie process fencing",
+        4
+      ],
+      [
+        "Owner epoch",
+        4
+      ],
+      [
+        "Epoch-based recovery",
+        4
+      ],
+      [
+        "Term numbering",
+        4
+      ],
+      [
+        "View change",
+        4
+      ],
+      [
+        "Primary lease",
+        4
+      ],
+      [
+        "Lease read",
+        4
+      ],
+      [
+        "Read index",
+        4
+      ],
+      [
+        "Read-only quorum",
+        4
+      ],
+      [
+        "Replicated log",
+        4
+      ],
+      [
+        "Speculative execution",
+        4
+      ],
+      [
+        "Hedged request",
+        4
+      ],
+      [
+        "Tail-tolerant request",
+        4
+      ],
+      [
+        "Retry budget",
+        4
+      ],
+      [
+        "Backpressure",
+        4
+      ],
+      [
+        "Admission control",
+        4
+      ],
+      [
+        "Token bucket",
+        4
+      ],
+      [
+        "Leaky bucket",
+        4
+      ],
+      [
+        "Load shedding",
+        4
+      ],
+      [
+        "Bulkhead isolation",
+        4
+      ],
+      [
+        "Request coalescing",
+        4
+      ],
+      [
+        "Singleflight",
+        4
+      ],
+      [
+        "Outbox pattern",
+        4
+      ],
+      [
+        "Transactional inbox",
+        4
+      ],
+      [
+        "Change data capture|CDC",
+        4
+      ],
+      [
+        "Saga pattern",
+        4
+      ],
+      [
+        "Compensating transaction",
+        4
+      ],
+      [
+        "Try-confirm-cancel|TCC",
+        4
+      ],
+      [
+        "Three-phase commit|3PC",
+        4
+      ],
+      [
+        "Percolator transaction model",
+        4
+      ],
+      [
+        "Timestamp ordering",
+        4
+      ],
+      [
+        "Global transaction identifier|GTID",
+        4
+      ],
+      [
+        "Parallel commit",
+        4
+      ],
+      [
+        "Calvin deterministic transaction scheduling",
+        4
+      ],
+      [
+        "Bounded clock skew",
+        4
+      ],
+      [
+        "CRDT|Conflict-free replicated data type",
+        5
+      ],
+      [
+        "Grow-only counter|G-counter",
+        5
+      ],
+      [
+        "Positive-negative counter|PN-counter",
+        5
+      ],
+      [
+        "Grow-only set|G-set",
+        5
+      ],
+      [
+        "Observed-remove set|OR-set",
+        5
+      ],
+      [
+        "Last-writer-wins register|LWW register",
+        5
+      ],
+      [
+        "Multi-value register|MV-register",
+        5
+      ],
+      [
+        "Replicated growable array|RGA",
+        5
+      ],
+      [
+        "Operational transformation|OT",
+        5
+      ],
+      [
+        "Causal stability",
+        5
+      ],
+      [
+        "Causal cut",
+        5
+      ],
+      [
+        "Consistent cut",
+        5
+      ],
+      [
+        "Chandy–Lamport snapshot",
+        5
+      ],
+      [
+        "Lai–Yang snapshot",
+        5
+      ],
+      [
+        "Mattern snapshot",
+        5
+      ],
+      [
+        "Dijkstra–Scholten termination detection",
+        5
+      ],
+      [
+        "Credit distribution termination detection",
+        5
+      ],
+      [
+        "Echo algorithm",
+        5
+      ],
+      [
+        "Flooding",
+        5
+      ],
+      [
+        "Ring leader election",
+        5
+      ],
+      [
+        "Bully algorithm",
+        5
+      ],
+      [
+        "Chang–Roberts algorithm",
+        5
+      ],
+      [
+        "Hirschberg–Sinclair algorithm",
+        5
+      ],
+      [
+        "Ricart–Agrawala mutual exclusion",
+        5
+      ],
+      [
+        "Maekawa's algorithm",
+        5
+      ],
+      [
+        "Suzuki–Kasami algorithm",
+        5
+      ],
+      [
+        "Chandra–Toueg failure detector",
+        5
+      ],
+      [
+        "SWIM membership|Scalable Weakly-consistent Infection-style Process Group Membership",
+        5
+      ],
+      [
+        "Rapid membership",
+        5
+      ],
+      [
+        "Scuttlebutt gossip",
+        5
+      ],
+      [
+        "Plumtree broadcast",
+        5
+      ],
+      [
+        "HyParView",
+        5
+      ],
+      [
+        "Cyclon protocol",
+        5
+      ],
+      [
+        "Epidemic dissemination",
+        5
+      ],
+      [
+        "Delta-state replication",
+        5
+      ],
+      [
+        "State-based CRDT|CvRDT",
+        5
+      ],
+      [
+        "Operation-based CRDT|CmRDT",
+        5
+      ],
+      [
+        "Partial replication",
+        5
+      ],
+      [
+        "Escrow transaction",
+        5
+      ],
+      [
+        "Escrow counter",
+        5
+      ],
+      [
+        "Invariant confluence|I-confluence",
+        5
+      ],
+      [
+        "Prefix consistency",
+        5
+      ],
+      [
+        "PRAM consistency",
+        5
+      ],
+      [
+        "Processor consistency",
+        5
+      ],
+      [
+        "Release consistency",
+        5
+      ],
+      [
+        "RC11 memory model",
+        5
+      ],
+      [
+        "Opacity",
+        5
+      ],
+      [
+        "Strict serializability",
+        5
+      ],
+      [
+        "External consistency",
+        5
+      ],
+      [
+        "One-copy serializability|1SR",
+        5
+      ],
+      [
+        "Session guarantees",
+        5
+      ],
+      [
+        "Prefix reads",
+        5
+      ],
+      [
+        "Fractured reads",
+        5
+      ],
+      [
+        "Parallel snapshot isolation",
+        5
+      ],
+      [
+        "Highly available transactions|HATs",
+        5
+      ],
+      [
+        "STONITH|Shoot The Other Node In The Head",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "hint": "Options used in routers, transports, and traffic shapers count.",
+    "g": 1,
+    "person": false,
+    "a": [
+      [
+        "FIFO|First in first out",
+        1
+      ],
+      [
+        "Round robin",
+        1
+      ],
+      [
+        "TCP Reno|Reno",
+        1
+      ],
+      [
+        "TCP Cubic|CUBIC",
+        1
+      ],
+      [
+        "BBR|Bottleneck Bandwidth and Round-trip propagation time",
+        1
+      ],
+      [
+        "Strict priority",
+        1
+      ],
+      [
+        "Weighted fair queueing|WFQ",
+        1
+      ],
+      [
+        "Token bucket",
+        1
+      ],
+      [
+        "Fair queueing|FQ",
+        2
+      ],
+      [
+        "Weighted round robin|WRR",
+        2
+      ],
+      [
+        "Deficit round robin|DRR",
+        2
+      ],
+      [
+        "Class-based queueing|CBQ",
+        2
+      ],
+      [
+        "Hierarchical token bucket|HTB",
+        2
+      ],
+      [
+        "CoDel|Controlled Delay",
+        2
+      ],
+      [
+        "FQ-CoDel|Fair Queue Controlled Delay",
+        2
+      ],
+      [
+        "RED|Random Early Detection",
+        2
+      ],
+      [
+        "Tail drop|Drop tail",
+        2
+      ],
+      [
+        "TCP Tahoe|Tahoe",
+        2
+      ],
+      [
+        "TCP NewReno|NewReno",
+        2
+      ],
+      [
+        "TCP Vegas|Vegas",
+        2
+      ],
+      [
+        "DCTCP|Data Center TCP",
+        2
+      ],
+      [
+        "TCP slow start|Slow start",
+        2
+      ],
+      [
+        "AIMD|Additive increase multiplicative decrease",
+        2
+      ],
+      [
+        "Leaky bucket",
+        2
+      ],
+      [
+        "Stochastic fair queueing|SFQ",
+        2
+      ],
+      [
+        "Multi-queue priority queueing",
+        2
+      ],
+      [
+        "Priority flow control|PFC",
+        2
+      ],
+      [
+        "TCP BIC|BIC TCP",
+        2
+      ],
+      [
+        "CAKE|Common Applications Kept Enhanced",
+        3
+      ],
+      [
+        "PIE|Proportional Integral controller Enhanced",
+        3
+      ],
+      [
+        "FQ-PIE",
+        3
+      ],
+      [
+        "Weighted RED|WRED",
+        3
+      ],
+      [
+        "Adaptive RED|ARED",
+        3
+      ],
+      [
+        "RED with In and Out|RIO",
+        3
+      ],
+      [
+        "BLUE queue management|BLUE",
+        3
+      ],
+      [
+        "Stochastic Fair BLUE|SFB",
+        3
+      ],
+      [
+        "Generalized processor sharing|GPS",
+        3
+      ],
+      [
+        "Virtual clock scheduling",
+        3
+      ],
+      [
+        "Worst-case fair weighted fair queueing|WF2Q",
+        3
+      ],
+      [
+        "WF2Q+|Worst-case fair weighted fair queueing plus",
+        3
+      ],
+      [
+        "Self-clocked fair queueing|SCFQ",
+        3
+      ],
+      [
+        "Start-time fair queueing|STFQ",
+        3
+      ],
+      [
+        "Earliest deadline first queueing|EDF queueing",
+        3
+      ],
+      [
+        "Credit-based shaper|CBS",
+        3
+      ],
+      [
+        "Time-aware shaper|TAS",
+        3
+      ],
+      [
+        "Asynchronous traffic shaping|ATS",
+        3
+      ],
+      [
+        "Enhanced transmission selection|ETS",
+        3
+      ],
+      [
+        "Cyclic queuing and forwarding|CQF",
+        3
+      ],
+      [
+        "Deficit weighted round robin|DWRR|Weighted deficit round robin|WDRR",
+        3
+      ],
+      [
+        "Interleaved weighted round robin|IWRR",
+        3
+      ],
+      [
+        "Multi-level priority queueing",
+        3
+      ],
+      [
+        "Hierarchical fair service curve|HFSC",
+        3
+      ],
+      [
+        "Simple FIFO|PFIFO",
+        3
+      ],
+      [
+        "Byte FIFO|BFIFO",
+        3
+      ],
+      [
+        "pfifo_fast",
+        3
+      ],
+      [
+        "TCP Westwood+",
+        3
+      ],
+      [
+        "TCP Illinois",
+        3
+      ],
+      [
+        "Compound TCP|CTCP",
+        3
+      ],
+      [
+        "TCP Veno",
+        3
+      ],
+      [
+        "TCP Yeah|YeAH-TCP",
+        3
+      ],
+      [
+        "Hamilton TCP|H-TCP",
+        3
+      ],
+      [
+        "HighSpeed TCP|HS-TCP",
+        3
+      ],
+      [
+        "Scalable TCP",
+        3
+      ],
+      [
+        "TCP Hybla",
+        3
+      ],
+      [
+        "TCP LP|Low Priority TCP",
+        4
+      ],
+      [
+        "LEDBAT|Low Extra Delay Background Transport",
+        4
+      ],
+      [
+        "LEDBAT++",
+        4
+      ],
+      [
+        "NICE TCP",
+        4
+      ],
+      [
+        "Coupled congestion control|LIA",
+        4
+      ],
+      [
+        "Opportunistic linked increases algorithm|OLIA",
+        4
+      ],
+      [
+        "Balanced Linked Adaptation|BALIA",
+        4
+      ],
+      [
+        "wVegas",
+        4
+      ],
+      [
+        "Loss-based congestion control",
+        4
+      ],
+      [
+        "Delay-based congestion control",
+        4
+      ],
+      [
+        "ECN-based congestion control",
+        4
+      ],
+      [
+        "TCP NV|TCP New Vegas",
+        4
+      ],
+      [
+        "BBRv2",
+        4
+      ],
+      [
+        "BBRv3",
+        4
+      ],
+      [
+        "Prague congestion control|TCP Prague",
+        4
+      ],
+      [
+        "D2TCP|Deadline-Aware Datacenter TCP",
+        4
+      ],
+      [
+        "HULL|High-bandwidth Ultra-Low Latency",
+        4
+      ],
+      [
+        "TIMELY",
+        4
+      ],
+      [
+        "DCQCN|Data Center Quantized Congestion Notification",
+        4
+      ],
+      [
+        "HPCC|High Precision Congestion Control",
+        4
+      ],
+      [
+        "Swift congestion control",
+        4
+      ],
+      [
+        "ExpressPass",
+        4
+      ],
+      [
+        "Homa receiver-driven scheduling",
+        4
+      ],
+      [
+        "pFabric",
+        4
+      ],
+      [
+        "pHost",
+        4
+      ],
+      [
+        "PIAS|Practical Information-Agnostic Flow Scheduling",
+        4
+      ],
+      [
+        "PDQ|Preemptive Distributed Quick",
+        4
+      ],
+      [
+        "D^3|Deadline-Driven Delivery",
+        4
+      ],
+      [
+        "pFIFO head drop",
+        4
+      ],
+      [
+        "Random drop",
+        4
+      ],
+      [
+        "Fair random early drop|FRED",
+        4
+      ],
+      [
+        "Flow random early drop",
+        4
+      ],
+      [
+        "CHOKe",
+        4
+      ],
+      [
+        "SRED|Stabilized Random Early Detection",
+        4
+      ],
+      [
+        "AVQ|Adaptive Virtual Queue",
+        4
+      ],
+      [
+        "SAVQ|Stabilized adaptive virtual queue",
+        4
+      ],
+      [
+        "XCP|Explicit Control Protocol",
+        5
+      ],
+      [
+        "RCP|Rate Control Protocol",
+        5
+      ],
+      [
+        "VCP|Variable-structure Congestion-control Protocol",
+        5
+      ],
+      [
+        "DCCP CCID 2",
+        5
+      ],
+      [
+        "DCCP CCID 3",
+        5
+      ],
+      [
+        "TFRC|TCP-Friendly Rate Control",
+        5
+      ],
+      [
+        "TCP-Friendly Multicast Congestion Control|TFMCC",
+        5
+      ],
+      [
+        "Pragmatic General Multicast Congestion Control|PGMCC",
+        5
+      ],
+      [
+        "GCC|Google Congestion Control",
+        5
+      ],
+      [
+        "SCReAM|Self-Clocked Rate Adaptation for Multimedia",
+        5
+      ],
+      [
+        "NADA|Network-Assisted Dynamic Adaptation",
+        5
+      ],
+      [
+        "Copa",
+        5
+      ],
+      [
+        "PCC Vivace",
+        5
+      ],
+      [
+        "Performance-oriented Congestion Control|PCC",
+        5
+      ],
+      [
+        "Sprout",
+        5
+      ],
+      [
+        "Verus",
+        5
+      ],
+      [
+        "Indigo congestion control",
+        5
+      ],
+      [
+        "Remy",
+        5
+      ],
+      [
+        "Aurora congestion control",
+        5
+      ],
+      [
+        "PI2|PI squared",
+        5
+      ],
+      [
+        "DualPI2",
+        5
+      ],
+      [
+        "DualQ Coupled AQM",
+        5
+      ],
+      [
+        "L4S|Low Latency Low Loss Scalable Throughput",
+        5
+      ],
+      [
+        "Curvy RED",
+        5
+      ],
+      [
+        "Approximate fair dropping|AFD",
+        5
+      ],
+      [
+        "PIFO|Push-in first out",
+        5
+      ],
+      [
+        "SP-PIFO|Strict-priority PIFO",
+        5
+      ],
+      [
+        "Rotating strict priority scheduler",
+        5
+      ],
+      [
+        "Calendar queue scheduler",
+        5
+      ],
+      [
+        "Carousel traffic shaper",
+        5
+      ],
+      [
+        "Hierarchical weighted fair queueing|HWFQ",
+        5
+      ],
+      [
+        "Least attained service|LAS",
+        5
+      ],
+      [
+        "Shortest remaining processing time|SRPT",
+        5
+      ],
+      [
+        "QJump",
+        5
+      ],
+      [
+        "Catch the whole thing in time",
+        5
+      ],
+      [
+        "HFQ|Hierarchical Fair Queueing",
+        5
+      ]
+    ]
+  }
+]

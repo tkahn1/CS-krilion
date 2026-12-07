@@ -1,0 +1,4114 @@
+[
+ {
+  "q": "Name a famous integer sequence",
+  "a": [
+   [
+    "Fibonacci sequence|Fibonacci numbers|Fibonacci",
+    1
+   ],
+   [
+    "Lucas numbers|Lucas sequence|Lucas",
+    2
+   ],
+   [
+    "Catalan numbers|Catalan sequence",
+    2
+   ],
+   [
+    "Prime numbers|primes|the primes",
+    1
+   ],
+   [
+    "Triangular numbers|triangle numbers",
+    1
+   ],
+   [
+    "Square numbers|perfect squares|squares",
+    1
+   ],
+   [
+    "Cube numbers|perfect cubes|cubes",
+    1
+   ],
+   [
+    "Factorials|factorial numbers|n!",
+    1
+   ],
+   [
+    "Powers of two|powers of 2|binary powers",
+    1
+   ],
+   [
+    "Perfect numbers",
+    2
+   ],
+   [
+    "Mersenne primes|Mersenne prime numbers",
+    2
+   ],
+   [
+    "Mersenne numbers|2^n-1 numbers",
+    3
+   ],
+   [
+    "Pentagonal numbers|pentagonal number sequence",
+    2
+   ],
+   [
+    "Hexagonal numbers|hexagonal number sequence",
+    3
+   ],
+   [
+    "Heptagonal numbers|heptagonal number sequence",
+    4
+   ],
+   [
+    "Octagonal numbers|octagonal number sequence",
+    4
+   ],
+   [
+    "Polygonal numbers|figurate numbers",
+    3
+   ],
+   [
+    "Pell numbers|Pell sequence",
+    3
+   ],
+   [
+    "Pell-Lucas numbers|companion Pell numbers",
+    5
+   ],
+   [
+    "Bell numbers|Bell sequence|Bell's numbers",
+    3
+   ],
+   [
+    "Ordered Bell numbers|Fubini numbers|ordered set partitions",
+    4
+   ],
+   [
+    "Motzkin numbers|Motzkin sequence",
+    4
+   ],
+   [
+    "Schröder numbers|Schroder numbers|Schroeder numbers|large Schröder numbers",
+    4
+   ],
+   [
+    "Little Schröder numbers|small Schröder numbers",
+    5
+   ],
+   [
+    "Binomial coefficients|binomial numbers|Pascal's triangle entries",
+    2
+   ],
+   [
+    "Central binomial coefficients|central binomial numbers",
+    4
+   ],
+   [
+    "Stirling numbers|Stirling numbers of the second kind|Stirling numbers of the first kind",
+    3
+   ],
+   [
+    "Euler numbers|Euler zigzag numbers|secant numbers|up/down numbers",
+    4
+   ],
+   [
+    "Bernoulli numbers",
+    4
+   ],
+   [
+    "Harmonic numbers|harmonic number sequence",
+    3
+   ],
+   [
+    "Partition numbers|partition function p(n)|integer partitions",
+    3
+   ],
+   [
+    "Happy numbers",
+    3
+   ],
+   [
+    "Lucky numbers|lucky number sequence",
+    3
+   ],
+   [
+    "Ludic numbers|ludic sieve",
+    5
+   ],
+   [
+    "Ulam numbers",
+    5
+   ],
+   [
+    "Narayana numbers|Narayana's cows|Narayana sequence",
+    5
+   ],
+   [
+    "Sylvester's sequence|Sylvester sequence",
+    5
+   ],
+   [
+    "Recaman's sequence|Recamán's sequence|Recaman sequence",
+    4
+   ],
+   [
+    "Look-and-say sequence|Conway's look-and-say sequence|Morris number sequence",
+    3
+   ],
+   [
+    "Kolakoski sequence|Kolakoski",
+    4
+   ],
+   [
+    "Thue-Morse sequence|Thue–Morse sequence|Prouhet-Thue-Morse sequence",
+    3
+   ],
+   [
+    "Golomb's sequence|Golomb sequence",
+    4
+   ],
+   [
+    "Hofstadter Q-sequence|Hofstadter Q sequence",
+    5
+   ],
+   [
+    "Hofstadter female and male sequences|Hofstadter F and M sequences",
+    5
+   ],
+   [
+    "Hofstadter G-sequence|Hofstadter G sequence",
+    5
+   ],
+   [
+    "Van Eck's sequence|Van Eck sequence",
+    4
+   ],
+   [
+    "Collatz sequence|Collatz trajectory|hailstone sequence|3n+1 sequence|Collatz conjecture sequence",
+    2
+   ],
+   [
+    "Kaprekar numbers|Kaprekar's numbers",
+    5
+   ],
+   [
+    "Harshad numbers|Niven numbers|Harshad sequence",
+    4
+   ],
+   [
+    "Abundant numbers|abundant number sequence",
+    3
+   ],
+   [
+    "Deficient numbers|deficient number sequence",
+    4
+   ],
+   [
+    "Amicable numbers|amicable pairs",
+    3
+   ],
+   [
+    "Sociable numbers|sociable chains",
+    4
+   ],
+   [
+    "Practical numbers",
+    5
+   ],
+   [
+    "Smith numbers|Smith number sequence",
+    4
+   ],
+   [
+    "Brazilian numbers",
+    5
+   ],
+   [
+    "Palindromic numbers|palindrome numbers",
+    2
+   ],
+   [
+    "Pronic numbers|oblong numbers|heteromecic numbers",
+    4
+   ],
+   [
+    "Centered square numbers|centered squares",
+    4
+   ],
+   [
+    "Centered triangular numbers|centered triangle numbers",
+    4
+   ],
+   [
+    "Centered hexagonal numbers|centered hexagonal number sequence",
+    5
+   ],
+   [
+    "Centered cube numbers",
+    5
+   ],
+   [
+    "Tetrahedral numbers|tetrahedral number sequence",
+    3
+   ],
+   [
+    "Octahedral numbers",
+    4
+   ],
+   [
+    "Pyramidal numbers|square pyramidal numbers",
+    4
+   ],
+   [
+    "Pentagonal pyramidal numbers",
+    5
+   ],
+   [
+    "Stella octangula numbers",
+    5
+   ],
+   [
+    "Star numbers|centered hexagram numbers",
+    5
+   ],
+   [
+    "Cannonball numbers|square triangular numbers",
+    4
+   ],
+   [
+    "Semiprimes|biprimes|2-almost primes",
+    3
+   ],
+   [
+    "Sphenic numbers",
+    5
+   ],
+   [
+    "Squarefree numbers|square-free numbers",
+    4
+   ],
+   [
+    "Smooth numbers|5-smooth numbers|Hamming numbers|regular numbers|ugly numbers",
+    3
+   ],
+   [
+    "Highly composite numbers|HCN",
+    4
+   ],
+   [
+    "Superabundant numbers",
+    5
+   ],
+   [
+    "Highly abundant numbers",
+    5
+   ],
+   [
+    "Colossally abundant numbers",
+    5
+   ],
+   [
+    "Factorial primes|primes of the form n!±1",
+    4
+   ],
+   [
+    "Primorials|primorial numbers",
+    3
+   ],
+   [
+    "Double factorials|semifactorials",
+    4
+   ],
+   [
+    "Subfactorials|derangement numbers|rencontres numbers|!n",
+    4
+   ],
+   [
+    "Jacobsthal numbers|Jacobsthal sequence",
+    4
+   ],
+   [
+    "Jacobsthal-Lucas numbers",
+    5
+   ],
+   [
+    "Padovan sequence|Padovan numbers",
+    4
+   ],
+   [
+    "Perrin sequence|Perrin numbers",
+    4
+   ],
+   [
+    "Tribonacci numbers|Tribonacci sequence",
+    3
+   ],
+   [
+    "Tetranacci numbers|Tetranacci sequence",
+    4
+   ],
+   [
+    "Lazy caterer's sequence|central polygonal numbers|lazy caterer numbers",
+    4
+   ],
+   [
+    "Cake numbers|cake number sequence",
+    4
+   ],
+   [
+    "Keith numbers|repfigit numbers",
+    5
+   ],
+   [
+    "Automorphic numbers|circular numbers",
+    5
+   ],
+   [
+    "Armstrong numbers|narcissistic numbers|plus perfect numbers|pluperfect digital invariant",
+    3
+   ],
+   [
+    "Dudeney numbers",
+    5
+   ],
+   [
+    "Taxicab numbers|Hardy-Ramanujan numbers|taxicab number sequence",
+    2
+   ],
+   [
+    "Carmichael numbers|Carmichael numbers Korselt numbers",
+    3
+   ],
+   [
+    "Fermat pseudoprimes|Fermat pseudoprime",
+    4
+   ],
+   [
+    "Lucas pseudoprimes",
+    5
+   ],
+   [
+    "Euler pseudoprimes|Euler-Jacobi pseudoprimes",
+    5
+   ],
+   [
+    "Pseudoprimes|probable primes",
+    4
+   ],
+   [
+    "Sophie Germain primes",
+    3
+   ],
+   [
+    "Safe primes",
+    3
+   ],
+   [
+    "Twin primes|twin prime pairs",
+    2
+   ],
+   [
+    "Cousin primes",
+    3
+   ],
+   [
+    "Sexy primes",
+    4
+   ],
+   [
+    "Fermat numbers|Fermat primes",
+    3
+   ],
+   [
+    "Wieferich primes",
+    4
+   ],
+   [
+    "Wilson primes",
+    5
+   ],
+   [
+    "Wall-Sun-Sun primes|Fibonacci-Wieferich primes",
+    5
+   ],
+   [
+    "Ramanujan primes",
+    5
+   ],
+   [
+    "Chen primes",
+    5
+   ],
+   [
+    "Emirps|emirp primes",
+    4
+   ],
+   [
+    "Palindromic primes",
+    4
+   ],
+   [
+    "Circular primes",
+    4
+   ],
+   [
+    "Good primes",
+    5
+   ],
+   [
+    "Lucas primes",
+    5
+   ],
+   [
+    "Proth primes",
+    5
+   ],
+   [
+    "Cuban primes",
+    4
+   ],
+   [
+    "Full reptend primes|full reptend prime numbers",
+    5
+   ],
+   [
+    "Unique primes|unique period primes",
+    5
+   ],
+   [
+    "Prime gaps|gaps between primes|prime gap sequence",
+    3
+   ],
+   [
+    "Prime-counting function|pi(n)|number of primes up to n",
+    3
+   ],
+   [
+    "Prime-indexed primes|primes indexed by primes",
+    5
+   ],
+   [
+    "Cullen numbers",
+    4
+   ],
+   [
+    "Woodall numbers|Woodall numbers",
+    4
+   ],
+   [
+    "Thabit numbers|Thabit sequence",
+    5
+   ],
+   [
+    "Repunits|repunit numbers|repunits",
+    2
+   ],
+   [
+    "Repdigit numbers|repdigits",
+    4
+   ],
+   [
+    "Sums of two squares|numbers that are sum of two squares",
+    4
+   ],
+   [
+    "Euler totient values|totient numbers|Euler phi values",
+    3
+   ],
+   [
+    "Mobius function values|Möbius function values",
+    4
+   ],
+   [
+    "Mertens function",
+    4
+   ],
+   [
+    "Liouville function",
+    5
+   ],
+   [
+    "Divisor function|sigma function|sigma(n)",
+    4
+   ],
+   [
+    "Number of divisors|tau function|divisor count|d(n)",
+    3
+   ],
+   [
+    "Sum of divisors|sigma numbers",
+    4
+   ],
+   [
+    "Aliquot sequence|aliquot sums|aliquot parts",
+    4
+   ],
+   [
+    "Digital root|digital roots",
+    3
+   ],
+   [
+    "Multiplicative persistence|persistence of a number",
+    4
+   ],
+   [
+    "Dedekind numbers",
+    4
+   ],
+   [
+    "Delannoy numbers|central Delannoy numbers",
+    4
+   ],
+   [
+    "Fuss-Catalan numbers",
+    5
+   ],
+   [
+    "Ballot numbers|lattice path numbers",
+    4
+   ],
+   [
+    "Eulerian numbers",
+    4
+   ],
+   [
+    "Pisano periods|Pisano period",
+    5
+   ],
+   [
+    "Factorions|factorion numbers",
+    5
+   ],
+   [
+    "Multiperfect numbers|k-perfect numbers",
+    5
+   ],
+   [
+    "Unitary perfect numbers",
+    5
+   ],
+   [
+    "Harmonic divisor numbers|Ore numbers",
+    5
+   ],
+   [
+    "Blum integers|Blum numbers",
+    5
+   ],
+   [
+    "Idoneal numbers|idoneal numbers",
+    5
+   ],
+   [
+    "Congruent numbers",
+    5
+   ],
+   [
+    "Lychrel numbers|Lychrel candidates",
+    5
+   ],
+   [
+    "Self numbers|Colombian numbers",
+    5
+   ],
+   [
+    "Yellowstone permutation|Yellowstone sequence",
+    5
+   ],
+   [
+    "EKG sequence",
+    5
+   ],
+   [
+    "Wythoff sequences|lower Wythoff sequence|upper Wythoff sequence",
+    4
+   ],
+   [
+    "Beatty sequences|Beatty sequence",
+    4
+   ],
+   [
+    "Rudin-Shapiro sequence|Rudin–Shapiro sequence",
+    5
+   ],
+   [
+    "Ruler function|2-adic valuation|ruler sequence",
+    4
+   ],
+   [
+    "Stern's diatomic sequence|Stern diatomic sequence",
+    4
+   ],
+   [
+    "Fortunate numbers|Fortunate's numbers",
+    5
+   ],
+   [
+    "Ramanujan tau function values|tau function of Ramanujan",
+    4
+   ],
+   [
+    "Refactorable numbers|tau numbers",
+    4
+   ],
+   [
+    "Evil numbers|pernicious numbers",
+    4
+   ],
+   [
+    "Odious numbers",
+    4
+   ],
+   [
+    "Frugal numbers|economical numbers",
+    5
+   ],
+   [
+    "Powerful numbers",
+    4
+   ],
+   [
+    "Perfect powers",
+    3
+   ],
+   [
+    "Zumkeller numbers|integer-partitionable numbers",
+    5
+   ],
+   [
+    "Untouchable numbers",
+    4
+   ],
+   [
+    "Achilles numbers",
+    5
+   ],
+   [
+    "Trapezoidal numbers",
+    5
+   ],
+   [
+    "Polite numbers|eve numbers",
+    5
+   ],
+   [
+    "Nontotient numbers",
+    5
+   ],
+   [
+    "Duffinian numbers",
+    5
+   ],
+   [
+    "Semiperfect numbers|pseudoperfect numbers",
+    5
+   ],
+   [
+    "Weird numbers",
+    5
+   ],
+   [
+    "Hilbert numbers",
+    5
+   ],
+   [
+    "Cyclic numbers",
+    5
+   ],
+   [
+    "Undulating numbers",
+    5
+   ],
+   [
+    "Pandigital numbers",
+    4
+   ],
+   [
+    "Natural numbers|counting numbers|positive integers",
+    1
+   ],
+   [
+    "Integers|whole numbers",
+    1
+   ],
+   [
+    "Even numbers|evens",
+    1
+   ],
+   [
+    "Odd numbers|odds",
+    1
+   ],
+   [
+    "Powers of ten|powers of 10",
+    2
+   ],
+   [
+    "Powers of three|powers of 3",
+    2
+   ],
+   [
+    "Squares of primes|prime squares",
+    4
+   ],
+   [
+    "Cuban numbers|cuban prime differences",
+    4
+   ],
+   [
+    "Heegner numbers",
+    5
+   ],
+   [
+    "Pythagorean triples|Pythagorean numbers",
+    3
+   ],
+   [
+    "Champernowne sequence",
+    5
+   ],
+   [
+    "Stern-Brocot sequence",
+    5
+   ],
+   [
+    "Nonagonal numbers|enneagonal numbers",
+    5
+   ],
+   [
+    "Decagonal numbers|decagonal number sequence",
+    5
+   ],
+   [
+    "Dodecagonal numbers|12-gonal numbers",
+    5
+   ],
+   [
+    "Pentatope numbers|4-dimensional tetrahedral numbers",
+    5
+   ],
+   [
+    "Mian-Chowla sequence",
+    5
+   ],
+   [
+    "Stanley sequences",
+    5
+   ],
+   [
+    "Sidon sequences|Sidon set sequence",
+    5
+   ],
+   [
+    "Gijswijt's sequence|Gijswijt sequence",
+    5
+   ],
+   [
+    "Stolarsky sequence|Stolarsky-Harborth sequence",
+    5
+   ],
+   [
+    "Sierpinski numbers|Sierpiński numbers",
+    5
+   ],
+   [
+    "Riesel numbers",
+    5
+   ],
+   [
+    "Leyland numbers",
+    5
+   ],
+   [
+    "Grundy numbers|Sprague-Grundy values|nim-values",
+    5
+   ],
+   [
+    "Digit sums|digit sum sequence",
+    4
+   ],
+   [
+    "Juggler sequences|juggler sequence",
+    5
+   ],
+   [
+    "Loeschian numbers|Löschian numbers",
+    5
+   ],
+   [
+    "Involutions|involution numbers|telephone numbers",
+    4
+   ],
+   [
+    "Lah numbers",
+    5
+   ],
+   [
+    "Dyck numbers|Dyck path counts",
+    4
+   ],
+   [
+    "Wedderburn-Etherington numbers",
+    5
+   ],
+   [
+    "Cayley numbers|labeled trees count",
+    4
+   ],
+   [
+    "Riordan numbers",
+    5
+   ],
+   [
+    "Apéry numbers|Apery numbers",
+    5
+   ],
+   [
+    "Franel numbers",
+    5
+   ],
+   [
+    "Genocchi numbers",
+    5
+   ],
+   [
+    "Tangent numbers",
+    5
+   ],
+   [
+    "Goldbach numbers",
+    4
+   ],
+   [
+    "Lucas-Carmichael numbers",
+    5
+   ],
+   [
+    "Fibonacci primes",
+    4
+   ],
+   [
+    "Pierpont primes",
+    5
+   ],
+   [
+    "Mersenne exponents",
+    4
+   ],
+   [
+    "Odd composite numbers|odd composites",
+    3
+   ],
+   [
+    "Composite numbers|composites",
+    1
+   ],
+   [
+    "Pythagorean primes|primes of the form 4n+1",
+    4
+   ],
+   [
+    "Eisenstein primes",
+    5
+   ],
+   [
+    "Partitions into distinct parts|Q(n)",
+    4
+   ],
+   [
+    "Plane partitions|MacMahon numbers",
+    5
+   ],
+   [
+    "Gould's sequence",
+    5
+   ],
+   [
+    "Erdos-Woods numbers|Erdős–Woods numbers",
+    5
+   ],
+   [
+    "Sums of two cubes|numbers that are sums of two cubes",
+    5
+   ],
+   [
+    "Numbers that are sums of three cubes|sums of three cubes",
+    5
+   ],
+   [
+    "Perfect totient numbers",
+    5
+   ],
+   [
+    "Highly totient numbers",
+    5
+   ],
+   [
+    "Hyperperfect numbers|hyperperfect",
+    5
+   ],
+   [
+    "Superperfect numbers|super-perfect numbers",
+    5
+   ],
+   [
+    "Kempner numbers|Kempner function values",
+    5
+   ],
+   [
+    "Jordan totient values|Jordan totient function values",
+    5
+   ],
+   [
+    "Dedekind psi values|Dedekind psi function values",
+    5
+   ],
+   [
+    "Carmichael lambda values|Carmichael function values",
+    5
+   ],
+   [
+    "Abundancy index values|sigma(n)/n",
+    5
+   ],
+   [
+    "Double Catalan numbers",
+    5
+   ],
+   [
+    "Baum-Sweet sequence",
+    5
+   ],
+   [
+    "Rough numbers|k-rough numbers",
+    5
+   ],
+   [
+    "Sum-free sequence",
+    5
+   ],
+   [
+    "Lucky primes",
+    5
+   ],
+   [
+    "Nonsquare numbers|non-square numbers",
+    4
+   ],
+   [
+    "Prime powers|prime power numbers",
+    3
+   ],
+   [
+    "Almost primes|k-almost primes",
+    4
+   ],
+   [
+    "Hofstadter sequence|Hofstadter sequences",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a web development framework",
+  "a": [
+   [
+    "React|ReactJS|React.js",
+    1
+   ],
+   [
+    "Angular|Angular 2+|Angular 17",
+    1
+   ],
+   [
+    "AngularJS|Angular.js|Angular 1",
+    3
+   ],
+   [
+    "Vue|Vue.js|VueJS|Vue 3",
+    1
+   ],
+   [
+    "Svelte|Svelte.js",
+    2
+   ],
+   [
+    "SvelteKit|Sveltekit",
+    3
+   ],
+   [
+    "Solid|SolidJS|Solid.js",
+    3
+   ],
+   [
+    "SolidStart",
+    5
+   ],
+   [
+    "Preact|Preact.js",
+    3
+   ],
+   [
+    "Ember|Ember.js|EmberJS",
+    3
+   ],
+   [
+    "Backbone|Backbone.js|BackboneJS",
+    4
+   ],
+   [
+    "Knockout|Knockout.js|KnockoutJS",
+    4
+   ],
+   [
+    "Meteor|Meteor.js|MeteorJS",
+    3
+   ],
+   [
+    "Aurelia|Aurelia.js",
+    4
+   ],
+   [
+    "Polymer|Polymer.js",
+    4
+   ],
+   [
+    "Stencil|StencilJS|Stencil.js",
+    4
+   ],
+   [
+    "Lit|LitElement|Lit.js|Lit-HTML",
+    4
+   ],
+   [
+    "Alpine|Alpine.js|AlpineJS",
+    3
+   ],
+   [
+    "htmx|HTMX",
+    3
+   ],
+   [
+    "Stimulus|Stimulus.js|StimulusJS",
+    4
+   ],
+   [
+    "Mithril|Mithril.js",
+    4
+   ],
+   [
+    "Riot|Riot.js|RiotJS",
+    5
+   ],
+   [
+    "Inferno|Inferno.js",
+    4
+   ],
+   [
+    "Marko|Marko.js",
+    5
+   ],
+   [
+    "Qwik|Qwik City|QwikJS",
+    3
+   ],
+   [
+    "Astro|Astro.build",
+    3
+   ],
+   [
+    "Next.js|NextJS|Next|Next.js 14",
+    1
+   ],
+   [
+    "Nuxt|Nuxt.js|NuxtJS",
+    2
+   ],
+   [
+    "Gatsby|Gatsby.js|GatsbyJS",
+    3
+   ],
+   [
+    "Remix|Remix.run",
+    3
+   ],
+   [
+    "Eleventy|11ty|Eleventy.js",
+    4
+   ],
+   [
+    "Hugo|Hugo static site generator",
+    3
+   ],
+   [
+    "Jekyll|Jekyll static site generator",
+    2
+   ],
+   [
+    "Hexo|Hexo.js",
+    4
+   ],
+   [
+    "Gridsome",
+    5
+   ],
+   [
+    "Sapper",
+    5
+   ],
+   [
+    "Blazor|Blazor WebAssembly|Blazor Server",
+    3
+   ],
+   [
+    "Elm|Elm language",
+    4
+   ],
+   [
+    "Dojo|Dojo Toolkit|DojoJS",
+    5
+   ],
+   [
+    "Ext JS|ExtJS|Sencha Ext JS|Sencha",
+    4
+   ],
+   [
+    "YUI|Yahoo UI|YUI Library",
+    4
+   ],
+   [
+    "jQuery|jQuery.js|jQuery UI|jQuery Mobile",
+    1
+   ],
+   [
+    "Turbo|Hotwire|Turbo Drive",
+    3
+   ],
+   [
+    "Turbolinks",
+    4
+   ],
+   [
+    "Phoenix LiveView|LiveView",
+    3
+   ],
+   [
+    "Phoenix|Phoenix Framework",
+    3
+   ],
+   [
+    "Livewire|Laravel Livewire",
+    4
+   ],
+   [
+    "Tailwind CSS|Tailwind|TailwindCSS",
+    2
+   ],
+   [
+    "Bootstrap|Twitter Bootstrap|Bootstrap CSS",
+    1
+   ],
+   [
+    "Bulma|Bulma CSS",
+    3
+   ],
+   [
+    "Foundation|Zurb Foundation|Foundation CSS",
+    4
+   ],
+   [
+    "Materialize|Materialize CSS|MaterializeCSS",
+    4
+   ],
+   [
+    "Semantic UI|Fomantic UI",
+    4
+   ],
+   [
+    "Ant Design|antd|Ant Design React",
+    3
+   ],
+   [
+    "Material UI|MUI|Material-UI",
+    3
+   ],
+   [
+    "Chakra UI|Chakra",
+    3
+   ],
+   [
+    "Mantine|Mantine UI",
+    4
+   ],
+   [
+    "Radix UI|Radix",
+    4
+   ],
+   [
+    "Ionic|Ionic Framework|Ionic Angular",
+    3
+   ],
+   [
+    "Framework7|Framework 7",
+    4
+   ],
+   [
+    "Onsen UI",
+    5
+   ],
+   [
+    "Sencha Touch",
+    5
+   ],
+   [
+    "Quasar|Quasar Framework",
+    4
+   ],
+   [
+    "Vuetify|Vuetify.js",
+    4
+   ],
+   [
+    "PrimeVue|Prime Vue",
+    5
+   ],
+   [
+    "Element Plus|Element UI|Element",
+    5
+   ],
+   [
+    "Vaadin|Vaadin Flow",
+    4
+   ],
+   [
+    "Wicket|Apache Wicket",
+    4
+   ],
+   [
+    "Flutter for web|Flutter Web|Flutter",
+    2
+   ],
+   [
+    "Angular Dart|AngularDart",
+    5
+   ],
+   [
+    "ASP.NET|ASP.NET Core|ASP.NET Core MVC",
+    2
+   ],
+   [
+    "ASP.NET MVC|ASP.NET Web API|ASP.NET Web Forms",
+    3
+   ],
+   [
+    "Razor Pages|ASP.NET Razor Pages",
+    4
+   ],
+   [
+    "Nancy|NancyFX",
+    5
+   ],
+   [
+    "ServiceStack",
+    5
+   ],
+   [
+    "Django|Django Framework",
+    1
+   ],
+   [
+    "Flask|Flask Framework|Flask (Python)",
+    1
+   ],
+   [
+    "FastAPI|Fast API|FastAPI Python",
+    2
+   ],
+   [
+    "Pyramid|Pyramid Framework|Pylons Pyramid",
+    4
+   ],
+   [
+    "Bottle|Bottle.py|Bottle Python",
+    4
+   ],
+   [
+    "Tornado|Tornado web server",
+    3
+   ],
+   [
+    "web2py",
+    4
+   ],
+   [
+    "CherryPy",
+    5
+   ],
+   [
+    "Falcon|Falcon framework",
+    4
+   ],
+   [
+    "Sanic|Sanic Python",
+    4
+   ],
+   [
+    "Starlette|Starlette framework",
+    3
+   ],
+   [
+    "Litestar|Litestar Python",
+    5
+   ],
+   [
+    "Pylons",
+    5
+   ],
+   [
+    "TurboGears",
+    5
+   ],
+   [
+    "Quart|Quart Python",
+    4
+   ],
+   [
+    "Responder|Responder Python",
+    5
+   ],
+   [
+    "Morepath",
+    5
+   ],
+   [
+    "Hug|Hug Python",
+    5
+   ],
+   [
+    "Web.py|web.py",
+    5
+   ],
+   [
+    "Zope|Zope framework",
+    4
+   ],
+   [
+    "Plone|Plone CMS",
+    4
+   ],
+   [
+    "Wagtail|Wagtail CMS",
+    3
+   ],
+   [
+    "Odoo|OpenERP",
+    4
+   ],
+   [
+    "Frappe|Frappe Framework",
+    5
+   ],
+   [
+    "Pelican|Pelican static site generator",
+    4
+   ],
+   [
+    "Streamlit",
+    3
+   ],
+   [
+    "Dash|Plotly Dash",
+    3
+   ],
+   [
+    "Gradio|Gradio Python",
+    4
+   ],
+   [
+    "Shiny|R Shiny|Shiny for R",
+    4
+   ],
+   [
+    "Reflex|Reflex Python",
+    5
+   ],
+   [
+    "NiceGUI",
+    5
+   ],
+   [
+    "Panel|HoloViz Panel",
+    5
+   ],
+   [
+    "Ruby on Rails|Rails|RoR|Ruby on Rails framework",
+    1
+   ],
+   [
+    "Sinatra|Sinatra Ruby",
+    2
+   ],
+   [
+    "Hanami|Hanami Ruby",
+    4
+   ],
+   [
+    "Padrino",
+    5
+   ],
+   [
+    "Roda|Roda Ruby",
+    5
+   ],
+   [
+    "Cuba|Cuba Ruby",
+    5
+   ],
+   [
+    "Grape|Grape Ruby API",
+    5
+   ],
+   [
+    "Express|Express.js|ExpressJS|Express Node",
+    1
+   ],
+   [
+    "Koa|Koa.js|KoaJS",
+    3
+   ],
+   [
+    "Hapi|hapi.js|Hapi.js",
+    3
+   ],
+   [
+    "NestJS|Nest.js|Nest",
+    2
+   ],
+   [
+    "Fastify|Fastify.js",
+    3
+   ],
+   [
+    "Restify",
+    5
+   ],
+   [
+    "Sails|Sails.js|SailsJS",
+    4
+   ],
+   [
+    "AdonisJS|Adonis.js|Adonis",
+    4
+   ],
+   [
+    "LoopBack|Loopback.js",
+    4
+   ],
+   [
+    "FeathersJS|Feathers",
+    5
+   ],
+   [
+    "Total.js",
+    5
+   ],
+   [
+    "Strapi|Strapi CMS",
+    3
+   ],
+   [
+    "KeystoneJS|Keystone CMS",
+    4
+   ],
+   [
+    "Hono|Hono.js",
+    4
+   ],
+   [
+    "Elysia|Elysia.js",
+    5
+   ],
+   [
+    "Fresh|Deno Fresh",
+    4
+   ],
+   [
+    "Docusaurus",
+    4
+   ],
+   [
+    "VitePress",
+    4
+   ],
+   [
+    "RedwoodJS|Redwood.js|Redwood",
+    4
+   ],
+   [
+    "Blitz.js|Blitz",
+    5
+   ],
+   [
+    "Wasp|Wasp framework",
+    5
+   ],
+   [
+    "Spring|Spring Framework|Spring MVC",
+    1
+   ],
+   [
+    "Spring Boot|SpringBoot",
+    1
+   ],
+   [
+    "Apache Struts|Struts|Struts 2",
+    3
+   ],
+   [
+    "JavaServer Faces|JSF|Jakarta Faces",
+    3
+   ],
+   [
+    "Play Framework|Play|Play Framework Scala",
+    3
+   ],
+   [
+    "Grails|Grails Framework",
+    3
+   ],
+   [
+    "Dropwizard",
+    4
+   ],
+   [
+    "Micronaut|Micronaut Framework",
+    4
+   ],
+   [
+    "Quarkus|Quarkus framework",
+    3
+   ],
+   [
+    "Vert.x|Vertx|Eclipse Vert.x",
+    4
+   ],
+   [
+    "Jakarta EE|Java EE|J2EE|Enterprise Edition",
+    3
+   ],
+   [
+    "Tapestry|Apache Tapestry",
+    5
+   ],
+   [
+    "Javalin",
+    4
+   ],
+   [
+    "Spark Java|SparkJava|Spark framework",
+    4
+   ],
+   [
+    "Helidon",
+    5
+   ],
+   [
+    "Jooby",
+    5
+   ],
+   [
+    "Ratpack",
+    5
+   ],
+   [
+    "Laravel|Laravel PHP",
+    1
+   ],
+   [
+    "Symfony|Symfony PHP",
+    2
+   ],
+   [
+    "CodeIgniter|Code Igniter",
+    3
+   ],
+   [
+    "CakePHP|Cake PHP",
+    3
+   ],
+   [
+    "Yii|Yii2|Yii Framework",
+    4
+   ],
+   [
+    "Zend Framework|Zend|Laminas",
+    4
+   ],
+   [
+    "Slim Framework|Slim PHP",
+    4
+   ],
+   [
+    "Phalcon|Phalcon PHP",
+    4
+   ],
+   [
+    "Lumen|Lumen PHP",
+    4
+   ],
+   [
+    "Fat-Free Framework|F3|Fat-Free PHP",
+    5
+   ],
+   [
+    "Silex",
+    5
+   ],
+   [
+    "Nette|Nette Framework",
+    5
+   ],
+   [
+    "Kohana",
+    5
+   ],
+   [
+    "Aura.PHP|Aura PHP",
+    5
+   ],
+   [
+    "Gin|Gin Gonic|Gin-Gonic",
+    3
+   ],
+   [
+    "Echo|Echo Go framework",
+    4
+   ],
+   [
+    "Fiber|Fiber Go framework|GoFiber",
+    3
+   ],
+   [
+    "Beego",
+    4
+   ],
+   [
+    "Revel|Revel Go framework",
+    5
+   ],
+   [
+    "Buffalo|Buffalo Go framework",
+    5
+   ],
+   [
+    "Chi|Chi router|go-chi",
+    4
+   ],
+   [
+    "Martini|Martini Go",
+    5
+   ],
+   [
+    "Iris|Iris Go framework",
+    5
+   ],
+   [
+    "Actix|Actix Web|Actix-web",
+    3
+   ],
+   [
+    "Rocket|Rocket Rust|Rocket.rs",
+    3
+   ],
+   [
+    "Axum|Axum Rust",
+    3
+   ],
+   [
+    "Warp|Warp Rust",
+    4
+   ],
+   [
+    "Tide|Tide Rust",
+    5
+   ],
+   [
+    "Poem|Poem Rust",
+    5
+   ],
+   [
+    "Yew|Yew Rust|Yew.rs",
+    4
+   ],
+   [
+    "Leptos|Leptos Rust",
+    4
+   ],
+   [
+    "Dioxus|Dioxus Rust",
+    5
+   ],
+   [
+    "Sycamore|Sycamore Rust",
+    5
+   ],
+   [
+    "Plug|Plug Elixir",
+    4
+   ],
+   [
+    "Nerves|Nerves Elixir",
+    5
+   ],
+   [
+    "Yesod|Yesod Haskell",
+    4
+   ],
+   [
+    "Servant|Servant Haskell",
+    4
+   ],
+   [
+    "Snap Framework|Snap Haskell",
+    5
+   ],
+   [
+    "Happstack",
+    5
+   ],
+   [
+    "Scotty|Scotty Haskell",
+    5
+   ],
+   [
+    "Spock|Spock Haskell",
+    5
+   ],
+   [
+    "Ring|Ring Clojure|Ring (Clojure)",
+    4
+   ],
+   [
+    "Compojure|Compojure Clojure",
+    4
+   ],
+   [
+    "Luminus|Luminus Clojure",
+    5
+   ],
+   [
+    "Pedestal|Pedestal Clojure",
+    5
+   ],
+   [
+    "Reitit|Reitit Clojure",
+    5
+   ],
+   [
+    "Re-frame|re-frame|reframe",
+    4
+   ],
+   [
+    "Reagent|Reagent ClojureScript",
+    4
+   ],
+   [
+    "Om|Om ClojureScript",
+    5
+   ],
+   [
+    "Lift|Lift Framework|Liftweb",
+    4
+   ],
+   [
+    "Akka HTTP|Akka-HTTP",
+    4
+   ],
+   [
+    "http4s",
+    4
+   ],
+   [
+    "Finch|Finch Scala",
+    5
+   ],
+   [
+    "Scalatra",
+    5
+   ],
+   [
+    "Scala.js|ScalaJS",
+    5
+   ],
+   [
+    "Cowboy|Cowboy Erlang",
+    4
+   ],
+   [
+    "Nitrogen|Nitrogen Erlang",
+    5
+   ],
+   [
+    "Ktor|Ktor Kotlin",
+    3
+   ],
+   [
+    "Vapor|Vapor Swift",
+    4
+   ],
+   [
+    "Kitura|Kitura Swift",
+    5
+   ],
+   [
+    "Hummingbird|Hummingbird Swift",
+    5
+   ],
+   [
+    "Shelf|Shelf Dart",
+    5
+   ],
+   [
+    "Aqueduct|Aqueduct Dart",
+    5
+   ],
+   [
+    "Kemal|Kemal Crystal",
+    5
+   ],
+   [
+    "Lucky Crystal framework|Lucky (Crystal)",
+    5
+   ],
+   [
+    "Amber|Amber Crystal",
+    5
+   ],
+   [
+    "Jester|Jester Nim",
+    5
+   ],
+   [
+    "Mojolicious|Mojolicious Perl",
+    4
+   ],
+   [
+    "Dancer|Dancer Perl",
+    5
+   ],
+   [
+    "Catalyst|Catalyst Perl",
+    4
+   ],
+   [
+    "Masonite|Masonite Python",
+    5
+   ],
+   [
+    "Twisted|Twisted Python",
+    4
+   ],
+   [
+    "aiohttp|AIOHTTP",
+    4
+   ],
+   [
+    "Hyperscript|_hyperscript",
+    5
+   ],
+   [
+    "Petite-vue",
+    5
+   ],
+   [
+    "Hyperapp",
+    5
+   ],
+   [
+    "Choo|Choo.js",
+    5
+   ],
+   [
+    "hyperHTML|hyperhtml",
+    5
+   ],
+   [
+    "Ractive.js|Ractive",
+    5
+   ],
+   [
+    "CanJS",
+    5
+   ],
+   [
+    "Batman.js",
+    5
+   ],
+   [
+    "Spine.js|Spine",
+    5
+   ],
+   [
+    "DoneJS|JavaScriptMVC",
+    5
+   ],
+   [
+    "Durandal",
+    5
+   ],
+   [
+    "Marionette|Backbone.Marionette",
+    5
+   ],
+   [
+    "Kendo UI|KendoUI",
+    4
+   ],
+   [
+    "MooTools|Mootools.js",
+    4
+   ],
+   [
+    "Prototype.js|Prototype JS",
+    4
+   ],
+   [
+    "script.aculo.us|Scriptaculous",
+    5
+   ],
+   [
+    "Enyo",
+    5
+   ],
+   [
+    "Famo.us|Famous Engine",
+    5
+   ],
+   [
+    "Sammy.js|SammyJS",
+    5
+   ],
+   [
+    "Derby.js|Derby",
+    5
+   ],
+   [
+    "Stripes",
+    5
+   ],
+   [
+    "Cocoon",
+    5
+   ],
+   [
+    "Glimmer|Glimmer.js",
+    5
+   ],
+   [
+    "Angular Material|Angular Material Design",
+    5
+   ],
+   [
+    "Pico CSS|Pico.css",
+    5
+   ],
+   [
+    "DaisyUI|Daisy UI",
+    4
+   ],
+   [
+    "Shoelace|Shoelace Web Components",
+    5
+   ],
+   [
+    "Web Components|Custom Elements|Shadow DOM",
+    3
+   ],
+   [
+    "NativeScript|NativeScript Angular",
+    4
+   ],
+   [
+    "Capacitor|Capacitor JS",
+    4
+   ],
+   [
+    "Apache Cordova|Cordova|PhoneGap",
+    3
+   ],
+   [
+    "Lume|Lume static site generator",
+    5
+   ],
+   [
+    "Pug|Jade|Pug template engine",
+    4
+   ],
+   [
+    "EJS|Embedded JavaScript templates",
+    5
+   ],
+   [
+    "Handlebars|Handlebars.js",
+    4
+   ],
+   [
+    "Mustache|Mustache.js",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a probabilistic tool or inequality",
+  "a": [
+   [
+    "Markov's inequality|Markov inequality|Markov bound",
+    1
+   ],
+   [
+    "Chebyshev's inequality|Chebyshev inequality|Bienayme-Chebyshev inequality|Chebyshev bound",
+    1
+   ],
+   [
+    "Cantelli's inequality|one-sided Chebyshev inequality|Chebyshev-Cantelli inequality",
+    4
+   ],
+   [
+    "Chernoff bound|Chernoff inequality|Chernoff-Hoeffding bound|Chernoff's bound",
+    2
+   ],
+   [
+    "Hoeffding's inequality|Hoeffding inequality|Hoeffding bound",
+    2
+   ],
+   [
+    "Hoeffding's lemma|Hoeffding lemma",
+    5
+   ],
+   [
+    "Azuma's inequality|Azuma-Hoeffding inequality|Azuma inequality",
+    3
+   ],
+   [
+    "McDiarmid's inequality|McDiarmid inequality|bounded differences inequality",
+    3
+   ],
+   [
+    "Bernstein's inequality|Bernstein inequality|Bernstein bound",
+    3
+   ],
+   [
+    "Bennett's inequality|Bennett inequality",
+    4
+   ],
+   [
+    "Freedman's inequality|Freedman inequality",
+    4
+   ],
+   [
+    "Kolmogorov's inequality|Kolmogorov maximal inequality|Kolmogorov inequality",
+    4
+   ],
+   [
+    "Doob's maximal inequality|Doob inequality|Doob's martingale inequality",
+    4
+   ],
+   [
+    "Ottaviani's inequality|Ottaviani inequality",
+    5
+   ],
+   [
+    "Levy's inequality|Lévy's inequality",
+    5
+   ],
+   [
+    "Paley-Zygmund inequality|Paley–Zygmund inequality",
+    3
+   ],
+   [
+    "Jensen's inequality|Jensen inequality",
+    2
+   ],
+   [
+    "Cauchy-Schwarz inequality|Cauchy–Schwarz inequality|Cauchy Schwarz",
+    2
+   ],
+   [
+    "Holder's inequality|Hölder's inequality|Holder inequality|Hölder inequality",
+    3
+   ],
+   [
+    "Minkowski inequality|Minkowski's inequality",
+    3
+   ],
+   [
+    "Khintchine inequality|Khinchin inequality|Khintchine–Kahane inequality",
+    4
+   ],
+   [
+    "Efron-Stein inequality|Efron–Stein inequality|Efron-Stein",
+    5
+   ],
+   [
+    "Talagrand's inequality|Talagrand concentration inequality|Talagrand's convex distance inequality",
+    5
+   ],
+   [
+    "Gaussian concentration inequality|Gaussian concentration",
+    4
+   ],
+   [
+    "Logarithmic Sobolev inequality|log-Sobolev inequality|LSI",
+    5
+   ],
+   [
+    "Poincare inequality|Poincaré inequality|Poincare-type inequality",
+    3
+   ],
+   [
+    "Hanson-Wright inequality|Hanson–Wright inequality",
+    5
+   ],
+   [
+    "Dvoretzky-Kiefer-Wolfowitz inequality|DKW inequality|Dvoretzky-Kiefer-Wolfowitz",
+    5
+   ],
+   [
+    "Berry-Esseen theorem|Berry-Esseen bound|Berry–Esseen inequality",
+    3
+   ],
+   [
+    "Union bound|Boole's inequality|Bonferroni inequality|Boole inequality",
+    1
+   ],
+   [
+    "Lovasz Local Lemma|Lovász Local Lemma|LLL|local lemma",
+    3
+   ],
+   [
+    "Linearity of expectation|linearity of expectation|additivity of expectation",
+    1
+   ],
+   [
+    "Probabilistic method|probabilistic method in combinatorics",
+    2
+   ],
+   [
+    "Second moment method|second moment",
+    3
+   ],
+   [
+    "First moment method|first moment method",
+    4
+   ],
+   [
+    "Janson's inequality|Janson inequality",
+    4
+   ],
+   [
+    "Harris inequality|FKG inequality|Harris-FKG inequality|Fortuin-Kasteleyn-Ginibre inequality",
+    4
+   ],
+   [
+    "Doob martingale|Doob decomposition|Doob's martingale",
+    4
+   ],
+   [
+    "Martingale method|martingale concentration|martingale difference method",
+    3
+   ],
+   [
+    "Optional stopping theorem|optional stopping",
+    4
+   ],
+   [
+    "Sanov's theorem|Sanov theorem",
+    5
+   ],
+   [
+    "Coupling method|coupling|coupling argument",
+    3
+   ],
+   [
+    "Chen-Stein method|Stein's method|Chen–Stein method",
+    4
+   ],
+   [
+    "Lindeberg method|Lindeberg swapping",
+    5
+   ],
+   [
+    "Stein's lemma|Stein lemma",
+    4
+   ],
+   [
+    "Poissonization|de-Poissonization|Poissonization method",
+    4
+   ],
+   [
+    "Kullback-Leibler divergence|KL divergence|relative entropy",
+    2
+   ],
+   [
+    "Pinsker's inequality|Pinsker inequality",
+    4
+   ],
+   [
+    "Fano's inequality|Fano inequality",
+    4
+   ],
+   [
+    "Le Cam's lemma|Le Cam's method|Le Cam method",
+    4
+   ],
+   [
+    "Assouad's lemma|Assouad lemma",
+    5
+   ],
+   [
+    "Varshamov-Gilbert bound|Gilbert-Varshamov bound",
+    5
+   ],
+   [
+    "Yao's minimax principle|Yao's principle|Yao's lemma",
+    4
+   ],
+   [
+    "Bernoulli's inequality|Bernoulli inequality",
+    4
+   ],
+   [
+    "Gibbs' inequality|Gibbs inequality",
+    4
+   ],
+   [
+    "Log-sum inequality|log sum inequality",
+    5
+   ],
+   [
+    "Data processing inequality|DPI",
+    4
+   ],
+   [
+    "Han's inequality|Han inequality",
+    5
+   ],
+   [
+    "Shearer's lemma|Shearer's inequality|Shearer lemma",
+    5
+   ],
+   [
+    "Kraft inequality|Kraft-McMillan inequality|Kraft–McMillan inequality",
+    4
+   ],
+   [
+    "Kolmogorov-Smirnov test|K-S test|KS test|Kolmogorov-Smirnov statistic",
+    3
+   ],
+   [
+    "Monte Carlo method|Monte Carlo|Monte Carlo simulation",
+    1
+   ],
+   [
+    "Importance sampling|importance sampler",
+    3
+   ],
+   [
+    "Rejection sampling|acceptance-rejection sampling|accept-reject method",
+    2
+   ],
+   [
+    "Metropolis-Hastings algorithm|Metropolis–Hastings|Metropolis algorithm|Metropolis-Hastings",
+    2
+   ],
+   [
+    "Gibbs sampling|Gibbs sampler|Gibbs sampler algorithm",
+    2
+   ],
+   [
+    "Slice sampling|slice sampler",
+    3
+   ],
+   [
+    "Hamiltonian Monte Carlo|HMC|Hybrid Monte Carlo|Hamiltonian MCMC",
+    3
+   ],
+   [
+    "Reversible jump MCMC|RJMCMC|trans-dimensional MCMC",
+    5
+   ],
+   [
+    "Simulated annealing|annealing",
+    2
+   ],
+   [
+    "Particle filter|sequential Monte Carlo|SMC|bootstrap filter",
+    4
+   ],
+   [
+    "Kalman filter|Kalman",
+    2
+   ],
+   [
+    "Hidden Markov model|HMM|hidden Markov models",
+    2
+   ],
+   [
+    "Markov chain Monte Carlo|MCMC|Markov chain Monte Carlo methods",
+    2
+   ],
+   [
+    "Bootstrap|bootstrapping|bootstrap resampling",
+    2
+   ],
+   [
+    "Jackknife|jackknife resampling|jackknife estimator",
+    3
+   ],
+   [
+    "Permutation test|randomization test|permutation testing",
+    3
+   ],
+   [
+    "Bayes' theorem|Bayes theorem|Bayes' rule|Bayes rule",
+    1
+   ],
+   [
+    "Law of large numbers|LLN|weak law of large numbers|strong law of large numbers",
+    1
+   ],
+   [
+    "Central limit theorem|CLT|central limit",
+    1
+   ],
+   [
+    "Glivenko-Cantelli theorem|Glivenko–Cantelli theorem",
+    4
+   ],
+   [
+    "Borel-Cantelli lemma|Borel–Cantelli lemma|Borel-Cantelli",
+    3
+   ],
+   [
+    "Kolmogorov zero-one law|Kolmogorov 0-1 law|Kolmogorov's zero-one law",
+    4
+   ],
+   [
+    "Hewitt-Savage zero-one law|Hewitt–Savage 0-1 law",
+    5
+   ],
+   [
+    "Birkhoff ergodic theorem|ergodic theorem|Birkhoff's ergodic theorem",
+    4
+   ],
+   [
+    "Wald's identity|Wald's equation|Wald identity",
+    4
+   ],
+   [
+    "Gambler's ruin|gambler's ruin problem",
+    3
+   ],
+   [
+    "Ballot theorem|Bertrand's ballot theorem",
+    4
+   ],
+   [
+    "Coupon collector problem|coupon collector|coupon collector's problem",
+    3
+   ],
+   [
+    "Birthday problem|birthday paradox|birthday attack",
+    2
+   ],
+   [
+    "Balls and bins|balls into bins|balls-and-bins model",
+    3
+   ],
+   [
+    "Power of two choices|two-choice hashing|power of two random choices",
+    4
+   ],
+   [
+    "Poisson approximation|Poisson paradigm|Le Cam's theorem",
+    4
+   ],
+   [
+    "Poisson process|Poisson point process",
+    2
+   ],
+   [
+    "Coupling from the past|Propp-Wilson algorithm|CFTP",
+    5
+   ],
+   [
+    "Reservoir sampling|reservoir sampler",
+    4
+   ],
+   [
+    "Count-min sketch|CountMin sketch",
+    4
+   ],
+   [
+    "Bloom filter|Bloom filters",
+    3
+   ],
+   [
+    "HyperLogLog|HyperLogLog++|HLL",
+    4
+   ],
+   [
+    "Locality-sensitive hashing|locality sensitive hashing|LSH|minhash",
+    3
+   ],
+   [
+    "Universal hashing|universal hash family|2-universal hash family",
+    4
+   ],
+   [
+    "Skip list|skip lists|probabilistic skip list",
+    3
+   ],
+   [
+    "Treap|randomized binary search tree",
+    3
+   ],
+   [
+    "Las Vegas algorithm|Las Vegas|Las Vegas randomized algorithm",
+    3
+   ],
+   [
+    "Monte Carlo algorithm|Monte Carlo randomized algorithm",
+    3
+   ],
+   [
+    "Randomized rounding|randomised rounding",
+    4
+   ],
+   [
+    "Method of conditional expectations|conditional expectation derandomization|derandomization",
+    4
+   ],
+   [
+    "Expander mixing lemma",
+    5
+   ],
+   [
+    "Johnson-Lindenstrauss lemma|JL lemma|Johnson–Lindenstrauss lemma|Johnson-Lindenstrauss",
+    3
+   ],
+   [
+    "Random projection|random projections|random projection method",
+    3
+   ],
+   [
+    "Rademacher complexity|Rademacher average",
+    4
+   ],
+   [
+    "VC inequality|Vapnik-Chervonenkis inequality|VC bound|VC theory",
+    4
+   ],
+   [
+    "Uniform law of large numbers|uniform convergence bound",
+    4
+   ],
+   [
+    "PAC-Bayes bound|PAC-Bayesian bound|PAC-Bayes",
+    4
+   ],
+   [
+    "Empirical Bernstein bound|empirical Bernstein inequality",
+    5
+   ],
+   [
+    "Concentration of measure|concentration inequalities",
+    3
+   ],
+   [
+    "Rearrangement inequality|rearrangement theorem",
+    4
+   ],
+   [
+    "Schur's inequality|Schur inequality",
+    4
+   ],
+   [
+    "Muirhead's inequality|Muirhead inequality",
+    5
+   ],
+   [
+    "Hardy's inequality|Hardy inequality|Hardy-Littlewood-Pólya inequality",
+    5
+   ],
+   [
+    "Young's inequality|Young inequality",
+    4
+   ],
+   [
+    "Chebyshev's sum inequality|Chebyshev's integral inequality",
+    5
+   ],
+   [
+    "Gronwall's inequality|Grönwall's inequality|Gronwall inequality",
+    4
+   ],
+   [
+    "Burkholder-Davis-Gundy inequality|BDG inequality|Burkholder inequality",
+    5
+   ],
+   [
+    "Doob's Lp inequality|Doob's L^p inequality",
+    5
+   ],
+   [
+    "Rosenthal inequality|Rosenthal's inequality",
+    5
+   ],
+   [
+    "Marcinkiewicz-Zygmund inequality|Marcinkiewicz–Zygmund inequality",
+    5
+   ],
+   [
+    "Hoffmann-Jorgensen inequality|Hoffmann-Jørgensen inequality",
+    5
+   ],
+   [
+    "Littlewood-Offord problem|Littlewood–Offord inequality",
+    5
+   ],
+   [
+    "Erdos-Renyi random graph model|Erdős–Rényi model|G(n,p) model|Erdős–Rényi random graph",
+    3
+   ],
+   [
+    "Expectation|expected value|mean",
+    1
+   ],
+   [
+    "Variance|variance of a random variable",
+    1
+   ],
+   [
+    "Standard deviation|standard deviation of a random variable",
+    1
+   ],
+   [
+    "Covariance|covariance of random variables",
+    2
+   ],
+   [
+    "Conditional probability|conditional probability distribution",
+    1
+   ],
+   [
+    "Law of total probability|law of total expectation|tower property",
+    2
+   ],
+   [
+    "Moment generating function|MGF|moment-generating function",
+    3
+   ],
+   [
+    "Characteristic function|characteristic functions|Fourier transform of distribution",
+    3
+   ],
+   [
+    "Probability generating function|PGF|generating function",
+    4
+   ],
+   [
+    "Mean-field approximation|mean field approximation|mean field theory",
+    4
+   ],
+   [
+    "Belief propagation|sum-product algorithm|message passing",
+    3
+   ],
+   [
+    "Variational inference|variational Bayes|variational Bayesian methods",
+    3
+   ],
+   [
+    "Expectation-maximization|EM algorithm|expectation maximization",
+    2
+   ],
+   [
+    "Gaussian mixture model|GMM|Gaussian mixture",
+    2
+   ],
+   [
+    "Dirichlet process|Dirichlet process prior",
+    4
+   ],
+   [
+    "Chinese restaurant process|CRP|Chinese restaurant process prior",
+    4
+   ],
+   [
+    "Gaussian process|GP|Gaussian processes",
+    3
+   ],
+   [
+    "Bayesian network|Bayes net|belief network",
+    3
+   ],
+   [
+    "Markov random field|Markov network|MRF",
+    3
+   ],
+   [
+    "Ising model|Ising",
+    3
+   ],
+   [
+    "Potts model|Potts",
+    4
+   ],
+   [
+    "Sample mean|sample average",
+    1
+   ],
+   [
+    "Median|sample median",
+    1
+   ],
+   [
+    "Quantile|percentile",
+    2
+   ],
+   [
+    "Quartile|interquartile range|IQR",
+    2
+   ],
+   [
+    "Entropy|Shannon entropy|information entropy",
+    2
+   ],
+   [
+    "Mutual information|information gain",
+    3
+   ],
+   [
+    "Jensen-Shannon divergence|JS divergence|Jensen–Shannon distance",
+    4
+   ],
+   [
+    "Total variation distance|total variation",
+    4
+   ],
+   [
+    "Wasserstein distance|earth mover's distance|EMD|Kantorovich-Rubinstein distance",
+    3
+   ],
+   [
+    "Hellinger distance|Hellinger",
+    4
+   ],
+   [
+    "Chi-squared test|chi-square test|Pearson's chi-squared test",
+    2
+   ],
+   [
+    "Likelihood ratio test|Neyman-Pearson lemma|Neyman–Pearson lemma",
+    3
+   ],
+   [
+    "Cramer-Rao bound|Cramér-Rao bound|Cramer-Rao inequality|Cramér–Rao inequality",
+    3
+   ],
+   [
+    "Rao-Blackwell theorem|Rao–Blackwell theorem|Rao-Blackwellization",
+    4
+   ],
+   [
+    "Lehmann-Scheffe theorem|Lehmann–Scheffé theorem",
+    5
+   ],
+   [
+    "Hoeffding's combinatorial CLT|Hoeffding's combinatorial central limit theorem",
+    5
+   ],
+   [
+    "Lindeberg-Feller theorem|Lindeberg–Lévy CLT|Lindeberg condition",
+    5
+   ],
+   [
+    "Lyapunov's condition|Lyapunov CLT",
+    5
+   ],
+   [
+    "Stirling's approximation|Stirling approximation",
+    3
+   ],
+   [
+    "Doob-Meyer decomposition|Doob–Meyer decomposition",
+    5
+   ],
+   [
+    "Girsanov theorem|Girsanov's theorem",
+    5
+   ],
+   [
+    "Ito's lemma|Itô's lemma|Ito lemma",
+    4
+   ],
+   [
+    "Brownian motion|Wiener process|Wiener process Brownian motion",
+    2
+   ],
+   [
+    "Random walk|simple random walk|symmetric random walk",
+    1
+   ],
+   [
+    "Galton-Watson process|branching process|Galton–Watson branching process",
+    4
+   ],
+   [
+    "Martingale|martingale process",
+    2
+   ],
+   [
+    "Submartingale inequality|Kolmogorov submartingale inequality",
+    5
+   ],
+   [
+    "Hoeffding decomposition",
+    5
+   ],
+   [
+    "Ergodic hypothesis|ergodicity",
+    4
+   ],
+   [
+    "Mixing time|mixing time of a Markov chain",
+    4
+   ],
+   [
+    "Spectral gap|spectral gap bound",
+    4
+   ],
+   [
+    "Cheeger inequality|Cheeger's inequality|Cheeger bound",
+    4
+   ],
+   [
+    "Matrix Chernoff bound|matrix Chernoff inequality|Tropp's matrix concentration",
+    5
+   ],
+   [
+    "Matrix Bernstein inequality|matrix Bernstein",
+    5
+   ],
+   [
+    "Alias method|Walker's alias method|Vose's alias method",
+    4
+   ],
+   [
+    "Inverse transform sampling|inversion method|inverse CDF method",
+    3
+   ],
+   [
+    "Box-Muller transform|Box–Muller method|Box-Muller",
+    3
+   ],
+   [
+    "Ziggurat algorithm|ziggurat method",
+    5
+   ],
+   [
+    "Gillespie algorithm|stochastic simulation algorithm|SSA|Gillespie's algorithm",
+    4
+   ],
+   [
+    "Wang-Landau algorithm|Wang–Landau sampling",
+    5
+   ],
+   [
+    "Parallel tempering|replica exchange|replica exchange Monte Carlo",
+    4
+   ],
+   [
+    "Approximate Bayesian computation|ABC|approximate Bayesian computation",
+    4
+   ],
+   [
+    "Nested sampling|nested sampling algorithm",
+    5
+   ],
+   [
+    "Sequential importance sampling",
+    5
+   ],
+   [
+    "Multilevel Monte Carlo|MLMC",
+    5
+   ],
+   [
+    "Quasi-Monte Carlo|quasi-Monte Carlo methods|low-discrepancy sequence",
+    4
+   ],
+   [
+    "Sobol sequence|Sobol' sequence|Sobol sequences",
+    4
+   ],
+   [
+    "Halton sequence|Halton sequences",
+    4
+   ],
+   [
+    "Latin hypercube sampling|LHS|Latin hypercube design",
+    4
+   ],
+   [
+    "Antithetic variates|antithetic sampling|antithetic variables",
+    4
+   ],
+   [
+    "Control variates|control variate|control variates method",
+    4
+   ],
+   [
+    "Stratified sampling|stratified Monte Carlo",
+    3
+   ],
+   [
+    "Russian roulette|Russian roulette estimator|Russian roulette and splitting",
+    5
+   ],
+   [
+    "Cross-entropy method|CE method",
+    5
+   ],
+   [
+    "Langevin dynamics|Langevin Monte Carlo|MALA|Metropolis-adjusted Langevin algorithm",
+    4
+   ],
+   [
+    "Stochastic gradient Langevin dynamics|SGLD",
+    5
+   ],
+   [
+    "Hit-and-run sampler|hit-and-run algorithm",
+    5
+   ],
+   [
+    "Random walk Metropolis|random-walk Metropolis-Hastings|RWM",
+    4
+   ],
+   [
+    "Maurey's inequality",
+    5
+   ],
+   [
+    "Pisier's inequality|Pisier inequality",
+    5
+   ],
+   [
+    "Kahane-Khintchine inequality|Kahane inequality|Kahane–Khintchine inequality",
+    5
+   ],
+   [
+    "Slepian's lemma|Slepian's inequality|Slepian lemma",
+    4
+   ],
+   [
+    "Sudakov-Fernique inequality|Sudakov-Fernique comparison",
+    5
+   ],
+   [
+    "Chevet inequality",
+    5
+   ],
+   [
+    "Gordon's comparison inequality|Gordon's inequality",
+    5
+   ],
+   [
+    "Brascamp-Lieb inequality|Brascamp–Lieb inequality",
+    5
+   ],
+   [
+    "Prekopa-Leindler inequality|Prékopa–Leindler inequality",
+    5
+   ],
+   [
+    "Sidak inequality|Šidák inequality|Sidak correction",
+    5
+   ],
+   [
+    "Simes inequality|Simes procedure|Simes method",
+    4
+   ],
+   [
+    "Benjamini-Hochberg procedure|BH procedure|Benjamini-Hochberg correction|false discovery rate control",
+    3
+   ],
+   [
+    "Bonferroni correction|Bonferroni adjustment|Bonferroni method",
+    2
+   ],
+   [
+    "Holm-Bonferroni method|Holm's method|Holm procedure",
+    3
+   ],
+   [
+    "Storey's q-value|q-value|Storey q-value",
+    4
+   ],
+   [
+    "James-Stein estimator|Stein's paradox|James–Stein shrinkage",
+    3
+   ],
+   [
+    "Cochran's theorem|Cochran theorem",
+    5
+   ],
+   [
+    "Fisher's exact test|Fisher exact test",
+    3
+   ],
+   [
+    "Cochran-Mantel-Haenszel test|Mantel-Haenszel test|Mantel–Haenszel estimator",
+    4
+   ],
+   [
+    "Wilcoxon signed-rank test|Wilcoxon test",
+    3
+   ],
+   [
+    "Mann-Whitney U test|Wilcoxon rank-sum test|Mann–Whitney test",
+    3
+   ],
+   [
+    "Kruskal-Wallis test|Kruskal–Wallis H test",
+    4
+   ],
+   [
+    "Friedman test|Friedman rank test",
+    4
+   ],
+   [
+    "Anderson-Darling test|A-D test|Anderson-Darling statistic",
+    4
+   ],
+   [
+    "Shapiro-Wilk test|Shapiro–Wilk test",
+    4
+   ],
+   [
+    "Jarque-Bera test|Jarque–Bera test",
+    4
+   ],
+   [
+    "Wald test|Wald statistic",
+    3
+   ],
+   [
+    "Score test|Rao score test|Lagrange multiplier test",
+    4
+   ],
+   [
+    "Bayes factor|Bayes factors",
+    3
+   ],
+   [
+    "Jeffreys prior|Jeffreys' prior|Jeffreys prior distribution",
+    4
+   ],
+   [
+    "Haldane prior|Haldane's prior",
+    5
+   ],
+   [
+    "Likelihood principle",
+    4
+   ],
+   [
+    "Maximum likelihood estimation|MLE|maximum likelihood",
+    2
+   ],
+   [
+    "Method of moments|moment estimator",
+    3
+   ],
+   [
+    "Sufficient statistic|sufficiency|Fisher-Neyman factorization theorem",
+    4
+   ],
+   [
+    "Hoeffding's U-statistics|U-statistics|U-statistic",
+    4
+   ],
+   [
+    "Fisher information|Fisher information matrix",
+    3
+   ],
+   [
+    "Doob's upcrossing inequality|upcrossing inequality",
+    5
+   ],
+   [
+    "Kendall tau|Kendall's tau|Kendall rank correlation",
+    3
+   ],
+   [
+    "Spearman's rank correlation|Spearman's rho|Spearman correlation",
+    2
+   ],
+   [
+    "Pearson correlation coefficient|Pearson's r|Pearson correlation",
+    2
+   ],
+   [
+    "Fisher transformation|Fisher z-transform",
+    4
+   ],
+   [
+    "Gaussian copula|copula|Sklar's theorem",
+    4
+   ],
+   [
+    "Pólya urn model|Polya urn|Pólya urn",
+    4
+   ],
+   [
+    "Ehrenfest model|Ehrenfest urn model",
+    5
+   ],
+   [
+    "Kolmogorov distribution|Kolmogorov-Smirnov distribution",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a famous computer or early computing machine",
+  "a": [
+   [
+    "ENIAC|Electronic Numerical Integrator and Computer|Electronic Numerical Integrator and Calculator",
+    1
+   ],
+   [
+    "EDVAC|Electronic Discrete Variable Automatic Computer",
+    3
+   ],
+   [
+    "EDSAC|Electronic Delay Storage Automatic Calculator|EDSAC 1",
+    3
+   ],
+   [
+    "EDSAC 2|EDSAC II",
+    5
+   ],
+   [
+    "UNIVAC|UNIVAC I|Universal Automatic Computer|UNIVAC 1",
+    2
+   ],
+   [
+    "Manchester Baby|SSEM|Small-Scale Experimental Machine|Baby",
+    3
+   ],
+   [
+    "Manchester Mark 1|Ferranti Mark 1|Manchester Mark I",
+    4
+   ],
+   [
+    "Colossus|Colossus Mark 2|Colossus computer|Colossus Mark 1",
+    3
+   ],
+   [
+    "Bombe|Turing-Welchman Bombe|Bombe machine",
+    3
+   ],
+   [
+    "Z3|Zuse Z3|Zuse-Z3",
+    3
+   ],
+   [
+    "Z1|Zuse Z1",
+    4
+   ],
+   [
+    "Z2|Zuse Z2",
+    5
+   ],
+   [
+    "Z4|Zuse Z4|Zuse-Z4",
+    4
+   ],
+   [
+    "Harvard Mark I|IBM Automatic Sequence Controlled Calculator|ASCC|Mark I",
+    3
+   ],
+   [
+    "Harvard Mark II|Mark II Aiken",
+    4
+   ],
+   [
+    "Harvard Mark III",
+    5
+   ],
+   [
+    "Harvard Mark IV",
+    5
+   ],
+   [
+    "Atanasoff-Berry Computer|ABC|Atanasoff–Berry computer",
+    3
+   ],
+   [
+    "Analytical Engine|Babbage's Analytical Engine|Analytical Engine of Babbage",
+    2
+   ],
+   [
+    "Difference Engine|Babbage's Difference Engine|Difference Engine No. 1",
+    2
+   ],
+   [
+    "Antikythera mechanism|Antikythera device",
+    3
+   ],
+   [
+    "Pascaline|Pascal's calculator|Pascal's adding machine",
+    3
+   ],
+   [
+    "Leibniz's Stepped Reckoner|Stepped Reckoner|Leibniz calculator",
+    4
+   ],
+   [
+    "Arithmometer|Thomas arithmometer|Thomas de Colmar arithmometer",
+    3
+   ],
+   [
+    "Curta|Curta calculator",
+    4
+   ],
+   [
+    "Tabulating machine|Hollerith tabulator|Hollerith machine|Hollerith tabulating machine",
+    3
+   ],
+   [
+    "IBM 701|IBM Defense Calculator|701",
+    4
+   ],
+   [
+    "IBM 704|IBM 704 computer",
+    4
+   ],
+   [
+    "IBM 650|IBM 650 Magnetic Drum Calculator|650",
+    3
+   ],
+   [
+    "IBM 709|IBM 709 computer",
+    4
+   ],
+   [
+    "IBM 705|IBM 705 computer",
+    5
+   ],
+   [
+    "IBM 1401|1401",
+    3
+   ],
+   [
+    "IBM 1620|1620",
+    5
+   ],
+   [
+    "IBM 1130|1130",
+    5
+   ],
+   [
+    "IBM 7090|IBM 7090 computer",
+    4
+   ],
+   [
+    "IBM 7094|7094",
+    5
+   ],
+   [
+    "IBM 7030 Stretch|Stretch|IBM Stretch",
+    4
+   ],
+   [
+    "IBM System/360|IBM 360|System/360|S/360",
+    2
+   ],
+   [
+    "IBM System/370|IBM 370|System/370",
+    4
+   ],
+   [
+    "IBM AS/400|AS/400|iSeries|IBM i",
+    4
+   ],
+   [
+    "IBM z/Architecture|IBM zSeries|IBM System z|IBM mainframe",
+    4
+   ],
+   [
+    "IBM 3090|3090 mainframe",
+    5
+   ],
+   [
+    "IBM PC|IBM Personal Computer|PC|IBM 5150",
+    1
+   ],
+   [
+    "IBM PC XT|PC XT|IBM 5160",
+    4
+   ],
+   [
+    "IBM PC AT|PC AT|IBM 5170",
+    3
+   ],
+   [
+    "IBM PS/2|PS/2 personal computer",
+    4
+   ],
+   [
+    "IBM Deep Blue|Deep Blue",
+    3
+   ],
+   [
+    "IBM Watson|Watson",
+    2
+   ],
+   [
+    "IBM Blue Gene|Blue Gene",
+    4
+   ],
+   [
+    "IBM Roadrunner|Roadrunner supercomputer",
+    4
+   ],
+   [
+    "IBM Summit|Summit supercomputer",
+    4
+   ],
+   [
+    "IBM Q System One|IBM Quantum System One",
+    4
+   ],
+   [
+    "Apple I|Apple 1|Apple-1",
+    2
+   ],
+   [
+    "Apple II|Apple ][|Apple 2",
+    1
+   ],
+   [
+    "Apple II Plus|Apple ][+|Apple II+",
+    3
+   ],
+   [
+    "Apple IIe|Apple 2e|Apple IIe computer",
+    3
+   ],
+   [
+    "Apple IIGS|Apple 2GS|IIGS",
+    4
+   ],
+   [
+    "Apple III|Apple ///",
+    3
+   ],
+   [
+    "Apple Lisa|Lisa|Lisa computer",
+    3
+   ],
+   [
+    "Macintosh 128K|Macintosh|Mac|Apple Macintosh|original Macintosh",
+    1
+   ],
+   [
+    "Macintosh Plus|Mac Plus",
+    4
+   ],
+   [
+    "Macintosh SE|Mac SE",
+    4
+   ],
+   [
+    "Macintosh Classic|Mac Classic",
+    3
+   ],
+   [
+    "Macintosh II|Mac II",
+    4
+   ],
+   [
+    "Power Macintosh|Power Mac|PowerMac",
+    4
+   ],
+   [
+    "Power Mac G4|PowerMac G4",
+    4
+   ],
+   [
+    "iMac|iMac G3|Apple iMac",
+    1
+   ],
+   [
+    "iBook|iBook G3",
+    3
+   ],
+   [
+    "PowerBook|Apple PowerBook",
+    4
+   ],
+   [
+    "Mac Pro|Mac Pro tower",
+    3
+   ],
+   [
+    "Mac mini|Mac Mini|Apple Mac mini",
+    2
+   ],
+   [
+    "Mac Studio|Apple Mac Studio",
+    3
+   ],
+   [
+    "MacBook|MacBook Air|MacBook Pro",
+    1
+   ],
+   [
+    "Apple Newton|Newton|MessagePad",
+    4
+   ],
+   [
+    "Commodore PET|PET 2001|Commodore PET 2001",
+    3
+   ],
+   [
+    "Commodore 64|C64|Commodore C64|VIC-II machine",
+    1
+   ],
+   [
+    "Commodore VIC-20|VIC-20|VIC 20|Commodore VIC 20",
+    3
+   ],
+   [
+    "Commodore Amiga|Amiga|Amiga 1000|Amiga 500",
+    2
+   ],
+   [
+    "Commodore 128|C128",
+    4
+   ],
+   [
+    "Commodore PC 10|Commodore PC",
+    5
+   ],
+   [
+    "Altair 8800|MITS Altair 8800|Altair",
+    2
+   ],
+   [
+    "Kenbak-1|Kenbak 1",
+    4
+   ],
+   [
+    "Osborne 1|Osborne I|Osborne Executive",
+    4
+   ],
+   [
+    "Sinclair ZX80|ZX80",
+    4
+   ],
+   [
+    "Sinclair ZX81|ZX81|Timex Sinclair 1000",
+    3
+   ],
+   [
+    "Sinclair ZX Spectrum|ZX Spectrum|Spectrum|Sinclair Spectrum",
+    2
+   ],
+   [
+    "TRS-80|Tandy TRS-80|Radio Shack TRS-80|Model I TRS-80",
+    3
+   ],
+   [
+    "TRS-80 Model 4|Model 4 TRS-80",
+    5
+   ],
+   [
+    "Atari 400|Atari 800|Atari 8-bit computers",
+    4
+   ],
+   [
+    "Atari 2600|Atari VCS|VCS",
+    2
+   ],
+   [
+    "Atari ST|Atari 520ST",
+    3
+   ],
+   [
+    "Acorn Archimedes|Archimedes",
+    4
+   ],
+   [
+    "BBC Micro|BBC Microcomputer|BBC Model B",
+    3
+   ],
+   [
+    "Acorn Electron|Electron",
+    4
+   ],
+   [
+    "Acorn System 1|Acorn 1",
+    5
+   ],
+   [
+    "Dragon 32|Dragon 32 computer",
+    5
+   ],
+   [
+    "Amstrad CPC|CPC 464|Amstrad CPC 464",
+    4
+   ],
+   [
+    "Oric-1|Oric 1|Oric Atmos",
+    5
+   ],
+   [
+    "Jupiter Ace|Jupiter ACE",
+    5
+   ],
+   [
+    "Sharp MZ-80K|MZ-80K",
+    5
+   ],
+   [
+    "NEC PC-8801|PC-8801",
+    5
+   ],
+   [
+    "MSX|MSX computer|MSX standard",
+    4
+   ],
+   [
+    "Heathkit H8|H8 computer",
+    5
+   ],
+   [
+    "IMSAI 8080|IMSAI|IMSAI 8080 computer",
+    4
+   ],
+   [
+    "Processor Technology Sol-20|Sol-20|SOL-20",
+    5
+   ],
+   [
+    "Vector Graphic|Vector Graphic computer",
+    5
+   ],
+   [
+    "Kaypro|Kaypro II|Kaypro 4",
+    4
+   ],
+   [
+    "Coleco ADAM|ADAM computer",
+    5
+   ],
+   [
+    "Texas Instruments TI-99/4A|TI-99/4A|TI 99 4A",
+    4
+   ],
+   [
+    "Tandy Color Computer|CoCo|TRS-80 Color Computer",
+    4
+   ],
+   [
+    "Compaq Portable|Compaq Deskpro|Compaq computer",
+    4
+   ],
+   [
+    "Tandy 1000|Tandy 1000 PC",
+    4
+   ],
+   [
+    "Epson HX-20|HX-20",
+    5
+   ],
+   [
+    "Intel 4004|4004|Intel 4004 microprocessor",
+    2
+   ],
+   [
+    "Intel 8008|8008",
+    3
+   ],
+   [
+    "Intel 8080|8080",
+    3
+   ],
+   [
+    "Intel 8086|8086|Intel 8086 microprocessor",
+    2
+   ],
+   [
+    "Intel 8088|8088",
+    3
+   ],
+   [
+    "Intel 80286|286|i286",
+    4
+   ],
+   [
+    "Intel 80386|386|i386",
+    3
+   ],
+   [
+    "Intel 80486|486|i486",
+    3
+   ],
+   [
+    "Intel 8051|8051 microcontroller",
+    4
+   ],
+   [
+    "Pentium|Intel Pentium|Pentium processor",
+    1
+   ],
+   [
+    "Motorola 6800|MC6800|6800",
+    4
+   ],
+   [
+    "MOS 6502|6502|MOS Technology 6502",
+    3
+   ],
+   [
+    "Zilog Z80|Z80|Z-80",
+    3
+   ],
+   [
+    "Motorola 68000|68000|MC68000|M68K",
+    3
+   ],
+   [
+    "Motorola 6809|6809",
+    5
+   ],
+   [
+    "PDP-1|DEC PDP-1",
+    4
+   ],
+   [
+    "PDP-8|PDP8|DEC PDP-8",
+    3
+   ],
+   [
+    "PDP-7|PDP 7",
+    5
+   ],
+   [
+    "PDP-11|PDP 11|DEC PDP-11",
+    2
+   ],
+   [
+    "PDP-10|DECsystem-10|PDP 10",
+    3
+   ],
+   [
+    "VAX|VAX-11|DEC VAX|VAX-11/780",
+    3
+   ],
+   [
+    "LINC|Laboratory Instrument Computer",
+    5
+   ],
+   [
+    "LGP-30|Librascope LGP-30",
+    5
+   ],
+   [
+    "Whirlwind|Whirlwind I|MIT Whirlwind",
+    4
+   ],
+   [
+    "ILLIAC IV|Illiac IV",
+    4
+   ],
+   [
+    "ILLIAC I|Illiac I",
+    5
+   ],
+   [
+    "MANIAC|Mathematical Analyzer, Numerical Integrator, and Computer",
+    5
+   ],
+   [
+    "JOHNNIAC|Johnniac",
+    5
+   ],
+   [
+    "ORDVAC|Ordnance Variable Automatic Computer",
+    5
+   ],
+   [
+    "IAS machine|Institute for Advanced Study machine|IAS computer|von Neumann machine",
+    3
+   ],
+   [
+    "SEAC|Standards Eastern Automatic Computer",
+    5
+   ],
+   [
+    "SWAC|Standards Western Automatic Computer",
+    5
+   ],
+   [
+    "ERA 1101|ERA 1103|Engineering Research Associates 1101",
+    5
+   ],
+   [
+    "Ferranti Pegasus|Pegasus computer",
+    5
+   ],
+   [
+    "Elliott 803|Elliott 803 computer",
+    5
+   ],
+   [
+    "Elliott 901",
+    5
+   ],
+   [
+    "ICL 1900|ICL 1900 series",
+    5
+   ],
+   [
+    "LEO I|LEO computer|Lyons Electronic Office|LEO",
+    4
+   ],
+   [
+    "CSIRAC|CSIR Mk 1|CSIRAC computer",
+    4
+   ],
+   [
+    "Harwell Dekatron|WITCH|Harwell WITCH",
+    5
+   ],
+   [
+    "ACE|Automatic Computing Engine",
+    4
+   ],
+   [
+    "Pilot ACE|Pilot Automatic Computing Engine",
+    4
+   ],
+   [
+    "Ferranti Titan|Titan computer",
+    5
+   ],
+   [
+    "Atlas computer|Atlas",
+    4
+   ],
+   [
+    "Cray-1|Cray 1|Cray I",
+    2
+   ],
+   [
+    "Cray-2|Cray 2",
+    3
+   ],
+   [
+    "Cray X-MP|Cray XMP",
+    4
+   ],
+   [
+    "Cray Y-MP|Cray YMP",
+    4
+   ],
+   [
+    "CDC 6600|Control Data 6600|CDC6600",
+    3
+   ],
+   [
+    "CDC 7600|Control Data 7600",
+    4
+   ],
+   [
+    "CDC 1604|Control Data 1604",
+    5
+   ],
+   [
+    "Burroughs B5000|Burroughs 5000",
+    4
+   ],
+   [
+    "Honeywell 6000|Honeywell 6000 series",
+    5
+   ],
+   [
+    "Connection Machine|CM-1|Thinking Machines CM-1",
+    3
+   ],
+   [
+    "Transputer|Inmos Transputer|T800 transputer",
+    4
+   ],
+   [
+    "Xerox Alto|Alto|Xerox Alto computer",
+    3
+   ],
+   [
+    "Xerox Star|Xerox 8010 Star|Star workstation",
+    4
+   ],
+   [
+    "Lisp machine|LISP machine|Symbolics 3600|Lisp Machine Inc. machine",
+    4
+   ],
+   [
+    "NeXT Computer|NeXT|NeXTcube|NeXTstation",
+    3
+   ],
+   [
+    "Sun SPARCstation|SPARCstation|Sun workstation",
+    4
+   ],
+   [
+    "SGI Indigo|Silicon Graphics Indigo|Indigo",
+    5
+   ],
+   [
+    "Silicon Graphics Onyx|SGI Onyx",
+    5
+   ],
+   [
+    "DEC Alpha|Alpha AXP|DEC Alpha workstation",
+    4
+   ],
+   [
+    "Hewlett-Packard 9100A|HP 9100A|HP-9100A",
+    3
+   ],
+   [
+    "HP-35|HP 35|HP-35 calculator",
+    4
+   ],
+   [
+    "HP-65|HP 65",
+    5
+   ],
+   [
+    "HP 2100|HP-2100",
+    5
+   ],
+   [
+    "HP 9830|HP-9830",
+    5
+   ],
+   [
+    "HP-41C|HP 41C",
+    5
+   ],
+   [
+    "Programma 101|Olivetti Programma 101|P101",
+    4
+   ],
+   [
+    "Olivetti Elea 9003|Elea 9003",
+    5
+   ],
+   [
+    "Strela|Strela computer|Strela-1",
+    5
+   ],
+   [
+    "BESM-6|BESM 6|BESM",
+    5
+   ],
+   [
+    "Setun|Setun ternary computer",
+    4
+   ],
+   [
+    "Minsk-32|Minsk 32|Minsk",
+    5
+   ],
+   [
+    "Ural-1|URAL-1|Ural 1",
+    5
+   ],
+   [
+    "Jacquard loom|Jacquard machine|Jacquard's loom",
+    3
+   ],
+   [
+    "Turing machine|universal Turing machine|Turing's machine",
+    2
+   ],
+   [
+    "Heath Robinson|Robinson machine|Heath Robinson machine",
+    4
+   ],
+   [
+    "Differential analyser|differential analyzer|Bush differential analyzer",
+    4
+   ],
+   [
+    "Tide-predicting machine|tide predicting machine|tide predictor",
+    4
+   ],
+   [
+    "Napier's bones|Napier's rods|Napier's bones calculator",
+    3
+   ],
+   [
+    "Schickard's calculating clock|Calculating Clock|Schickard machine",
+    4
+   ],
+   [
+    "Comptometer|Felt & Tarrant Comptometer",
+    4
+   ],
+   [
+    "Monroe calculator|Monroe Calculating Machine",
+    5
+   ],
+   [
+    "Friden calculator|Friden",
+    5
+   ],
+   [
+    "Marchant calculator|Marchant Calculating Machine",
+    5
+   ],
+   [
+    "Brunsviga|Brunsviga calculator",
+    5
+   ],
+   [
+    "Millionaire calculator|Millionaire",
+    5
+   ],
+   [
+    "Scheutz difference engine|Scheutz engine",
+    5
+   ],
+   [
+    "Google TPU|Tensor Processing Unit|TPU",
+    3
+   ],
+   [
+    "Cerebras Wafer-Scale Engine|Cerebras WSE|Cerebras CS-2",
+    4
+   ],
+   [
+    "D-Wave One|D-Wave|D-Wave 2000Q",
+    4
+   ],
+   [
+    "Google Sycamore|Sycamore processor|Sycamore",
+    4
+   ],
+   [
+    "Google Willow|Willow quantum chip",
+    5
+   ],
+   [
+    "Deep Thought|Deep Thought chess computer",
+    5
+   ],
+   [
+    "Frontier supercomputer|HPE Cray Frontier|Frontier",
+    4
+   ],
+   [
+    "Fugaku supercomputer|Fugaku",
+    4
+   ],
+   [
+    "El Capitan supercomputer|El Capitan",
+    4
+   ],
+   [
+    "Aurora supercomputer|Aurora exascale",
+    4
+   ],
+   [
+    "Sunway TaihuLight|TaihuLight",
+    4
+   ],
+   [
+    "Tianhe-2|Tianhe 2|Tianhe-1|Tianhe",
+    4
+   ],
+   [
+    "K computer|Kei computer|K supercomputer",
+    4
+   ],
+   [
+    "Earth Simulator|Earth Simulator supercomputer",
+    4
+   ],
+   [
+    "Titan supercomputer|Cray Titan",
+    4
+   ],
+   [
+    "Jaguar supercomputer|Cray Jaguar",
+    5
+   ],
+   [
+    "Sequoia supercomputer|IBM Sequoia",
+    5
+   ],
+   [
+    "ASCI Red|Intel ASCI Red",
+    5
+   ],
+   [
+    "Steam Deck|Valve Steam Deck",
+    3
+   ],
+   [
+    "Raspberry Pi|Raspberry Pi computer|Pi",
+    1
+   ],
+   [
+    "Arduino|Arduino Uno|Arduino board",
+    2
+   ],
+   [
+    "BeagleBone|BeagleBone Black",
+    4
+   ],
+   [
+    "Orange Pi|Orange Pi board",
+    5
+   ],
+   [
+    "Chromebook|Google Chromebook",
+    2
+   ],
+   [
+    "ThinkPad|Lenovo ThinkPad|IBM ThinkPad",
+    3
+   ],
+   [
+    "Microsoft Surface|Surface Pro|Surface",
+    3
+   ],
+   [
+    "Nvidia DGX|DGX|NVIDIA DGX",
+    4
+   ],
+   [
+    "Framework Laptop|Framework laptop",
+    5
+   ],
+   [
+    "Sharp PC-1500|PC-1500",
+    5
+   ],
+   [
+    "Casio PB-100|PB-100",
+    5
+   ],
+   [
+    "Olivetti M24|M24",
+    5
+   ],
+   [
+    "Compaq LTE|Compaq LTE Lite",
+    5
+   ],
+   [
+    "Gateway 2000|Gateway computer",
+    5
+   ],
+   [
+    "Dell Dimension|Dell Dimension PC",
+    5
+   ],
+   [
+    "NEC Multispeed|NEC Multispeed PC",
+    5
+   ],
+   [
+    "Timex Sinclair 2068|TS2068",
+    5
+   ],
+   [
+    "Enterprise 64|Enterprise computer",
+    5
+   ],
+   [
+    "Sord M5|M5 computer",
+    5
+   ],
+   [
+    "Thomson MO5|MO5 computer",
+    5
+   ],
+   [
+    "Exidy Sorcerer|Sorcerer computer",
+    5
+   ],
+   [
+    "Compucolor|Compucolor II",
+    5
+   ],
+   [
+    "Hewlett-Packard HP-9825|HP 9825",
+    5
+   ],
+   [
+    "NCR 315|NCR-315",
+    5
+   ],
+   [
+    "RCA 501|RCA 501 computer",
+    5
+   ],
+   [
+    "Bendix G-15|G-15 computer",
+    5
+   ],
+   [
+    "English Electric DEUCE|DEUCE computer|DEUCE",
+    5
+   ],
+   [
+    "Ferranti Sirius|Sirius computer",
+    5
+   ],
+   [
+    "Elliott 401|Elliott 401 computer",
+    5
+   ],
+   [
+    "Datamatic 1000|Datamatic",
+    5
+   ],
+   [
+    "Hitachi HITAC|HITAC",
+    5
+   ],
+   [
+    "Fujitsu FACOM 230|FACOM 230",
+    5
+   ],
+   [
+    "Silicon Graphics IRIS|IRIS 4D|SGI IRIS",
+    5
+   ]
+  ]
+ }
+]

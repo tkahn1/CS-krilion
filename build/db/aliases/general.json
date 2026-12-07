@@ -1,0 +1,1964 @@
+[
+  {
+    "q": "Name a software license",
+    "name": "MIT License",
+    "aliases": [
+      "MIT",
+      "Expat License"
+    ]
+  },
+  {
+    "q": "Name a software license",
+    "name": "Apache License 2.0",
+    "aliases": [
+      "Apache 2.0",
+      "Apache License v2.0",
+      "Apache-2.0"
+    ]
+  },
+  {
+    "q": "Name a software license",
+    "name": "GNU GPL v3",
+    "aliases": [
+      "GPLv3",
+      "GPL 3.0",
+      "GNU General Public License version 3"
+    ]
+  },
+  {
+    "q": "Name a software license",
+    "name": "GNU GPL v2",
+    "aliases": [
+      "GPLv2",
+      "GPL 2.0",
+      "GNU General Public License version 2"
+    ]
+  },
+  {
+    "q": "Name a software license",
+    "name": "BSD 3-Clause",
+    "aliases": [
+      "BSD 3-Clause License",
+      "New BSD License",
+      "Modified BSD License",
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "q": "Name a software license",
+    "name": "BSD 2-Clause",
+    "aliases": [
+      "Simplified BSD License",
+      "FreeBSD License",
+      "BSD-2-Clause"
+    ]
+  },
+  {
+    "q": "Name a software license",
+    "name": "Mozilla Public License 2.0",
+    "aliases": [
+      "MPL 2.0",
+      "MPL-2.0"
+    ]
+  },
+  {
+    "q": "Name a software license",
+    "name": "GNU AGPL v3",
+    "aliases": [
+      "AGPLv3",
+      "GNU Affero General Public License version 3"
+    ]
+  },
+  {
+    "q": "Name a software license",
+    "name": "GNU LGPL v3",
+    "aliases": [
+      "LGPLv3",
+      "GNU Lesser General Public License version 3"
+    ]
+  },
+  {
+    "q": "Name a software license",
+    "name": "ISC License",
+    "aliases": [
+      "ISC"
+    ]
+  },
+  {
+    "q": "Name a software license",
+    "name": "Unlicense",
+    "aliases": [
+      "The Unlicense"
+    ]
+  },
+  {
+    "q": "Name a software license",
+    "name": "zlib License",
+    "aliases": [
+      "zlib"
+    ]
+  },
+  {
+    "q": "Name a software license",
+    "name": "Boost Software License",
+    "aliases": [
+      "BSL-1.0"
+    ]
+  },
+  {
+    "q": "Name a software license",
+    "name": "Eclipse Public License 2.0",
+    "aliases": [
+      "EPL 2.0",
+      "EPL-2.0"
+    ]
+  },
+  {
+    "q": "Name a software license",
+    "name": "Artistic License 2.0",
+    "aliases": [
+      "Artistic-2.0"
+    ]
+  },
+  {
+    "q": "Name a software license",
+    "name": "GNU LGPL v2.1",
+    "aliases": [
+      "LGPLv2.1"
+    ]
+  },
+  {
+    "q": "Name a software license",
+    "name": "European Union Public Licence",
+    "aliases": [
+      "EUPL"
+    ]
+  },
+  {
+    "q": "Name a software license",
+    "name": "Zero-Clause BSD",
+    "aliases": [
+      "0BSD",
+      "BSD Zero Clause License"
+    ]
+  },
+  {
+    "q": "Name a software license",
+    "name": "Apache License 1.1",
+    "aliases": [
+      "Apache 1.1"
+    ]
+  },
+  {
+    "q": "Name a software license",
+    "name": "Mozilla Public License 1.1",
+    "aliases": [
+      "MPL 1.1"
+    ]
+  },
+  {
+    "q": "Name a software license",
+    "name": "Eclipse Public License 1.0",
+    "aliases": [
+      "EPL 1.0"
+    ]
+  },
+  {
+    "q": "Name a software license",
+    "name": "Server Side Public License",
+    "aliases": [
+      "SSPL"
+    ]
+  },
+  {
+    "q": "Name a software license",
+    "name": "Business Source License",
+    "aliases": [
+      "BSL"
+    ]
+  },
+  {
+    "q": "Name a web browser or browser engine",
+    "name": "Chrome",
+    "aliases": [
+      "Google Chrome"
+    ]
+  },
+  {
+    "q": "Name a web browser or browser engine",
+    "name": "Firefox",
+    "aliases": [
+      "Mozilla Firefox"
+    ]
+  },
+  {
+    "q": "Name a web browser or browser engine",
+    "name": "Safari",
+    "aliases": [
+      "Apple Safari"
+    ]
+  },
+  {
+    "q": "Name a web browser or browser engine",
+    "name": "Microsoft Edge",
+    "aliases": [
+      "MS Edge"
+    ]
+  },
+  {
+    "q": "Name a web browser or browser engine",
+    "name": "Internet Explorer",
+    "aliases": [
+      "IE",
+      "MSIE"
+    ]
+  },
+  {
+    "q": "Name a web browser or browser engine",
+    "name": "Chromium",
+    "aliases": [
+      "Google Chromium"
+    ]
+  },
+  {
+    "q": "Name a web browser or browser engine",
+    "name": "Tor Browser",
+    "aliases": [
+      "Tor"
+    ]
+  },
+  {
+    "q": "Name a web browser or browser engine",
+    "name": "WebKit",
+    "aliases": [
+      "Apple WebKit"
+    ]
+  },
+  {
+    "q": "Name a web browser or browser engine",
+    "name": "Blink",
+    "aliases": [
+      "Blink engine"
+    ]
+  },
+  {
+    "q": "Name a web browser or browser engine",
+    "name": "Gecko",
+    "aliases": [
+      "Mozilla Gecko"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Trident",
+    "aliases": [
+      "MSHTML"
+    ]
+  },
+  {
+    "q": "Name a web browser or browser engine",
+    "name": "Trident",
+    "aliases": [
+      "MSHTML"
+    ]
+  },
+  {
+    "q": "Name a web browser or browser engine",
+    "name": "EdgeHTML",
+    "aliases": [
+      "Edge HTML"
+    ]
+  },
+  {
+    "q": "Name a web browser or browser engine",
+    "name": "WorldWideWeb",
+    "aliases": [
+      "Nexus"
+    ]
+  },
+  {
+    "q": "Name a web browser or browser engine",
+    "name": "NCSA Mosaic",
+    "aliases": [
+      "Mosaic"
+    ]
+  },
+  {
+    "q": "Name a web browser or browser engine",
+    "name": "Netscape Navigator",
+    "aliases": [
+      "Netscape"
+    ]
+  },
+  {
+    "q": "Name a web browser or browser engine",
+    "name": "Opera",
+    "aliases": [
+      "Opera browser"
+    ]
+  },
+  {
+    "q": "Name a web browser or browser engine",
+    "name": "Brave",
+    "aliases": [
+      "Brave Browser"
+    ]
+  },
+  {
+    "q": "Name a web browser or browser engine",
+    "name": "Vivaldi",
+    "aliases": [
+      "Vivaldi browser"
+    ]
+  },
+  {
+    "q": "Name a web browser or browser engine",
+    "name": "Samsung Internet",
+    "aliases": [
+      "Samsung Browser"
+    ]
+  },
+  {
+    "q": "Name a web browser or browser engine",
+    "name": "UC Browser",
+    "aliases": [
+      "UC"
+    ]
+  },
+  {
+    "q": "Name a web browser or browser engine",
+    "name": "Yandex Browser",
+    "aliases": [
+      "Yandex"
+    ]
+  },
+  {
+    "q": "Name a text editor or IDE",
+    "name": "VS Code",
+    "aliases": [
+      "Visual Studio Code",
+      "VSC"
+    ]
+  },
+  {
+    "q": "Name a text editor or IDE",
+    "name": "Vim",
+    "aliases": [
+      "Vi Improved"
+    ]
+  },
+  {
+    "q": "Name a text editor or IDE",
+    "name": "Emacs",
+    "aliases": [
+      "GNU Emacs"
+    ]
+  },
+  {
+    "q": "Name a text editor or IDE",
+    "name": "Notepad++",
+    "aliases": [
+      "Notepad Plus Plus"
+    ]
+  },
+  {
+    "q": "Name a text editor or IDE",
+    "name": "IntelliJ",
+    "aliases": [
+      "IntelliJ IDEA"
+    ]
+  },
+  {
+    "q": "Name a text editor or IDE",
+    "name": "Neovim",
+    "aliases": [
+      "NeoVim",
+      "nvim"
+    ]
+  },
+  {
+    "q": "Name a text editor or IDE",
+    "name": "Jupyter",
+    "aliases": [
+      "Jupyter Notebook"
+    ]
+  },
+  {
+    "q": "Name a text editor or IDE",
+    "name": "PyCharm",
+    "aliases": [
+      "PyCharm IDE"
+    ]
+  },
+  {
+    "q": "Name a text editor or IDE",
+    "name": "Visual Studio",
+    "aliases": [
+      "Microsoft Visual Studio",
+      "VS"
+    ]
+  },
+  {
+    "q": "Name a text editor or IDE",
+    "name": "Sublime Text",
+    "aliases": [
+      "Sublime"
+    ]
+  },
+  {
+    "q": "Name a text editor or IDE",
+    "name": "Nano",
+    "aliases": [
+      "GNU nano"
+    ]
+  },
+  {
+    "q": "Name a cryptocurrency",
+    "name": "Nano",
+    "aliases": [
+      "GNU nano"
+    ]
+  },
+  {
+    "q": "Name a text editor or IDE",
+    "name": "Xcode",
+    "aliases": [
+      "Apple Xcode"
+    ]
+  },
+  {
+    "q": "Name a text editor or IDE",
+    "name": "RStudio",
+    "aliases": [
+      "Posit RStudio"
+    ]
+  },
+  {
+    "q": "Name a text editor or IDE",
+    "name": "gVim",
+    "aliases": [
+      "GUI Vim"
+    ]
+  },
+  {
+    "q": "Name a text editor or IDE",
+    "name": "VSCodium",
+    "aliases": [
+      "VS Codium"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Windows",
+    "aliases": [
+      "Microsoft Windows"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "macOS",
+    "aliases": [
+      "Mac OS",
+      "MacOS",
+      "OS X"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Linux",
+    "aliases": [
+      "GNU/Linux"
+    ]
+  },
+  {
+    "q": "Name a kernel or kernel architecture",
+    "name": "Linux",
+    "aliases": [
+      "GNU/Linux"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "iOS",
+    "aliases": [
+      "Apple iOS"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Android",
+    "aliases": [
+      "Google Android"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Chrome OS",
+    "aliases": [
+      "ChromeOS",
+      "Chromium OS"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "MS-DOS",
+    "aliases": [
+      "Microsoft Disk Operating System",
+      "DOS"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "FreeBSD",
+    "aliases": [
+      "Free BSD"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Red Hat",
+    "aliases": [
+      "Red Hat Enterprise Linux",
+      "RHEL"
+    ]
+  },
+  {
+    "q": "Name a tech company",
+    "name": "Red Hat",
+    "aliases": [
+      "Red Hat Enterprise Linux",
+      "RHEL"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Arch Linux",
+    "aliases": [
+      "Arch"
+    ]
+  },
+  {
+    "q": "Name a Linux distribution",
+    "name": "Arch Linux",
+    "aliases": [
+      "Arch"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "openSUSE",
+    "aliases": [
+      "OpenSUSE"
+    ]
+  },
+  {
+    "q": "Name a Linux distribution",
+    "name": "openSUSE",
+    "aliases": [
+      "OpenSUSE"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Steam OS",
+    "aliases": [
+      "SteamOS"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Classic Mac OS",
+    "aliases": [
+      "Mac OS Classic"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "OS/2",
+    "aliases": [
+      "IBM OS/2"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Raspberry Pi OS",
+    "aliases": [
+      "Raspbian"
+    ]
+  },
+  {
+    "q": "Name a Linux distribution",
+    "name": "Raspberry Pi OS",
+    "aliases": [
+      "Raspbian"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "CentOS",
+    "aliases": [
+      "Community ENTerprise Operating System"
+    ]
+  },
+  {
+    "q": "Name a Linux distribution",
+    "name": "CentOS",
+    "aliases": [
+      "Community ENTerprise Operating System"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "OpenBSD",
+    "aliases": [
+      "Open BSD"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "NetBSD",
+    "aliases": [
+      "Net BSD"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "GNU Make",
+    "aliases": []
+  },
+  {
+    "q": "Name a build tool",
+    "name": "Apache Maven",
+    "aliases": [
+      "Maven"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "MSBuild",
+    "aliases": [
+      "Microsoft Build Engine"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Ninja",
+    "aliases": [
+      "Ninja build"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "Ninja",
+    "aliases": [
+      "Ninja build"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "CMake",
+    "aliases": [
+      "Cross-platform Make"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "CMake",
+    "aliases": [
+      "Cross-platform Make"
+    ]
+  },
+  {
+    "q": "Name a package manager",
+    "name": "Gradle",
+    "aliases": [
+      "Gradle Build Tool"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Gradle",
+    "aliases": [
+      "Gradle Build Tool"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "Gradle",
+    "aliases": [
+      "Gradle Build Tool"
+    ]
+  },
+  {
+    "q": "Name a JavaScript library or npm package",
+    "name": "Webpack",
+    "aliases": [
+      "webpack.js"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "Webpack",
+    "aliases": [
+      "webpack.js"
+    ]
+  },
+  {
+    "q": "Name a JavaScript library or npm package",
+    "name": "Gulp",
+    "aliases": [
+      "gulp.js"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "Gulp",
+    "aliases": [
+      "gulp.js"
+    ]
+  },
+  {
+    "q": "Name a JavaScript library or npm package",
+    "name": "Grunt",
+    "aliases": [
+      "Grunt.js"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "Grunt",
+    "aliases": [
+      "Grunt.js"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "Cargo",
+    "aliases": [
+      "Rust Cargo"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "Go build",
+    "aliases": [
+      "go build"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "dotnet build",
+    "aliases": [
+      ".NET build"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "Xcodebuild",
+    "aliases": [
+      "xcodebuild"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "GNU Build System",
+    "aliases": [
+      "Autotools"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "Qmake",
+    "aliases": [
+      "Qt qmake"
+    ]
+  },
+  {
+    "q": "Name a CI/CD tool or pipeline",
+    "name": "Bazel",
+    "aliases": [
+      "Blaze"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "Bazel",
+    "aliases": [
+      "Blaze"
+    ]
+  },
+  {
+    "q": "Name a DevOps or container tool",
+    "name": "Bazel",
+    "aliases": [
+      "Blaze"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "SBT",
+    "aliases": [
+      "sbt",
+      "Scala Build Tool"
+    ]
+  },
+  {
+    "q": "Name a package manager",
+    "name": "Swift Package Manager",
+    "aliases": [
+      "SwiftPM",
+      "SPM"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "Swift Package Manager",
+    "aliases": [
+      "SwiftPM",
+      "SPM"
+    ]
+  },
+  {
+    "q": "Name a package manager",
+    "name": "CocoaPods",
+    "aliases": [
+      "Cocoapods"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "CocoaPods",
+    "aliases": [
+      "Cocoapods"
+    ]
+  },
+  {
+    "q": "Name a package manager",
+    "name": "Nix",
+    "aliases": [
+      "Nix package manager"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Nix",
+    "aliases": [
+      "Nix package manager"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "Nix",
+    "aliases": [
+      "Nix package manager"
+    ]
+  },
+  {
+    "q": "Name a package manager",
+    "name": "Guix",
+    "aliases": []
+  },
+  {
+    "q": "Name a build tool",
+    "name": "Guix",
+    "aliases": [
+      "GNU Guix"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "BitBake",
+    "aliases": [
+      "Bitbake"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "Yocto Project",
+    "aliases": [
+      "Yocto"
+    ]
+  },
+  {
+    "q": "Name a package manager",
+    "name": "vcpkg",
+    "aliases": [
+      "VCPKG"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "vcpkg",
+    "aliases": [
+      "VCPKG"
+    ]
+  },
+  {
+    "q": "Name a Rust crate published on crates.io",
+    "name": "vcpkg",
+    "aliases": [
+      "VCPKG"
+    ]
+  },
+  {
+    "q": "Name a formula from Homebrew Core",
+    "name": "vcpkg",
+    "aliases": [
+      "VCPKG"
+    ]
+  },
+  {
+    "q": "Name a testing framework",
+    "name": "JUnit",
+    "aliases": [
+      "JUnit 4",
+      "JUnit 5"
+    ]
+  },
+  {
+    "q": "Name a testing framework",
+    "name": "pytest",
+    "aliases": [
+      "PyTest"
+    ]
+  },
+  {
+    "q": "Name a formula from Homebrew Core",
+    "name": "pytest",
+    "aliases": [
+      "PyTest"
+    ]
+  },
+  {
+    "q": "Name a JavaScript library or npm package",
+    "name": "Jest",
+    "aliases": [
+      "Jest.js"
+    ]
+  },
+  {
+    "q": "Name a testing framework",
+    "name": "Jest",
+    "aliases": [
+      "Jest.js"
+    ]
+  },
+  {
+    "q": "Name a JavaScript library or npm package",
+    "name": "Mocha",
+    "aliases": [
+      "Mocha.js"
+    ]
+  },
+  {
+    "q": "Name a testing framework",
+    "name": "Mocha",
+    "aliases": [
+      "Mocha.js"
+    ]
+  },
+  {
+    "q": "Name a Python library",
+    "name": "Selenium",
+    "aliases": [
+      "Selenium WebDriver"
+    ]
+  },
+  {
+    "q": "Name a testing framework",
+    "name": "Selenium",
+    "aliases": [
+      "Selenium WebDriver"
+    ]
+  },
+  {
+    "q": "Name a JavaScript library or npm package",
+    "name": "Cypress",
+    "aliases": [
+      "Cypress.io"
+    ]
+  },
+  {
+    "q": "Name a testing framework",
+    "name": "Cypress",
+    "aliases": [
+      "Cypress.io"
+    ]
+  },
+  {
+    "q": "Name a Python library",
+    "name": "Playwright",
+    "aliases": [
+      "Microsoft Playwright"
+    ]
+  },
+  {
+    "q": "Name a JavaScript library or npm package",
+    "name": "Playwright",
+    "aliases": [
+      "Microsoft Playwright"
+    ]
+  },
+  {
+    "q": "Name a testing framework",
+    "name": "Playwright",
+    "aliases": [
+      "Microsoft Playwright"
+    ]
+  },
+  {
+    "q": "Name a testing framework",
+    "name": "unittest",
+    "aliases": [
+      "Python unittest",
+      "Python unit test"
+    ]
+  },
+  {
+    "q": "Name a Rust crate published on crates.io",
+    "name": "unittest",
+    "aliases": [
+      "Python unittest",
+      "Python unit test"
+    ]
+  },
+  {
+    "q": "Name a formula from Homebrew Core",
+    "name": "unittest",
+    "aliases": [
+      "Python unittest",
+      "Python unit test"
+    ]
+  },
+  {
+    "q": "Name a testing framework",
+    "name": "NUnit",
+    "aliases": []
+  },
+  {
+    "q": "Name a testing framework",
+    "name": "xUnit.net",
+    "aliases": [
+      "xUnit"
+    ]
+  },
+  {
+    "q": "Name a testing framework",
+    "name": "TestNG",
+    "aliases": [
+      "TestNG framework"
+    ]
+  },
+  {
+    "q": "Name a testing framework",
+    "name": "RSpec",
+    "aliases": [
+      "Rspec",
+      "Ruby Spec"
+    ]
+  },
+  {
+    "q": "Name a testing framework",
+    "name": "PHPUnit",
+    "aliases": [
+      "PHP Unit"
+    ]
+  },
+  {
+    "q": "Name a JavaScript library or npm package",
+    "name": "Vitest",
+    "aliases": [
+      "Vite Test"
+    ]
+  },
+  {
+    "q": "Name a testing framework",
+    "name": "Vitest",
+    "aliases": [
+      "Vite Test"
+    ]
+  },
+  {
+    "q": "Name a testing framework",
+    "name": "GoogleTest",
+    "aliases": [
+      "Google Test",
+      "GTest"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Robot Framework",
+    "aliases": [
+      "Robot"
+    ]
+  },
+  {
+    "q": "Name a testing framework",
+    "name": "Robot Framework",
+    "aliases": [
+      "Robot"
+    ]
+  },
+  {
+    "q": "Name a testing framework",
+    "name": "Go testing",
+    "aliases": [
+      "Go test",
+      "testing package"
+    ]
+  },
+  {
+    "q": "Name a testing framework",
+    "name": "Node Test Runner",
+    "aliases": [
+      "node:test"
+    ]
+  },
+  {
+    "q": "Name a JavaScript library or npm package",
+    "name": "WebdriverIO",
+    "aliases": [
+      "Webdriver IO"
+    ]
+  },
+  {
+    "q": "Name a testing framework",
+    "name": "WebdriverIO",
+    "aliases": [
+      "Webdriver IO"
+    ]
+  },
+  {
+    "q": "Name a testing framework",
+    "name": "Minitest",
+    "aliases": [
+      "MiniTest"
+    ]
+  },
+  {
+    "q": "Name a testing framework",
+    "name": "XCTest",
+    "aliases": [
+      "Apple XCTest"
+    ]
+  },
+  {
+    "q": "Name a testing framework",
+    "name": "Appium",
+    "aliases": [
+      "Appium framework"
+    ]
+  },
+  {
+    "q": "Name a testing framework",
+    "name": "MSTest",
+    "aliases": [
+      "Microsoft Test"
+    ]
+  },
+  {
+    "q": "Name a testing framework",
+    "name": "Catch2",
+    "aliases": [
+      "Catch 2"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "JavaScript",
+    "aliases": [
+      "JS",
+      "ECMAScript",
+      "ECMA Script"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "TypeScript",
+    "aliases": [
+      "TS"
+    ]
+  },
+  {
+    "q": "Name a JavaScript library or npm package",
+    "name": "TypeScript",
+    "aliases": [
+      "TS"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Python",
+    "aliases": []
+  },
+  {
+    "q": "Name a programming language",
+    "name": "C++",
+    "aliases": [
+      "CPP",
+      "C plus plus"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "C#",
+    "aliases": [
+      "C Sharp",
+      "C-Sharp"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "F#",
+    "aliases": [
+      "F Sharp"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Objective-C",
+    "aliases": [
+      "ObjC",
+      "Objective C"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Kotlin",
+    "aliases": [
+      "Kotlin language"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Java",
+    "aliases": [
+      "Java language"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Rust",
+    "aliases": [
+      "Rust language"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Go",
+    "aliases": [
+      "Golang"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Ruby",
+    "aliases": [
+      "Ruby language"
+    ]
+  },
+  {
+    "q": "Name a supercomputer",
+    "name": "Ruby",
+    "aliases": [
+      "Ruby language"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "R",
+    "aliases": [
+      "R language",
+      "The R programming language"
+    ]
+  },
+  {
+    "q": "Name a Vim command or motion",
+    "name": "R",
+    "aliases": [
+      "R language",
+      "The R programming language"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "C",
+    "aliases": [
+      "C language"
+    ]
+  },
+  {
+    "q": "Name a Vim command or motion",
+    "name": "C",
+    "aliases": [
+      "C language"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "PHP",
+    "aliases": [
+      "PHP language"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Swift",
+    "aliases": [
+      "Swift language"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Dart",
+    "aliases": [
+      "Dart language"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Assembly",
+    "aliases": [
+      "ASM"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "SQL",
+    "aliases": [
+      "Structured Query Language"
+    ]
+  },
+  {
+    "q": "Name a query language",
+    "name": "SQL",
+    "aliases": [
+      "Structured Query Language"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "HTML",
+    "aliases": [
+      "HyperText Markup Language"
+    ]
+  },
+  {
+    "q": "Name a data serialization or markup format",
+    "name": "HTML",
+    "aliases": [
+      "HyperText Markup Language"
+    ]
+  },
+  {
+    "q": "Name a file format or file extension",
+    "name": "HTML",
+    "aliases": [
+      "HyperText Markup Language"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "CSS",
+    "aliases": [
+      "Cascading Style Sheets"
+    ]
+  },
+  {
+    "q": "Name a file format or file extension",
+    "name": "CSS",
+    "aliases": [
+      "Cascading Style Sheets"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Bash",
+    "aliases": [
+      "Bourne Again Shell",
+      "Bourne-again shell"
+    ]
+  },
+  {
+    "q": "Name a command-line shell",
+    "name": "Bash",
+    "aliases": [
+      "Bourne Again Shell",
+      "Bourne-again shell"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "PowerShell",
+    "aliases": [
+      "Windows PowerShell"
+    ]
+  },
+  {
+    "q": "Name a command-line shell",
+    "name": "PowerShell",
+    "aliases": [
+      "Windows PowerShell"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Lua",
+    "aliases": [
+      "Lua language"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Perl",
+    "aliases": [
+      "Perl language"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Fortran",
+    "aliases": [
+      "Fortran language"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "COBOL",
+    "aliases": [
+      "Cobol"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Haskell",
+    "aliases": [
+      "Haskell language"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Scala",
+    "aliases": [
+      "Scala language"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Clojure",
+    "aliases": [
+      "Clojure language"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "OCaml",
+    "aliases": []
+  },
+  {
+    "q": "Name a text editor or IDE",
+    "name": "MATLAB",
+    "aliases": [
+      "MATLAB language"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "MATLAB",
+    "aliases": [
+      "MATLAB language"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Julia",
+    "aliases": [
+      "Julia language"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Elixir",
+    "aliases": [
+      "Elixir language"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Erlang",
+    "aliases": [
+      "Erlang language"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Zig",
+    "aliases": [
+      "Zig language"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Nim",
+    "aliases": [
+      "Nim language"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "Pascal",
+    "aliases": [
+      "Pascal language"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Pascal",
+    "aliases": [
+      "Pascal language"
+    ]
+  },
+  {
+    "q": "Name a text editor or IDE",
+    "name": "Delphi",
+    "aliases": [
+      "Object Pascal"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Delphi",
+    "aliases": [
+      "Object Pascal"
+    ]
+  },
+  {
+    "q": "Name a text editor or IDE",
+    "name": "Visual Basic",
+    "aliases": [
+      "VB"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "Visual Basic",
+    "aliases": [
+      "VB"
+    ]
+  },
+  {
+    "q": "Name a database system",
+    "name": "PostgreSQL",
+    "aliases": [
+      "Postgres",
+      "Postgre"
+    ]
+  },
+  {
+    "q": "Name a database system",
+    "name": "MySQL",
+    "aliases": [
+      "My SQL"
+    ]
+  },
+  {
+    "q": "Name a database system",
+    "name": "SQLite",
+    "aliases": []
+  },
+  {
+    "q": "Name a database system",
+    "name": "MongoDB",
+    "aliases": [
+      "Mongo"
+    ]
+  },
+  {
+    "q": "Name a tech company",
+    "name": "MongoDB",
+    "aliases": [
+      "Mongo"
+    ]
+  },
+  {
+    "q": "Name a database system",
+    "name": "Redis",
+    "aliases": [
+      "Redis DB"
+    ]
+  },
+  {
+    "q": "Name a database system",
+    "name": "MariaDB",
+    "aliases": [
+      "Maria DB"
+    ]
+  },
+  {
+    "q": "Name a database system",
+    "name": "Cassandra",
+    "aliases": [
+      "Apache Cassandra"
+    ]
+  },
+  {
+    "q": "Name a database system",
+    "name": "Elasticsearch",
+    "aliases": [
+      "Elastic Search"
+    ]
+  },
+  {
+    "q": "Name a database system",
+    "name": "DynamoDB",
+    "aliases": [
+      "Amazon DynamoDB"
+    ]
+  },
+  {
+    "q": "Name a database system",
+    "name": "Neo4j",
+    "aliases": [
+      "Neo 4j"
+    ]
+  },
+  {
+    "q": "Name a database system",
+    "name": "CockroachDB",
+    "aliases": [
+      "Cockroach DB"
+    ]
+  },
+  {
+    "q": "Name a database system",
+    "name": "DuckDB",
+    "aliases": [
+      "Duck DB"
+    ]
+  },
+  {
+    "q": "Name a database system",
+    "name": "InfluxDB",
+    "aliases": [
+      "Influx DB"
+    ]
+  },
+  {
+    "q": "Name a systems tracing, profiling, or observability tool",
+    "name": "InfluxDB",
+    "aliases": [
+      "Influx DB"
+    ]
+  },
+  {
+    "q": "Name a database system",
+    "name": "ClickHouse",
+    "aliases": [
+      "Click House"
+    ]
+  },
+  {
+    "q": "Name a database system",
+    "name": "BigQuery",
+    "aliases": [
+      "Google BigQuery"
+    ]
+  },
+  {
+    "q": "Name a version control system",
+    "name": "Git",
+    "aliases": [
+      "Git version control"
+    ]
+  },
+  {
+    "q": "Name a version control system",
+    "name": "Subversion",
+    "aliases": [
+      "SVN",
+      "Apache Subversion"
+    ]
+  },
+  {
+    "q": "Name a version control system",
+    "name": "Mercurial",
+    "aliases": [
+      "Hg"
+    ]
+  },
+  {
+    "q": "Name a version control system",
+    "name": "Perforce",
+    "aliases": [
+      "P4"
+    ]
+  },
+  {
+    "q": "Name a version control system",
+    "name": "CVS",
+    "aliases": [
+      "Concurrent Versions System"
+    ]
+  },
+  {
+    "q": "Name a version control system",
+    "name": "Fossil",
+    "aliases": [
+      "Fossil SCM"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "Fossil",
+    "aliases": [
+      "Fossil SCM"
+    ]
+  },
+  {
+    "q": "Name a version control system",
+    "name": "Darcs",
+    "aliases": [
+      "Darcs SCM"
+    ]
+  },
+  {
+    "q": "Name a version control system",
+    "name": "Bazaar",
+    "aliases": [
+      "GNU Bazaar",
+      "bzr"
+    ]
+  },
+  {
+    "q": "Name a version control system",
+    "name": "Plastic SCM",
+    "aliases": [
+      "Unity Version Control"
+    ]
+  },
+  {
+    "q": "Name a version control system",
+    "name": "Pijul",
+    "aliases": [
+      "Pijul SCM"
+    ]
+  },
+  {
+    "q": "Name a CI/CD tool or pipeline",
+    "name": "GitHub Actions",
+    "aliases": [
+      "GitHub Action"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "GitHub Actions",
+    "aliases": [
+      "GitHub Action"
+    ]
+  },
+  {
+    "q": "Name a DevOps or container tool",
+    "name": "GitHub Actions",
+    "aliases": [
+      "GitHub Action"
+    ]
+  },
+  {
+    "q": "Name a CI/CD tool or pipeline",
+    "name": "GitLab CI",
+    "aliases": [
+      "GitLab CI/CD"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "GitLab CI",
+    "aliases": [
+      "GitLab CI/CD"
+    ]
+  },
+  {
+    "q": "Name a DevOps or container tool",
+    "name": "GitLab CI",
+    "aliases": [
+      "GitLab CI/CD"
+    ]
+  },
+  {
+    "q": "Name a CI/CD tool or pipeline",
+    "name": "CircleCI",
+    "aliases": [
+      "Circle CI"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "CircleCI",
+    "aliases": [
+      "Circle CI"
+    ]
+  },
+  {
+    "q": "Name a DevOps or container tool",
+    "name": "CircleCI",
+    "aliases": [
+      "Circle CI"
+    ]
+  },
+  {
+    "q": "Name a CI/CD tool or pipeline",
+    "name": "Jenkins",
+    "aliases": [
+      "Jenkins CI"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "Jenkins",
+    "aliases": [
+      "Jenkins CI"
+    ]
+  },
+  {
+    "q": "Name a DevOps or container tool",
+    "name": "Jenkins",
+    "aliases": [
+      "Jenkins CI"
+    ]
+  },
+  {
+    "q": "Name a CI/CD tool or pipeline",
+    "name": "Travis CI",
+    "aliases": [
+      "Travis"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "Travis CI",
+    "aliases": [
+      "Travis"
+    ]
+  },
+  {
+    "q": "Name a DevOps or container tool",
+    "name": "Travis CI",
+    "aliases": [
+      "Travis"
+    ]
+  },
+  {
+    "q": "Name a CI/CD tool or pipeline",
+    "name": "Azure Pipelines",
+    "aliases": [
+      "Azure DevOps Pipelines"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "Azure Pipelines",
+    "aliases": [
+      "Azure DevOps Pipelines"
+    ]
+  },
+  {
+    "q": "Name a CI/CD tool or pipeline",
+    "name": "Buildkite",
+    "aliases": [
+      "Buildkite CI"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "Buildkite",
+    "aliases": [
+      "Buildkite CI"
+    ]
+  },
+  {
+    "q": "Name a CI/CD tool or pipeline",
+    "name": "TeamCity",
+    "aliases": [
+      "JetBrains TeamCity"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "TeamCity",
+    "aliases": [
+      "JetBrains TeamCity"
+    ]
+  },
+  {
+    "q": "Name a DevOps or container tool",
+    "name": "TeamCity",
+    "aliases": [
+      "JetBrains TeamCity"
+    ]
+  },
+  {
+    "q": "Name a build tool",
+    "name": "Drone CI",
+    "aliases": [
+      "Drone"
+    ]
+  },
+  {
+    "q": "Name a software design pattern",
+    "name": "Facade",
+    "aliases": [
+      "Facade pattern"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "GraphQL",
+    "aliases": [
+      "Graph QL"
+    ]
+  },
+  {
+    "q": "Name a programming language",
+    "name": "GraphQL",
+    "aliases": [
+      "Graph QL"
+    ]
+  },
+  {
+    "q": "Name a software architecture or API style",
+    "name": "GraphQL",
+    "aliases": [
+      "Graph QL"
+    ]
+  },
+  {
+    "q": "Name a query language",
+    "name": "GraphQL",
+    "aliases": [
+      "Graph QL"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "gRPC",
+    "aliases": [
+      "Google RPC"
+    ]
+  },
+  {
+    "q": "Name a software architecture or API style",
+    "name": "gRPC",
+    "aliases": [
+      "Google RPC"
+    ]
+  },
+  {
+    "q": "Name a software architecture or API style",
+    "name": "Event sourcing",
+    "aliases": [
+      "Event-sourcing"
+    ]
+  }
+]

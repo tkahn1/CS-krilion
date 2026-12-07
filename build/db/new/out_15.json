@@ -1,0 +1,2971 @@
+[
+ {
+  "q": "Name an NP-hard optimization problem",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Traveling Salesman Problem|TSP|travelling salesman problem|traveling salesperson problem|TSP problem",
+    1
+   ],
+   [
+    "Knapsack problem|knapsack|0/1 knapsack",
+    1
+   ],
+   [
+    "Vertex cover|minimum vertex cover|vertex cover problem",
+    1
+   ],
+   [
+    "Set cover|minimum set cover|set cover problem",
+    1
+   ],
+   [
+    "Graph coloring|graph colouring|chromatic number|k-coloring|k-colouring",
+    1
+   ],
+   [
+    "Clique problem|maximum clique|max clique",
+    1
+   ],
+   [
+    "Independent set|maximum independent set|independent set problem",
+    1
+   ],
+   [
+    "Bin packing|bin packing problem",
+    1
+   ],
+   [
+    "Subset sum|subset sum problem",
+    1
+   ],
+   [
+    "MAX-SAT|maximum satisfiability|max satisfiability",
+    1
+   ],
+   [
+    "Hamiltonian cycle|Hamiltonian path|Hamiltonian circuit",
+    1
+   ],
+   [
+    "Steiner tree|Steiner tree problem|Steiner problem",
+    1
+   ],
+   [
+    "Facility location|facility location problem",
+    1
+   ],
+   [
+    "Job shop scheduling|JSSP|job shop",
+    2
+   ],
+   [
+    "Vehicle routing problem|VRP|vehicle routing",
+    2
+   ],
+   [
+    "Quadratic assignment problem|QAP",
+    2
+   ],
+   [
+    "Max cut|maximum cut",
+    2
+   ],
+   [
+    "Partition problem|number partitioning|set partitioning problem",
+    2
+   ],
+   [
+    "Dominating set|minimum dominating set",
+    2
+   ],
+   [
+    "Feedback vertex set|FVS",
+    2
+   ],
+   [
+    "Feedback arc set|FAS|minimum feedback arc set",
+    2
+   ],
+   [
+    "Graph bisection|minimum bisection|balanced cut",
+    2
+   ],
+   [
+    "Degree-constrained spanning tree|minimum degree spanning tree",
+    2
+   ],
+   [
+    "Shortest common supersequence|SCS",
+    2
+   ],
+   [
+    "Graph bandwidth|bandwidth minimization|bandwidth problem",
+    2
+   ],
+   [
+    "Capacitated vehicle routing problem|CVRP",
+    2
+   ],
+   [
+    "Open shop scheduling",
+    2
+   ],
+   [
+    "Flow shop scheduling|permutation flow shop|flowshop",
+    2
+   ],
+   [
+    "Makespan minimization|multiprocessor scheduling|P Cmax scheduling|identical machine scheduling",
+    2
+   ],
+   [
+    "Set packing|maximum set packing",
+    2
+   ],
+   [
+    "Exact cover|exact cover problem",
+    2
+   ],
+   [
+    "Cutting stock problem|cutting stock",
+    2
+   ],
+   [
+    "Integer programming|integer linear programming|ILP|IP",
+    2
+   ],
+   [
+    "Min-sum set cover|minimum sum set cover",
+    2
+   ],
+   [
+    "Steiner forest|Steiner forest problem",
+    3
+   ],
+   [
+    "Traveling tournament problem|TTP",
+    3
+   ],
+   [
+    "Orienteering problem|orienteering",
+    3
+   ],
+   [
+    "Prize-collecting Steiner tree|PCST",
+    3
+   ],
+   [
+    "k-median problem|k-median",
+    3
+   ],
+   [
+    "k-center problem|k-center",
+    3
+   ],
+   [
+    "Uncapacitated facility location|UFL|uncapacitated facility location problem",
+    3
+   ],
+   [
+    "Max k-cut|maximum k-cut|k-cut problem",
+    3
+   ],
+   [
+    "Densest k-subgraph|DkS|densest subgraph",
+    3
+   ],
+   [
+    "Maximum coverage problem|max coverage",
+    3
+   ],
+   [
+    "Generalized assignment problem|GAP",
+    3
+   ],
+   [
+    "Multiple knapsack problem|MKP",
+    3
+   ],
+   [
+    "Multidimensional knapsack|MDKP",
+    3
+   ],
+   [
+    "Quadratic knapsack problem|QKP",
+    3
+   ],
+   [
+    "Unrelated machine scheduling|R Cmax scheduling",
+    3
+   ],
+   [
+    "Weighted vertex cover|minimum weight vertex cover",
+    3
+   ],
+   [
+    "Hitting set|minimum hitting set",
+    3
+   ],
+   [
+    "Odd cycle transversal|OCT",
+    3
+   ],
+   [
+    "Multiway cut|multiway cut problem",
+    3
+   ],
+   [
+    "Minimum linear arrangement|MinLA|linear arrangement",
+    3
+   ],
+   [
+    "Linear ordering problem|LOP",
+    3
+   ],
+   [
+    "Graph partitioning|balanced graph partitioning|graph partition problem",
+    3
+   ],
+   [
+    "MAX 2-SAT|maximum 2-satisfiability",
+    3
+   ],
+   [
+    "Shortest vector problem|SVP",
+    3
+   ],
+   [
+    "Closest vector problem|CVP",
+    3
+   ],
+   [
+    "Minimum distance of a linear code|minimum distance problem|code minimum distance",
+    3
+   ],
+   [
+    "Rectilinear Steiner tree|rectilinear Steiner minimum tree|RSMT|Manhattan Steiner tree",
+    3
+   ],
+   [
+    "Euclidean Steiner tree|Steiner tree in the plane|Euclidean Steiner minimum tree",
+    3
+   ],
+   [
+    "k-means clustering|k-means",
+    3
+   ],
+   [
+    "Minimum weight triangulation|MWT",
+    3
+   ],
+   [
+    "Art gallery problem|art gallery",
+    3
+   ],
+   [
+    "Watchman route problem|watchman route",
+    4
+   ],
+   [
+    "Sparsest cut|sparsest cut problem",
+    4
+   ],
+   [
+    "Maximum induced subgraph|induced subgraph problem",
+    4
+   ],
+   [
+    "Multiple sequence alignment|MSA|sequence alignment multiple",
+    4
+   ],
+   [
+    "Maximum parsimony|parsimony|phylogenetic parsimony",
+    4
+   ],
+   [
+    "HP protein folding|HP model protein folding|protein folding",
+    4
+   ],
+   [
+    "Resource-constrained project scheduling|RCPSP",
+    4
+   ],
+   [
+    "Course timetabling|timetabling problem|timetabling",
+    4
+   ],
+   [
+    "Nurse rostering|nurse scheduling problem|nurse scheduling",
+    4
+   ],
+   [
+    "Container loading problem|container loading",
+    4
+   ],
+   [
+    "Two-dimensional strip packing|strip packing",
+    4
+   ],
+   [
+    "Rectangle packing|packing rectangles|rectangle packing problem",
+    4
+   ],
+   [
+    "Frequency assignment problem|channel assignment problem|channel assignment",
+    4
+   ],
+   [
+    "Graph sandwich problem|sandwich problem",
+    4
+   ],
+   [
+    "Correlation clustering|correlation clustering problem",
+    4
+   ],
+   [
+    "Cluster editing|cluster editing problem",
+    4
+   ],
+   [
+    "Minimum fill-in|minimum fill-in problem|triangulation of graph|graph triangulation",
+    4
+   ],
+   [
+    "Treewidth|treewidth computation",
+    4
+   ],
+   [
+    "Crossing number|graph crossing number",
+    4
+   ],
+   [
+    "Shortest common superstring|shortest superstring",
+    4
+   ],
+   [
+    "Minimum clique cover|clique cover",
+    4
+   ],
+   [
+    "Edge coloring|chromatic index|edge colouring",
+    5
+   ],
+   [
+    "Minimum makespan on uniform machines|uniform machine scheduling|Q Cmax scheduling",
+    5
+   ],
+   [
+    "Pathwidth|vertex separation",
+    5
+   ],
+   [
+    "Maximum agreement subtree|MAST",
+    5
+   ],
+   [
+    "Protein threading|threading problem",
+    5
+   ],
+   [
+    "Rectangle partition|minimum rectangle partition",
+    5
+   ],
+   [
+    "Minimum weight dominating set|weighted dominating set",
+    5
+   ],
+   [
+    "Maximum cut cover|max cut cover",
+    5
+   ],
+   [
+    "Covering array|covering arrays",
+    5
+   ],
+   [
+    "Cutwidth|cutwidth problem",
+    5
+   ],
+   [
+    "Graph homomorphism|homomorphism problem|H-coloring",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a game or puzzle proven computationally hard",
+  "hint": "NP-hard, PSPACE-hard or worse.",
+  "person": false,
+  "a": [
+   [
+    "Sudoku|generalized Sudoku|n by n Sudoku|Sudoku puzzle",
+    1
+   ],
+   [
+    "Tetris|Tetris game",
+    1
+   ],
+   [
+    "Minesweeper|minesweeper consistency|Minesweeper game",
+    1
+   ],
+   [
+    "Chess|generalized chess|n x n chess|chess game",
+    1
+   ],
+   [
+    "Go|game of Go|generalized Go|Weiqi|Baduk",
+    1
+   ],
+   [
+    "Checkers|draughts|English draughts",
+    1
+   ],
+   [
+    "Othello|Reversi",
+    1
+   ],
+   [
+    "Rubik's Cube|Rubik cube|Rubik's cube solving",
+    1
+   ],
+   [
+    "Super Mario Bros|Super Mario|Mario Bros|Super Mario Bros game",
+    1
+   ],
+   [
+    "Pac-Man",
+    1
+   ],
+   [
+    "Hex|generalized Hex|game of Hex",
+    1
+   ],
+   [
+    "Geography|generalized geography|undirected vertex geography|vertex geography",
+    2
+   ],
+   [
+    "Sliding puzzle|sliding block puzzle|15 puzzle|fifteen puzzle|sliding tile puzzle",
+    2
+   ],
+   [
+    "Sokoban|Sokoban puzzle",
+    2
+   ],
+   [
+    "Lemmings|Lemmings game",
+    2
+   ],
+   [
+    "Hashiwokakero|Hashi|Bridges puzzle|Hashi puzzle",
+    2
+   ],
+   [
+    "Kakuro|Kakuro puzzle|cross sums",
+    2
+   ],
+   [
+    "Nonogram|Picross|Hanjie|paint by numbers|griddlers",
+    2
+   ],
+   [
+    "Generalized tic-tac-toe|m,n,k-game",
+    2
+   ],
+   [
+    "Shogi|Japanese chess",
+    2
+   ],
+   [
+    "Game of the Amazons|Amazons|The Game of the Amazons",
+    2
+   ],
+   [
+    "Kayles|Dawson's Kayles",
+    2
+   ],
+   [
+    "Dots and Boxes|strings and coins",
+    2
+   ],
+   [
+    "Peg solitaire|peg solitaire puzzle",
+    2
+   ],
+   [
+    "Candy Crush|Candy Crush Saga",
+    2
+   ],
+   [
+    "Crossword|crossword puzzle|crossword construction|crosswords",
+    2
+   ],
+   [
+    "Light Up|Akari|Light Up puzzle",
+    2
+   ],
+   [
+    "Lights Out|Lights Out puzzle|lights out game",
+    3
+   ],
+   [
+    "Node Kayles",
+    3
+   ],
+   [
+    "Clobber|clobber game",
+    3
+   ],
+   [
+    "Konane|Konane game",
+    3
+   ],
+   [
+    "Havannah|Havannah game",
+    3
+   ],
+   [
+    "Phutball|Philosopher's Football",
+    3
+   ],
+   [
+    "Mastermind|Mastermind game|Mastermind code-breaking",
+    3
+   ],
+   [
+    "Battleship|Battleship game",
+    3
+   ],
+   [
+    "Heyawake|Heyawake puzzle",
+    3
+   ],
+   [
+    "Slitherlink|Slitherlink puzzle",
+    3
+   ],
+   [
+    "Numberlink|Flow Free|Numberlink puzzle",
+    3
+   ],
+   [
+    "Nurikabe|Nurikabe puzzle",
+    3
+   ],
+   [
+    "Hitori|Hitori puzzle",
+    3
+   ],
+   [
+    "Rush Hour|Rush Hour puzzle|Rush Hour game",
+    3
+   ],
+   [
+    "Pebble game|pebbling game|black pebbling|pebbling",
+    3
+   ],
+   [
+    "Donkey Kong|Donkey Kong game",
+    3
+   ],
+   [
+    "Train tracks|Train Tracks puzzle|railroad puzzle|Rail puzzle",
+    3
+   ],
+   [
+    "Sprouts|Sprouts game",
+    4
+   ],
+   [
+    "Shannon switching game|Shannon switching",
+    4
+   ],
+   [
+    "Cops and robbers|cops and robbers game|cops and robbers graph game",
+    4
+   ],
+   [
+    "Fillomino|Fillomino puzzle",
+    4
+   ],
+   [
+    "Shikaku|Shikaku puzzle|Divide by squares",
+    4
+   ],
+   [
+    "Tents|Tents puzzle|Tents and trees",
+    4
+   ],
+   [
+    "Pipe puzzle|Pipes puzzle",
+    4
+   ],
+   [
+    "Clobber variants|generalized clobber",
+    4
+   ],
+   [
+    "Hanabi|Hanabi card game",
+    4
+   ],
+   [
+    "Sudoku variants|Killer Sudoku|Sudoku variant",
+    4
+   ],
+   [
+    "Mahjong solitaire",
+    4
+   ],
+   [
+    "Bridge card game|contract bridge|bridge",
+    4
+   ],
+   [
+    "Cram|Cram game",
+    5
+   ],
+   [
+    "Chomp|generalized Chomp|Chomp game",
+    5
+   ],
+   [
+    "Snakes and ladders|snakes and ladders game",
+    5
+   ],
+   [
+    "Tic-tac-toe on large boards|Gomoku|Gomoku game",
+    5
+   ],
+   [
+    "Dominoes|domino tiling game",
+    5
+   ],
+   [
+    "Kriegspiel|Kriegspiel game",
+    5
+   ],
+   [
+    "Qubic|Quixo",
+    5
+   ],
+   [
+    "Reversi variants|Abalone|Abalone game",
+    5
+   ],
+   [
+    "Hunt the Wumpus|Wumpus",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a complete problem for a class other than NP",
+  "hint": "P-complete, PSPACE-complete, #P-complete, PPAD-complete...",
+  "person": false,
+  "a": [
+   [
+    "TQBF|True Quantified Boolean Formula|QBF|quantified Boolean formula|quantified SAT",
+    2
+   ],
+   [
+    "Circuit value problem|CVP|circuit evaluation|circuit evaluation problem|monotone circuit value problem",
+    3
+   ],
+   [
+    "Permanent|matrix permanent|permanent of a matrix",
+    2
+   ],
+   [
+    "#SAT|sharp SAT|counting satisfying assignments|model counting",
+    2
+   ],
+   [
+    "Nash equilibrium|2-player Nash equilibrium|bimatrix Nash equilibrium|Nash",
+    2
+   ],
+   [
+    "Generalized geography|geography game|undirected generalized geography",
+    3
+   ],
+   [
+    "Generalized Hex|Hex game",
+    3
+   ],
+   [
+    "Monotone circuit value|MCVP",
+    3
+   ],
+   [
+    "Horn-SAT|Horn satisfiability",
+    3
+   ],
+   [
+    "Path systems|path system accessibility|path system problem",
+    4
+   ],
+   [
+    "Linear programming feasibility|LP feasibility|linear programming|LP",
+    3
+   ],
+   [
+    "Ordered depth-first search|lexicographically first depth-first search|lex-first DFS|ordered DFS",
+    4
+   ],
+   [
+    "Unit resolution|unit propagation|unit resolution problem",
+    4
+   ],
+   [
+    "Alternating graph accessibility|alternating graph reachability|GAP|alternating reachability",
+    4
+   ],
+   [
+    "Generalized Chess|n by n chess|EXPTIME-complete chess",
+    4
+   ],
+   [
+    "Planning problem|STRIPS planning|PSPACE planning|STRIPS",
+    3
+   ],
+   [
+    "Regular expression equivalence|regex equivalence|regular expression inequivalence",
+    3
+   ],
+   [
+    "NFA universality|NFA universality problem",
+    4
+   ],
+   [
+    "NFA equivalence|NFA equivalence problem",
+    4
+   ],
+   [
+    "Context-sensitive language membership|linear bounded automaton acceptance|LBA acceptance",
+    4
+   ],
+   [
+    "DFA intersection emptiness|intersection emptiness of DFAs|DFA intersection",
+    4
+   ],
+   [
+    "Token sliding|token sliding problem|token sliding on graphs",
+    4
+   ],
+   [
+    "Sperner's lemma|Sperner|Sperner problem",
+    4
+   ],
+   [
+    "Brouwer fixed point|Brouwer",
+    4
+   ],
+   [
+    "Nondeterministic constraint logic|NCL|constraint logic",
+    5
+   ],
+   [
+    "Local Max-Cut|max-cut local search",
+    3
+   ],
+   [
+    "Counting perfect matchings|#PM|perfect matchings counting|#perfect matchings",
+    3
+   ],
+   [
+    "Counting independent sets|#independent sets|#IS",
+    4
+   ],
+   [
+    "Counting graph colorings|#colorings|counting colourings|#graph colorings",
+    4
+   ],
+   [
+    "Counting Hamiltonian cycles|#Hamiltonian cycles",
+    5
+   ],
+   [
+    "Network reliability|reliability problem|two-terminal reliability",
+    4
+   ],
+   [
+    "Volume of a polytope|polytope volume|volume computation",
+    5
+   ],
+   [
+    "Halting problem|Halting|Turing halting problem",
+    1
+   ],
+   [
+    "Post correspondence problem|PCP|Post's correspondence problem",
+    3
+   ],
+   [
+    "Domino problem|Wang tiles|tiling problem|Wang tiling",
+    5
+   ],
+   [
+    "Hilbert's tenth problem|Diophantine equations|Hilbert tenth problem",
+    5
+   ],
+   [
+    "Membership problem for context-free grammars|CFG membership|CYK membership",
+    4
+   ],
+   [
+    "Parity games|parity game",
+    5
+   ],
+   [
+    "Simple stochastic games|SSG|simple stochastic game",
+    5
+   ],
+   [
+    "Pigeonhole principle|pigeonhole problem|PPP",
+    5
+   ],
+   [
+    "Petri net coverability|coverability problem|Petri net reachability",
+    5
+   ],
+   [
+    "Reachability in Petri nets|Petri nets|Petri net problem",
+    5
+   ],
+   [
+    "Quantified Boolean formula with bounded alternation|QBF alternation",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a probability distribution",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Normal distribution|Gaussian|Gaussian distribution|bell curve|normal",
+    1
+   ],
+   [
+    "Uniform distribution|uniform|rectangular distribution",
+    1
+   ],
+   [
+    "Binomial distribution|binomial",
+    1
+   ],
+   [
+    "Poisson distribution|Poisson",
+    1
+   ],
+   [
+    "Exponential distribution|exponential",
+    1
+   ],
+   [
+    "Bernoulli distribution|Bernoulli",
+    1
+   ],
+   [
+    "Geometric distribution|geometric",
+    1
+   ],
+   [
+    "Beta distribution|beta",
+    1
+   ],
+   [
+    "Gamma distribution|gamma",
+    1
+   ],
+   [
+    "Chi-squared distribution|chi-square|chi-squared",
+    1
+   ],
+   [
+    "Student's t distribution|Student t|t distribution",
+    1
+   ],
+   [
+    "Cauchy distribution|Cauchy|Cauchy-Lorentz",
+    1
+   ],
+   [
+    "Log-normal distribution|lognormal",
+    1
+   ],
+   [
+    "Laplace distribution|Laplace|double exponential distribution",
+    1
+   ],
+   [
+    "Multinomial distribution|multinomial",
+    1
+   ],
+   [
+    "Pareto distribution|Pareto",
+    1
+   ],
+   [
+    "Weibull distribution|Weibull",
+    1
+   ],
+   [
+    "Dirichlet distribution|Dirichlet",
+    1
+   ],
+   [
+    "Hypergeometric distribution|hypergeometric",
+    1
+   ],
+   [
+    "Negative binomial distribution|negative binomial|Pascal distribution",
+    1
+   ],
+   [
+    "Zipf distribution|Zipf|Zipf's law|zipfian",
+    1
+   ],
+   [
+    "F distribution|Fisher-Snedecor distribution|Snedecor",
+    2
+   ],
+   [
+    "Logistic distribution|logistic",
+    2
+   ],
+   [
+    "Gumbel distribution|Gumbel|extreme value distribution type I",
+    2
+   ],
+   [
+    "Rayleigh distribution|Rayleigh",
+    2
+   ],
+   [
+    "Triangular distribution|triangular",
+    2
+   ],
+   [
+    "Discrete uniform distribution|discrete uniform",
+    2
+   ],
+   [
+    "Categorical distribution|categorical|multinoulli",
+    2
+   ],
+   [
+    "Inverse gamma distribution|inverse-gamma",
+    2
+   ],
+   [
+    "Wishart distribution|Wishart",
+    2
+   ],
+   [
+    "Multivariate normal distribution|multivariate Gaussian|MVN|multivariate normal",
+    2
+   ],
+   [
+    "Erlang distribution|Erlang",
+    2
+   ],
+   [
+    "Maxwell-Boltzmann distribution|Maxwell distribution|Maxwell",
+    2
+   ],
+   [
+    "Half-normal distribution|half normal",
+    2
+   ],
+   [
+    "Beta-binomial distribution|beta binomial",
+    2
+   ],
+   [
+    "von Mises distribution|von Mises|circular normal",
+    2
+   ],
+   [
+    "Skew-normal distribution|skew normal",
+    2
+   ],
+   [
+    "Benford distribution|Benford's law|Benford",
+    2
+   ],
+   [
+    "Kumaraswamy distribution|Kumaraswamy",
+    2
+   ],
+   [
+    "Stable distribution|alpha-stable distribution",
+    2
+   ],
+   [
+    "Levy distribution|Levy",
+    2
+   ],
+   [
+    "Inverse Gaussian distribution|inverse Gaussian|Wald distribution",
+    2
+   ],
+   [
+    "Gompertz distribution|Gompertz",
+    2
+   ],
+   [
+    "Frechet distribution|Frechet",
+    2
+   ],
+   [
+    "Generalized extreme value distribution|GEV|generalized extreme value",
+    2
+   ],
+   [
+    "Truncated normal distribution|truncated Gaussian",
+    2
+   ],
+   [
+    "Dirichlet-multinomial distribution|Dirichlet multinomial|Polya urn distribution",
+    2
+   ],
+   [
+    "Wrapped normal distribution|wrapped Gaussian",
+    2
+   ],
+   [
+    "Gaussian mixture|mixture of Gaussians|Gaussian mixture model",
+    2
+   ],
+   [
+    "Dirac distribution|Dirac delta|degenerate distribution|point mass",
+    2
+   ],
+   [
+    "Hypoexponential distribution|hypoexponential",
+    3
+   ],
+   [
+    "Phase-type distribution",
+    3
+   ],
+   [
+    "Lomax distribution|Pareto type II",
+    3
+   ],
+   [
+    "Burr distribution|Burr XII|Burr type XII",
+    3
+   ],
+   [
+    "Kolmogorov distribution|Kolmogorov-Smirnov distribution|KS distribution",
+    3
+   ],
+   [
+    "Tracy-Widom distribution|Tracy Widom",
+    3
+   ],
+   [
+    "Marchenko-Pastur distribution|Marchenko Pastur|Marchenko-Pastur law",
+    3
+   ],
+   [
+    "Wigner semicircle distribution|semicircle|Wigner semicircle",
+    3
+   ],
+   [
+    "Gaussian process|GP",
+    3
+   ],
+   [
+    "Dirichlet process|DP",
+    3
+   ],
+   [
+    "Yule-Simon distribution|Yule-Simon",
+    3
+   ],
+   [
+    "Ewens distribution|Ewens sampling formula|Ewens",
+    3
+   ],
+   [
+    "Mallows model|Mallows distribution",
+    3
+   ],
+   [
+    "Boltzmann distribution|Gibbs distribution|Gibbs measure",
+    3
+   ],
+   [
+    "Rademacher distribution|Rademacher",
+    3
+   ],
+   [
+    "Dagum distribution|Dagum",
+    3
+   ],
+   [
+    "Johnson SU distribution|Johnson SU|Johnson distribution",
+    3
+   ],
+   [
+    "Johnson SB distribution|Johnson SB",
+    3
+   ],
+   [
+    "Tukey lambda distribution|Tukey lambda",
+    3
+   ],
+   [
+    "Rice distribution|Rician distribution|Rice",
+    3
+   ],
+   [
+    "Nakagami distribution|Nakagami",
+    3
+   ],
+   [
+    "Noncentral chi-squared distribution|noncentral chi-square",
+    3
+   ],
+   [
+    "Noncentral t distribution|noncentral t",
+    3
+   ],
+   [
+    "Noncentral F distribution|noncentral F",
+    3
+   ],
+   [
+    "Skellam distribution|Skellam",
+    3
+   ],
+   [
+    "Conway-Maxwell-Poisson distribution|COM-Poisson|Conway Maxwell Poisson",
+    3
+   ],
+   [
+    "Zero-inflated Poisson distribution|ZIP|zero-inflated Poisson",
+    3
+   ],
+   [
+    "Plackett-Luce model|Plackett-Luce",
+    4
+   ],
+   [
+    "Ising model|Ising distribution|Ising",
+    4
+   ],
+   [
+    "Pitman-Yor process|Pitman-Yor",
+    4
+   ],
+   [
+    "Generalized inverse Gaussian distribution|GIG|generalized inverse Gaussian",
+    4
+   ],
+   [
+    "Normal inverse Gaussian distribution|NIG|generalized hyperbolic distribution|hyperbolic distribution",
+    4
+   ],
+   [
+    "Variance-gamma distribution|VG",
+    4
+   ],
+   [
+    "Asymmetric Laplace distribution|asymmetric Laplace",
+    4
+   ],
+   [
+    "Beta prime distribution|beta prime|inverted beta distribution",
+    4
+   ],
+   [
+    "Kent distribution|Kent",
+    4
+   ],
+   [
+    "Bingham distribution|Bingham",
+    4
+   ],
+   [
+    "Watson distribution|Watson",
+    4
+   ],
+   [
+    "von Mises-Fisher distribution|von Mises Fisher|vMF|Fisher distribution",
+    4
+   ],
+   [
+    "Hyperbolic secant distribution|hyperbolic secant",
+    4
+   ],
+   [
+    "Generalized Pareto distribution|GPD|generalized Pareto",
+    4
+   ],
+   [
+    "Generalized gamma distribution|generalized gamma",
+    4
+   ],
+   [
+    "Coxian distribution|Cox distribution",
+    4
+   ],
+   [
+    "Hotelling T-squared distribution|Hotelling T2|Hotelling T-squared",
+    4
+   ],
+   [
+    "Wilks' lambda distribution|Wilks lambda|Wilks",
+    4
+   ],
+   [
+    "Logarithmic distribution|logarithmic series distribution|log-series distribution",
+    4
+   ],
+   [
+    "Pearson distribution|Pearson system",
+    4
+   ],
+   [
+    "Tweedie distribution|Tweedie",
+    4
+   ],
+   [
+    "Exponential power distribution|generalized normal distribution|generalized error distribution",
+    4
+   ],
+   [
+    "Irwin-Hall distribution|Irwin Hall",
+    4
+   ],
+   [
+    "Beta-geometric distribution|beta geometric",
+    4
+   ],
+   [
+    "Gauss-Kuzmin distribution|Gauss-Kuzmin",
+    4
+   ],
+   [
+    "Hyperexponential distribution|hyper-exponential",
+    4
+   ],
+   [
+    "Matrix normal distribution|matrix Gaussian",
+    4
+   ],
+   [
+    "Multivariate t distribution|multivariate Student t",
+    5
+   ],
+   [
+    "Inverse Wishart distribution|inverse Wishart",
+    5
+   ],
+   [
+    "Mittag-Leffler distribution|Mittag-Leffler",
+    5
+   ],
+   [
+    "Wallenius noncentral hypergeometric distribution|Wallenius",
+    5
+   ],
+   [
+    "Fisher noncentral hypergeometric distribution|Fisher's noncentral hypergeometric",
+    5
+   ],
+   [
+    "Poisson-binomial distribution|Poisson binomial",
+    5
+   ],
+   [
+    "Hoyt distribution|Hoyt",
+    5
+   ],
+   [
+    "Suzuki distribution|Suzuki",
+    5
+   ],
+   [
+    "Log-logistic distribution|log logistic|Fisk distribution|Fisk",
+    5
+   ],
+   [
+    "Kappa distribution|Kappa",
+    5
+   ],
+   [
+    "Wakeby distribution|Wakeby",
+    5
+   ],
+   [
+    "Yule distribution|Yule",
+    5
+   ],
+   [
+    "Beta-negative binomial distribution|beta negative binomial",
+    5
+   ],
+   [
+    "Slash distribution|slash",
+    5
+   ],
+   [
+    "Bates distribution|Bates",
+    5
+   ],
+   [
+    "Lindley distribution|Lindley",
+    5
+   ],
+   [
+    "Sichel distribution|Sichel",
+    5
+   ],
+   [
+    "Beta-Bernoulli distribution|beta Bernoulli",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a concept from linear algebra",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Vector|vectors",
+    1
+   ],
+   [
+    "Matrix|matrices",
+    1
+   ],
+   [
+    "Determinant|determinants",
+    1
+   ],
+   [
+    "Eigenvalue|eigenvalues|eigenvalue problem",
+    1
+   ],
+   [
+    "Eigenvector|eigenvectors",
+    1
+   ],
+   [
+    "Basis|basis vectors|vector basis",
+    1
+   ],
+   [
+    "Dimension|dimension of a vector space|vector space dimension",
+    1
+   ],
+   [
+    "Rank|matrix rank",
+    1
+   ],
+   [
+    "Span|linear span",
+    1
+   ],
+   [
+    "Inverse matrix|matrix inverse|inverse",
+    1
+   ],
+   [
+    "Transpose|matrix transpose",
+    1
+   ],
+   [
+    "Identity matrix|identity|unit matrix",
+    1
+   ],
+   [
+    "Linear independence|linearly independent|linear dependence",
+    1
+   ],
+   [
+    "Kernel|null space|kernel of a linear map",
+    1
+   ],
+   [
+    "Image|range|image of a linear map",
+    1
+   ],
+   [
+    "Subspace|vector subspace|linear subspace",
+    1
+   ],
+   [
+    "Linear map|linear transformation|linear mapping",
+    1
+   ],
+   [
+    "Dot product|inner product|scalar product",
+    1
+   ],
+   [
+    "Cross product|vector product",
+    1
+   ],
+   [
+    "Orthogonal|orthogonality",
+    1
+   ],
+   [
+    "Orthonormal basis|orthonormal",
+    1
+   ],
+   [
+    "Norm|vector norm",
+    1
+   ],
+   [
+    "Trace|matrix trace",
+    1
+   ],
+   [
+    "Diagonal matrix|diagonal",
+    1
+   ],
+   [
+    "Symmetric matrix|symmetric",
+    1
+   ],
+   [
+    "Orthogonal matrix",
+    1
+   ],
+   [
+    "Singular value decomposition|SVD",
+    1
+   ],
+   [
+    "Eigendecomposition|eigenvalue decomposition|spectral decomposition",
+    1
+   ],
+   [
+    "Gaussian elimination|row reduction|Gauss elimination",
+    1
+   ],
+   [
+    "Gauss-Jordan elimination|Gauss-Jordan|reduced row echelon form|RREF|row echelon form",
+    1
+   ],
+   [
+    "LU decomposition|LU factorization|LU",
+    1
+   ],
+   [
+    "QR decomposition|QR factorization|QR",
+    1
+   ],
+   [
+    "Cholesky decomposition|Cholesky factorization|Cholesky",
+    1
+   ],
+   [
+    "Positive definite matrix|positive-definite",
+    1
+   ],
+   [
+    "Hermitian matrix|Hermitian|self-adjoint",
+    1
+   ],
+   [
+    "Unitary matrix|unitary",
+    1
+   ],
+   [
+    "Projection|orthogonal projection|projection matrix",
+    1
+   ],
+   [
+    "Pseudoinverse|Moore-Penrose inverse|generalized inverse|Moore Penrose",
+    1
+   ],
+   [
+    "Matrix multiplication|product of matrices",
+    1
+   ],
+   [
+    "Vector space|linear space",
+    1
+   ],
+   [
+    "Scalar|scalar multiplication",
+    1
+   ],
+   [
+    "Cramer's rule|Cramer",
+    1
+   ],
+   [
+    "Least squares|linear least squares",
+    1
+   ],
+   [
+    "Linear system|system of linear equations|linear equations|Ax=b",
+    1
+   ],
+   [
+    "Jordan normal form|Jordan canonical form|Jordan form|JNF|Jordan block",
+    2
+   ],
+   [
+    "Characteristic polynomial|char poly|characteristic equation",
+    2
+   ],
+   [
+    "Minimal polynomial|minimal polynomial of a matrix",
+    2
+   ],
+   [
+    "Cayley-Hamilton theorem|Cayley Hamilton",
+    2
+   ],
+   [
+    "Spectral theorem|spectral",
+    2
+   ],
+   [
+    "Gram-Schmidt process|Gram-Schmidt",
+    2
+   ],
+   [
+    "Rayleigh quotient|Rayleigh",
+    2
+   ],
+   [
+    "Kronecker product|tensor product of matrices|Kronecker",
+    2
+   ],
+   [
+    "Hadamard product|elementwise product|Schur product|entrywise product",
+    2
+   ],
+   [
+    "Schur decomposition|Schur form|Schur",
+    2
+   ],
+   [
+    "Frobenius norm|Frobenius",
+    2
+   ],
+   [
+    "Operator norm|spectral norm|induced norm",
+    2
+   ],
+   [
+    "Condition number|matrix condition number",
+    2
+   ],
+   [
+    "Nullity",
+    2
+   ],
+   [
+    "Row space",
+    2
+   ],
+   [
+    "Column space|range of a matrix",
+    2
+   ],
+   [
+    "Permutation matrix|permutation",
+    2
+   ],
+   [
+    "Elementary matrix|elementary row operation",
+    2
+   ],
+   [
+    "Triangular matrix|upper triangular|lower triangular",
+    2
+   ],
+   [
+    "Idempotent matrix|idempotent",
+    2
+   ],
+   [
+    "Nilpotent matrix|nilpotent",
+    2
+   ],
+   [
+    "Similar matrices|similarity|similarity transformation",
+    2
+   ],
+   [
+    "Diagonalization|diagonalizable matrix",
+    2
+   ],
+   [
+    "Algebraic multiplicity|geometric multiplicity",
+    2
+   ],
+   [
+    "Invariant subspace",
+    2
+   ],
+   [
+    "Direct sum|direct sum of subspaces",
+    2
+   ],
+   [
+    "Quotient space|quotient vector space",
+    2
+   ],
+   [
+    "Dual space|dual vector space|dual basis",
+    2
+   ],
+   [
+    "Bilinear form|bilinear",
+    2
+   ],
+   [
+    "Quadratic form|quadratic",
+    2
+   ],
+   [
+    "Sesquilinear form|Hermitian form",
+    2
+   ],
+   [
+    "Gram matrix|Gramian|Gram",
+    2
+   ],
+   [
+    "Vandermonde matrix|Vandermonde",
+    2
+   ],
+   [
+    "Toeplitz matrix|Toeplitz",
+    2
+   ],
+   [
+    "Hankel matrix|Hankel",
+    2
+   ],
+   [
+    "Circulant matrix|circulant",
+    2
+   ],
+   [
+    "Hilbert matrix|Hilbert",
+    2
+   ],
+   [
+    "Householder transformation|Householder reflection|Householder",
+    2
+   ],
+   [
+    "Givens rotation|Givens",
+    2
+   ],
+   [
+    "Power iteration|power method",
+    2
+   ],
+   [
+    "Krylov subspace|Krylov",
+    2
+   ],
+   [
+    "Lanczos algorithm|Lanczos",
+    2
+   ],
+   [
+    "Arnoldi iteration|Arnoldi",
+    2
+   ],
+   [
+    "Conjugate gradient method|conjugate gradient|CG",
+    2
+   ],
+   [
+    "Matrix exponential|exponential of a matrix",
+    2
+   ],
+   [
+    "Matrix logarithm|logarithm of a matrix",
+    2
+   ],
+   [
+    "Matrix square root|square root of a matrix",
+    2
+   ],
+   [
+    "Polar decomposition|polar",
+    2
+   ],
+   [
+    "Block matrix",
+    2
+   ],
+   [
+    "Adjugate|adjugate matrix|classical adjoint|adjoint matrix",
+    2
+   ],
+   [
+    "Cofactor|cofactor expansion|cofactor matrix",
+    2
+   ],
+   [
+    "Sylvester's law of inertia|Sylvester law|law of inertia|inertia",
+    2
+   ],
+   [
+    "Sylvester equation|Sylvester's equation",
+    2
+   ],
+   [
+    "Lyapunov equation|Lyapunov",
+    2
+   ],
+   [
+    "Rotation matrix|rotation",
+    2
+   ],
+   [
+    "Reflection matrix|reflection",
+    2
+   ],
+   [
+    "Shear matrix|shear",
+    2
+   ],
+   [
+    "Change of basis|change-of-basis matrix",
+    2
+   ],
+   [
+    "Coordinate vector|coordinates",
+    2
+   ],
+   [
+    "Linear functional|functional|linear form",
+    2
+   ],
+   [
+    "Hyperplane",
+    2
+   ],
+   [
+    "Matrix norm|norm of a matrix",
+    2
+   ],
+   [
+    "Rank-nullity theorem|rank-nullity",
+    2
+   ],
+   [
+    "Fundamental theorem of linear algebra|fundamental theorem",
+    2
+   ],
+   [
+    "Spectrum|spectrum of a matrix",
+    2
+   ],
+   [
+    "Spectral radius",
+    2
+   ],
+   [
+    "Gershgorin circle theorem|Gershgorin|Gerschgorin",
+    2
+   ],
+   [
+    "Courant-Fischer theorem|min-max theorem|Courant Fischer",
+    2
+   ],
+   [
+    "Perron-Frobenius theorem|Perron Frobenius|Perron",
+    2
+   ],
+   [
+    "Sherman-Morrison formula|Sherman Morrison",
+    2
+   ],
+   [
+    "Woodbury matrix identity|Woodbury",
+    2
+   ],
+   [
+    "Schur complement",
+    2
+   ],
+   [
+    "Matrix factorization|factorization",
+    2
+   ],
+   [
+    "Tensor|tensors",
+    2
+   ],
+   [
+    "Multilinear map|multilinear",
+    2
+   ],
+   [
+    "Wedge product|exterior product|exterior algebra",
+    2
+   ],
+   [
+    "Adjacency matrix|adjacency",
+    2
+   ],
+   [
+    "Incidence matrix|incidence",
+    2
+   ],
+   [
+    "Graph Laplacian|Laplacian|Laplacian matrix",
+    2
+   ],
+   [
+    "Covariance matrix|covariance",
+    2
+   ],
+   [
+    "Hilbert space",
+    2
+   ],
+   [
+    "Banach space|Banach",
+    2
+   ],
+   [
+    "Jacobian matrix|Jacobian",
+    2
+   ],
+   [
+    "Hessian matrix|Hessian",
+    2
+   ],
+   [
+    "Cauchy-Schwarz inequality|Cauchy Schwarz",
+    2
+   ],
+   [
+    "Dual norm",
+    3
+   ],
+   [
+    "Matrix pencil|pencil",
+    3
+   ],
+   [
+    "Generalized eigenvalue problem|generalized eigenvalue",
+    3
+   ],
+   [
+    "Jacobi eigenvalue algorithm|Jacobi rotation|Jacobi method",
+    3
+   ],
+   [
+    "QR algorithm|QR iteration|Francis QR",
+    3
+   ],
+   [
+    "Bidiagonalization|bidiagonal matrix",
+    3
+   ],
+   [
+    "Hessenberg matrix|Hessenberg form|upper Hessenberg",
+    3
+   ],
+   [
+    "Tridiagonal matrix|tridiagonal|tridiagonal system",
+    3
+   ],
+   [
+    "Companion matrix|companion",
+    3
+   ],
+   [
+    "Sylvester matrix|Sylvester",
+    3
+   ],
+   [
+    "Commuting matrices|commutation|simultaneous diagonalization",
+    3
+   ],
+   [
+    "Positive semidefinite matrix|PSD|positive semidefinite",
+    3
+   ],
+   [
+    "Totally positive matrix|totally positive",
+    3
+   ],
+   [
+    "M-matrix",
+    3
+   ],
+   [
+    "Stochastic matrix|Markov matrix|column stochastic|row stochastic",
+    3
+   ],
+   [
+    "Doubly stochastic matrix|doubly stochastic|Birkhoff",
+    3
+   ],
+   [
+    "Hadamard matrix|Hadamard",
+    3
+   ],
+   [
+    "Pascal matrix|Pascal",
+    3
+   ],
+   [
+    "Cauchy matrix|Cauchy",
+    3
+   ],
+   [
+    "Sparse matrix|sparse",
+    3
+   ],
+   [
+    "Banded matrix|band matrix|band",
+    3
+   ],
+   [
+    "Block diagonal matrix|block-diagonal",
+    3
+   ],
+   [
+    "Kronecker sum",
+    3
+   ],
+   [
+    "Restricted isometry property|RIP",
+    3
+   ],
+   [
+    "Low-rank approximation",
+    3
+   ],
+   [
+    "Matrix completion|low-rank matrix completion",
+    3
+   ],
+   [
+    "Eckart-Young theorem|Eckart Young",
+    3
+   ],
+   [
+    "Nonnegative matrix factorization|NMF",
+    3
+   ],
+   [
+    "Matrix sign function|matrix sign",
+    3
+   ],
+   [
+    "Hermite normal form|Hermite normal|HNF",
+    3
+   ],
+   [
+    "Smith normal form|Smith normal|SNF",
+    3
+   ],
+   [
+    "Rational canonical form|Frobenius normal form|Frobenius form",
+    3
+   ],
+   [
+    "Weyl's inequality|Weyl",
+    3
+   ],
+   [
+    "Cauchy interlacing theorem|interlacing",
+    3
+   ],
+   [
+    "Ky Fan theorem|Ky Fan",
+    3
+   ],
+   [
+    "Hoffman-Wielandt theorem|Hoffman Wielandt",
+    3
+   ],
+   [
+    "Quaternion|quaternions",
+    3
+   ],
+   [
+    "Transition matrix|Markov chain transition matrix",
+    3
+   ],
+   [
+    "Fredholm alternative|Fredholm",
+    3
+   ],
+   [
+    "Jordan-Chevalley decomposition|Jordan Chevalley",
+    3
+   ],
+   [
+    "Lie algebra|Lie bracket",
+    3
+   ],
+   [
+    "Clifford algebra|geometric algebra",
+    3
+   ],
+   [
+    "Grassmannian|Grassmann manifold|Grassmann",
+    3
+   ],
+   [
+    "Stiefel manifold|Stiefel",
+    3
+   ],
+   [
+    "Cayley transform|Cayley",
+    3
+   ],
+   [
+    "Tensor rank|CP rank|canonical polyadic decomposition|CP decomposition",
+    3
+   ],
+   [
+    "Tucker decomposition|HOSVD|higher-order SVD",
+    3
+   ],
+   [
+    "Tensor train decomposition|tensor-train|TT decomposition",
+    3
+   ],
+   [
+    "Subspace iteration|simultaneous iteration|orthogonal iteration",
+    3
+   ],
+   [
+    "Vectorization|vec operator|vec",
+    3
+   ],
+   [
+    "Matrix-tree theorem|Kirchhoff matrix-tree theorem|Kirchhoff theorem",
+    3
+   ],
+   [
+    "Precision matrix|concentration matrix",
+    3
+   ],
+   [
+    "Alternating form|alternating bilinear form",
+    3
+   ],
+   [
+    "Symplectic matrix|symplectic form|symplectic",
+    3
+   ],
+   [
+    "Wronskian|Wronskian determinant",
+    3
+   ],
+   [
+    "Schur product theorem",
+    3
+   ],
+   [
+    "Kronecker canonical form|Kronecker canonical",
+    3
+   ],
+   [
+    "Weyr canonical form|Weyr form|Weyr",
+    3
+   ],
+   [
+    "Plucker coordinates|Plucker",
+    3
+   ],
+   [
+    "Berkowitz algorithm|Berkowitz",
+    3
+   ],
+   [
+    "Faddeev-LeVerrier algorithm|Faddeev LeVerrier",
+    3
+   ],
+   [
+    "Bareiss algorithm|Bareiss",
+    3
+   ],
+   [
+    "Strassen algorithm|Strassen",
+    3
+   ],
+   [
+    "Coppersmith-Winograd algorithm|Coppersmith-Winograd|CW algorithm",
+    3
+   ],
+   [
+    "Matrix multiplication exponent|omega",
+    3
+   ],
+   [
+    "Schur-Weyl duality|Schur-Weyl",
+    3
+   ],
+   [
+    "Bauer-Fike theorem|Bauer Fike",
+    3
+   ],
+   [
+    "Balancing a matrix|matrix balancing|balancing",
+    3
+   ],
+   [
+    "Lidskii theorem|Lidskii",
+    3
+   ],
+   [
+    "Mirsky's theorem|Mirsky",
+    3
+   ],
+   [
+    "Wilkinson shift|Wilkinson",
+    4
+   ],
+   [
+    "Krein-Milman theorem|Krein-Milman",
+    4
+   ],
+   [
+    "Frobenius inner product",
+    4
+   ],
+   [
+    "Hadamard inequality|Hadamard's inequality",
+    4
+   ],
+   [
+    "Schur-Cohn test|Schur-Cohn",
+    4
+   ],
+   [
+    "Banach algebra|C*-algebra|C-star algebra",
+    4
+   ],
+   [
+    "Kernel trick|reproducing kernel|RKHS",
+    4
+   ],
+   [
+    "Lax pair|Lax",
+    4
+   ],
+   [
+    "Mahalanobis distance|Mahalanobis",
+    4
+   ],
+   [
+    "Parseval's identity|Parseval",
+    4
+   ],
+   [
+    "Sylvester's theorem|Sylvester theorem",
+    4
+   ],
+   [
+    "Sherman identity|Sherman",
+    4
+   ],
+   [
+    "Lattice|lattice basis",
+    4
+   ],
+   [
+    "Bezout matrix|Bezoutian|Bezout",
+    4
+   ],
+   [
+    "Stiefel-Whitney class|Stiefel-Whitney",
+    4
+   ],
+   [
+    "Hyperbolic matrix|hyperbolic",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a cryptographic security notion",
+  "hint": "IND-CPA, semantic security...",
+  "person": false,
+  "a": [
+   [
+    "Semantic security|semantic",
+    1
+   ],
+   [
+    "IND-CPA|indistinguishability under chosen plaintext attack|CPA security|IND-CPA security",
+    1
+   ],
+   [
+    "IND-CCA2|IND-CCA|CCA2 security|CCA2|chosen ciphertext security|indistinguishability under chosen ciphertext attack",
+    1
+   ],
+   [
+    "EUF-CMA|existential unforgeability|EUF|existential forgery|unforgeability under chosen message attack|UF-CMA",
+    1
+   ],
+   [
+    "PRF security|pseudorandom function security|PRF|pseudorandomness",
+    1
+   ],
+   [
+    "Collision resistance|collision-resistant|collision",
+    1
+   ],
+   [
+    "Preimage resistance|one-wayness|preimage|one-way function",
+    1
+   ],
+   [
+    "Second preimage resistance|SPR|second preimage",
+    1
+   ],
+   [
+    "Zero-knowledge|ZK",
+    1
+   ],
+   [
+    "Soundness",
+    1
+   ],
+   [
+    "Forward secrecy|perfect forward secrecy|PFS|forward security",
+    1
+   ],
+   [
+    "Non-repudiation",
+    1
+   ],
+   [
+    "Authenticated encryption|AE|AEAD security|AEAD",
+    1
+   ],
+   [
+    "Ciphertext integrity|CTXT|INT-CTXT|CTXT security|CINT",
+    1
+   ],
+   [
+    "Indistinguishability",
+    1
+   ],
+   [
+    "Confidentiality|secrecy",
+    1
+   ],
+   [
+    "Integrity|data integrity",
+    1
+   ],
+   [
+    "Completeness|proof completeness",
+    1
+   ],
+   [
+    "Authenticity|message authenticity",
+    2
+   ],
+   [
+    "Non-malleability|NM-CPA|NM|non-malleable",
+    2
+   ],
+   [
+    "Perfect secrecy|information-theoretic security|Shannon secrecy",
+    2
+   ],
+   [
+    "MAC security|message authentication security|MAC unforgeability",
+    2
+   ],
+   [
+    "PRG security|pseudorandom generator security|PRG|pseudorandomness of generators",
+    2
+   ],
+   [
+    "Mutual authentication|mutual auth",
+    2
+   ],
+   [
+    "Differential privacy|DP|epsilon-differential privacy",
+    2
+   ],
+   [
+    "IND-CCA1|CCA1 security|lunchtime attack|non-adaptive CCA|IND-CCA1 security",
+    3
+   ],
+   [
+    "NM-CCA2|NM-CCA|non-malleability under chosen ciphertext attack",
+    3
+   ],
+   [
+    "Key privacy|anonymity|IK-CCA|ANON-CCA|key anonymity",
+    3
+   ],
+   [
+    "Computational indistinguishability",
+    3
+   ],
+   [
+    "Universal composability|UC security|UC",
+    3
+   ],
+   [
+    "Adaptive security|adaptive corruption",
+    3
+   ],
+   [
+    "PRP security|pseudorandom permutation security|PRP|strong PRP|SPRP",
+    3
+   ],
+   [
+    "Next-bit unpredictability|unpredictability",
+    3
+   ],
+   [
+    "Backward security|post-compromise security|PCS|backward secrecy",
+    3
+   ],
+   [
+    "Traceability|traceable|traitor tracing",
+    3
+   ],
+   [
+    "Unlinkability",
+    3
+   ],
+   [
+    "Blindness|blind signature blindness",
+    3
+   ],
+   [
+    "Verifiability|verifiable",
+    3
+   ],
+   [
+    "Simulatability|simulation security|simulation-based security|simulation paradigm",
+    3
+   ],
+   [
+    "Malicious security|malicious model|active security",
+    3
+   ],
+   [
+    "Semi-honest security|honest-but-curious|semi-honest",
+    3
+   ],
+   [
+    "Fairness|fair security",
+    3
+   ],
+   [
+    "Replay resistance|replay protection",
+    3
+   ],
+   [
+    "Entity authentication|entity auth",
+    3
+   ],
+   [
+    "Binding|commitment binding",
+    3
+   ],
+   [
+    "Hiding|commitment hiding",
+    3
+   ],
+   [
+    "Non-interactive zero knowledge|NIZK|NIZK security",
+    3
+   ],
+   [
+    "Key-indistinguishability|key secrecy",
+    3
+   ],
+   [
+    "Statistical zero knowledge|SZK|statistical ZK",
+    4
+   ],
+   [
+    "Honest-verifier zero knowledge|HVZK",
+    4
+   ],
+   [
+    "Witness indistinguishability|WI",
+    4
+   ],
+   [
+    "Witness hiding|WH",
+    4
+   ],
+   [
+    "Simulation soundness|simulation-sound|SS-NIZK",
+    4
+   ],
+   [
+    "Selective security|selective-ID|sIND-CPA|selective IND-CPA",
+    4
+   ],
+   [
+    "Multi-user security|mu-security|multi-user IND-CPA",
+    4
+   ],
+   [
+    "Robustness|robust encryption|key-robustness",
+    4
+   ],
+   [
+    "Key-committing security|committing security|key commitment",
+    4
+   ],
+   [
+    "Indistinguishability from random|random oracle indistinguishability",
+    4
+   ],
+   [
+    "Target collision resistance|TCR",
+    4
+   ],
+   [
+    "Universal one-way hash function|UOWHF|universal one-wayness",
+    4
+   ],
+   [
+    "Quantum IND-CPA|IND-qCPA|post-quantum IND-CPA",
+    4
+   ],
+   [
+    "Plaintext awareness|PA|PA2",
+    4
+   ],
+   [
+    "Deniability|deniable encryption|plausible deniability",
+    4
+   ],
+   [
+    "One-more unforgeability|OMUF|one-more forgery",
+    4
+   ],
+   [
+    "Strong unforgeability|SUF-CMA|strong existential unforgeability",
+    4
+   ],
+   [
+    "Leakage resilience|leakage-resilient|LR",
+    4
+   ],
+   [
+    "Circular security|KDM security|key-dependent message security",
+    4
+   ],
+   [
+    "Length hiding",
+    4
+   ],
+   [
+    "Searchable encryption security|SSE security|adaptive semantic security for SSE",
+    4
+   ],
+   [
+    "Public verifiability|publicly verifiable",
+    4
+   ],
+   [
+    "Knowledge soundness|proof of knowledge|argument of knowledge",
+    4
+   ],
+   [
+    "Extractability|knowledge extraction|extractor",
+    4
+   ],
+   [
+    "Guaranteed output delivery|GOD",
+    4
+   ],
+   [
+    "Abort security|security with abort|abort",
+    4
+   ],
+   [
+    "Session key security|AKE security",
+    4
+   ],
+   [
+    "Key confirmation|explicit key confirmation",
+    4
+   ],
+   [
+    "Obliviousness|oblivious",
+    4
+   ],
+   [
+    "Perfect zero knowledge|PZK",
+    4
+   ],
+   [
+    "Computational zero knowledge|computational ZK",
+    4
+   ],
+   [
+    "Indifferentiability",
+    4
+   ],
+   [
+    "Misuse resistance|MRAE|misuse-resistant",
+    4
+   ],
+   [
+    "Nonce misuse resistance",
+    4
+   ],
+   [
+    "Everlasting security|everlasting anonymity",
+    5
+   ],
+   [
+    "Non-slanderability|non-slander",
+    5
+   ],
+   [
+    "Non-committing encryption|non-committing",
+    5
+   ],
+   [
+    "Selective opening security|SOA|selective opening",
+    5
+   ],
+   [
+    "Bounded CCA|BCCA|bounded chosen ciphertext security",
+    5
+   ],
+   [
+    "Deterministic encryption security|PRIV|DE security",
+    5
+   ],
+   [
+    "Order-preserving encryption security|OPE security|IND-OCPA",
+    5
+   ],
+   [
+    "Circuit privacy|circuit privacy notion",
+    5
+   ],
+   [
+    "Function privacy|function privacy notion",
+    5
+   ],
+   [
+    "Covert security|covert adversary|covertness",
+    5
+   ],
+   [
+    "Extended Canetti-Krawczyk security|eCK|eCK security",
+    5
+   ],
+   [
+    "Non-interactive witness indistinguishability|NIWI",
+    5
+   ],
+   [
+    "Message-hiding",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a theory research institute or lab",
+  "hint": "Simons, IAS, DIMACS...",
+  "person": false,
+  "a": [
+   [
+    "Simons Institute|Simons Institute for the Theory of Computing|Simons|Simons Institute Berkeley",
+    1
+   ],
+   [
+    "Institute for Advanced Study|IAS|Princeton IAS|Princeton Institute for Advanced Study",
+    1
+   ],
+   [
+    "DIMACS|Center for Discrete Mathematics and Theoretical Computer Science",
+    1
+   ],
+   [
+    "MIT CSAIL|CSAIL|Computer Science and Artificial Intelligence Laboratory",
+    1
+   ],
+   [
+    "Microsoft Research|MSR",
+    1
+   ],
+   [
+    "Google Research|Google",
+    1
+   ],
+   [
+    "IBM Research|IBM",
+    1
+   ],
+   [
+    "Bell Labs|Bell Laboratories|AT&T Bell Labs",
+    1
+   ],
+   [
+    "Xerox PARC|PARC|Palo Alto Research Center",
+    1
+   ],
+   [
+    "Alan Turing Institute|Turing Institute|ATI",
+    1
+   ],
+   [
+    "Max Planck Institute for Informatics|MPI-INF|Max Planck Informatics",
+    1
+   ],
+   [
+    "OpenAI",
+    1
+   ],
+   [
+    "DeepMind|Google DeepMind|GDM",
+    1
+   ],
+   [
+    "Courant Institute|NYU Courant|Courant Institute of Mathematical Sciences",
+    2
+   ],
+   [
+    "Weizmann Institute|Weizmann Institute of Science|Weizmann",
+    2
+   ],
+   [
+    "Technion|Israel Institute of Technology",
+    2
+   ],
+   [
+    "Hebrew University|HUJI|Hebrew University of Jerusalem",
+    2
+   ],
+   [
+    "Tel Aviv University|TAU",
+    2
+   ],
+   [
+    "Fields Institute|Fields",
+    2
+   ],
+   [
+    "Banff International Research Station|BIRS",
+    2
+   ],
+   [
+    "Oberwolfach|Mathematisches Forschungsinstitut Oberwolfach|MFO",
+    2
+   ],
+   [
+    "Schloss Dagstuhl|Dagstuhl|Leibniz-Zentrum fur Informatik|LZI",
+    2
+   ],
+   [
+    "Institut Henri Poincare|IHP",
+    2
+   ],
+   [
+    "Isaac Newton Institute|Newton Institute|INI",
+    2
+   ],
+   [
+    "Perimeter Institute|Perimeter",
+    2
+   ],
+   [
+    "Mathematical Sciences Research Institute|MSRI|SLMath|Simons Laufer Mathematical Sciences Institute",
+    2
+   ],
+   [
+    "Institute for Pure and Applied Mathematics|IPAM",
+    2
+   ],
+   [
+    "ICERM|Institute for Computational and Experimental Research in Mathematics",
+    2
+   ],
+   [
+    "Toyota Technological Institute at Chicago|TTIC|TTI-Chicago|Toyota Technological Institute",
+    2
+   ],
+   [
+    "Max Planck Institute for Software Systems|MPI-SWS",
+    2
+   ],
+   [
+    "CWI|Centrum Wiskunde & Informatica|Centrum Wiskunde en Informatica",
+    2
+   ],
+   [
+    "INRIA",
+    2
+   ],
+   [
+    "Meta AI|FAIR|Facebook AI Research",
+    2
+   ],
+   [
+    "Anthropic",
+    2
+   ],
+   [
+    "ETH Zurich|ETH Zurich Theory|ETH|ETH Zurich Theoretical Computer Science",
+    2
+   ],
+   [
+    "EPFL|Ecole Polytechnique Federale de Lausanne",
+    2
+   ],
+   [
+    "Flatiron Institute|Flatiron",
+    2
+   ],
+   [
+    "Santa Fe Institute|SFI",
+    2
+   ],
+   [
+    "Institute of Science and Technology Austria|IST Austria|ISTA",
+    2
+   ],
+   [
+    "Vector Institute|Vector",
+    2
+   ],
+   [
+    "Mila|Quebec AI Institute|Mila Quebec",
+    2
+   ],
+   [
+    "Institut des Hautes Etudes Scientifiques|IHES|IHES Bures-sur-Yvette",
+    2
+   ],
+   [
+    "Clay Mathematics Institute|Clay Institute|CMI Clay",
+    2
+   ],
+   [
+    "Amazon Science|Amazon Research",
+    2
+   ],
+   [
+    "IRIF|Institut de Recherche en Informatique Fondamentale",
+    3
+   ],
+   [
+    "Chennai Mathematical Institute|CMI Chennai",
+    3
+   ],
+   [
+    "Tata Institute of Fundamental Research|TIFR",
+    3
+   ],
+   [
+    "Indian Statistical Institute|ISI Kolkata|ISI",
+    3
+   ],
+   [
+    "Indian Institute of Science|IISc|IISc Bangalore",
+    3
+   ],
+   [
+    "Research Institute for Mathematical Sciences|RIMS|RIMS Kyoto",
+    3
+   ],
+   [
+    "Institute for Interdisciplinary Information Sciences|IIIS|Tsinghua IIIS",
+    3
+   ],
+   [
+    "Chinese Academy of Sciences|CAS",
+    3
+   ],
+   [
+    "Stanford AI Lab|SAIL|Stanford Artificial Intelligence Laboratory",
+    3
+   ],
+   [
+    "Berkeley AI Research|BAIR",
+    3
+   ],
+   [
+    "Cambridge Computer Laboratory|Computer Laboratory|CL",
+    3
+   ],
+   [
+    "Intel Labs|Intel",
+    3
+   ],
+   [
+    "AT&T Labs|AT&T Research|AT&T Labs Research",
+    3
+   ],
+   [
+    "Hewlett-Packard Labs|HP Labs",
+    3
+   ],
+   [
+    "NIST|National Institute of Standards and Technology",
+    3
+   ],
+   [
+    "Los Alamos National Laboratory|LANL|Los Alamos",
+    3
+   ],
+   [
+    "LIAFA|Laboratoire d'Informatique Algorithmique: Fondements et Applications",
+    4
+   ],
+   [
+    "LIP|Laboratoire de l'Informatique du Parallelisme",
+    4
+   ],
+   [
+    "National Institute of Informatics|NII|Japan NII",
+    4
+   ],
+   [
+    "Institute of Computing Technology|ICT CAS|ICT",
+    4
+   ],
+   [
+    "USC ISI|Information Sciences Institute|ISI USC",
+    4
+   ],
+   [
+    "Oxford Mathematical Institute|OxMath|Oxford Mathematical Institute Oxford",
+    4
+   ],
+   [
+    "Oxford University Computing Laboratory|Oxford Computing Lab|OUCL",
+    4
+   ],
+   [
+    "Edinburgh Laboratory for Foundations of Computer Science|LFCS",
+    4
+   ],
+   [
+    "Laboratory for Computer Science|LCS|MIT LCS",
+    4
+   ],
+   [
+    "Institute for Mathematics and its Applications|IMA",
+    4
+   ],
+   [
+    "Hausdorff Center for Mathematics|Hausdorff Center|HCM",
+    4
+   ],
+   [
+    "Heidelberg Institute for Theoretical Studies|HITS",
+    4
+   ],
+   [
+    "NEC Research Institute|NEC Labs|NEC Laboratories America",
+    4
+   ],
+   [
+    "Sun Labs|Sun Microsystems Laboratories",
+    4
+   ],
+   [
+    "Yahoo Research",
+    4
+   ],
+   [
+    "DEC Systems Research Center|DEC SRC|Systems Research Center|SRC",
+    4
+   ],
+   [
+    "Microsoft Research Cambridge|MSRC",
+    4
+   ],
+   [
+    "Radcliffe Institute|Radcliffe",
+    4
+   ],
+   [
+    "Institute for Mathematical Sciences|IMS NUS|Institute for Mathematical Sciences Singapore",
+    4
+   ],
+   [
+    "Institute for Foundations of Machine Learning|IFML",
+    4
+   ],
+   [
+    "Institute for Data, Systems, and Society|IDSS",
+    4
+   ],
+   [
+    "Sandia National Laboratories|Sandia",
+    4
+   ],
+   [
+    "Lawrence Livermore National Laboratory|LLNL|Livermore",
+    4
+   ],
+   [
+    "Oak Ridge National Laboratory|ORNL",
+    4
+   ],
+   [
+    "RAND Corporation|RAND",
+    4
+   ],
+   [
+    "Carnegie Mellon School of Computer Science|CMU SCS|CMU Computer Science",
+    4
+   ],
+   [
+    "Institute of Mathematical Sciences Chennai|IMSc",
+    5
+   ],
+   [
+    "Kavli Institute for Theoretical Physics|KITP",
+    5
+   ],
+   [
+    "Institute for Theoretical Physics|ITP",
+    5
+   ],
+   [
+    "Max Planck Institute for Mathematics|MPIM",
+    5
+   ],
+   [
+    "Tsinghua Yao Class|Yao Class",
+    5
+   ],
+   [
+    "Erdos Center|Renyi Institute|Alfred Renyi Institute of Mathematics",
+    5
+   ],
+   [
+    "Chinese University of Hong Kong Institute of Theoretical Computer Science|CUHK ITCS",
+    5
+   ]
+  ]
+ }
+]

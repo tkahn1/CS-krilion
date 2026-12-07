@@ -1,0 +1,27 @@
+[
+ {
+  "q": "Name a distributed computing problem or impossibility result",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a concept from algorithmic game theory",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name an auction or mechanism",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a numerical linear algebra algorithm",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a continuous optimization algorithm",
+  "hint": "",
+  "person": false
+ }
+]

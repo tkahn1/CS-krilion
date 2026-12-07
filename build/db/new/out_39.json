@@ -1,0 +1,2328 @@
+[
+  {
+    "q": "Name a historic computer",
+    "hint": "Give a real early, pioneering, or historically significant computer system.",
+    "g": 1,
+    "a": [
+      [
+        "ENIAC|Electronic Numerical Integrator and Computer",
+        1
+      ],
+      [
+        "UNIVAC I|UNIVAC",
+        1
+      ],
+      [
+        "Colossus|Colossus computer",
+        1
+      ],
+      [
+        "Bombe",
+        1
+      ],
+      [
+        "Harvard Mark I|IBM ASCC",
+        1
+      ],
+      [
+        "EDSAC",
+        1
+      ],
+      [
+        "EDVAC",
+        1
+      ],
+      [
+        "Manchester Baby|Small-Scale Experimental Machine|SSEM",
+        1
+      ],
+      [
+        "Manchester Mark 1|Manchester Mark I",
+        1
+      ],
+      [
+        "IBM System/360|System 360|S/360",
+        1
+      ],
+      [
+        "Zuse Z3|Z3",
+        2
+      ],
+      [
+        "Atanasoff–Berry Computer|Atanasoff Berry Computer|ABC",
+        2
+      ],
+      [
+        "Whirlwind",
+        2
+      ],
+      [
+        "ILLIAC I",
+        2
+      ],
+      [
+        "Ferranti Mark 1",
+        2
+      ],
+      [
+        "LEO I",
+        2
+      ],
+      [
+        "IBM 1401",
+        2
+      ],
+      [
+        "PDP-1",
+        2
+      ],
+      [
+        "PDP-8",
+        2
+      ],
+      [
+        "Altair 8800",
+        2
+      ],
+      [
+        "Apple I",
+        2
+      ],
+      [
+        "Apple II",
+        2
+      ],
+      [
+        "Commodore PET",
+        2
+      ],
+      [
+        "TRS-80",
+        2
+      ],
+      [
+        "Xerox Alto|Alto",
+        2
+      ],
+      [
+        "LINC",
+        2
+      ],
+      [
+        "CDC 6600",
+        2
+      ],
+      [
+        "Cray-1",
+        2
+      ],
+      [
+        "VAX-11/780",
+        2
+      ],
+      [
+        "IBM PC 5150",
+        2
+      ],
+      [
+        "Pilot ACE",
+        3
+      ],
+      [
+        "ACE",
+        3
+      ],
+      [
+        "Zuse Z1",
+        3
+      ],
+      [
+        "Zuse Z4",
+        3
+      ],
+      [
+        "Harvard Mark II",
+        3
+      ],
+      [
+        "SWAC",
+        3
+      ],
+      [
+        "IAS machine",
+        3
+      ],
+      [
+        "MANIAC I",
+        3
+      ],
+      [
+        "BESK",
+        3
+      ],
+      [
+        "ILLIAC IV",
+        3
+      ],
+      [
+        "TX-0",
+        3
+      ],
+      [
+        "TX-2",
+        3
+      ],
+      [
+        "SAGE",
+        3
+      ],
+      [
+        "IBM 7090",
+        3
+      ],
+      [
+        "IBM 701",
+        3
+      ],
+      [
+        "IBM 704",
+        3
+      ],
+      [
+        "IBM 650",
+        3
+      ],
+      [
+        "IBM 5100",
+        3
+      ],
+      [
+        "Osborne 1",
+        3
+      ],
+      [
+        "NeXT Computer",
+        3
+      ],
+      [
+        "Connection Machine",
+        3
+      ],
+      [
+        "Deep Blue",
+        3
+      ],
+      [
+        "Watson (computer)",
+        3
+      ],
+      [
+        "Summit supercomputer",
+        3
+      ],
+      [
+        "Fugaku supercomputer",
+        3
+      ]
+    ]
+  },
+  {
+    "q": "Name a milestone in computing history",
+    "hint": "Give a widely recognized event, invention, launch, or breakthrough in computing history.",
+    "g": 1,
+    "a": [
+      [
+        "invention of the transistor",
+        1
+      ],
+      [
+        "invention of the integrated circuit",
+        1
+      ],
+      [
+        "ENIAC becomes operational",
+        1
+      ],
+      [
+        "launch of the IBM PC|IBM PC introduced",
+        1
+      ],
+      [
+        "launch of the Apple Macintosh|Macintosh launch",
+        1
+      ],
+      [
+        "ARPANET goes online|ARPANET launch",
+        1
+      ],
+      [
+        "first email sent",
+        1
+      ],
+      [
+        "invention of the World Wide Web|World Wide Web invented",
+        1
+      ],
+      [
+        "launch of the Mosaic browser|Mosaic browser released",
+        1
+      ],
+      [
+        "launch of Google Search",
+        1
+      ],
+      [
+        "first computer bug moth",
+        2
+      ],
+      [
+        "publication of the first algorithm by Ada Lovelace",
+        2
+      ],
+      [
+        "Turing publishes On Computable Numbers",
+        2
+      ],
+      [
+        "Shannon founds information theory",
+        2
+      ],
+      [
+        "invention of the mouse",
+        2
+      ],
+      [
+        "invention of the graphical user interface",
+        2
+      ],
+      [
+        "invention of the microprocessor",
+        2
+      ],
+      [
+        "Intel 4004 release",
+        2
+      ],
+      [
+        "Unix created at Bell Labs",
+        2
+      ],
+      [
+        "C programming language created",
+        2
+      ],
+      [
+        "birth of the open-source movement",
+        2
+      ],
+      [
+        "GNU Project announced",
+        2
+      ],
+      [
+        "Linux kernel released",
+        2
+      ],
+      [
+        "Windows 95 launch",
+        2
+      ],
+      [
+        "Netscape IPO",
+        2
+      ],
+      [
+        "dot-com bubble",
+        2
+      ],
+      [
+        "Wikipedia launches",
+        2
+      ],
+      [
+        "Facebook launches",
+        2
+      ],
+      [
+        "YouTube launches",
+        2
+      ],
+      [
+        "iPhone launch",
+        2
+      ],
+      [
+        "Android launch",
+        2
+      ],
+      [
+        "IBM Deep Blue defeats Garry Kasparov",
+        2
+      ],
+      [
+        "AlphaGo defeats Lee Sedol",
+        2
+      ],
+      [
+        "Manchester Baby runs its first program",
+        3
+      ],
+      [
+        "first stored-program computer demonstration",
+        3
+      ],
+      [
+        "SAGE air-defense system deployed",
+        3
+      ],
+      [
+        "Douglas Engelbart Mother of All Demos",
+        3
+      ],
+      [
+        "Xerox PARC Alto demonstrated",
+        3
+      ],
+      [
+        "first transatlantic telephone cable",
+        3
+      ],
+      [
+        "first commercial computer sale",
+        3
+      ],
+      [
+        "Intel 8086 released",
+        3
+      ],
+      [
+        "Apple I goes on sale",
+        3
+      ],
+      [
+        "Tim Berners-Lee proposes the Web",
+        3
+      ],
+      [
+        "CERN makes the Web public domain",
+        3
+      ],
+      [
+        "first website goes live",
+        3
+      ],
+      [
+        "Internet domain name system introduced",
+        3
+      ],
+      [
+        "NSFNET backbone launched",
+        3
+      ],
+      [
+        "Y2K rollover",
+        3
+      ],
+      [
+        "Napster launches",
+        3
+      ],
+      [
+        "source code for Linux released",
+        3
+      ],
+      [
+        "Git created by Linus Torvalds",
+        3
+      ],
+      [
+        "Bitcoin genesis block mined",
+        3
+      ],
+      [
+        "first image of a black hole processed by a supercomputer",
+        3
+      ],
+      [
+        "ChatGPT launches",
+        3
+      ],
+      [
+        "DeepSeek-R1 release",
+        3
+      ]
+    ]
+  },
+  {
+    "q": "Name a landmark video game",
+    "hint": "Give a video game widely recognized for its influence on computing or digital culture.",
+    "g": 1,
+    "a": [
+      [
+        "Pong",
+        1
+      ],
+      [
+        "Space Invaders",
+        1
+      ],
+      [
+        "Pac-Man",
+        1
+      ],
+      [
+        "Super Mario Bros.",
+        1
+      ],
+      [
+        "Tetris|Alexey Pajitnov’s Tetris",
+        1
+      ],
+      [
+        "The Legend of Zelda",
+        1
+      ],
+      [
+        "Doom|DOOM",
+        1
+      ],
+      [
+        "Minecraft|MC",
+        1
+      ],
+      [
+        "The Sims|Sim series",
+        1
+      ],
+      [
+        "World of Warcraft",
+        1
+      ],
+      [
+        "Tennis for Two",
+        2
+      ],
+      [
+        "Spacewar!",
+        2
+      ],
+      [
+        "Asteroids",
+        2
+      ],
+      [
+        "Donkey Kong",
+        2
+      ],
+      [
+        "Zork",
+        2
+      ],
+      [
+        "SimCity",
+        2
+      ],
+      [
+        "Prince of Persia",
+        2
+      ],
+      [
+        "Street Fighter II",
+        2
+      ],
+      [
+        "Sonic the Hedgehog",
+        2
+      ],
+      [
+        "Mortal Kombat",
+        2
+      ],
+      [
+        "Myst",
+        2
+      ],
+      [
+        "Pokémon Red and Blue",
+        2
+      ],
+      [
+        "Final Fantasy VII",
+        2
+      ],
+      [
+        "Half-Life",
+        2
+      ],
+      [
+        "Counter-Strike",
+        2
+      ],
+      [
+        "Grand Theft Auto III",
+        2
+      ],
+      [
+        "Halo: Combat Evolved",
+        2
+      ],
+      [
+        "The Elder Scrolls V: Skyrim",
+        2
+      ],
+      [
+        "Portal",
+        2
+      ],
+      [
+        "League of Legends",
+        2
+      ],
+      [
+        "Fortnite",
+        2
+      ],
+      [
+        "Roblox",
+        2
+      ],
+      [
+        "Angry Birds",
+        2
+      ],
+      [
+        "Candy Crush Saga",
+        2
+      ],
+      [
+        "OXO",
+        3
+      ],
+      [
+        "Adventure",
+        3
+      ],
+      [
+        "Colossal Cave Adventure",
+        3
+      ],
+      [
+        "Lunar Lander",
+        3
+      ],
+      [
+        "Breakout",
+        3
+      ],
+      [
+        "Rogue",
+        3
+      ],
+      [
+        "Elite",
+        3
+      ],
+      [
+        "Karateka",
+        3
+      ],
+      [
+        "Dwarf Fortress",
+        3
+      ],
+      [
+        "Cave Story",
+        3
+      ],
+      [
+        "The Oregon Trail",
+        3
+      ],
+      [
+        "Ultima Online",
+        3
+      ],
+      [
+        "EverQuest",
+        3
+      ],
+      [
+        "StarCraft",
+        3
+      ],
+      [
+        "Dota 2",
+        3
+      ],
+      [
+        "PUBG: Battlegrounds",
+        3
+      ],
+      [
+        "Among Us",
+        3
+      ],
+      [
+        "Genshin Impact",
+        3
+      ],
+      [
+        "E.T. the Extra-Terrestrial",
+        3
+      ],
+      [
+        "Super Mario 64",
+        3
+      ],
+      [
+        "GoldenEye 007",
+        3
+      ],
+      [
+        "The Last of Us",
+        3
+      ],
+      [
+        "Animal Crossing: New Horizons",
+        3
+      ]
+    ]
+  },
+  {
+    "q": "Name a major real-world application of computing",
+    "hint": "Give a field or practical activity where computing is central.",
+    "g": 1,
+    "a": [
+      [
+        "web search|Internet search",
+        1
+      ],
+      [
+        "email",
+        1
+      ],
+      [
+        "online banking",
+        1
+      ],
+      [
+        "digital photography|computational photography",
+        1
+      ],
+      [
+        "GPS navigation|satellite navigation",
+        1
+      ],
+      [
+        "video streaming",
+        1
+      ],
+      [
+        "e-commerce",
+        1
+      ],
+      [
+        "social networking",
+        1
+      ],
+      [
+        "video games",
+        1
+      ],
+      [
+        "weather forecasting",
+        1
+      ],
+      [
+        "air traffic control",
+        2
+      ],
+      [
+        "medical imaging",
+        2
+      ],
+      [
+        "electronic health records",
+        2
+      ],
+      [
+        "robotic surgery",
+        2
+      ],
+      [
+        "genome sequencing",
+        2
+      ],
+      [
+        "drug discovery",
+        2
+      ],
+      [
+        "computer-aided design",
+        2
+      ],
+      [
+        "manufacturing automation",
+        2
+      ],
+      [
+        "autonomous vehicles",
+        2
+      ],
+      [
+        "traffic signal control",
+        2
+      ],
+      [
+        "satellite communications",
+        2
+      ],
+      [
+        "earthquake modeling",
+        2
+      ],
+      [
+        "climate modeling",
+        2
+      ],
+      [
+        "digital animation",
+        2
+      ],
+      [
+        "music production",
+        2
+      ],
+      [
+        "fraud detection",
+        2
+      ],
+      [
+        "algorithmic trading",
+        2
+      ],
+      [
+        "electronic voting",
+        2
+      ],
+      [
+        "remote sensing",
+        2
+      ],
+      [
+        "precision agriculture",
+        2
+      ],
+      [
+        "supply-chain management",
+        2
+      ],
+      [
+        "translation software",
+        2
+      ],
+      [
+        "accessibility technology",
+        2
+      ],
+      [
+        "online education",
+        2
+      ],
+      [
+        "digital archives",
+        2
+      ],
+      [
+        "cryptocurrency mining",
+        3
+      ],
+      [
+        "protein structure prediction",
+        3
+      ],
+      [
+        "radio astronomy",
+        3
+      ],
+      [
+        "particle physics simulations",
+        3
+      ],
+      [
+        "computational fluid dynamics",
+        3
+      ],
+      [
+        "finite element analysis",
+        3
+      ],
+      [
+        "seismic exploration",
+        3
+      ],
+      [
+        "smart grid management",
+        3
+      ],
+      [
+        "wildfire prediction",
+        3
+      ],
+      [
+        "epidemic modeling",
+        3
+      ],
+      [
+        "forensic DNA analysis",
+        3
+      ],
+      [
+        "digital forensics",
+        3
+      ],
+      [
+        "braille display technology",
+        3
+      ],
+      [
+        "hearing aids",
+        3
+      ],
+      [
+        "prosthetic limb control",
+        3
+      ],
+      [
+        "computer-aided drug design",
+        3
+      ],
+      [
+        "autonomous drones",
+        3
+      ],
+      [
+        "warehouse robotics",
+        3
+      ],
+      [
+        "computer vision quality inspection",
+        3
+      ],
+      [
+        "geographic information systems",
+        3
+      ],
+      [
+        "computational linguistics",
+        3
+      ],
+      [
+        "music recommendation",
+        3
+      ],
+      [
+        "digital pathology",
+        3
+      ],
+      [
+        "medical prosthetics",
+        3
+      ],
+      [
+        "spacecraft guidance",
+        3
+      ],
+      [
+        "numerical weather prediction",
+        3
+      ]
+    ]
+  },
+  {
+    "q": "Name a famous internet meme or viral phenomenon",
+    "hint": "Give a recognizable meme, viral clip, or internet catchphrase.",
+    "g": 1,
+    "a": [
+      [
+        "Rickroll|Rickrolling|Never Gonna Give You Up meme",
+        1
+      ],
+      [
+        "Doge|Doge meme",
+        1
+      ],
+      [
+        "Distracted Boyfriend",
+        1
+      ],
+      [
+        "Grumpy Cat",
+        1
+      ],
+      [
+        "Nyan Cat|Pop-Tart Cat",
+        1
+      ],
+      [
+        "Keyboard Cat",
+        1
+      ],
+      [
+        "Bad Luck Brian",
+        1
+      ],
+      [
+        "Success Kid",
+        1
+      ],
+      [
+        "Pepe the Frog",
+        1
+      ],
+      [
+        "This is fine|This Is Fine dog",
+        1
+      ],
+      [
+        "Dancing Baby",
+        2
+      ],
+      [
+        "All Your Base Are Belong to Us|AYBABTU",
+        2
+      ],
+      [
+        "Charlie Bit My Finger",
+        2
+      ],
+      [
+        "Gangnam Style",
+        2
+      ],
+      [
+        "Harlem Shake",
+        2
+      ],
+      [
+        "Planking",
+        2
+      ],
+      [
+        "Ice Bucket Challenge",
+        2
+      ],
+      [
+        "Double Rainbow",
+        2
+      ],
+      [
+        "Dramatic Chipmunk",
+        2
+      ],
+      [
+        "Trollface",
+        2
+      ],
+      [
+        "Overly Attached Girlfriend",
+        2
+      ],
+      [
+        "Ermahgerd",
+        2
+      ],
+      [
+        "What does the fox say?",
+        2
+      ],
+      [
+        "Damn Daniel",
+        2
+      ],
+      [
+        "Woman Yelling at a Cat",
+        2
+      ],
+      [
+        "Hide the Pain Harold",
+        2
+      ],
+      [
+        "Salt Bae",
+        2
+      ],
+      [
+        "Cash me outside",
+        2
+      ],
+      [
+        "The Dress|blue and black dress meme|white and gold dress meme",
+        2
+      ],
+      [
+        "Shiba Inu",
+        2
+      ],
+      [
+        "Hamster Dance",
+        3
+      ],
+      [
+        "Star Wars Kid",
+        3
+      ],
+      [
+        "Leeroy Jenkins",
+        3
+      ],
+      [
+        "Chocolate Rain",
+        3
+      ],
+      [
+        "David After Dentist",
+        3
+      ],
+      [
+        "Keyboard Cat Plays You Off",
+        3
+      ],
+      [
+        "Epic Sax Guy",
+        3
+      ],
+      [
+        "The Floor Is Lava challenge",
+        3
+      ],
+      [
+        "Mannequin Challenge",
+        3
+      ],
+      [
+        "Bottle flip challenge",
+        3
+      ],
+      [
+        "Kombucha Girl",
+        3
+      ],
+      [
+        "Bernie Sanders mittens meme",
+        3
+      ],
+      [
+        "Coffin Dance",
+        3
+      ],
+      [
+        "Baby Yoda meme",
+        3
+      ],
+      [
+        "This is Sparta meme",
+        3
+      ],
+      [
+        "Loss (comic)",
+        3
+      ],
+      [
+        "Doomer",
+        3
+      ],
+      [
+        "Surprised Pikachu",
+        3
+      ],
+      [
+        "Galaxy Brain",
+        3
+      ],
+      [
+        "Distracted Boyfriend meme",
+        3
+      ]
+    ]
+  },
+  {
+    "q": "Name a landmark film or TV depiction of computing",
+    "hint": "Give a film or television series notably associated with computers, AI, or hackers.",
+    "g": 1,
+    "a": [
+      [
+        "2001: A Space Odyssey|2001",
+        1
+      ],
+      [
+        "The Matrix|Matrix film",
+        1
+      ],
+      [
+        "WarGames",
+        1
+      ],
+      [
+        "Tron",
+        1
+      ],
+      [
+        "The Social Network",
+        1
+      ],
+      [
+        "The Imitation Game",
+        1
+      ],
+      [
+        "Mr. Robot|Mr Robot",
+        1
+      ],
+      [
+        "Black Mirror|Black Mirror TV series",
+        1
+      ],
+      [
+        "The Terminator",
+        1
+      ],
+      [
+        "Her",
+        1
+      ],
+      [
+        "Colossus: The Forbin Project",
+        2
+      ],
+      [
+        "Sneakers",
+        2
+      ],
+      [
+        "Hackers",
+        2
+      ],
+      [
+        "Pirates of Silicon Valley",
+        2
+      ],
+      [
+        "Swordfish",
+        2
+      ],
+      [
+        "The Net",
+        2
+      ],
+      [
+        "Ex Machina",
+        2
+      ],
+      [
+        "Blade Runner",
+        2
+      ],
+      [
+        "Blade Runner 2049",
+        2
+      ],
+      [
+        "Ghost in the Shell",
+        2
+      ],
+      [
+        "Person of Interest",
+        2
+      ],
+      [
+        "Halt and Catch Fire",
+        2
+      ],
+      [
+        "Silicon Valley",
+        2
+      ],
+      [
+        "Westworld",
+        2
+      ],
+      [
+        "Devs",
+        2
+      ],
+      [
+        "The Computer Wore Tennis Shoes",
+        2
+      ],
+      [
+        "Hidden Figures",
+        2
+      ],
+      [
+        "Transcendence",
+        2
+      ],
+      [
+        "Eagle Eye",
+        2
+      ],
+      [
+        "Minority Report",
+        2
+      ],
+      [
+        "Ready Player One",
+        2
+      ],
+      [
+        "Metropolis",
+        3
+      ],
+      [
+        "Desk Set",
+        3
+      ],
+      [
+        "The Prisoner",
+        3
+      ],
+      [
+        "Electric Dreams",
+        3
+      ],
+      [
+        "Electric Dreams (film)",
+        3
+      ],
+      [
+        "The Thirteenth Floor",
+        3
+      ],
+      [
+        "Pi",
+        3
+      ],
+      [
+        "Primer",
+        3
+      ],
+      [
+        "Moon",
+        3
+      ],
+      [
+        "The Machine (2013 film)",
+        3
+      ],
+      [
+        "AlphaGo documentary",
+        3
+      ],
+      [
+        "Lo and Behold: Reveries of the Connected World",
+        3
+      ],
+      [
+        "The Great Hack",
+        3
+      ],
+      [
+        "Coded Bias",
+        3
+      ],
+      [
+        "The Billion Dollar Code",
+        3
+      ],
+      [
+        "The Fifth Estate",
+        3
+      ],
+      [
+        "The Girl with the Dragon Tattoo",
+        3
+      ],
+      [
+        "The IT Crowd",
+        3
+      ],
+      [
+        "Upload",
+        3
+      ],
+      [
+        "Next (TV series)",
+        3
+      ]
+    ]
+  },
+  {
+    "q": "Name a famous early web service or website",
+    "hint": "Give a widely known website or online service from the early commercial Internet era.",
+    "g": 1,
+    "a": [
+      [
+        "Yahoo!|Yahoo",
+        1
+      ],
+      [
+        "AOL|America Online",
+        1
+      ],
+      [
+        "Ask Jeeves",
+        1
+      ],
+      [
+        "eBay|EBay",
+        1
+      ],
+      [
+        "Amazon",
+        1
+      ],
+      [
+        "Google|Google Search",
+        1
+      ],
+      [
+        "GeoCities",
+        1
+      ],
+      [
+        "Napster",
+        1
+      ],
+      [
+        "MySpace",
+        1
+      ],
+      [
+        "Wikipedia",
+        1
+      ],
+      [
+        "Lycos",
+        2
+      ],
+      [
+        "AltaVista",
+        2
+      ],
+      [
+        "Excite",
+        2
+      ],
+      [
+        "Infoseek",
+        2
+      ],
+      [
+        "WebCrawler",
+        2
+      ],
+      [
+        "CompuServe",
+        2
+      ],
+      [
+        "Prodigy",
+        2
+      ],
+      [
+        "The WELL",
+        2
+      ],
+      [
+        "Tripod",
+        2
+      ],
+      [
+        "Angelfire",
+        2
+      ],
+      [
+        "Friendster",
+        2
+      ],
+      [
+        "Orkut",
+        2
+      ],
+      [
+        "LiveJournal",
+        2
+      ],
+      [
+        "Slashdot",
+        2
+      ],
+      [
+        "Digg",
+        2
+      ],
+      [
+        "Flickr",
+        2
+      ],
+      [
+        "Photobucket",
+        2
+      ],
+      [
+        "YouTube",
+        2
+      ],
+      [
+        "Facebook",
+        2
+      ],
+      [
+        "Craigslist",
+        2
+      ],
+      [
+        "Hotmail",
+        2
+      ],
+      [
+        "ICQ",
+        2
+      ],
+      [
+        "MSN Messenger",
+        2
+      ],
+      [
+        "America Online",
+        2
+      ],
+      [
+        "Blogger",
+        2
+      ],
+      [
+        "Gopher",
+        3
+      ],
+      [
+        "Usenet",
+        3
+      ],
+      [
+        "BBS",
+        3
+      ],
+      [
+        "The Internet Archive",
+        3
+      ],
+      [
+        "SixDegrees.com",
+        3
+      ],
+      [
+        "Classmates.com",
+        3
+      ],
+      [
+        "DeviantArt",
+        3
+      ],
+      [
+        "Newgrounds",
+        3
+      ],
+      [
+        "Something Awful",
+        3
+      ],
+      [
+        "Fark",
+        3
+      ],
+      [
+        "Rotten Tomatoes",
+        3
+      ],
+      [
+        "IMDb",
+        3
+      ],
+      [
+        "Ask.com",
+        3
+      ],
+      [
+        "Del.icio.us",
+        3
+      ],
+      [
+        "StumbleUpon",
+        3
+      ],
+      [
+        "Last.fm",
+        3
+      ],
+      [
+        "Neopets",
+        3
+      ],
+      [
+        "Second Life",
+        3
+      ],
+      [
+        "Habbo Hotel",
+        3
+      ],
+      [
+        "Club Penguin",
+        3
+      ],
+      [
+        "The Pirate Bay",
+        3
+      ],
+      [
+        "The WELL online community",
+        3
+      ],
+      [
+        "CompuServe Information Service",
+        3
+      ],
+      [
+        "Prodigy online service",
+        3
+      ],
+      [
+        "The Globe.com",
+        3
+      ]
+    ]
+  },
+  {
+    "q": "Name a famous robot or computer-controlled machine",
+    "hint": "Give a real or fictional robot, autonomous machine, or computer-controlled device widely known in culture.",
+    "g": 1,
+    "a": [
+      [
+        "Roomba|iRobot Roomba",
+        1
+      ],
+      [
+        "ASIMO|Advanced Step in Innovative Mobility",
+        1
+      ],
+      [
+        "Spot|Boston Dynamics Spot",
+        1
+      ],
+      [
+        "Curiosity rover|Mars Science Laboratory rover",
+        1
+      ],
+      [
+        "Perseverance rover|Mars 2020 rover",
+        1
+      ],
+      [
+        "Sojourner rover",
+        1
+      ],
+      [
+        "Deep Blue",
+        1
+      ],
+      [
+        "HAL 9000",
+        1
+      ],
+      [
+        "R2-D2",
+        1
+      ],
+      [
+        "C-3PO",
+        1
+      ],
+      [
+        "Shakey the robot",
+        2
+      ],
+      [
+        "Unimate",
+        2
+      ],
+      [
+        "AIBO",
+        2
+      ],
+      [
+        "Kismet robot",
+        2
+      ],
+      [
+        "Sophia robot",
+        2
+      ],
+      [
+        "Pepper robot",
+        2
+      ],
+      [
+        "Atlas robot",
+        2
+      ],
+      [
+        "Robonaut",
+        2
+      ],
+      [
+        "Da Vinci surgical robot",
+        2
+      ],
+      [
+        "Mars Exploration Rover",
+        2
+      ],
+      [
+        "Opportunity rover",
+        2
+      ],
+      [
+        "Ingenuity helicopter",
+        2
+      ],
+      [
+        "Voyager spacecraft",
+        2
+      ],
+      [
+        "Pioneer 10",
+        2
+      ],
+      [
+        "Hubble Space Telescope",
+        2
+      ],
+      [
+        "James Webb Space Telescope",
+        2
+      ],
+      [
+        "Boston Dynamics BigDog",
+        2
+      ],
+      [
+        "iRobot PackBot",
+        2
+      ],
+      [
+        "Furby",
+        2
+      ],
+      [
+        "Tamagotchi",
+        2
+      ],
+      [
+        "Optimus robot",
+        2
+      ],
+      [
+        "Baxter robot",
+        2
+      ],
+      [
+        "KUKA industrial robot",
+        2
+      ],
+      [
+        "Pleo",
+        2
+      ],
+      [
+        "RoboCop",
+        2
+      ],
+      [
+        "Turtle robot",
+        3
+      ],
+      [
+        "Stanford Cart",
+        3
+      ],
+      [
+        "WABOT-1",
+        3
+      ],
+      [
+        "Freddy robot",
+        3
+      ],
+      [
+        "Genghis robot",
+        3
+      ],
+      [
+        "Khepera robot",
+        3
+      ],
+      [
+        "Aibo ERS-110",
+        3
+      ],
+      [
+        "Honda P2 robot",
+        3
+      ],
+      [
+        "Honda P3 robot",
+        3
+      ],
+      [
+        "Robonaut 2",
+        3
+      ],
+      [
+        "Robonaut 2",
+        3
+      ],
+      [
+        "Dextre robot",
+        3
+      ],
+      [
+        "Curiosity Sky Crane",
+        3
+      ],
+      [
+        "Mars Pathfinder",
+        3
+      ],
+      [
+        "Lunar Roving Vehicle",
+        3
+      ],
+      [
+        "Dante II robot",
+        3
+      ],
+      [
+        "CIMON",
+        3
+      ],
+      [
+        "Paro therapeutic robot",
+        3
+      ],
+      [
+        "Jibo robot",
+        3
+      ],
+      [
+        "Vector robot",
+        3
+      ],
+      [
+        "K9 from Doctor Who",
+        3
+      ],
+      [
+        "Johnny 5",
+        3
+      ],
+      [
+        "Bishop from Aliens",
+        3
+      ],
+      [
+        "Data from Star Trek",
+        3
+      ],
+      [
+        "Wall-E",
+        3
+      ]
+    ]
+  },
+  {
+    "q": "Name a notable open-source software project",
+    "hint": "Give a widely used or historically influential open-source software project.",
+    "g": 1,
+    "a": [
+      [
+        "Linux|Linux kernel",
+        1
+      ],
+      [
+        "Git",
+        1
+      ],
+      [
+        "Mozilla Firefox",
+        1
+      ],
+      [
+        "Apache HTTP Server",
+        1
+      ],
+      [
+        "MySQL",
+        1
+      ],
+      [
+        "PostgreSQL",
+        1
+      ],
+      [
+        "Python",
+        1
+      ],
+      [
+        "VLC|VLC media player",
+        1
+      ],
+      [
+        "GIMP|GNU Image Manipulation Program",
+        1
+      ],
+      [
+        "Blender|Blender 3D",
+        1
+      ],
+      [
+        "GNU Emacs",
+        2
+      ],
+      [
+        "GCC|GNU Compiler Collection",
+        2
+      ],
+      [
+        "LLVM",
+        2
+      ],
+      [
+        "FreeBSD",
+        2
+      ],
+      [
+        "Debian",
+        2
+      ],
+      [
+        "Ubuntu",
+        2
+      ],
+      [
+        "Kubernetes",
+        2
+      ],
+      [
+        "Docker",
+        2
+      ],
+      [
+        "OpenSSL",
+        2
+      ],
+      [
+        "SQLite",
+        2
+      ],
+      [
+        "Redis",
+        2
+      ],
+      [
+        "WordPress",
+        2
+      ],
+      [
+        "Drupal",
+        2
+      ],
+      [
+        "Django",
+        2
+      ],
+      [
+        "Ruby on Rails",
+        2
+      ],
+      [
+        "Node.js",
+        2
+      ],
+      [
+        "React",
+        2
+      ],
+      [
+        "TensorFlow",
+        2
+      ],
+      [
+        "PyTorch",
+        2
+      ],
+      [
+        "Chromium",
+        2
+      ],
+      [
+        "LibreOffice",
+        2
+      ],
+      [
+        "Wireshark",
+        2
+      ],
+      [
+        "Nginx",
+        2
+      ],
+      [
+        "OpenSSH",
+        2
+      ],
+      [
+        "curl",
+        2
+      ],
+      [
+        "BusyBox",
+        3
+      ],
+      [
+        "FFmpeg",
+        3
+      ],
+      [
+        "ImageMagick",
+        3
+      ],
+      [
+        "Inkscape",
+        3
+      ],
+      [
+        "Audacity",
+        3
+      ],
+      [
+        "7-Zip",
+        3
+      ],
+      [
+        "OpenWrt",
+        3
+      ],
+      [
+        "QEMU",
+        3
+      ],
+      [
+        "VirtualBox",
+        3
+      ],
+      [
+        "Samba",
+        3
+      ],
+      [
+        "OpenStack",
+        3
+      ],
+      [
+        "Ansible",
+        3
+      ],
+      [
+        "Terraform",
+        3
+      ],
+      [
+        "Prometheus",
+        3
+      ],
+      [
+        "Grafana",
+        3
+      ],
+      [
+        "Jupyter",
+        3
+      ],
+      [
+        "NumPy",
+        3
+      ],
+      [
+        "Pandas",
+        3
+      ],
+      [
+        "Scikit-learn",
+        3
+      ],
+      [
+        "R",
+        3
+      ],
+      [
+        "RStudio",
+        3
+      ],
+      [
+        "Blender Foundation Blender",
+        3
+      ],
+      [
+        "Godot Engine",
+        3
+      ],
+      [
+        "OBS Studio",
+        3
+      ],
+      [
+        "Krita",
+        3
+      ],
+      [
+        "Hadoop",
+        3
+      ],
+      [
+        "Apache Spark",
+        3
+      ],
+      [
+        "Cassandra",
+        3
+      ],
+      [
+        "MariaDB",
+        3
+      ],
+      [
+        "Mastodon",
+        3
+      ]
+    ]
+  },
+  {
+    "q": "Name a computer-related world record or first",
+    "hint": "Give a famous first, record, or landmark achievement in computing or digital technology.",
+    "g": 1,
+    "a": [
+      [
+        "first computer programmer",
+        1
+      ],
+      [
+        "first general-purpose electronic computer",
+        1
+      ],
+      [
+        "first computer bug|Harvard Mark II moth incident",
+        1
+      ],
+      [
+        "first computer mouse",
+        1
+      ],
+      [
+        "first computer virus",
+        1
+      ],
+      [
+        "first website|info.cern.ch",
+        1
+      ],
+      [
+        "first email|Ray Tomlinson email",
+        1
+      ],
+      [
+        "first domain name|symbolics.com",
+        1
+      ],
+      [
+        "first smartphone|IBM Simon",
+        1
+      ],
+      [
+        "first selfie in space",
+        1
+      ],
+      [
+        "first algorithm intended for a machine",
+        2
+      ],
+      [
+        "first computer game",
+        2
+      ],
+      [
+        "first electronic digital computer",
+        2
+      ],
+      [
+        "first stored-program computer",
+        2
+      ],
+      [
+        "first commercially produced computer",
+        2
+      ],
+      [
+        "first computer to beat a world chess champion",
+        2
+      ],
+      [
+        "first robot on Mars",
+        2
+      ],
+      [
+        "first image of a black hole",
+        2
+      ],
+      [
+        "first human genome sequence",
+        2
+      ],
+      [
+        "first transatlantic telegraph cable",
+        2
+      ],
+      [
+        "first computer mouse demo",
+        2
+      ],
+      [
+        "first public demonstration of the World Wide Web",
+        2
+      ],
+      [
+        "first web browser",
+        2
+      ],
+      [
+        "first search engine",
+        2
+      ],
+      [
+        "first online purchase",
+        2
+      ],
+      [
+        "first webcam|Trojan Room coffee pot",
+        2
+      ],
+      [
+        "first computer-generated feature film",
+        2
+      ],
+      [
+        "first self-replicating computer program",
+        2
+      ],
+      [
+        "first artificial satellite",
+        2
+      ],
+      [
+        "first programmable computer",
+        2
+      ],
+      [
+        "first mechanical computer design",
+        3
+      ],
+      [
+        "first computer music",
+        3
+      ],
+      [
+        "first video game patent",
+        3
+      ],
+      [
+        "first computer network message",
+        3
+      ],
+      [
+        "first Internet RFC",
+        3
+      ],
+      [
+        "first ARPANET message",
+        3
+      ],
+      [
+        "first .com domain registration",
+        3
+      ],
+      [
+        "first web server outside CERN",
+        3
+      ],
+      [
+        "first web browser with graphical interface",
+        3
+      ],
+      [
+        "first computer-generated feature-length film",
+        3
+      ],
+      [
+        "first chess match between computer and world champion",
+        3
+      ],
+      [
+        "first Go match won by AI against professional",
+        3
+      ],
+      [
+        "first privately funded orbital spaceflight",
+        3
+      ],
+      [
+        "first reusable orbital rocket landing",
+        3
+      ],
+      [
+        "first quantum computer demonstration",
+        3
+      ],
+      [
+        "first exascale supercomputer",
+        3
+      ],
+      [
+        "first computer with a hard disk drive",
+        3
+      ],
+      [
+        "first microprocessor on a single chip",
+        3
+      ],
+      [
+        "first commercial computer mouse",
+        3
+      ],
+      [
+        "first computer-generated 3D film sequence",
+        3
+      ]
+    ]
+  }
+]

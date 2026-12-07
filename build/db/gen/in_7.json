@@ -1,0 +1,22 @@
+[
+ {
+  "q": "Name a type of keyboard switch",
+  "hint": "Colours, brands, mechanisms.",
+  "person": false
+ },
+ {
+  "q": "Name a cryptographic hash function",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a graph algorithm",
+  "hint": "Shortest paths, flows, matchings, anything.",
+  "person": false
+ },
+ {
+  "q": "Name a cryptographic primitive or protocol",
+  "hint": "",
+  "person": false
+ }
+]

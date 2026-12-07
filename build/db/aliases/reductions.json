@@ -1,0 +1,10 @@
+[
+  {"q":"Name a type of reduction","name":"Logspace reduction","aliases":["log space","logspace","logarithmic space","log-space reducibility","logarithmic-space many-one reduction","logspace mapping reduction"]},
+  {"q":"Name a type of reduction","name":"Polynomial-time reduction","aliases":["polynomial time","polytime","poly time"]},
+  {"q":"Name a type of reduction","name":"Polynomial-time Turing reduction","aliases":["polynomial-time oracle reduction","polytime oracle reduction"]},
+  {"q":"Name a type of reduction","name":"Parsimonious reduction","aliases":["count-preserving reduction","count preserving"]},
+  {"q":"Name a type of reduction","name":"Fixed-parameter reduction","aliases":["fixed parameter","FPT","parameter preserving reduction"]},
+  {"q":"Name a type of reduction","name":"Truth-table reduction","aliases":["truth table","nonadaptive truth-table reduction","truth-table reducible"]},
+  {"q":"Name a type of reduction","name":"First-order reduction","aliases":["first order","first-order many-one reduction"]},
+  {"q":"Name a type of reduction","name":"AP-reduction","aliases":["approximation preserving","AP reduction"]}
+]

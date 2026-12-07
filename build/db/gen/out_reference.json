@@ -1,0 +1,541 @@
+[
+  {
+    "q": "Name a data structure",
+    "a": [
+      [
+        "Adaptive k-d tree",
+        5
+      ],
+      [
+        "BANG file",
+        5
+      ],
+      [
+        "BB(alpha) tree|BB α tree",
+        5
+      ],
+      [
+        "BD-tree",
+        5
+      ],
+      [
+        "Binomial tree",
+        5
+      ],
+      [
+        "B_k tree",
+        5
+      ],
+      [
+        "Blind trie",
+        5
+      ],
+      [
+        "Block addressing index",
+        5
+      ],
+      [
+        "Bucket array",
+        5
+      ],
+      [
+        "Bucket trie",
+        5
+      ],
+      [
+        "Buddy tree",
+        5
+      ],
+      [
+        "BV-tree",
+        5
+      ],
+      [
+        "Cactus stack|Saguaro stack",
+        4
+      ],
+      [
+        "Cell tree",
+        5
+      ],
+      [
+        "Coding tree",
+        5
+      ],
+      [
+        "Compact DAWG",
+        5
+      ],
+      [
+        "Digital search tree",
+        5
+      ],
+      [
+        "Discrete interval encoding tree|DIET",
+        5
+      ],
+      [
+        "Double-ended priority queue|DEPQ",
+        4
+      ],
+      [
+        "D-tree",
+        5
+      ],
+      [
+        "Elastic-bucket trie",
+        5
+      ],
+      [
+        "Enfilade",
+        5
+      ],
+      [
+        "EXCELL",
+        5
+      ],
+      [
+        "Extended binary tree",
+        5
+      ],
+      [
+        "Extended k-d tree",
+        5
+      ],
+      [
+        "External index",
+        5
+      ],
+      [
+        "Fibonacci tree",
+        5
+      ],
+      [
+        "First child-next sibling tree",
+        5
+      ],
+      [
+        "Forward index",
+        5
+      ],
+      [
+        "Full inverted index",
+        5
+      ],
+      [
+        "GBD-tree",
+        5
+      ],
+      [
+        "Grid file",
+        5
+      ],
+      [
+        "Hashbelt",
+        5
+      ],
+      [
+        "Hash heap",
+        5
+      ],
+      [
+        "hB-tree",
+        5
+      ],
+      [
+        "Huge sparse array",
+        5
+      ],
+      [
+        "Invertible Bloom lookup table|IBLT",
+        5
+      ],
+      [
+        "Inverse suffix array",
+        5
+      ],
+      [
+        "Inversion list",
+        5
+      ],
+      [
+        "Inverted file index",
+        5
+      ],
+      [
+        "Jump list",
+        5
+      ],
+      [
+        "K-squared tree",
+        5
+      ],
+      [
+        "Linked data signature",
+        5
+      ],
+      [
+        "Monotone priority queue",
+        5
+      ],
+      [
+        "Multilayer grid file",
+        5
+      ],
+      [
+        "Multi suffix tree",
+        5
+      ],
+      [
+        "Orthogonal lists",
+        5
+      ],
+      [
+        "Pagoda",
+        5
+      ],
+      [
+        "Pile",
+        5
+      ],
+      [
+        "P-tree",
+        5
+      ],
+      [
+        "Quad trie",
+        5
+      ],
+      [
+        "Randomized binary search tree|RBST",
+        5
+      ],
+      [
+        "R-file",
+        5
+      ],
+      [
+        "Right-threaded tree",
+        5
+      ],
+      [
+        "SBB tree",
+        5
+      ],
+      [
+        "Shadow heap",
+        5
+      ],
+      [
+        "SKD-tree",
+        5
+      ],
+      [
+        "Sorted string table|SSTable",
+        5
+      ],
+      [
+        "Spiral storage",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a self-balancing search tree",
+    "a": [
+      [
+        "Height-balanced binary search tree",
+        5
+      ],
+      [
+        "Symmetric binary B-tree|SBB tree",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a sorting algorithm",
+    "a": [
+      [
+        "Balanced k-way merge sort",
+        5
+      ],
+      [
+        "Balanced two-way merge sort",
+        5
+      ],
+      [
+        "Balanced quicksort",
+        5
+      ],
+      [
+        "Blind sort",
+        5
+      ],
+      [
+        "Distributive partitioning sort",
+        5
+      ],
+      [
+        "Dominance tree sort",
+        5
+      ],
+      [
+        "External quicksort",
+        5
+      ],
+      [
+        "External radix sort",
+        5
+      ],
+      [
+        "J sort|JSORT",
+        5
+      ],
+      [
+        "Linear probing sort",
+        5
+      ],
+      [
+        "Lucky sort",
+        5
+      ],
+      [
+        "Nonbalanced merge sort",
+        5
+      ],
+      [
+        "Optimal polyphase merge sort",
+        5
+      ],
+      [
+        "Oscillating merge sort",
+        5
+      ],
+      [
+        "QM sort",
+        5
+      ],
+      [
+        "Range sort",
+        5
+      ],
+      [
+        "Rapid sort",
+        5
+      ],
+      [
+        "Taco sort",
+        5
+      ],
+      [
+        "Top-down radix sort",
+        5
+      ],
+      [
+        "Three-way merge sort",
+        5
+      ],
+      [
+        "UnShuffle sort",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a string algorithm",
+    "a": [
+      [
+        "Bond Sequential Search",
+        5
+      ],
+      [
+        "Colussi algorithm",
+        5
+      ],
+      [
+        "Maximal Shift",
+        5
+      ],
+      [
+        "Not So Naive string matching",
+        5
+      ],
+      [
+        "Optimal Mismatch",
+        5
+      ],
+      [
+        "Ratcliff–Obershelp pattern recognition",
+        5
+      ],
+      [
+        "Reverse Colussi",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name an algebraic or numeric algorithm",
+    "a": [
+      [
+        "Ferguson–Forcade algorithm",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a compression algorithm or format",
+    "a": [
+      [
+        "Algorithm BSTW",
+        5
+      ],
+      [
+        "Algorithm FGK|Faller–Gallager–Knuth coding",
+        4
+      ],
+      [
+        "Hsadelta",
+        5
+      ],
+      [
+        "K-ary Huffman coding",
+        5
+      ],
+      [
+        "Order-preserving Huffman coding",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a shortest-path algorithm",
+    "a": [
+      [
+        "DAG shortest paths|Shortest paths in a directed acyclic graph|Topological shortest-path algorithm",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name an algorithm design paradigm or technique",
+    "a": [
+      [
+        "Divide and marriage before conquest",
+        5
+      ],
+      [
+        "Dynamization transformation",
+        5
+      ],
+      [
+        "Easy split hard merge",
+        5
+      ],
+      [
+        "Fathoming",
+        5
+      ],
+      [
+        "Hard split easy merge",
+        5
+      ],
+      [
+        "Pipelined divide and conquer",
+        5
+      ],
+      [
+        "Prune and search|Decimation",
+        4
+      ]
+    ]
+  },
+  {
+    "q": "Name a computational geometry algorithm or problem",
+    "a": [
+      [
+        "Discrete p-center problem",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a non-cryptographic hash function",
+    "a": [
+      [
+        "Twisted tabulation hashing",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a randomized algorithm",
+    "a": [
+      [
+        "Unbiased coin flipping algorithm|Von Neumann coin-flipping trick",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a theorem from complexity or computability",
+    "a": [
+      [
+        "NEXP lower bound against ACC composed with threshold gates|NEXP not in ACC LTF|Williams ACC THR lower bound",
+        5
+      ],
+      [
+        "Williams' equivalence between useful properties and NEXP circuit lower bounds|Useful properties characterization of NEXP lower bounds",
+        5
+      ],
+      [
+        "Lower bounds against sparse symmetric functions of ACC circuits|Vyas–Williams sparse symmetric ACC lower bound|Quasi-NP lower bound against EMAJ ACC THR",
+        5
+      ],
+      [
+        "MIP star equals recursively enumerable languages|MIP*=RE",
+        4
+      ]
+    ]
+  },
+  {
+    "q": "Name a theorem from combinatorics or graph theory",
+    "a": [
+      [
+        "Grid theorem for pinched graphs|Alecu–Chudnovsky–Hajebi–Spirkl grid theorem",
+        5
+      ],
+      [
+        "Graph minor structure theorem|Robertson–Seymour structure theorem",
+        5
+      ],
+      [
+        "Polynomial excluded grid theorem|Chekuri–Chuzhoy polynomial grid-minor theorem",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "a": [
+      [
+        "Pinched graph|c-pinched graph",
+        5
+      ],
+      [
+        "Clean graph class|t-clean graph",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a famous named graph",
+    "a": [
+      [
+        "Pohoata–Davies graph|Pohoata–Davies construction",
+        5
+      ]
+    ]
+  }
+]

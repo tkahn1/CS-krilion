@@ -1,0 +1,27 @@
+[
+ {
+  "q": "Name a quantum computing concept or quantum gate",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a type of reduction",
+  "hint": "Karp, Cook, and much stranger.",
+  "person": false
+ },
+ {
+  "q": "Name a parsing algorithm or grammar class",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a compiler optimization or compiler technique",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a garbage collection technique",
+  "hint": "",
+  "person": false
+ }
+]

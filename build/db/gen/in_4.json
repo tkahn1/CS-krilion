@@ -1,0 +1,22 @@
+[
+ {
+  "q": "Name a Turing Award winner",
+  "hint": "Surname is enough.",
+  "person": true
+ },
+ {
+  "q": "Name a theorem from complexity or computability",
+  "hint": "Lemmas and theses welcome.",
+  "person": false
+ },
+ {
+  "q": "Name a string algorithm",
+  "hint": "Matching, alignment, compression.",
+  "person": false
+ },
+ {
+  "q": "Name a Unix command",
+  "hint": "",
+  "person": false
+ }
+]

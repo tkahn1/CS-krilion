@@ -1,0 +1,8 @@
+{
+  "name": "hardness-judge",
+  "main": "worker/judge.mjs",
+  "compatibility_date": "2026-12-07",
+  "ratelimits": [
+    { "name": "JUDGE_LIMIT", "namespace_id": "1001", "simple": { "limit": 15, "period": 60 } }
+  ]
+}

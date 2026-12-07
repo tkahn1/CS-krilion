@@ -1,0 +1,32 @@
+[
+ {
+  "q": "Name a software design pattern",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a software license",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a command-line shell",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a web browser or browser engine",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name an HTTP status code",
+  "hint": "Number or name.",
+  "g": 1,
+  "person": false
+ }
+]

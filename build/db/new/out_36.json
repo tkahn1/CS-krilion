@@ -1,0 +1,1986 @@
+[
+ {
+  "q": "Name a semiconductor memory technology",
+  "hint": "Name a type of semiconductor memory used in a computer or embedded system.",
+  "person": false,
+  "a": [
+   [
+    "DRAM",
+    1
+   ],
+   [
+    "SRAM",
+    1
+   ],
+   [
+    "NAND flash",
+    1
+   ],
+   [
+    "NOR flash",
+    1
+   ],
+   [
+    "DDR SDRAM",
+    1
+   ],
+   [
+    "GDDR",
+    1
+   ],
+   [
+    "HBM",
+    1
+   ],
+   [
+    "LPDDR",
+    1
+   ],
+   [
+    "ROM",
+    1
+   ],
+   [
+    "EEPROM",
+    1
+   ],
+   [
+    "EPROM",
+    2
+   ],
+   [
+    "MRAM",
+    2
+   ],
+   [
+    "STT-MRAM",
+    3
+   ],
+   [
+    "ReRAM",
+    3
+   ],
+   [
+    "PCM",
+    3
+   ],
+   [
+    "FeRAM",
+    3
+   ],
+   [
+    "PRAM",
+    3
+   ],
+   [
+    "NVRAM",
+    2
+   ],
+   [
+    "SDRAM",
+    1
+   ],
+   [
+    "RDRAM",
+    2
+   ],
+   [
+    "SGRAM",
+    2
+   ],
+   [
+    "WRAM",
+    2
+   ],
+   [
+    "MDRAM",
+    3
+   ],
+   [
+    "3D XPoint",
+    2
+   ],
+   [
+    "Optane memory",
+    2
+   ],
+   [
+    "QLC NAND",
+    2
+   ],
+   [
+    "TLC NAND",
+    2
+   ],
+   [
+    "SLC NAND",
+    2
+   ],
+   [
+    "MLC NAND",
+    2
+   ],
+   [
+    "Z-NAND",
+    3
+   ],
+   [
+    "XL-Flash",
+    3
+   ],
+   [
+    "1T-SRAM",
+    3
+   ],
+   [
+    "eDRAM",
+    2
+   ],
+   [
+    "Pseudo-SRAM",
+    2
+   ],
+   [
+    "FRAM",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Name a computer system interconnect",
+  "hint": "Think of links that connect processors, memory, accelerators, or peripherals inside a computer.",
+  "person": false,
+  "a": [
+   [
+    "PCI Express|PCIe",
+    1
+   ],
+   [
+    "USB",
+    1
+   ],
+   [
+    "SATA",
+    1
+   ],
+   [
+    "NVLink",
+    1
+   ],
+   [
+    "HyperTransport",
+    2
+   ],
+   [
+    "Intel QuickPath Interconnect|QPI",
+    2
+   ],
+   [
+    "Intel Ultra Path Interconnect|UPI",
+    2
+   ],
+   [
+    "AMD Infinity Fabric",
+    1
+   ],
+   [
+    "Compute Express Link|CXL",
+    1
+   ],
+   [
+    "Direct Media Interface|DMI",
+    2
+   ],
+   [
+    "Intel On-chip System Fabric|IOSF",
+    3
+   ],
+   [
+    "Advanced Microcontroller Bus Architecture|AMBA",
+    2
+   ],
+   [
+    "AXI",
+    2
+   ],
+   [
+    "AHB",
+    2
+   ],
+   [
+    "APB",
+    2
+   ],
+   [
+    "TileLink",
+    3
+   ],
+   [
+    "OpenCAPI",
+    3
+   ],
+   [
+    "Gen-Z",
+    3
+   ],
+   [
+    "CCIX",
+    3
+   ],
+   [
+    "UCIe",
+    2
+   ],
+   [
+    "NVLink-C2C",
+    2
+   ],
+   [
+    "Infinity Architecture",
+    3
+   ],
+   [
+    "HyperTransport Link",
+    2
+   ],
+   [
+    "QuickPath",
+    2
+   ],
+   [
+    "Front-side bus|FSB",
+    1
+   ],
+   [
+    "Direct Connect Architecture|DCA",
+    3
+   ],
+   [
+    "Scalable Coherent Interface|SCI",
+    3
+   ],
+   [
+    "NUMAlink",
+    3
+   ],
+   [
+    "Cray Interconnect",
+    3
+   ],
+   [
+    "InfiniBand",
+    1
+   ],
+   [
+    "AXI4",
+    2
+   ],
+   [
+    "Wishbone bus",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Name a computer hardware accelerator",
+  "hint": "Name a specialized processor or device that speeds up a class of workloads.",
+  "person": false,
+  "a": [
+   [
+    "GPU",
+    1
+   ],
+   [
+    "TPU",
+    1
+   ],
+   [
+    "FPGA",
+    1
+   ],
+   [
+    "ASIC",
+    1
+   ],
+   [
+    "DSP",
+    1
+   ],
+   [
+    "NPU",
+    1
+   ],
+   [
+    "Tensor Processing Unit|TPU",
+    1
+   ],
+   [
+    "DPU",
+    1
+   ],
+   [
+    "SmartNIC",
+    1
+   ],
+   [
+    "IPU",
+    2
+   ],
+   [
+    "Vision processing unit|VPU",
+    2
+   ],
+   [
+    "Video processing unit|VPU",
+    2
+   ],
+   [
+    "Cryptographic accelerator",
+    1
+   ],
+   [
+    "AI accelerator",
+    1
+   ],
+   [
+    "Inference accelerator",
+    1
+   ],
+   [
+    "Trainium",
+    2
+   ],
+   [
+    "Inferentia",
+    2
+   ],
+   [
+    "Gaudi accelerator",
+    2
+   ],
+   [
+    "Habana Gaudi",
+    2
+   ],
+   [
+    "Cerebras Wafer-Scale Engine",
+    2
+   ],
+   [
+    "Wafer Scale Engine|WSE",
+    2
+   ],
+   [
+    "Graphcore IPU",
+    2
+   ],
+   [
+    "SambaNova Reconfigurable Dataflow Unit|RDU",
+    3
+   ],
+   [
+    "Tenstorrent Grayskull",
+    3
+   ],
+   [
+    "Motorola AltiVec",
+    2
+   ],
+   [
+    "Intel QuickAssist Technology|QAT",
+    2
+   ],
+   [
+    "Intel Movidius Myriad",
+    2
+   ],
+   [
+    "Google Edge TPU",
+    2
+   ],
+   [
+    "Apple Neural Engine|ANE",
+    1
+   ],
+   [
+    "Qualcomm Hexagon DSP",
+    2
+   ],
+   [
+    "AMD XDNA",
+    2
+   ],
+   [
+    "Xilinx Versal AI Engine",
+    3
+   ],
+   [
+    "Lattice sensAI",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Name a computer cooling technology",
+  "hint": "Think of ways computers remove heat from processors and other components.",
+  "person": false,
+  "a": [
+   [
+    "Air cooling",
+    1
+   ],
+   [
+    "Heat sink",
+    1
+   ],
+   [
+    "Heat pipe",
+    1
+   ],
+   [
+    "Fan cooling",
+    1
+   ],
+   [
+    "Liquid cooling",
+    1
+   ],
+   [
+    "All-in-one liquid cooler|AIO cooler",
+    1
+   ],
+   [
+    "Custom loop water cooling",
+    2
+   ],
+   [
+    "Vapor chamber",
+    2
+   ],
+   [
+    "Immersion cooling",
+    2
+   ],
+   [
+    "Direct-to-chip liquid cooling",
+    2
+   ],
+   [
+    "Rear-door heat exchanger",
+    3
+   ],
+   [
+    "Phase-change cooling",
+    2
+   ],
+   [
+    "Thermoelectric cooling",
+    2
+   ],
+   [
+    "Peltier cooling",
+    2
+   ],
+   [
+    "Evaporative cooling",
+    2
+   ],
+   [
+    "Oil immersion cooling",
+    2
+   ],
+   [
+    "Two-phase immersion cooling",
+    3
+   ],
+   [
+    "Single-phase immersion cooling",
+    3
+   ],
+   [
+    "Microchannel cooling",
+    3
+   ],
+   [
+    "Jet impingement cooling",
+    3
+   ],
+   [
+    "Thermosiphon cooling",
+    3
+   ],
+   [
+    "Heat spreader",
+    1
+   ],
+   [
+    "Cold plate",
+    2
+   ],
+   [
+    "Liquid cooling plate",
+    2
+   ],
+   [
+    "Vapor-compression refrigeration",
+    2
+   ],
+   [
+    "Cryogenic cooling",
+    3
+   ],
+   [
+    "Passive cooling",
+    1
+   ],
+   [
+    "Forced-air cooling",
+    1
+   ],
+   [
+    "Rack-level liquid cooling",
+    2
+   ],
+   [
+    "Liquid-to-air cooling",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Name a data center network topology",
+  "hint": "Name a common physical or logical arrangement of links in a data center.",
+  "person": false,
+  "a": [
+   [
+    "Leaf-spine",
+    1
+   ],
+   [
+    "Clos network",
+    1
+   ],
+   [
+    "Fat tree",
+    1
+   ],
+   [
+    "Three-tier tree",
+    1
+   ],
+   [
+    "Two-tier tree",
+    1
+   ],
+   [
+    "Mesh",
+    1
+   ],
+   [
+    "Full mesh",
+    1
+   ],
+   [
+    "Partial mesh",
+    1
+   ],
+   [
+    "Ring",
+    1
+   ],
+   [
+    "Bus",
+    1
+   ],
+   [
+    "Star",
+    1
+   ],
+   [
+    "Torus",
+    2
+   ],
+   [
+    "Dragonfly",
+    2
+   ],
+   [
+    "Butterfly network",
+    2
+   ],
+   [
+    "Folded Clos",
+    2
+   ],
+   [
+    "Jellyfish topology",
+    2
+   ],
+   [
+    "BCube",
+    2
+   ],
+   [
+    "DCell",
+    2
+   ],
+   [
+    "HyperX",
+    3
+   ],
+   [
+    "Slim Fly",
+    3
+   ],
+   [
+    "Flattened butterfly",
+    2
+   ],
+   [
+    "Kautz graph topology",
+    3
+   ],
+   [
+    "De Bruijn network",
+    3
+   ],
+   [
+    "Spine-leaf fabric",
+    1
+   ],
+   [
+    "Clos-based fabric",
+    2
+   ],
+   [
+    "Oversubscribed tree",
+    2
+   ],
+   [
+    "Nonblocking fabric",
+    2
+   ],
+   [
+    "Bisectional topology",
+    3
+   ],
+   [
+    "Dragonfly+",
+    3
+   ],
+   [
+    "Ruiz-Sanchez topology",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Name an Ethernet physical-layer standard",
+  "hint": "Give a named IEEE 802.3 Ethernet PHY or speed family.",
+  "person": false,
+  "a": [
+   [
+    "10BASE-T",
+    1
+   ],
+   [
+    "100BASE-TX",
+    1
+   ],
+   [
+    "1000BASE-T",
+    1
+   ],
+   [
+    "10GBASE-T",
+    1
+   ],
+   [
+    "10GBASE-SR",
+    1
+   ],
+   [
+    "10GBASE-LR",
+    1
+   ],
+   [
+    "40GBASE-SR4",
+    2
+   ],
+   [
+    "40GBASE-LR4",
+    2
+   ],
+   [
+    "100GBASE-SR4",
+    2
+   ],
+   [
+    "100GBASE-LR4",
+    2
+   ],
+   [
+    "100GBASE-CR4",
+    2
+   ],
+   [
+    "100GBASE-DR",
+    2
+   ],
+   [
+    "200GBASE-DR4",
+    3
+   ],
+   [
+    "400GBASE-DR4",
+    2
+   ],
+   [
+    "400GBASE-SR8",
+    3
+   ],
+   [
+    "400GBASE-FR4",
+    3
+   ],
+   [
+    "800GBASE-DR8",
+    3
+   ],
+   [
+    "2.5GBASE-T",
+    1
+   ],
+   [
+    "5GBASE-T",
+    1
+   ],
+   [
+    "100BASE-FX",
+    1
+   ],
+   [
+    "1000BASE-SX",
+    1
+   ],
+   [
+    "1000BASE-LX",
+    1
+   ],
+   [
+    "1000BASE-KX",
+    2
+   ],
+   [
+    "10GBASE-ER",
+    2
+   ],
+   [
+    "25GBASE-CR",
+    2
+   ],
+   [
+    "25GBASE-SR",
+    2
+   ],
+   [
+    "50GBASE-SR",
+    2
+   ],
+   [
+    "50GBASE-FR",
+    3
+   ],
+   [
+    "100GBASE-ER4",
+    3
+   ],
+   [
+    "200GBASE-FR4",
+    3
+   ],
+   [
+    "800GBASE-2FR4",
+    3
+   ],
+   [
+    "10BASE-5",
+    2
+   ],
+   [
+    "10BASE-2",
+    2
+   ],
+   [
+    "100BASE-T1",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Name an IEEE 802.11 Wi-Fi generation or amendment",
+  "hint": "Name a Wi-Fi generation or an 802.11 amendment associated with wireless LANs.",
+  "person": false,
+  "a": [
+   [
+    "Wi-Fi 4|802.11n",
+    1
+   ],
+   [
+    "Wi-Fi 5|802.11ac",
+    1
+   ],
+   [
+    "Wi-Fi 6|802.11ax",
+    1
+   ],
+   [
+    "Wi-Fi 6E",
+    1
+   ],
+   [
+    "Wi-Fi 7|802.11be",
+    1
+   ],
+   [
+    "802.11a",
+    1
+   ],
+   [
+    "802.11b",
+    1
+   ],
+   [
+    "802.11g",
+    1
+   ],
+   [
+    "802.11ad|WiGig",
+    2
+   ],
+   [
+    "802.11ay",
+    2
+   ],
+   [
+    "802.11ah|HaLow",
+    2
+   ],
+   [
+    "802.11af|White-Fi",
+    3
+   ],
+   [
+    "802.11p|WAVE",
+    2
+   ],
+   [
+    "802.11s|mesh Wi-Fi",
+    2
+   ],
+   [
+    "802.11r|fast BSS transition",
+    2
+   ],
+   [
+    "802.11k|radio resource measurement",
+    2
+   ],
+   [
+    "802.11v|wireless network management",
+    2
+   ],
+   [
+    "802.11u|Hotspot 2.0",
+    2
+   ],
+   [
+    "802.11w|protected management frames",
+    2
+   ],
+   [
+    "802.11i|WPA2 amendment",
+    2
+   ],
+   [
+    "802.11e|QoS amendment",
+    2
+   ],
+   [
+    "802.11d|regulatory domain amendment",
+    3
+   ],
+   [
+    "802.11h",
+    3
+   ],
+   [
+    "802.11j",
+    3
+   ],
+   [
+    "802.11ac Wave 2",
+    2
+   ],
+   [
+    "802.11ax",
+    1
+   ],
+   [
+    "802.11be",
+    1
+   ],
+   [
+    "802.11bn",
+    3
+   ],
+   [
+    "802.11az",
+    3
+   ],
+   [
+    "802.11bf",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Name a cellular network generation or radio standard",
+  "hint": "Name a mobile cellular generation or its air-interface standard.",
+  "person": false,
+  "a": [
+   [
+    "5G NR",
+    1
+   ],
+   [
+    "LTE",
+    1
+   ],
+   [
+    "UMTS",
+    1
+   ],
+   [
+    "GSM",
+    1
+   ],
+   [
+    "CDMA2000",
+    1
+   ],
+   [
+    "IS-95",
+    2
+   ],
+   [
+    "1G AMPS",
+    2
+   ],
+   [
+    "NMT",
+    2
+   ],
+   [
+    "TACS",
+    2
+   ],
+   [
+    "D-AMPS",
+    2
+   ],
+   [
+    "EDGE",
+    1
+   ],
+   [
+    "GPRS",
+    1
+   ],
+   [
+    "HSPA",
+    1
+   ],
+   [
+    "HSPA+",
+    2
+   ],
+   [
+    "LTE-Advanced",
+    1
+   ],
+   [
+    "LTE-Advanced Pro",
+    2
+   ],
+   [
+    "5G NR-Advanced",
+    2
+   ],
+   [
+    "W-CDMA",
+    1
+   ],
+   [
+    "TD-SCDMA",
+    2
+   ],
+   [
+    "EV-DO",
+    2
+   ],
+   [
+    "EV-DV",
+    3
+   ],
+   [
+    "1xRTT",
+    2
+   ],
+   [
+    "5G New Radio",
+    1
+   ],
+   [
+    "E-UTRA",
+    2
+   ],
+   [
+    "GSM-R",
+    3
+   ],
+   [
+    "PDC",
+    3
+   ],
+   [
+    "PHS",
+    3
+   ],
+   [
+    "DECT",
+    2
+   ],
+   [
+    "NTT DoCoMo FOMA",
+    3
+   ],
+   [
+    "IMT-2000",
+    2
+   ],
+   [
+    "IMT-Advanced",
+    2
+   ],
+   [
+    "IMT-2020",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Name a network cable or connector standard",
+  "hint": "Give a cable, connector, or cabling category commonly used in computer networks.",
+  "person": false,
+  "a": [
+   [
+    "Cat 5e",
+    1
+   ],
+   [
+    "Cat 6",
+    1
+   ],
+   [
+    "Cat 6A",
+    1
+   ],
+   [
+    "Cat 7",
+    1
+   ],
+   [
+    "Cat 8",
+    1
+   ],
+   [
+    "RJ45",
+    1
+   ],
+   [
+    "RJ11",
+    1
+   ],
+   [
+    "LC fiber connector",
+    1
+   ],
+   [
+    "SC fiber connector",
+    1
+   ],
+   [
+    "ST fiber connector",
+    2
+   ],
+   [
+    "MPO connector",
+    2
+   ],
+   [
+    "MTP connector",
+    2
+   ],
+   [
+    "QSFP-DD",
+    2
+   ],
+   [
+    "OSFP",
+    2
+   ],
+   [
+    "SFP+",
+    1
+   ],
+   [
+    "QSFP28",
+    1
+   ],
+   [
+    "Twinax cable",
+    1
+   ],
+   [
+    "Direct attach copper|DAC",
+    1
+   ],
+   [
+    "Active optical cable|AOC",
+    1
+   ],
+   [
+    "Single-mode fiber",
+    1
+   ],
+   [
+    "Multimode fiber",
+    1
+   ],
+   [
+    "OM3 fiber",
+    2
+   ],
+   [
+    "OM4 fiber",
+    2
+   ],
+   [
+    "OM5 fiber",
+    3
+   ],
+   [
+    "OS2 fiber",
+    2
+   ],
+   [
+    "Coaxial cable",
+    1
+   ],
+   [
+    "RG-6",
+    1
+   ],
+   [
+    "RG-58",
+    2
+   ],
+   [
+    "T568A",
+    2
+   ],
+   [
+    "T568B",
+    2
+   ],
+   [
+    "Category 5 cable|Cat 5",
+    1
+   ],
+   [
+    "Category 6 cable|Cat 6",
+    1
+   ]
+  ]
+ },
+ {
+  "q": "Name a database data model",
+  "hint": "Name a model used to organize data in a database or data platform.",
+  "person": false,
+  "a": [
+   [
+    "Relational model",
+    1
+   ],
+   [
+    "Document model",
+    1
+   ],
+   [
+    "Key-value model",
+    1
+   ],
+   [
+    "Graph model",
+    1
+   ],
+   [
+    "Wide-column model",
+    1
+   ],
+   [
+    "Column-family model",
+    1
+   ],
+   [
+    "Object-oriented model",
+    1
+   ],
+   [
+    "Object-relational model",
+    2
+   ],
+   [
+    "Hierarchical model",
+    1
+   ],
+   [
+    "Network model",
+    1
+   ],
+   [
+    "Entity-relationship model",
+    1
+   ],
+   [
+    "Multidimensional model",
+    1
+   ],
+   [
+    "Star schema",
+    1
+   ],
+   [
+    "Snowflake schema",
+    1
+   ],
+   [
+    "Dimensional model",
+    1
+   ],
+   [
+    "Tabular model",
+    1
+   ],
+   [
+    "Time-series model",
+    1
+   ],
+   [
+    "Triple store model",
+    2
+   ],
+   [
+    "RDF graph model",
+    2
+   ],
+   [
+    "Property graph model",
+    2
+   ],
+   [
+    "Array database model",
+    2
+   ],
+   [
+    "Navigational model",
+    2
+   ],
+   [
+    "Semantic data model",
+    2
+   ],
+   [
+    "Resource description framework model|RDF model",
+    2
+   ],
+   [
+    "Relational algebra model",
+    2
+   ],
+   [
+    "Nested relational model",
+    3
+   ],
+   [
+    "Probabilistic database model",
+    3
+   ],
+   [
+    "Temporal data model",
+    2
+   ],
+   [
+    "Event model",
+    2
+   ],
+   [
+    "Ledger data model",
+    2
+   ],
+   [
+    "Multimodel database model",
+    2
+   ],
+   [
+    "Columnar model",
+    1
+   ]
+  ]
+ },
+ {
+  "q": "Name a database index structure",
+  "hint": "Name an index or search structure used to speed up database queries.",
+  "person": false,
+  "a": [
+   [
+    "B-tree",
+    1
+   ],
+   [
+    "B+ tree",
+    1
+   ],
+   [
+    "Hash index",
+    1
+   ],
+   [
+    "Bitmap index",
+    1
+   ],
+   [
+    "Inverted index",
+    1
+   ],
+   [
+    "LSM tree",
+    1
+   ],
+   [
+    "R-tree",
+    1
+   ],
+   [
+    "GiST",
+    2
+   ],
+   [
+    "GIN",
+    2
+   ],
+   [
+    "BRIN",
+    2
+   ],
+   [
+    "SP-GiST",
+    2
+   ],
+   [
+    "Trie",
+    1
+   ],
+   [
+    "Radix tree",
+    1
+   ],
+   [
+    "Patricia trie",
+    2
+   ],
+   [
+    "Skip list",
+    1
+   ],
+   [
+    "Bloom filter",
+    1
+   ],
+   [
+    "Bε-tree",
+    3
+   ],
+   [
+    "UB-tree",
+    3
+   ],
+   [
+    "kd-tree",
+    1
+   ],
+   [
+    "Quad tree",
+    1
+   ],
+   [
+    "Octree",
+    1
+   ],
+   [
+    "Interval tree",
+    2
+   ],
+   [
+    "Suffix array",
+    2
+   ],
+   [
+    "Suffix tree",
+    2
+   ],
+   [
+    "Z-order index",
+    2
+   ],
+   [
+    "Space-filling curve index",
+    3
+   ],
+   [
+    "HNSW index",
+    2
+   ],
+   [
+    "IVF index",
+    2
+   ],
+   [
+    "Inverted file index",
+    2
+   ],
+   [
+    "Fractal tree index",
+    3
+   ],
+   [
+    "Adaptive radix tree|ART",
+    2
+   ],
+   [
+    "Bw-tree",
+    3
+   ],
+   [
+    "Mass tree",
+    3
+   ],
+   [
+    "Learned index",
+    2
+   ],
+   [
+    "Zone map",
+    2
+   ],
+   [
+    "Skip-scan index",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Name a transaction isolation level",
+  "hint": "Give a named transaction isolation level from a database system or concurrency model.",
+  "person": false,
+  "a": [
+   [
+    "Read uncommitted",
+    1
+   ],
+   [
+    "Read committed",
+    1
+   ],
+   [
+    "Repeatable read",
+    1
+   ],
+   [
+    "Serializable",
+    1
+   ],
+   [
+    "Snapshot isolation",
+    1
+   ],
+   [
+    "Strict serializability",
+    2
+   ],
+   [
+    "Linearizable isolation",
+    2
+   ],
+   [
+    "Cursor stability",
+    2
+   ],
+   [
+    "Read stability",
+    2
+   ],
+   [
+    "Serializable snapshot isolation",
+    2
+   ],
+   [
+    "Snapshot isolation with first-committer-wins",
+    3
+   ],
+   [
+    "Read committed snapshot isolation",
+    2
+   ],
+   [
+    "Strong snapshot isolation",
+    3
+   ],
+   [
+    "Consistent read",
+    2
+   ],
+   [
+    "Degree 0 isolation",
+    3
+   ],
+   [
+    "Degree 1 isolation",
+    3
+   ],
+   [
+    "Degree 2 isolation",
+    3
+   ],
+   [
+    "Degree 3 isolation",
+    3
+   ],
+   [
+    "Snapshot read",
+    2
+   ],
+   [
+    "Read-only snapshot isolation",
+    3
+   ],
+   [
+    "Bounded staleness isolation",
+    2
+   ],
+   [
+    "Repeatable read isolation",
+    1
+   ],
+   [
+    "Committed read",
+    1
+   ],
+   [
+    "Uncommitted read",
+    1
+   ],
+   [
+    "Strict two-phase locking serializability",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Name a database replication topology",
+  "hint": "Name a way database replicas can be arranged or assigned responsibilities.",
+  "person": false,
+  "a": [
+   [
+    "Primary-replica",
+    1
+   ],
+   [
+    "Primary-secondary",
+    1
+   ],
+   [
+    "Leader-follower",
+    1
+   ],
+   [
+    "Leaderless replication",
+    1
+   ],
+   [
+    "Multi-primary replication",
+    1
+   ],
+   [
+    "Active-active replication",
+    1
+   ],
+   [
+    "Active-passive replication",
+    1
+   ],
+   [
+    "Single-leader replication",
+    1
+   ],
+   [
+    "Multi-leader replication",
+    1
+   ],
+   [
+    "Chain replication",
+    1
+   ],
+   [
+    "Circular replication",
+    2
+   ],
+   [
+    "Cascading replication",
+    2
+   ],
+   [
+    "Star replication",
+    1
+   ],
+   [
+    "Tree replication",
+    1
+   ],
+   [
+    "Fan-out replication",
+    2
+   ],
+   [
+    "Quorum replication",
+    1
+   ],
+   [
+    "Synchronous replication",
+    1
+   ],
+   [
+    "Asynchronous replication",
+    1
+   ],
+   [
+    "Semi-synchronous replication",
+    2
+   ],
+   [
+    "Write-ahead log shipping",
+    2
+   ],
+   [
+    "Log-based replication",
+    1
+   ],
+   [
+    "Statement-based replication",
+    2
+   ],
+   [
+    "Row-based replication",
+    2
+   ],
+   [
+    "Multi-source replication",
+    2
+   ],
+   [
+    "Bidirectional replication",
+    2
+   ],
+   [
+    "Active-active geo-replication",
+    2
+   ],
+   [
+    "Witness replication",
+    3
+   ],
+   [
+    "Peer-to-peer replication",
+    1
+   ],
+   [
+    "Dual-primary replication",
+    2
+   ],
+   [
+    "Hot standby replication",
+    1
+   ],
+   [
+    "Warm standby replication",
+    2
+   ],
+   [
+    "Cold standby replication",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Name a data partitioning strategy",
+  "hint": "Name a method for splitting a dataset across disks, nodes, or partitions.",
+  "person": false,
+  "a": [
+   [
+    "Hash partitioning",
+    1
+   ],
+   [
+    "Range partitioning",
+    1
+   ],
+   [
+    "List partitioning",
+    1
+   ],
+   [
+    "Round-robin partitioning",
+    1
+   ],
+   [
+    "Consistent hashing",
+    1
+   ],
+   [
+    "Directory-based partitioning",
+    2
+   ],
+   [
+    "Key-range partitioning",
+    1
+   ],
+   [
+    "Horizontal partitioning",
+    1
+   ],
+   [
+    "Vertical partitioning",
+    1
+   ],
+   [
+    "Composite partitioning",
+    2
+   ],
+   [
+    "Hash-range partitioning",
+    2
+   ],
+   [
+    "Range-hash partitioning",
+    2
+   ],
+   [
+    "Time-based partitioning",
+    1
+   ],
+   [
+    "Geographic partitioning",
+    1
+   ],
+   [
+    "Tenant-based partitioning",
+    1
+   ],
+   [
+    "Modulo partitioning",
+    1
+   ],
+   [
+    "Random partitioning",
+    1
+   ],
+   [
+    "Prefix partitioning",
+    2
+   ],
+   [
+    "Adaptive partitioning",
+    2
+   ],
+   [
+    "Dynamic partitioning",
+    2
+   ],
+   [
+    "Static partitioning",
+    1
+   ],
+   [
+    "Predicate partitioning",
+    3
+   ],
+   [
+    "Graph partitioning",
+    1
+   ],
+   [
+    "Edge-cut partitioning",
+    2
+   ],
+   [
+    "Vertex-cut partitioning",
+    2
+   ],
+   [
+    "Metis partitioning",
+    2
+   ],
+   [
+    "Recursive bisection",
+    2
+   ],
+   [
+    "Linear hashing",
+    2
+   ],
+   [
+    "Extendible hashing",
+    2
+   ],
+   [
+    "Jump consistent hash partitioning",
+    3
+   ],
+   [
+    "Virtual-node partitioning",
+    2
+   ],
+   [
+    "Hot-key splitting",
+    2
+   ],
+   [
+    "Sharded partitioning",
+    1
+   ]
+  ]
+ },
+ {
+  "q": "Name a columnar data file format",
+  "hint": "Name a file format designed for tabular or analytical data, especially column-oriented data.",
+  "person": false,
+  "a": [
+   [
+    "Apache Parquet",
+    1
+   ],
+   [
+    "Apache ORC",
+    1
+   ],
+   [
+    "Apache Arrow",
+    1
+   ],
+   [
+    "Feather",
+    1
+   ],
+   [
+    "Lance format",
+    2
+   ],
+   [
+    "Apache Paimon",
+    2
+   ],
+   [
+    "RCFile",
+    2
+   ],
+   [
+    "Arrow IPC",
+    2
+   ],
+   [
+    "CarbonData",
+    2
+   ],
+   [
+    "ClickHouse Native format",
+    2
+   ],
+   [
+    "Lance",
+    2
+   ],
+   [
+    "Vortex",
+    2
+   ],
+   [
+    "Polars streaming format|Polars IPC",
+    2
+   ],
+   [
+    "Nimble",
+    3
+   ],
+   [
+    "Apache CarbonData",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Name a data lake table format",
+  "hint": "Give an open table format that adds table metadata and transactional behavior to files in a data lake.",
+  "person": false,
+  "a": [
+   [
+    "Apache Iceberg",
+    1
+   ],
+   [
+    "Delta Lake",
+    1
+   ],
+   [
+    "Apache Hudi",
+    1
+   ],
+   [
+    "Apache Paimon",
+    2
+   ],
+   [
+    "Lance table format",
+    2
+   ],
+   [
+    "LakeSoul",
+    2
+   ],
+   [
+    "Apache Kyuubi",
+    3
+   ]
+  ]
+ }
+]

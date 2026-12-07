@@ -1,0 +1,32 @@
+[
+ {
+  "q": "Name a Python library",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a JavaScript library or npm package",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a graphics or GPU API",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a data serialization or markup format",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a Vim command or motion",
+  "hint": "",
+  "g": 1,
+  "person": false
+ }
+]

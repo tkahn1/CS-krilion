@@ -1,0 +1,22 @@
+[
+ {
+  "q": "Name a concept from formal languages and automata",
+  "hint": "Languages, grammars, machines, closure properties, lemmas.",
+  "person": false
+ },
+ {
+  "q": "Name a concept from type theory or programming-language theory",
+  "hint": "Type systems, semantics, calculi, proof-theoretic ideas.",
+  "person": false
+ },
+ {
+  "q": "Name a hashing scheme or hash-based structure",
+  "hint": "Collision handling, hash families, or data structures built on hashing.",
+  "person": false
+ },
+ {
+  "q": "Name an algebraic or numeric algorithm",
+  "hint": "Arithmetic, polynomials, matrices, number theory, root finding.",
+  "person": false
+ }
+]

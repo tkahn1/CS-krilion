@@ -1,0 +1,2890 @@
+[
+ {
+  "q": "Name a query language",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "SQL|Structured Query Language|ANSI SQL",
+    1
+   ],
+   [
+    "GraphQL",
+    1
+   ],
+   [
+    "Cypher|openCypher",
+    2
+   ],
+   [
+    "SPARQL|SPARQL Protocol and RDF Query Language",
+    2
+   ],
+   [
+    "XPath|XML Path Language",
+    2
+   ],
+   [
+    "XQuery|XML Query",
+    3
+   ],
+   [
+    "Datalog",
+    3
+   ],
+   [
+    "LINQ|Language Integrated Query",
+    3
+   ],
+   [
+    "MongoDB Query Language|MQL|Mongo query language",
+    2
+   ],
+   [
+    "Gremlin|Apache TinkerPop Gremlin",
+    3
+   ],
+   [
+    "Lucene query syntax|Lucene query parser|Lucene query",
+    3
+   ],
+   [
+    "Elasticsearch Query DSL|Query DSL|ES DSL",
+    3
+   ],
+   [
+    "ES|QL|ESQL|Elasticsearch piped query language",
+    4
+   ],
+   [
+    "JSONPath",
+    3
+   ],
+   [
+    "JMESPath",
+    4
+   ],
+   [
+    "JSONata",
+    4
+   ],
+   [
+    "jq|jq filter language",
+    2
+   ],
+   [
+    "KQL|Kusto Query Language|Kusto",
+    3
+   ],
+   [
+    "PromQL|Prometheus Query Language",
+    3
+   ],
+   [
+    "LogQL|Loki query language",
+    4
+   ],
+   [
+    "Flux|InfluxDB Flux",
+    4
+   ],
+   [
+    "InfluxQL|Influx Query Language",
+    4
+   ],
+   [
+    "OData|Open Data Protocol",
+    4
+   ],
+   [
+    "Hive Query Language|HiveQL|Apache Hive query language",
+    3
+   ],
+   [
+    "Pig Latin|Apache Pig Latin",
+    4
+   ],
+   [
+    "N1QL|Couchbase N1QL",
+    5
+   ],
+   [
+    "AQL|ArangoDB Query Language",
+    5
+   ],
+   [
+    "CQL|Cassandra Query Language",
+    3
+   ],
+   [
+    "Transact-SQL|T-SQL",
+    2
+   ],
+   [
+    "PL/SQL|Procedural Language SQL",
+    3
+   ],
+   [
+    "PL/pgSQL",
+    4
+   ],
+   [
+    "MDX|Multidimensional Expressions",
+    4
+   ],
+   [
+    "DAX|Data Analysis Expressions",
+    4
+   ],
+   [
+    "Power Query M|M language|Power Query formula language",
+    4
+   ],
+   [
+    "SPL|Splunk Search Processing Language|Search Processing Language",
+    3
+   ],
+   [
+    "PartiQL",
+    4
+   ],
+   [
+    "GQL|ISO GQL|Graph Query Language",
+    4
+   ],
+   [
+    "SOQL|Salesforce Object Query Language",
+    4
+   ],
+   [
+    "SOSL|Salesforce Object Search Language",
+    5
+   ],
+   [
+    "EQL|Event Query Language",
+    5
+   ],
+   [
+    "JPQL|Java Persistence Query Language",
+    3
+   ],
+   [
+    "HQL|Hibernate Query Language",
+    3
+   ],
+   [
+    "JSONiq|JSONiq query language",
+    5
+   ],
+   [
+    "Object Query Language|OQL",
+    4
+   ],
+   [
+    "Relational algebra|RA|Relational algebra expressions",
+    4
+   ],
+   [
+    "Query By Example|QBE",
+    4
+   ],
+   [
+    "Tuple relational calculus",
+    5
+   ],
+   [
+    "Domain relational calculus",
+    5
+   ],
+   [
+    "QUEL|Query Language (Ingres)",
+    5
+   ],
+   [
+    "Spark SQL|Apache Spark SQL",
+    3
+   ],
+   [
+    "Trino SQL|Presto SQL|PrestoDB SQL",
+    4
+   ],
+   [
+    "BigQuery SQL|GoogleSQL",
+    3
+   ],
+   [
+    "CodeQL|CodeQL query language",
+    4
+   ],
+   [
+    "Tree-sitter query language|Tree-sitter queries|tree-sitter query syntax",
+    5
+   ],
+   [
+    "Tregex",
+    5
+   ],
+   [
+    "TGrep2|TGrep",
+    5
+   ],
+   [
+    "CSS selectors|CSS selector|CSS selector syntax",
+    3
+   ],
+   [
+    "Souffle Datalog|Soufflé|Souffle",
+    5
+   ],
+   [
+    "RDQL|RDF Data Query Language",
+    5
+   ],
+   [
+    "SeRQL",
+    5
+   ],
+   [
+    "RQL|RDF Query Language",
+    5
+   ],
+   [
+    "XMLQL",
+    5
+   ],
+   [
+    "GSQL|TigerGraph GSQL",
+    5
+   ],
+   [
+    "nGQL|NebulaGraph query language",
+    5
+   ],
+   [
+    "Sieve filtering language|Sieve",
+    5
+   ],
+   [
+    "Xapian query parser",
+    5
+   ],
+   [
+    "Solr query syntax|Solr Standard Query Parser|Solr query language",
+    4
+   ],
+   [
+    "Cosmos DB SQL|Azure Cosmos DB SQL",
+    4
+   ],
+   [
+    "Redis query language|RediSearch query syntax|RediSearch query",
+    5
+   ],
+   [
+    "Dgraph GraphQL+-|DQL Dgraph query language",
+    5
+   ],
+   [
+    "SQL/PGQ|SQL property graph queries",
+    5
+   ],
+   [
+    "Google Cloud Datastore GQL|Datastore GQL",
+    5
+   ],
+   [
+    "Teradata SQL|Teradata query language",
+    5
+   ],
+   [
+    "Oracle SQL|Oracle query language",
+    3
+   ],
+   [
+    "MySQL query language",
+    4
+   ],
+   [
+    "ANSI SQL-92|SQL-92",
+    4
+   ],
+   [
+    "SQL:2016",
+    5
+   ],
+   [
+    "Apache Drill SQL|Drill SQL",
+    5
+   ],
+   [
+    "Impala SQL|Cloudera Impala SQL",
+    5
+   ],
+   [
+    "Snowflake SQL|Snowflake query language",
+    4
+   ],
+   [
+    "Redshift SQL|Amazon Redshift SQL",
+    4
+   ],
+   [
+    "BQL|Beancount query language",
+    5
+   ],
+   [
+    "JQL|Jira Query Language",
+    4
+   ],
+   [
+    "WQL|Windows Management Instrumentation Query Language|WMI Query Language",
+    5
+   ],
+   [
+    "Sumo Logic query language|Sumo Logic search query",
+    5
+   ],
+   [
+    "SPARQL Update|SPARQL 1.1 Update",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a hypervisor or virtualization technology",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Hypervisor|Virtual machine monitor|VMM",
+    2
+   ],
+   [
+    "VMware|VMware ESXi|ESXi|ESX|vSphere",
+    1
+   ],
+   [
+    "VirtualBox|Oracle VirtualBox|VBox",
+    1
+   ],
+   [
+    "Hyper-V|Microsoft Hyper-V",
+    1
+   ],
+   [
+    "KVM|Kernel-based Virtual Machine",
+    1
+   ],
+   [
+    "Xen|Xen Project|Xen hypervisor",
+    2
+   ],
+   [
+    "QEMU|Quick Emulator",
+    2
+   ],
+   [
+    "Parallels Desktop|Parallels",
+    2
+   ],
+   [
+    "VMware Workstation|VMware Player|Workstation",
+    3
+   ],
+   [
+    "VMware Fusion|Fusion",
+    3
+   ],
+   [
+    "bhyve|FreeBSD bhyve",
+    3
+   ],
+   [
+    "Proxmox VE|Proxmox|Proxmox Virtual Environment",
+    2
+   ],
+   [
+    "Citrix Hypervisor|XenServer|Citrix XenServer",
+    3
+   ],
+   [
+    "Nutanix AHV|AHV",
+    4
+   ],
+   [
+    "Oracle VM Server|OVM|Oracle VM",
+    4
+   ],
+   [
+    "Virtuozzo",
+    4
+   ],
+   [
+    "OpenVZ|Open Virtuozzo",
+    4
+   ],
+   [
+    "LXC|Linux Containers|LXD",
+    3
+   ],
+   [
+    "Docker|Docker Engine",
+    1
+   ],
+   [
+    "Podman",
+    4
+   ],
+   [
+    "containerd",
+    4
+   ],
+   [
+    "Firecracker|AWS Firecracker",
+    3
+   ],
+   [
+    "Cloud Hypervisor",
+    4
+   ],
+   [
+    "crosvm",
+    5
+   ],
+   [
+    "Jailhouse",
+    5
+   ],
+   [
+    "ACRN|Project ACRN",
+    5
+   ],
+   [
+    "Bochs",
+    4
+   ],
+   [
+    "PowerVM|IBM PowerVM",
+    4
+   ],
+   [
+    "z/VM",
+    4
+   ],
+   [
+    "HyperKit",
+    4
+   ],
+   [
+    "Apple Virtualization framework|Virtualization.framework",
+    4
+   ],
+   [
+    "Hypervisor.framework|Apple Hypervisor framework",
+    4
+   ],
+   [
+    "UTM",
+    5
+   ],
+   [
+    "User-mode Linux|UML",
+    5
+   ],
+   [
+    "Lguest",
+    5
+   ],
+   [
+    "Sun Logical Domains|LDoms|Oracle VM Server for SPARC",
+    5
+   ],
+   [
+    "Solaris Zones|Zones|Solaris Containers",
+    4
+   ],
+   [
+    "Mac-on-Linux",
+    5
+   ],
+   [
+    "Windows Sandbox",
+    4
+   ],
+   [
+    "Windows Subsystem for Linux|WSL|WSL2",
+    3
+   ],
+   [
+    "Qubes OS|Qubes",
+    4
+   ],
+   [
+    "Kata Containers|Kata",
+    4
+   ],
+   [
+    "gVisor",
+    4
+   ],
+   [
+    "Singularity|Apptainer",
+    4
+   ],
+   [
+    "MirageOS|Mirage unikernel",
+    5
+   ],
+   [
+    "OSv|OSv unikernel",
+    5
+   ],
+   [
+    "Unikraft",
+    5
+   ],
+   [
+    "SmartOS",
+    5
+   ],
+   [
+    "oVirt",
+    4
+   ],
+   [
+    "Red Hat Virtualization|RHV|RHEV",
+    4
+   ],
+   [
+    "Microsoft Virtual PC|Virtual PC",
+    4
+   ],
+   [
+    "Hyper-V Server",
+    4
+   ],
+   [
+    "ESX Server",
+    4
+   ],
+   [
+    "LynxSecure",
+    5
+   ],
+   [
+    "PikeOS",
+    5
+   ],
+   [
+    "INTEGRITY Multivisor|Green Hills Multivisor",
+    5
+   ],
+   [
+    "Wind River Hypervisor|VxWorks Hypervisor",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a CPU or GPU model",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Intel Core i7|Core i7|i7",
+    1
+   ],
+   [
+    "Intel Core i5|Core i5|i5",
+    1
+   ],
+   [
+    "Intel Core i9|Core i9|i9",
+    2
+   ],
+   [
+    "Intel Core i3|Core i3|i3",
+    2
+   ],
+   [
+    "Intel Pentium|Pentium",
+    1
+   ],
+   [
+    "Intel Celeron|Celeron",
+    3
+   ],
+   [
+    "Intel Xeon|Xeon",
+    2
+   ],
+   [
+    "Intel Atom|Atom",
+    3
+   ],
+   [
+    "Intel Itanium|Itanium",
+    4
+   ],
+   [
+    "Intel 8086|8086",
+    2
+   ],
+   [
+    "Intel 8088|8088",
+    2
+   ],
+   [
+    "Intel 80286|80286|i286",
+    3
+   ],
+   [
+    "Intel 80386|80386|i386|386",
+    2
+   ],
+   [
+    "Intel 80486|80486|i486|486",
+    3
+   ],
+   [
+    "Intel Pentium 4|Pentium 4|P4",
+    2
+   ],
+   [
+    "Intel Pentium III|Pentium III|Pentium 3",
+    4
+   ],
+   [
+    "Intel Pentium II|Pentium II|Pentium 2",
+    4
+   ],
+   [
+    "Intel Pentium Pro|Pentium Pro",
+    4
+   ],
+   [
+    "Intel Pentium M|Pentium M",
+    4
+   ],
+   [
+    "Intel Core 2 Duo|Core 2 Duo",
+    3
+   ],
+   [
+    "Intel Core 2 Quad|Core 2 Quad",
+    4
+   ],
+   [
+    "Intel Core Duo|Core Duo",
+    4
+   ],
+   [
+    "Intel Core Ultra|Core Ultra",
+    3
+   ],
+   [
+    "Intel Xeon Phi|Xeon Phi",
+    4
+   ],
+   [
+    "Intel 4004|4004",
+    4
+   ],
+   [
+    "Intel 8008|8008",
+    5
+   ],
+   [
+    "Intel 8080|8080",
+    3
+   ],
+   [
+    "Intel 8085|8085",
+    4
+   ],
+   [
+    "Intel 8051|8051|MCS-51",
+    3
+   ],
+   [
+    "Intel 8048|8048",
+    5
+   ],
+   [
+    "Intel i860|i860",
+    5
+   ],
+   [
+    "Intel i960|i960|80960",
+    5
+   ],
+   [
+    "Intel Haswell|Haswell",
+    3
+   ],
+   [
+    "Intel Skylake|Skylake",
+    3
+   ],
+   [
+    "Intel Ice Lake|Ice Lake",
+    4
+   ],
+   [
+    "Intel Alder Lake|Alder Lake",
+    4
+   ],
+   [
+    "Intel Raptor Lake|Raptor Lake",
+    4
+   ],
+   [
+    "Intel Sandy Bridge|Sandy Bridge",
+    4
+   ],
+   [
+    "Intel Ivy Bridge|Ivy Bridge",
+    4
+   ],
+   [
+    "Intel Tiger Lake|Tiger Lake",
+    5
+   ],
+   [
+    "Intel Comet Lake|Comet Lake",
+    5
+   ],
+   [
+    "Intel Meteor Lake|Meteor Lake",
+    5
+   ],
+   [
+    "Intel Lunar Lake|Lunar Lake",
+    5
+   ],
+   [
+    "Intel Arrow Lake|Arrow Lake",
+    5
+   ],
+   [
+    "Intel Coffee Lake|Coffee Lake",
+    4
+   ],
+   [
+    "Intel Kaby Lake|Kaby Lake",
+    4
+   ],
+   [
+    "Intel Cannon Lake|Cannon Lake",
+    5
+   ],
+   [
+    "Intel Nehalem|Nehalem",
+    5
+   ],
+   [
+    "Intel Westmere|Westmere",
+    5
+   ],
+   [
+    "Intel Broadwell|Broadwell",
+    5
+   ],
+   [
+    "Intel Sapphire Rapids|Sapphire Rapids",
+    4
+   ],
+   [
+    "Intel Emerald Rapids|Emerald Rapids",
+    5
+   ],
+   [
+    "Intel Granite Rapids|Granite Rapids",
+    5
+   ],
+   [
+    "Intel Rocket Lake|Rocket Lake",
+    5
+   ],
+   [
+    "Intel Cascade Lake|Cascade Lake",
+    5
+   ],
+   [
+    "Intel Lakefield|Lakefield",
+    5
+   ],
+   [
+    "Intel Xeon Scalable|Xeon Scalable",
+    4
+   ],
+   [
+    "Intel Itanium 2|Itanium 2",
+    5
+   ],
+   [
+    "Intel HD Graphics|HD Graphics|UHD Graphics|Intel UHD",
+    2
+   ],
+   [
+    "Intel Iris Xe|Iris Xe",
+    3
+   ],
+   [
+    "Intel Iris|Intel Iris Graphics",
+    4
+   ],
+   [
+    "Intel Arc|Arc GPU|Intel Arc GPU",
+    3
+   ],
+   [
+    "Intel Arc A770|Arc A770",
+    3
+   ],
+   [
+    "Intel Arc A750|Arc A750",
+    4
+   ],
+   [
+    "Intel Larrabee|Larrabee",
+    4
+   ],
+   [
+    "Intel Ponte Vecchio|Ponte Vecchio",
+    4
+   ],
+   [
+    "Intel i740|i740",
+    5
+   ],
+   [
+    "Intel HD 4000|HD 4000",
+    5
+   ],
+   [
+    "AMD Ryzen|Ryzen",
+    1
+   ],
+   [
+    "AMD Ryzen 9|Ryzen 9",
+    2
+   ],
+   [
+    "AMD Ryzen 7|Ryzen 7",
+    2
+   ],
+   [
+    "AMD Ryzen 5|Ryzen 5",
+    2
+   ],
+   [
+    "AMD Ryzen 3|Ryzen 3",
+    3
+   ],
+   [
+    "AMD Ryzen AI|Ryzen AI",
+    4
+   ],
+   [
+    "AMD Athlon|Athlon",
+    2
+   ],
+   [
+    "AMD Athlon 64|Athlon 64",
+    3
+   ],
+   [
+    "AMD Athlon XP|Athlon XP",
+    4
+   ],
+   [
+    "AMD Athlon II|Athlon II",
+    5
+   ],
+   [
+    "AMD Opteron|Opteron",
+    3
+   ],
+   [
+    "AMD Phenom|Phenom",
+    3
+   ],
+   [
+    "AMD Phenom II|Phenom II",
+    4
+   ],
+   [
+    "AMD Sempron|Sempron",
+    4
+   ],
+   [
+    "AMD Duron|Duron",
+    4
+   ],
+   [
+    "AMD Turion|Turion",
+    5
+   ],
+   [
+    "AMD EPYC|Epyc",
+    2
+   ],
+   [
+    "AMD Threadripper|Threadripper|Ryzen Threadripper",
+    2
+   ],
+   [
+    "AMD Bulldozer|Bulldozer",
+    4
+   ],
+   [
+    "AMD Piledriver|Piledriver",
+    5
+   ],
+   [
+    "AMD Steamroller|Steamroller",
+    5
+   ],
+   [
+    "AMD Excavator|Excavator",
+    5
+   ],
+   [
+    "AMD Zen|Zen microarchitecture",
+    3
+   ],
+   [
+    "AMD Zen 2|Zen 2",
+    3
+   ],
+   [
+    "AMD Zen 3|Zen 3",
+    3
+   ],
+   [
+    "AMD Zen 4|Zen 4",
+    3
+   ],
+   [
+    "AMD Zen 5|Zen 5",
+    4
+   ],
+   [
+    "AMD K5|K5",
+    5
+   ],
+   [
+    "AMD K6|K6",
+    4
+   ],
+   [
+    "AMD K7|K7",
+    4
+   ],
+   [
+    "AMD Am386|Am386",
+    5
+   ],
+   [
+    "AMD Am486|Am486",
+    5
+   ],
+   [
+    "AMD Llano|Llano",
+    5
+   ],
+   [
+    "AMD Kaveri|Kaveri",
+    5
+   ],
+   [
+    "AMD Raven Ridge|Raven Ridge",
+    5
+   ],
+   [
+    "AMD Barcelona|Barcelona Opteron",
+    5
+   ],
+   [
+    "ARM Cortex|Cortex",
+    2
+   ],
+   [
+    "ARM Cortex-A72|Cortex-A72",
+    3
+   ],
+   [
+    "ARM Cortex-A53|Cortex-A53",
+    3
+   ],
+   [
+    "ARM Cortex-A76|Cortex-A76",
+    4
+   ],
+   [
+    "ARM Cortex-A55|Cortex-A55",
+    5
+   ],
+   [
+    "ARM Cortex-A9|Cortex-A9",
+    4
+   ],
+   [
+    "ARM Cortex-A15|Cortex-A15",
+    5
+   ],
+   [
+    "ARM Cortex-A7|Cortex-A7",
+    5
+   ],
+   [
+    "ARM Cortex-M4|Cortex-M4",
+    3
+   ],
+   [
+    "ARM Cortex-M3|Cortex-M3",
+    4
+   ],
+   [
+    "ARM Cortex-M0|Cortex-M0",
+    4
+   ],
+   [
+    "ARM Cortex-R52|Cortex-R52",
+    5
+   ],
+   [
+    "ARM Neoverse|Neoverse",
+    4
+   ],
+   [
+    "ARM7|ARM7TDMI",
+    4
+   ],
+   [
+    "ARM9|ARM9TDMI",
+    5
+   ],
+   [
+    "ARM1",
+    5
+   ],
+   [
+    "ARM2",
+    5
+   ],
+   [
+    "StrongARM|StrongARM SA-110",
+    4
+   ],
+   [
+    "XScale|Intel XScale",
+    4
+   ],
+   [
+    "Apple M1|M1|M1 chip",
+    1
+   ],
+   [
+    "Apple M2|M2|M2 chip",
+    2
+   ],
+   [
+    "Apple M3|M3|M3 chip",
+    2
+   ],
+   [
+    "Apple M4|M4|M4 chip",
+    3
+   ],
+   [
+    "Apple M1 Pro|M1 Pro",
+    3
+   ],
+   [
+    "Apple M1 Max|M1 Max",
+    3
+   ],
+   [
+    "Apple M1 Ultra|M1 Ultra",
+    4
+   ],
+   [
+    "Apple A12 Bionic|A12",
+    4
+   ],
+   [
+    "Apple A14 Bionic|A14",
+    3
+   ],
+   [
+    "Apple A15 Bionic|A15",
+    4
+   ],
+   [
+    "Apple A17 Pro|A17 Pro",
+    4
+   ],
+   [
+    "Qualcomm Snapdragon|Snapdragon",
+    1
+   ],
+   [
+    "Snapdragon 8 Gen 3",
+    3
+   ],
+   [
+    "Exynos|Samsung Exynos",
+    2
+   ],
+   [
+    "NVIDIA Tegra|Tegra",
+    2
+   ],
+   [
+    "HiSilicon Kirin|Kirin",
+    3
+   ],
+   [
+    "MediaTek Dimensity|Dimensity",
+    3
+   ],
+   [
+    "AWS Graviton|Graviton",
+    3
+   ],
+   [
+    "Ampere Altra|Altra",
+    4
+   ],
+   [
+    "Ampere One",
+    5
+   ],
+   [
+    "Google Tensor|Tensor chip",
+    3
+   ],
+   [
+    "PowerPC 601",
+    5
+   ],
+   [
+    "PowerPC 604",
+    5
+   ],
+   [
+    "PowerPC G3|G3",
+    4
+   ],
+   [
+    "PowerPC G4|G4|PowerPC 7400",
+    3
+   ],
+   [
+    "PowerPC G5|G5|PowerPC 970",
+    3
+   ],
+   [
+    "IBM POWER8|POWER8",
+    5
+   ],
+   [
+    "IBM POWER9|POWER9",
+    4
+   ],
+   [
+    "IBM POWER10|POWER10",
+    5
+   ],
+   [
+    "IBM POWER7|POWER7",
+    5
+   ],
+   [
+    "MIPS R3000|R3000",
+    5
+   ],
+   [
+    "MIPS R4000|R4000",
+    4
+   ],
+   [
+    "MIPS R10000|R10000",
+    5
+   ],
+   [
+    "SPARC|Sun SPARC",
+    3
+   ],
+   [
+    "UltraSPARC|Sun UltraSPARC",
+    4
+   ],
+   [
+    "UltraSPARC T1|Niagara",
+    5
+   ],
+   [
+    "DEC Alpha|Alpha|Alpha 21064|Alpha AXP",
+    4
+   ],
+   [
+    "Alpha 21164|21164",
+    5
+   ],
+   [
+    "HP PA-RISC|PA-RISC",
+    5
+   ],
+   [
+    "HP PA-8000|PA-8000",
+    5
+   ],
+   [
+    "Motorola 68000|68000|MC68000|m68k",
+    2
+   ],
+   [
+    "Motorola 68020|68020|MC68020",
+    3
+   ],
+   [
+    "Motorola 68030|68030",
+    4
+   ],
+   [
+    "Motorola 68040|68040",
+    4
+   ],
+   [
+    "Motorola 88000|88000",
+    5
+   ],
+   [
+    "MOS 6502|6502",
+    2
+   ],
+   [
+    "MOS 6510|6510",
+    5
+   ],
+   [
+    "WDC 65C02|65C02",
+    4
+   ],
+   [
+    "WDC 65816|65816",
+    4
+   ],
+   [
+    "Motorola 6800|6800",
+    4
+   ],
+   [
+    "Motorola 6809|6809",
+    3
+   ],
+   [
+    "Zilog Z80|Z80",
+    2
+   ],
+   [
+    "Zilog Z8|Z8",
+    5
+   ],
+   [
+    "TI TMS9900|TMS9900",
+    5
+   ],
+   [
+    "RCA CDP1802|CDP1802|RCA 1802",
+    5
+   ],
+   [
+    "SuperH|SH-2|Hitachi SH-2",
+    5
+   ],
+   [
+    "Transputer|INMOS Transputer",
+    5
+   ],
+   [
+    "Cell Broadband Engine|Cell|IBM Cell",
+    3
+   ],
+   [
+    "Emotion Engine|PS2 Emotion Engine",
+    3
+   ],
+   [
+    "Xenon|Xbox 360 Xenon",
+    4
+   ],
+   [
+    "Sunway SW26010|SW26010",
+    5
+   ],
+   [
+    "NVIDIA GeForce|GeForce",
+    1
+   ],
+   [
+    "NVIDIA GeForce RTX 4090|RTX 4090",
+    2
+   ],
+   [
+    "NVIDIA GeForce RTX 4080|RTX 4080",
+    3
+   ],
+   [
+    "NVIDIA GeForce RTX 5090|RTX 5090",
+    3
+   ],
+   [
+    "NVIDIA GeForce RTX 5080|RTX 5080",
+    4
+   ],
+   [
+    "NVIDIA GeForce RTX 3090|RTX 3090",
+    2
+   ],
+   [
+    "NVIDIA GeForce RTX 3080|RTX 3080",
+    2
+   ],
+   [
+    "NVIDIA GeForce RTX 2080 Ti|RTX 2080 Ti|2080 Ti",
+    3
+   ],
+   [
+    "NVIDIA GeForce GTX 1080 Ti|GTX 1080 Ti|1080 Ti",
+    2
+   ],
+   [
+    "NVIDIA GeForce GTX 1080|GTX 1080|1080",
+    2
+   ],
+   [
+    "NVIDIA GeForce GTX 1070|GTX 1070|1070",
+    3
+   ],
+   [
+    "NVIDIA GeForce GTX 1060|GTX 1060|1060",
+    3
+   ],
+   [
+    "NVIDIA GeForce GTX 1650|GTX 1650",
+    4
+   ],
+   [
+    "NVIDIA GeForce GTX 980|GTX 980|980",
+    3
+   ],
+   [
+    "NVIDIA GeForce GTX 970|GTX 970|970",
+    3
+   ],
+   [
+    "NVIDIA GeForce GTX 780|GTX 780",
+    4
+   ],
+   [
+    "NVIDIA GeForce GTX 580|GTX 580",
+    4
+   ],
+   [
+    "NVIDIA GeForce 256|GeForce 256",
+    4
+   ],
+   [
+    "NVIDIA Titan V|Titan V",
+    4
+   ],
+   [
+    "NVIDIA Titan X|Titan X",
+    4
+   ],
+   [
+    "NVIDIA Quadro|Quadro",
+    3
+   ],
+   [
+    "NVIDIA Tesla|Tesla GPU",
+    3
+   ],
+   [
+    "NVIDIA A100|A100",
+    2
+   ],
+   [
+    "NVIDIA H100|H100",
+    2
+   ],
+   [
+    "NVIDIA H200|H200",
+    3
+   ],
+   [
+    "NVIDIA B200|B200",
+    3
+   ],
+   [
+    "NVIDIA GB200|GB200",
+    4
+   ],
+   [
+    "NVIDIA V100|V100",
+    2
+   ],
+   [
+    "NVIDIA P100|P100",
+    3
+   ],
+   [
+    "NVIDIA K80|K80",
+    4
+   ],
+   [
+    "NVIDIA T4|Tesla T4|T4",
+    3
+   ],
+   [
+    "NVIDIA A10|A10",
+    4
+   ],
+   [
+    "NVIDIA L40S|L40S",
+    4
+   ],
+   [
+    "NVIDIA Jetson|Jetson",
+    4
+   ],
+   [
+    "NVIDIA Blackwell|Blackwell architecture",
+    3
+   ],
+   [
+    "NVIDIA Hopper|Hopper architecture",
+    3
+   ],
+   [
+    "NVIDIA Ampere|Ampere architecture",
+    3
+   ],
+   [
+    "NVIDIA Ada Lovelace|Ada Lovelace architecture|Ada",
+    4
+   ],
+   [
+    "NVIDIA Turing|Turing architecture",
+    3
+   ],
+   [
+    "NVIDIA Volta|Volta architecture",
+    4
+   ],
+   [
+    "NVIDIA Pascal|Pascal architecture",
+    3
+   ],
+   [
+    "NVIDIA Maxwell|Maxwell architecture",
+    4
+   ],
+   [
+    "NVIDIA Kepler|Kepler architecture",
+    4
+   ],
+   [
+    "NVIDIA Fermi|Fermi architecture",
+    4
+   ],
+   [
+    "NVIDIA RIVA TNT|RIVA TNT",
+    5
+   ],
+   [
+    "NVIDIA NV1|NV1",
+    5
+   ],
+   [
+    "AMD Radeon|Radeon",
+    1
+   ],
+   [
+    "AMD Radeon RX 7900 XTX|RX 7900 XTX|7900 XTX",
+    3
+   ],
+   [
+    "AMD Radeon RX 6800 XT|RX 6800 XT|6800 XT",
+    4
+   ],
+   [
+    "AMD Radeon RX 580|RX 580|580",
+    3
+   ],
+   [
+    "AMD Radeon RX 5700 XT|RX 5700 XT|5700 XT",
+    3
+   ],
+   [
+    "AMD Radeon HD 7970|HD 7970|7970",
+    4
+   ],
+   [
+    "AMD Radeon R9 290X|R9 290X|290X",
+    4
+   ],
+   [
+    "AMD Radeon VII|Radeon VII",
+    4
+   ],
+   [
+    "AMD Radeon Pro|Radeon Pro",
+    4
+   ],
+   [
+    "AMD FirePro|FirePro",
+    5
+   ],
+   [
+    "AMD Radeon 9700|Radeon 9700|R300",
+    4
+   ],
+   [
+    "AMD Radeon 9800|Radeon 9800|R350",
+    4
+   ],
+   [
+    "AMD Radeon X1900|X1900",
+    5
+   ],
+   [
+    "AMD Vega 64|Vega 64",
+    3
+   ],
+   [
+    "AMD Vega|Vega architecture|GCN Vega",
+    3
+   ],
+   [
+    "AMD Instinct|Instinct",
+    4
+   ],
+   [
+    "AMD Instinct MI300X|MI300X",
+    3
+   ],
+   [
+    "AMD Instinct MI250X|MI250X",
+    4
+   ],
+   [
+    "AMD Instinct MI300A|MI300A",
+    5
+   ],
+   [
+    "AMD Instinct MI100|MI100",
+    5
+   ],
+   [
+    "AMD Instinct MI50|MI50",
+    5
+   ],
+   [
+    "AMD RDNA|RDNA",
+    3
+   ],
+   [
+    "AMD RDNA 2|RDNA2",
+    4
+   ],
+   [
+    "AMD RDNA 3|RDNA3",
+    4
+   ],
+   [
+    "AMD RDNA 4|RDNA4",
+    5
+   ],
+   [
+    "AMD GCN|Graphics Core Next|GCN",
+    4
+   ],
+   [
+    "AMD Polaris|Polaris",
+    4
+   ],
+   [
+    "AMD Navi|Navi",
+    3
+   ],
+   [
+    "AMD TeraScale|TeraScale",
+    5
+   ],
+   [
+    "ATI Rage 128|Rage 128",
+    5
+   ],
+   [
+    "ATI Rage|Rage",
+    4
+   ],
+   [
+    "Matrox G200|G200",
+    4
+   ],
+   [
+    "Matrox Millennium|Millennium",
+    5
+   ],
+   [
+    "S3 ViRGE|ViRGE",
+    5
+   ],
+   [
+    "3dfx Voodoo|Voodoo|Voodoo Graphics",
+    3
+   ],
+   [
+    "3dfx Voodoo 2|Voodoo 2",
+    4
+   ],
+   [
+    "3dfx Voodoo 3|Voodoo 3",
+    5
+   ],
+   [
+    "ARM Mali|Mali",
+    3
+   ],
+   [
+    "Imagination PowerVR|PowerVR",
+    4
+   ],
+   [
+    "Qualcomm Adreno|Adreno",
+    3
+   ],
+   [
+    "Rendition Verite|Verite",
+    5
+   ],
+   [
+    "Permedia|3Dlabs Permedia",
+    5
+   ],
+   [
+    "Intel Xe-HPC|Xe-HPC",
+    5
+   ],
+   [
+    "Motorola 68060|68060",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a supercomputer",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Fugaku|Supercomputer Fugaku|Fugaku supercomputer",
+    1
+   ],
+   [
+    "Frontier|OLCF Frontier|ORNL Frontier",
+    1
+   ],
+   [
+    "Aurora|Argonne Aurora|ALCF Aurora",
+    1
+   ],
+   [
+    "El Capitan|LLNL El Capitan",
+    1
+   ],
+   [
+    "Summit|IBM Summit|OLCF Summit",
+    1
+   ],
+   [
+    "Sierra|LLNL Sierra|IBM Sierra",
+    2
+   ],
+   [
+    "Sunway TaihuLight|TaihuLight|Shenwei TaihuLight",
+    2
+   ],
+   [
+    "Tianhe-2|Tianhe-2A|Milky Way-2|TH-2",
+    2
+   ],
+   [
+    "Tianhe-1A|Tianhe-1",
+    4
+   ],
+   [
+    "Tianhe-3",
+    5
+   ],
+   [
+    "Piz Daint|Piz Daint CSCS",
+    3
+   ],
+   [
+    "Perlmutter|NERSC Perlmutter",
+    3
+   ],
+   [
+    "Selene|NVIDIA Selene",
+    4
+   ],
+   [
+    "Leonardo|CINECA Leonardo",
+    3
+   ],
+   [
+    "LUMI|LUMI supercomputer",
+    3
+   ],
+   [
+    "Alps|CSCS Alps",
+    4
+   ],
+   [
+    "Lassen|LLNL Lassen",
+    4
+   ],
+   [
+    "Sequoia|LLNL Sequoia",
+    3
+   ],
+   [
+    "Mira|ALCF Mira",
+    3
+   ],
+   [
+    "Blue Gene|IBM Blue Gene",
+    2
+   ],
+   [
+    "Blue Gene/Q|BG/Q",
+    3
+   ],
+   [
+    "Blue Gene/L|BG/L",
+    3
+   ],
+   [
+    "Blue Gene/P|BG/P",
+    4
+   ],
+   [
+    "Titan|Cray XK7 Titan|ORNL Titan",
+    3
+   ],
+   [
+    "Jaguar|Cray XT5 Jaguar|ORNL Jaguar",
+    3
+   ],
+   [
+    "Roadrunner|IBM Roadrunner",
+    3
+   ],
+   [
+    "Cielo|LANL Cielo",
+    5
+   ],
+   [
+    "Hopper|NERSC Hopper|Cray XE6 Hopper",
+    4
+   ],
+   [
+    "Edison|NERSC Edison",
+    4
+   ],
+   [
+    "Cori|NERSC Cori",
+    4
+   ],
+   [
+    "Trinity|LANL Trinity",
+    4
+   ],
+   [
+    "Stampede|TACC Stampede",
+    3
+   ],
+   [
+    "Stampede2|TACC Stampede2",
+    4
+   ],
+   [
+    "Blue Waters|NCSA Blue Waters",
+    3
+   ],
+   [
+    "Kraken|NICS Kraken|Cray XT5 Kraken",
+    5
+   ],
+   [
+    "Ranger|TACC Ranger",
+    5
+   ],
+   [
+    "Franklin|NERSC Franklin",
+    5
+   ],
+   [
+    "Pleiades|NASA Pleiades",
+    4
+   ],
+   [
+    "Columbia|NASA Columbia",
+    4
+   ],
+   [
+    "Endeavour|NASA Endeavour",
+    5
+   ],
+   [
+    "Discover|NASA Discover",
+    5
+   ],
+   [
+    "Jupiter|JUPITER Europe exascale",
+    4
+   ],
+   [
+    "JUWELS|JUWELS Booster",
+    4
+   ],
+   [
+    "JUQUEEN|IBM JUQUEEN",
+    4
+   ],
+   [
+    "JUGENE",
+    5
+   ],
+   [
+    "SuperMUC|LRZ SuperMUC",
+    4
+   ],
+   [
+    "SuperMUC-NG",
+    5
+   ],
+   [
+    "Hazel Hen|HLRS Hazel Hen",
+    5
+   ],
+   [
+    "Hornet|HLRS Hornet",
+    5
+   ],
+   [
+    "Marenostrum|BSC MareNostrum",
+    4
+   ],
+   [
+    "Cray-1",
+    2
+   ],
+   [
+    "Cray-2",
+    4
+   ],
+   [
+    "Cray X-MP|X-MP",
+    4
+   ],
+   [
+    "Cray Y-MP|Y-MP",
+    4
+   ],
+   [
+    "Cray T3E|T3E|Cray T3E-900",
+    5
+   ],
+   [
+    "Cray XT3|XT3",
+    5
+   ],
+   [
+    "Cray X1|X1",
+    5
+   ],
+   [
+    "Cray XC30|XC30",
+    5
+   ],
+   [
+    "Cray XC40|XC40",
+    5
+   ],
+   [
+    "Connection Machine|CM-5|Thinking Machines CM-5",
+    4
+   ],
+   [
+    "CM-2|Connection Machine 2|Thinking Machines CM-2",
+    4
+   ],
+   [
+    "ILLIAC IV|ILLIAC",
+    4
+   ],
+   [
+    "CDC 6600|Control Data 6600",
+    3
+   ],
+   [
+    "CDC 7600",
+    5
+   ],
+   [
+    "IBM Stretch|IBM 7030|Stretch",
+    4
+   ],
+   [
+    "ASCI Red|Intel ASCI Red|ASCI Red Storm",
+    3
+   ],
+   [
+    "ASCI White|IBM ASCI White",
+    4
+   ],
+   [
+    "ASCI Blue Pacific|ASCI Blue",
+    5
+   ],
+   [
+    "ASCI Q|ASCI Q LANL",
+    5
+   ],
+   [
+    "ASCI Purple|IBM ASCI Purple",
+    5
+   ],
+   [
+    "Earth Simulator|ES Earth Simulator|NEC Earth Simulator",
+    3
+   ],
+   [
+    "NEC SX-Aurora|SX-Aurora TSUBASA",
+    5
+   ],
+   [
+    "K computer|K|Kei computer|RIKEN K computer",
+    3
+   ],
+   [
+    "Oceanlite|Sunway Oceanlite",
+    5
+   ],
+   [
+    "Shaheen|KAUST Shaheen|Shaheen I",
+    4
+   ],
+   [
+    "Shaheen II|KAUST Shaheen II|Shaheen 2",
+    5
+   ],
+   [
+    "Gadi|NCI Gadi",
+    5
+   ],
+   [
+    "Setonix|Pawsey Setonix",
+    5
+   ],
+   [
+    "Isambard|Isambard GW4",
+    5
+   ],
+   [
+    "ARCHER2|UK ARCHER2",
+    5
+   ],
+   [
+    "Karolina|IT4I Karolina",
+    5
+   ],
+   [
+    "MeluXina|LuxProvide MeluXina",
+    5
+   ],
+   [
+    "Dardel|PDC Dardel",
+    5
+   ],
+   [
+    "Frontera|TACC Frontera",
+    4
+   ],
+   [
+    "Expanse|SDSC Expanse",
+    5
+   ],
+   [
+    "Anton|D. E. Shaw Anton|Anton 1",
+    4
+   ],
+   [
+    "Anton 2|D. E. Shaw Anton 2",
+    5
+   ],
+   [
+    "Anton 3",
+    5
+   ],
+   [
+    "Cheyenne|NCAR Cheyenne",
+    5
+   ],
+   [
+    "Bridges|PSC Bridges",
+    5
+   ],
+   [
+    "Comet|SDSC Comet",
+    4
+   ],
+   [
+    "Gordon|SDSC Gordon",
+    5
+   ],
+   [
+    "Thunder|LLNL Thunder",
+    5
+   ],
+   [
+    "Quartz|LLNL Quartz",
+    5
+   ],
+   [
+    "Tioga|LLNL Tioga",
+    5
+   ],
+   [
+    "Corona|LLNL Corona",
+    5
+   ],
+   [
+    "Ruby|LLNL Ruby",
+    5
+   ],
+   [
+    "Dawn|LLNL Dawn",
+    5
+   ],
+   [
+    "Kestrel|NREL Kestrel",
+    5
+   ],
+   [
+    "Eagle|NREL Eagle",
+    5
+   ],
+   [
+    "Polaris|ALCF Polaris",
+    4
+   ],
+   [
+    "Theta|ALCF Theta",
+    4
+   ],
+   [
+    "Cooley|ALCF Cooley",
+    5
+   ],
+   [
+    "Ascent|OLCF Ascent",
+    5
+   ],
+   [
+    "Rhea|OLCF Rhea",
+    5
+   ],
+   [
+    "Andes|OLCF Andes",
+    5
+   ],
+   [
+    "Tsubame|Tokyo Tech TSUBAME",
+    4
+   ],
+   [
+    "Tsubame 3.0|TSUBAME3",
+    5
+   ],
+   [
+    "Oakforest-PACS",
+    5
+   ],
+   [
+    "ABCI|AI Bridging Cloud Infrastructure",
+    4
+   ],
+   [
+    "Reedbush|Reedbush U",
+    5
+   ],
+   [
+    "Hawk|HPE Hawk HLRS",
+    5
+   ],
+   [
+    "Pangea|TOTAL Pangea",
+    5
+   ],
+   [
+    "Pangea III|Pangea 3",
+    5
+   ],
+   [
+    "Nurion|KISTI Nurion",
+    5
+   ],
+   [
+    "Gyoukou|JAMSTEC Gyoukou",
+    5
+   ],
+   [
+    "Hokusai|RIKEN Hokusai",
+    5
+   ],
+   [
+    "Vulcan|LLNL Vulcan",
+    5
+   ],
+   [
+    "Stampede3|TACC Stampede3",
+    5
+   ],
+   [
+    "Hera|NOAA Hera",
+    5
+   ],
+   [
+    "Mustang|AFRL Mustang",
+    5
+   ],
+   [
+    "Onyx|ERDC Onyx",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name an image processing filter or technique",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Gaussian blur|Gaussian filter|Gaussian smoothing|Gaussian",
+    1
+   ],
+   [
+    "Box blur|Box filter|Box filtering",
+    2
+   ],
+   [
+    "Mean filter|Mean filtering|Averaging filter",
+    2
+   ],
+   [
+    "Median filter|Median filtering|Median",
+    1
+   ],
+   [
+    "Sobel operator|Sobel|Sobel filter|Sobel edge detector",
+    1
+   ],
+   [
+    "Canny edge detector|Canny|Canny edge detection",
+    1
+   ],
+   [
+    "Laplacian filter|Laplacian operator|Laplacian",
+    2
+   ],
+   [
+    "Laplacian of Gaussian|LoG|Laplacian of Gaussian filter",
+    2
+   ],
+   [
+    "Prewitt operator|Prewitt|Prewitt filter",
+    2
+   ],
+   [
+    "Roberts cross operator|Roberts cross|Roberts operator",
+    3
+   ],
+   [
+    "Scharr operator|Scharr|Scharr filter",
+    4
+   ],
+   [
+    "Unsharp masking|Unsharp mask|Unsharp",
+    2
+   ],
+   [
+    "Sharpening|Image sharpening|Sharpen filter",
+    1
+   ],
+   [
+    "Bilateral filter|Bilateral|Bilateral filtering",
+    3
+   ],
+   [
+    "Guided filter|Guided image filtering",
+    4
+   ],
+   [
+    "Non-local means|NL-means|NLM",
+    4
+   ],
+   [
+    "Wiener filter|Wiener",
+    4
+   ],
+   [
+    "Gabor filter|Gabor|Gabor wavelet",
+    3
+   ],
+   [
+    "Histogram equalization|Histogram equalisation|HE",
+    2
+   ],
+   [
+    "CLAHE|Contrast Limited Adaptive Histogram Equalization",
+    3
+   ],
+   [
+    "Gamma correction|Gamma|Gamma encoding",
+    2
+   ],
+   [
+    "Otsu's method|Otsu thresholding|Otsu|Otsu threshold",
+    3
+   ],
+   [
+    "Adaptive thresholding|Local thresholding|Adaptive threshold",
+    3
+   ],
+   [
+    "Thresholding|Image thresholding|Global thresholding",
+    2
+   ],
+   [
+    "Niblack thresholding|Niblack",
+    5
+   ],
+   [
+    "Sauvola thresholding|Sauvola",
+    5
+   ],
+   [
+    "Kapur thresholding|Kapur entropy thresholding",
+    5
+   ],
+   [
+    "Hysteresis thresholding|Hysteresis",
+    4
+   ],
+   [
+    "Hough transform|Hough|Hough line transform",
+    3
+   ],
+   [
+    "Circle Hough transform|Hough circle transform",
+    5
+   ],
+   [
+    "Generalized Hough transform|Generalised Hough transform",
+    5
+   ],
+   [
+    "Harris corner detector|Harris corner|Harris",
+    3
+   ],
+   [
+    "Shi-Tomasi corner detector|Shi Tomasi|Good Features to Track",
+    4
+   ],
+   [
+    "FAST corner detector|FAST|Features from Accelerated Segment Test",
+    4
+   ],
+   [
+    "SIFT|Scale-Invariant Feature Transform",
+    2
+   ],
+   [
+    "SURF|Speeded Up Robust Features",
+    3
+   ],
+   [
+    "ORB|Oriented FAST and Rotated BRIEF",
+    3
+   ],
+   [
+    "BRIEF|Binary Robust Independent Elementary Features",
+    5
+   ],
+   [
+    "HOG|Histogram of Oriented Gradients",
+    3
+   ],
+   [
+    "Local binary patterns|LBP|Local binary pattern",
+    4
+   ],
+   [
+    "Haralick texture features|GLCM|Gray-level co-occurrence matrix|Haralick features",
+    5
+   ],
+   [
+    "Census transform|Census",
+    5
+   ],
+   [
+    "Frangi filter|Frangi vesselness|Frangi",
+    5
+   ],
+   [
+    "Hessian filter|Hessian matrix filter|Hessian",
+    4
+   ],
+   [
+    "Structure tensor|Structure tensor analysis",
+    5
+   ],
+   [
+    "Erosion|Morphological erosion",
+    2
+   ],
+   [
+    "Dilation|Morphological dilation",
+    2
+   ],
+   [
+    "Opening|Morphological opening",
+    3
+   ],
+   [
+    "Closing|Morphological closing",
+    3
+   ],
+   [
+    "Top-hat transform|White top-hat|Tophat",
+    4
+   ],
+   [
+    "Black top-hat|Bottom-hat transform|Blackhat",
+    5
+   ],
+   [
+    "Morphological gradient|Morphological edge detection",
+    4
+   ],
+   [
+    "Connected component labeling|Connected components|CCL|Connected component analysis",
+    3
+   ],
+   [
+    "Flood fill|Flood filling|Seed fill",
+    2
+   ],
+   [
+    "Watershed|Watershed segmentation|Watershed transform",
+    3
+   ],
+   [
+    "Region growing|Seeded region growing|Region-based segmentation",
+    4
+   ],
+   [
+    "Active contours|Snakes|Snake model",
+    4
+   ],
+   [
+    "Chan-Vese segmentation|Chan-Vese|Chan Vese model",
+    5
+   ],
+   [
+    "Level set method|Level sets|Level set segmentation",
+    4
+   ],
+   [
+    "GrabCut",
+    4
+   ],
+   [
+    "Graph cuts|Graph cut|Min-cut segmentation",
+    4
+   ],
+   [
+    "Mean shift|Mean-shift segmentation",
+    4
+   ],
+   [
+    "K-means clustering|K-means|K-means segmentation",
+    3
+   ],
+   [
+    "Superpixels|SLIC|SLIC superpixels",
+    4
+   ],
+   [
+    "Fourier transform|Fast Fourier transform|FFT|DFT|Discrete Fourier transform",
+    1
+   ],
+   [
+    "Wavelet transform|Wavelet|Wavelets",
+    2
+   ],
+   [
+    "Discrete cosine transform|DCT",
+    3
+   ],
+   [
+    "Haar wavelet|Haar transform|Haar",
+    4
+   ],
+   [
+    "JPEG compression|JPEG",
+    2
+   ],
+   [
+    "Convolution|Image convolution|Spatial convolution",
+    2
+   ],
+   [
+    "Anisotropic diffusion|Perona-Malik diffusion|Perona Malik",
+    5
+   ],
+   [
+    "Total variation denoising|TV denoising|ROF model|Rudin-Osher-Fatemi denoising",
+    5
+   ],
+   [
+    "Homomorphic filtering|Homomorphic filter",
+    5
+   ],
+   [
+    "Retinex|Multi-scale Retinex|MSR|Single-scale Retinex",
+    5
+   ],
+   [
+    "Floyd-Steinberg dithering|Floyd-Steinberg",
+    3
+   ],
+   [
+    "Ordered dithering|Bayer dithering|Bayer matrix dithering",
+    4
+   ],
+   [
+    "Error diffusion|Error diffusion dithering",
+    4
+   ],
+   [
+    "Color quantization|Colour quantization|Color quantisation",
+    4
+   ],
+   [
+    "Median cut|Median cut algorithm",
+    4
+   ],
+   [
+    "Octree quantization|Octree color quantization",
+    5
+   ],
+   [
+    "Histogram matching|Histogram specification|Histogram mapping",
+    4
+   ],
+   [
+    "Contrast stretching|Contrast stretch|Min-max normalization",
+    3
+   ],
+   [
+    "Image denoising|Denoising|Noise reduction",
+    2
+   ],
+   [
+    "BM3D|Block-matching and 3D filtering",
+    4
+   ],
+   [
+    "Deblurring|Image deblurring|Image deconvolution",
+    4
+   ],
+   [
+    "Richardson-Lucy deconvolution|Richardson-Lucy",
+    4
+   ],
+   [
+    "Blind deconvolution|Blind image deconvolution",
+    5
+   ],
+   [
+    "Motion blur|Directional blur",
+    2
+   ],
+   [
+    "Radial blur|Spin blur",
+    3
+   ],
+   [
+    "Zoom blur|Zoom blur effect",
+    4
+   ],
+   [
+    "Lens blur|Bokeh blur",
+    4
+   ],
+   [
+    "Tilt-shift|Tilt-shift effect",
+    3
+   ],
+   [
+    "Vignette|Vignetting|Vignette effect",
+    2
+   ],
+   [
+    "Sepia|Sepia tone|Sepia filter",
+    3
+   ],
+   [
+    "Grayscale|Greyscale|Desaturation|Grayscale conversion",
+    2
+   ],
+   [
+    "Emboss|Embossing filter|Emboss effect",
+    3
+   ],
+   [
+    "Posterization|Posterize|Posterisation",
+    3
+   ],
+   [
+    "Solarization|Solarize|Solarisation",
+    4
+   ],
+   [
+    "Pixelation|Pixelate|Pixelisation|Mosaic filter",
+    2
+   ],
+   [
+    "Halftone|Halftoning|Halftone screening",
+    4
+   ],
+   [
+    "Oil painting filter|Oil paint effect|Oil painting effect",
+    4
+   ],
+   [
+    "Cartoon filter|Cartoonify|Cartoon effect",
+    4
+   ],
+   [
+    "Kuwahara filter|Kuwahara",
+    5
+   ],
+   [
+    "Edge-preserving smoothing|Edge-aware filtering|Edge-preserving filter",
+    4
+   ],
+   [
+    "Difference of Gaussians|DoG|Difference of Gaussian",
+    4
+   ],
+   [
+    "Image negative|Negative|Invert|Inversion",
+    2
+   ],
+   [
+    "Log transform|Logarithmic transform|Log transformation",
+    5
+   ],
+   [
+    "Pseudocolor|False color",
+    4
+   ],
+   [
+    "Look-up table|LUT|Color lookup table",
+    3
+   ],
+   [
+    "Binarization|Image binarization|Binarisation",
+    3
+   ],
+   [
+    "Image inpainting|Inpainting|Exemplar-based inpainting|Criminisi inpainting",
+    4
+   ],
+   [
+    "Seam carving|Liquid rescaling|Content-aware resizing",
+    3
+   ],
+   [
+    "Super-resolution|Image super-resolution|SR",
+    3
+   ],
+   [
+    "Bicubic interpolation|Bicubic|Bicubic resampling",
+    3
+   ],
+   [
+    "Bilinear interpolation|Bilinear|Bilinear filtering",
+    3
+   ],
+   [
+    "Nearest neighbor interpolation|Nearest neighbour|Nearest neighbor resampling",
+    2
+   ],
+   [
+    "Lanczos resampling|Lanczos|Lanczos filter",
+    4
+   ],
+   [
+    "Gaussian pyramid|Image pyramid|Gaussian image pyramid",
+    4
+   ],
+   [
+    "Laplacian pyramid|Laplacian image pyramid",
+    5
+   ],
+   [
+    "Pyramid blending|Multiband blending",
+    5
+   ],
+   [
+    "Poisson image editing|Poisson blending|Gradient-domain editing",
+    5
+   ],
+   [
+    "Alpha blending|Alpha compositing|Alpha matting",
+    3
+   ],
+   [
+    "Chroma keying|Chroma key|Green screen|Blue screen keying",
+    2
+   ],
+   [
+    "Image registration|Image alignment",
+    3
+   ],
+   [
+    "RANSAC|Random sample consensus",
+    3
+   ],
+   [
+    "Lucas-Kanade method|Lucas-Kanade|Lucas Kanade optical flow",
+    4
+   ],
+   [
+    "Horn-Schunck method|Horn-Schunck",
+    5
+   ],
+   [
+    "Optical flow|Optical flow estimation",
+    3
+   ],
+   [
+    "Template matching|Normalized cross-correlation|NCC",
+    3
+   ],
+   [
+    "Phase correlation",
+    5
+   ],
+   [
+    "Affine transformation|Affine warp|Affine transform",
+    3
+   ],
+   [
+    "Perspective transform|Homography|Perspective warp",
+    3
+   ],
+   [
+    "Non-maximum suppression|NMS",
+    4
+   ],
+   [
+    "Marr-Hildreth edge detector|Marr-Hildreth",
+    5
+   ],
+   [
+    "Deriche edge detector|Deriche filter",
+    5
+   ],
+   [
+    "Kirsch operator|Kirsch compass operator",
+    5
+   ],
+   [
+    "Robinson compass operator|Robinson operator",
+    5
+   ],
+   [
+    "Frei-Chen operator|Frei-Chen masks",
+    5
+   ],
+   [
+    "Marching cubes|Marching cubes algorithm",
+    4
+   ],
+   [
+    "Radon transform|Filtered back projection",
+    5
+   ],
+   [
+    "Motion deblurring|Motion deconvolution",
+    5
+   ],
+   [
+    "Gaussian noise reduction|Gaussian denoising",
+    4
+   ],
+   [
+    "Dithering|Image dithering",
+    3
+   ],
+   [
+    "Retouching|Skin smoothing|Frequency separation",
+    5
+   ],
+   [
+    "Deep image prior|DIP",
+    5
+   ],
+   [
+    "Image rotation|Image rotate|Rotation transform",
+    2
+   ],
+   [
+    "Image scaling|Image resizing|Resampling",
+    2
+   ],
+   [
+    "Image cropping|Cropping",
+    1
+   ],
+   [
+    "Poisson noise removal|Poisson denoising",
+    5
+   ],
+   [
+    "Denoising autoencoder|DAE",
+    5
+   ],
+   [
+    "Hough line detection|Probabilistic Hough transform",
+    4
+   ],
+   [
+    "Image segmentation|Segmentation",
+    2
+   ],
+   [
+    "Edge detection|Edge detector",
+    1
+   ],
+   [
+    "Corner detection|Corner detector",
+    2
+   ],
+   [
+    "Blob detection|Blob detector|LoG blob detection",
+    4
+   ],
+   [
+    "Distance transform|Chamfer distance transform|Euclidean distance transform",
+    4
+   ],
+   [
+    "Skeletonization|Morphological skeleton|Thinning",
+    4
+   ],
+   [
+    "Hit-or-miss transform|Hit or miss",
+    5
+   ],
+   [
+    "Shear transform|Shearing",
+    5
+   ],
+   [
+    "Bit-plane slicing",
+    5
+   ],
+   [
+    "Gamma transformation|Power-law transformation",
+    4
+   ],
+   [
+    "Fuzzy image enhancement|Fuzzy enhancement",
+    5
+   ],
+   [
+    "Morphological reconstruction|Reconstruction by dilation",
+    5
+   ],
+   [
+    "Max filter|Maximum filter",
+    4
+   ],
+   [
+    "Min filter|Minimum filter",
+    4
+   ],
+   [
+    "Rank filter|Order statistic filter",
+    5
+   ],
+   [
+    "Trimmed mean filter|Alpha-trimmed mean filter",
+    5
+   ],
+   [
+    "Adaptive median filter|Adaptive median",
+    5
+   ],
+   [
+    "Harmonic mean filter|Harmonic filter",
+    5
+   ],
+   [
+    "Geometric mean filter|Geometric mean",
+    5
+   ],
+   [
+    "Savitzky-Golay filter|Savitzky-Golay|SG filter",
+    5
+   ],
+   [
+    "Motion estimation|Block matching motion estimation",
+    4
+   ],
+   [
+    "Image hashing|Perceptual hash|pHash|Average hash",
+    5
+   ]
+  ]
+ }
+]

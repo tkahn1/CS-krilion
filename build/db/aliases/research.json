@@ -1,0 +1,514 @@
+[
+  {
+    "q": "Name a named algorithm from CS research",
+    "name": "Goemans–Williamson MAX-CUT algorithm",
+    "aliases": [
+      "Goemans-Williamson algorithm",
+      "GW algorithm",
+      "GW MAX-CUT algorithm"
+    ]
+  },
+  {
+    "q": "Name a named algorithm from CS research",
+    "name": "Karger randomized min-cut",
+    "aliases": [
+      "Karger min-cut algorithm",
+      "Karger's randomized contraction algorithm",
+      "Karger contraction algorithm"
+    ]
+  },
+  {
+    "q": "Name a named algorithm from CS research",
+    "name": "Karger–Stein min-cut",
+    "aliases": [
+      "Karger-Stein algorithm",
+      "Karger-Stein contraction algorithm"
+    ]
+  },
+  {
+    "q": "Name a named algorithm from CS research",
+    "name": "Paturi–Pudlák–Saks–Zane algorithm",
+    "aliases": [
+      "PPSZ algorithm",
+      "Paturi Pudlak Saks Zane algorithm"
+    ]
+  },
+  {
+    "q": "Name a named algorithm from CS research",
+    "name": "Paturi–Pudlák–Zane algorithm",
+    "aliases": [
+      "PPZ algorithm",
+      "Paturi Pudlak Zane algorithm"
+    ]
+  },
+  {
+    "q": "Name a named algorithm from CS research",
+    "name": "Lovász lattice reduction",
+    "aliases": [
+      "LLL algorithm",
+      "Lenstra-Lenstra-Lovasz algorithm",
+      "Lenstra Lenstra Lovasz lattice reduction"
+    ]
+  },
+  {
+    "q": "Name a named algorithm from CS research",
+    "name": "Davis–Putnam–Logemann–Loveland",
+    "aliases": [
+      "DPLL algorithm",
+      "Davis Putnam Logemann Loveland algorithm"
+    ]
+  },
+  {
+    "q": "Name a named algorithm from CS research",
+    "name": "Moser–Tardos resampling",
+    "aliases": [
+      "Moser-Tardos algorithm",
+      "Moser Tardos resampling algorithm"
+    ]
+  },
+  {
+    "q": "Name a named algorithm from CS research",
+    "name": "Color coding",
+    "aliases": [
+      "AYZ color coding",
+      "Alon Yuster Zwick algorithm"
+    ]
+  },
+  {
+    "q": "Name a named algorithm from CS research",
+    "name": "Goldreich–Levin algorithm",
+    "aliases": [
+      "Goldreich Levin theorem algorithm",
+      "GL algorithm"
+    ]
+  },
+  {
+    "q": "Name a named algorithm from CS research",
+    "name": "Count–Min Sketch",
+    "aliases": [
+      "Count-Min sketch",
+      "CountMin sketch",
+      "CM sketch",
+      "CMS"
+    ]
+  },
+  {
+    "q": "Name a named algorithm from CS research",
+    "name": "CountSketch",
+    "aliases": [
+      "Count Sketch",
+      "Charikar CountSketch"
+    ]
+  },
+  {
+    "q": "Name a named algorithm from CS research",
+    "name": "Misra–Gries frequent items",
+    "aliases": [
+      "Misra-Gries algorithm",
+      "Misra Gries heavy hitters",
+      "Misra-Gries heavy hitters algorithm"
+    ]
+  },
+  {
+    "q": "Name a named algorithm from CS research",
+    "name": "Alon–Matias–Szegedy frequency-moment sketch",
+    "aliases": [
+      "AMS sketch",
+      "Alon Matias Szegedy sketch",
+      "AMS algorithm"
+    ]
+  },
+  {
+    "q": "Name a named algorithm from CS research",
+    "name": "Datar–Gionis–Indyk–Motwani exponential histogram",
+    "aliases": [
+      "DGIM algorithm",
+      "DGIM exponential histogram",
+      "Datar Gionis Indyk Motwani algorithm"
+    ]
+  },
+  {
+    "q": "Name a named algorithm from CS research",
+    "name": "Greenwald–Khanna quantile summary",
+    "aliases": [
+      "GK summary",
+      "Greenwald Khanna algorithm",
+      "GK quantile summary"
+    ]
+  },
+  {
+    "q": "Name a named algorithm from CS research",
+    "name": "Ahn–Guha–McGregor graph sketching",
+    "aliases": [
+      "AGM sketch",
+      "AGM graph sketch",
+      "Ahn Guha McGregor sketch"
+    ]
+  },
+  {
+    "q": "Name an approximation algorithm or technique",
+    "name": "Christofides",
+    "aliases": [
+      "Christofides algorithm",
+      "Christofides-Serdyukov algorithm",
+      "Christofides' algorithm"
+    ]
+  },
+  {
+    "q": "Name an approximation algorithm or technique",
+    "name": "Goemans-Williamson",
+    "aliases": [
+      "Goemans-Williamson algorithm",
+      "GW algorithm",
+      "GW MAX-CUT approximation"
+    ]
+  },
+  {
+    "q": "Name an approximation algorithm or technique",
+    "name": "Arora's PTAS for Euclidean TSP",
+    "aliases": [
+      "Arora PTAS",
+      "Arora's Euclidean TSP PTAS",
+      "Arora-Mitchell PTAS for Euclidean TSP"
+    ]
+  },
+  {
+    "q": "Name an approximation algorithm or technique",
+    "name": "Knapsack FPTAS",
+    "aliases": [
+      "Ibarra-Kim FPTAS",
+      "Ibarra and Kim knapsack scheme"
+    ]
+  },
+  {
+    "q": "Name an approximation algorithm or technique",
+    "name": "Gonzalez k-center",
+    "aliases": [
+      "Gonzalez algorithm",
+      "farthest-first traversal",
+      "Gonzalez farthest-first algorithm"
+    ]
+  },
+  {
+    "q": "Name an approximation algorithm or technique",
+    "name": "FRT",
+    "aliases": [
+      "Fakcharoenphol-Rao-Talwar embedding",
+      "Fakcharoenphol Rao Talwar tree embedding",
+      "FRT embedding"
+    ]
+  },
+  {
+    "q": "Name an approximation algorithm or technique",
+    "name": "Arora-Rao-Vazirani",
+    "aliases": [
+      "ARV algorithm",
+      "ARV sparsest cut algorithm",
+      "Arora Rao Vazirani rounding"
+    ]
+  },
+  {
+    "q": "Name a randomized algorithm",
+    "name": "Karger's algorithm",
+    "aliases": [
+      "Karger's min-cut algorithm",
+      "Karger contraction algorithm",
+      "random contraction algorithm"
+    ]
+  },
+  {
+    "q": "Name a randomized algorithm",
+    "name": "Schoning's algorithm",
+    "aliases": [
+      "Schoening's algorithm",
+      "Schöning algorithm",
+      "Schoening SAT algorithm"
+    ]
+  },
+  {
+    "q": "Name a randomized algorithm",
+    "name": "Papadimitriou's 2-SAT algorithm",
+    "aliases": [
+      "Papadimitriou's 2-SAT algorithm",
+      "Papadimitriou random walk algorithm",
+      "random-walk 2-SAT algorithm"
+    ]
+  },
+  {
+    "q": "Name a randomized algorithm",
+    "name": "Moser-Tardos algorithm",
+    "aliases": [
+      "Moser-Tardos algorithm",
+      "Moser-Tardos resampling algorithm",
+      "algorithmic Lovasz local lemma"
+    ]
+  },
+  {
+    "q": "Name a randomized algorithm",
+    "name": "Karger-Stein algorithm",
+    "aliases": [
+      "Karger-Stein algorithm",
+      "Karger-Stein randomized contraction"
+    ]
+  },
+  {
+    "q": "Name a streaming or sketching algorithm",
+    "name": "Count-Min sketch",
+    "aliases": [
+      "Count-Min sketch",
+      "CountMin sketch",
+      "CMS",
+      "CM sketch"
+    ]
+  },
+  {
+    "q": "Name a streaming or sketching algorithm",
+    "name": "Count sketch",
+    "aliases": [
+      "Count Sketch",
+      "Charikar CountSketch"
+    ]
+  },
+  {
+    "q": "Name a streaming or sketching algorithm",
+    "name": "Misra-Gries",
+    "aliases": [
+      "Misra-Gries algorithm",
+      "Misra-Gries heavy hitters",
+      "Misra Gries frequent items"
+    ]
+  },
+  {
+    "q": "Name a streaming or sketching algorithm",
+    "name": "Flajolet-Martin algorithm",
+    "aliases": [
+      "Flajolet-Martin algorithm",
+      "FM sketch",
+      "Flajolet Martin sketch"
+    ]
+  },
+  {
+    "q": "Name a streaming or sketching algorithm",
+    "name": "Exponential histogram",
+    "aliases": [
+      "DGIM algorithm",
+      "DGIM sketch",
+      "exponential histogram algorithm"
+    ]
+  },
+  {
+    "q": "Name a streaming or sketching algorithm",
+    "name": "Greenwald-Khanna algorithm",
+    "aliases": [
+      "GK summary",
+      "GK quantile sketch",
+      "Greenwald Khanna summary"
+    ]
+  },
+  {
+    "q": "Name a streaming or sketching algorithm",
+    "name": "KLL sketch",
+    "aliases": [
+      "KLL sketch",
+      "KLL quantile sketch",
+      "Karnin Lang Liberty sketch"
+    ]
+  },
+  {
+    "q": "Name a streaming or sketching algorithm",
+    "name": "AGM sketch",
+    "aliases": [
+      "AGM sketch",
+      "AGM graph sketch",
+      "Ahn Guha McGregor graph sketch"
+    ]
+  },
+  {
+    "q": "Name a concept, problem, or result from fine-grained complexity",
+    "name": "Strong exponential time hypothesis",
+    "aliases": [
+      "SETH",
+      "Strong ETH"
+    ]
+  },
+  {
+    "q": "Name a concept, problem, or result from fine-grained complexity",
+    "name": "Exponential time hypothesis",
+    "aliases": [
+      "ETH",
+      "Exponential Time Hypothesis"
+    ]
+  },
+  {
+    "q": "Name a concept, problem, or result from fine-grained complexity",
+    "name": "Orthogonal vectors conjecture",
+    "aliases": [
+      "OV conjecture",
+      "OVC",
+      "Orthogonal Vectors Hypothesis",
+      "OVH"
+    ]
+  },
+  {
+    "q": "Name a concept, problem, or result from fine-grained complexity",
+    "name": "Online matrix-vector multiplication conjecture",
+    "aliases": [
+      "OMv conjecture",
+      "OMv hypothesis",
+      "Online Matrix-Vector conjecture"
+    ]
+  },
+  {
+    "q": "Name a concept, problem, or result from fine-grained complexity",
+    "name": "Online vector-matrix-vector multiplication",
+    "aliases": [
+      "OuMv conjecture",
+      "OuMv problem",
+      "Online uMv problem"
+    ]
+  },
+  {
+    "q": "Name a concept, problem, or result from fine-grained complexity",
+    "name": "APSP conjecture",
+    "aliases": [
+      "APSP conjecture",
+      "APSP hypothesis"
+    ]
+  },
+  {
+    "q": "Name a concept, problem, or result from fine-grained complexity",
+    "name": "Longest common subsequence",
+    "aliases": [
+      "LCS",
+      "LCS problem"
+    ]
+  },
+  {
+    "q": "Name a concept, problem, or result from fine-grained complexity",
+    "name": "Longest increasing subsequence",
+    "aliases": [
+      "LIS",
+      "LIS problem"
+    ]
+  },
+  {
+    "q": "Name a concept, problem, or result from fine-grained complexity",
+    "name": "Dynamic time warping",
+    "aliases": [
+      "DTW",
+      "DTW distance"
+    ]
+  },
+  {
+    "q": "Name a concept, problem, or result from fine-grained complexity",
+    "name": "Nondeterministic strong exponential time hypothesis",
+    "aliases": [
+      "NSETH",
+      "Nondeterministic SETH"
+    ]
+  },
+  {
+    "q": "Name a concept, problem, or result from fine-grained complexity",
+    "name": "k-Orthogonal vectors",
+    "aliases": [
+      "k-OV",
+      "k-OV problem",
+      "k-dimensional Orthogonal Vectors"
+    ]
+  },
+  {
+    "q": "Name a proof system or logic from proof complexity or logic in CS",
+    "name": "Resolution",
+    "aliases": [
+      "Resolution proof system",
+      "Robinson resolution"
+    ]
+  },
+  {
+    "q": "Name a proof system or logic from proof complexity or logic in CS",
+    "name": "Cutting Planes",
+    "aliases": [
+      "Cutting Planes proof system",
+      "CP proof system",
+      "Chvatal-Gomory cutting planes"
+    ]
+  },
+  {
+    "q": "Name a proof system or logic from proof complexity or logic in CS",
+    "name": "Frege",
+    "aliases": [
+      "Frege system",
+      "Frege proof system"
+    ]
+  },
+  {
+    "q": "Name a proof system or logic from proof complexity or logic in CS",
+    "name": "Extended Frege",
+    "aliases": [
+      "EF",
+      "EF proof system",
+      "Extended Frege system"
+    ]
+  },
+  {
+    "q": "Name a proof system or logic from proof complexity or logic in CS",
+    "name": "Polynomial Calculus",
+    "aliases": [
+      "PC",
+      "PC proof system",
+      "Polynomial Calculus proof system"
+    ]
+  },
+  {
+    "q": "Name a proof system or logic from proof complexity or logic in CS",
+    "name": "Polynomial Calculus Resolution",
+    "aliases": [
+      "PCR",
+      "PCR proof system",
+      "Polynomial Calculus with Resolution"
+    ]
+  },
+  {
+    "q": "Name a proof system or logic from proof complexity or logic in CS",
+    "name": "Ideal Proof System",
+    "aliases": [
+      "IPS",
+      "Ideal proof system"
+    ]
+  },
+  {
+    "q": "Name a proof system or logic from proof complexity or logic in CS",
+    "name": "Res(k)",
+    "aliases": [
+      "R(k)",
+      "Resolution over k-DNF",
+      "k-DNF Resolution"
+    ]
+  },
+  {
+    "q": "Name a proof system or logic from proof complexity or logic in CS",
+    "name": "Bounded-depth Frege",
+    "aliases": [
+      "AC0-Frege",
+      "AC⁰-Frege",
+      "constant-depth Frege"
+    ]
+  },
+  {
+    "q": "Name a proof system or logic from proof complexity or logic in CS",
+    "name": "Q-resolution",
+    "aliases": [
+      "Q-Res",
+      "QRes",
+      "QBF resolution"
+    ]
+  },
+  {
+    "q": "Name a proof system or logic from proof complexity or logic in CS",
+    "name": "DRAT",
+    "aliases": [
+      "DRAT proof system",
+      "Deletion Resolution Asymmetric Tautology"
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "q": "Name a non-cryptographic hash function",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a block or stream cipher",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a classical cipher",
+  "hint": "Caesar, Vigenère, Enigma...",
+  "person": false
+ },
+ {
+  "q": "Name a special kind of matrix",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name an algebraic structure",
+  "hint": "Group, ring, monoid, lattice...",
+  "person": false
+ },
+ {
+  "q": "Name a number-theory concept used in CS",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a classic coding interview problem",
+  "hint": "",
+  "g": 1,
+  "person": false
+ }
+]

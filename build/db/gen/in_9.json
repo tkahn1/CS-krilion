@@ -1,0 +1,22 @@
+[
+ {
+  "q": "Name a logic gate or Boolean function",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name an approximation algorithm or technique",
+  "hint": "Think greedy, LP, SDP, or a named algorithm.",
+  "person": false
+ },
+ {
+  "q": "Name an algorithm design paradigm or technique",
+  "hint": "From the classic textbook ones down to research-level tools.",
+  "person": false
+ },
+ {
+  "q": "Name a PSPACE-complete problem",
+  "hint": "Games, puzzles, automata, logic.",
+  "person": false
+ }
+]

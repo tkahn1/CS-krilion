@@ -1,0 +1,27 @@
+[
+ {
+  "q": "Name a randomized algorithm",
+  "hint": "Las Vegas or Monte Carlo.",
+  "person": false
+ },
+ {
+  "q": "Name an online algorithm or online problem",
+  "hint": "Paging, k-server, ski rental and friends.",
+  "person": false
+ },
+ {
+  "q": "Name a streaming or sketching algorithm",
+  "hint": "Sublinear space, one pass.",
+  "person": false
+ },
+ {
+  "q": "Name a concept from parameterized complexity",
+  "hint": "FPT, kernels, W[1], treewidth...",
+  "person": false
+ },
+ {
+  "q": "Name a #P-complete problem",
+  "hint": "Counting versions welcome.",
+  "person": false
+ }
+]

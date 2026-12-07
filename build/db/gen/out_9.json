@@ -1,0 +1,1714 @@
+[
+ {
+  "q": "Name a logic gate or Boolean function",
+  "a": [
+   [
+    "AND|logical AND|AND gate|conjunction|logical conjunction|logical product|AND function",
+    1
+   ],
+   [
+    "OR|logical OR|OR gate|disjunction|logical disjunction|logical sum|OR function",
+    1
+   ],
+   [
+    "NOT|inverter|logical NOT|negation|NOT gate|complement|NOT function",
+    1
+   ],
+   [
+    "NAND|NOT-AND|NAND gate|Sheffer stroke|alternative denial",
+    1
+   ],
+   [
+    "NOR|NOR gate|NOT-OR|Peirce arrow|Quine dagger|joint denial",
+    1
+   ],
+   [
+    "XOR|exclusive OR|exclusive or|XOR gate|EOR|exclusive disjunction|modulo-2 addition|XOR function",
+    1
+   ],
+   [
+    "XNOR|exclusive NOR|XNOR gate|equivalence|biconditional|coincidence gate|equality gate|NXOR|bi-implication",
+    1
+   ],
+   [
+    "buffer|buffer gate|identity gate|repeater|non-inverting buffer",
+    2
+   ],
+   [
+    "IMPLY|implication gate|material implication|conditional|implication|IMP",
+    2
+   ],
+   [
+    "converse implication|converse imply|reverse implication|B implies A",
+    2
+   ],
+   [
+    "nonimplication|NIMPLY|inhibition|AND-NOT gate|material nonimplication|A AND NOT B",
+    2
+   ],
+   [
+    "converse nonimplication|NOT A AND B|reverse inhibition|converse inhibition",
+    2
+   ],
+   [
+    "majority|majority function|majority gate|majority-of-three|MAJ3|MAJ|median of three|MAJORITY",
+    2
+   ],
+   [
+    "minority function|minority gate|MIN3|minority-of-three",
+    2
+   ],
+   [
+    "MUX|multiplexer|2-to-1 multiplexer|data selector|selector|2:1 MUX",
+    2
+   ],
+   [
+    "DEMUX|demultiplexer|1-to-2 demultiplexer|data distributor",
+    2
+   ],
+   [
+    "Toffoli gate|CCNOT|controlled-controlled NOT|CCX gate|controlled-controlled-NOT",
+    2
+   ],
+   [
+    "CNOT gate|controlled NOT|CX gate|controlled-NOT|Feynman gate",
+    2
+   ],
+   [
+    "Fredkin gate|controlled swap|CSWAP gate|controlled-SWAP",
+    2
+   ],
+   [
+    "Peres gate|PERES gate|Peres reversible gate",
+    2
+   ],
+   [
+    "full adder|FA|full adder sum|full adder carry|full-adder circuit",
+    2
+   ],
+   [
+    "half adder|HA|half adder sum|half adder carry|half-adder circuit",
+    2
+   ],
+   [
+    "full subtractor|subtractor",
+    2
+   ],
+   [
+    "half subtractor",
+    2
+   ],
+   [
+    "parity function|parity|XOR of n bits|odd parity function|parity gate",
+    2
+   ],
+   [
+    "threshold function|threshold gate|k-threshold function|threshold-k function",
+    2
+   ],
+   [
+    "AND-OR-INVERT gate|AOI gate|AOI|AND-OR-NOT",
+    2
+   ],
+   [
+    "OR-AND-INVERT gate|OAI gate|OAI|OR-AND-NOT",
+    2
+   ],
+   [
+    "constant zero|constant 0|FALSE|always-zero function|contradiction|falsum|ZERO function",
+    2
+   ],
+   [
+    "constant one|constant 1|TRUE|always-one function|tautology|verum|ONE function",
+    2
+   ],
+   [
+    "identity function|identity|identity Boolean function|pass-through",
+    2
+   ],
+   [
+    "projection function|left projection|right projection|coordinate projection|projection onto A",
+    3
+   ],
+   [
+    "XOR3|3-input XOR|ternary XOR|triple XOR|three-input parity",
+    3
+   ],
+   [
+    "NAND3|3-input NAND|three-input NAND",
+    3
+   ],
+   [
+    "NOR3|3-input NOR|three-input NOR",
+    3
+   ],
+   [
+    "Hamming weight|population count|popcount|bit count|sideways sum|Hamming weight function",
+    3
+   ],
+   [
+    "tribes function|tribes|tribes Boolean function",
+    3
+   ],
+   [
+    "address function|indexing function|index function",
+    3
+   ],
+   [
+    "clique function|CLIQUE function|graph clique Boolean function",
+    3
+   ],
+   [
+    "dictator function|dictator|single-coordinate function",
+    3
+   ],
+   [
+    "magnitude comparator|comparator|bit comparator|greater-than function",
+    3
+   ],
+   [
+    "equality comparator|equality function|EQ function|equality test",
+    3
+   ],
+   [
+    "priority encoder|encoder|binary encoder",
+    3
+   ],
+   [
+    "decoder|binary decoder|one-hot decoder|n-to-2^n decoder",
+    3
+   ],
+   [
+    "Gray code converter|binary-to-Gray converter|Gray encoder|binary to Gray code converter",
+    3
+   ],
+   [
+    "ripple-carry adder|ripple adder|ripple-carry addition",
+    3
+   ],
+   [
+    "carry-lookahead adder|CLA|carry lookahead|carry lookahead adder",
+    3
+   ],
+   [
+    "carry-select adder|conditional-sum adder",
+    3
+   ],
+   [
+    "carry-save adder|CSA|carry save adder",
+    3
+   ],
+   [
+    "symmetric Boolean function|symmetric function",
+    3
+   ],
+   [
+    "lookup table|LUT|look-up table|truth-table gate",
+    3
+   ],
+   [
+    "pass-transistor logic gate|pass transistor|pass-transistor logic",
+    3
+   ],
+   [
+    "Muller C-element|C-element|Muller C gate|C gate",
+    4
+   ],
+   [
+    "transmission gate|CMOS transmission gate|bidirectional switch|pass gate",
+    4
+   ],
+   [
+    "tri-state buffer|three-state buffer|tristate gate|tri-state inverter",
+    4
+   ],
+   [
+    "Walsh function|Walsh-Hadamard function|Walsh Boolean function",
+    4
+   ],
+   [
+    "bent function|bent Boolean function|bent functions",
+    4
+   ],
+   [
+    "self-dual Boolean function|self-dual function|self-dual function (Boolean)",
+    4
+   ],
+   [
+    "monotone Boolean function|monotone function|monotone Boolean function (monotone)",
+    4
+   ],
+   [
+    "unate function|unate Boolean function",
+    4
+   ],
+   [
+    "threshold logic function|linear threshold function|LTF|threshold Boolean function",
+    4
+   ],
+   [
+    "Boolean derivative|Boolean difference|Boolean partial derivative",
+    4
+   ],
+   [
+    "dual Boolean function|dual function|dual of a Boolean function",
+    4
+   ],
+   [
+    "recursive majority|nested majority function|iterated majority|tree majority|recursive majority-of-three",
+    4
+   ],
+   [
+    "mod-m gate|MOD_m gate|modular counting gate|mod-3 gate|MOD3 gate|modular gate",
+    4
+   ],
+   [
+    "CMOS inverter|CMOS NOT gate|CMOS NOT",
+    4
+   ],
+   [
+    "NMOS inverter|NMOS NOT gate",
+    4
+   ],
+   [
+    "wired-AND|wired AND gate|open-drain AND",
+    4
+   ],
+   [
+    "wired-OR|wired OR gate|open-drain OR",
+    4
+   ],
+   [
+    "SWAP gate|swap|SWAP",
+    4
+   ],
+   [
+    "Pauli-X gate|quantum NOT|quantum inverter|bit-flip gate",
+    4
+   ],
+   [
+    "Maiorana-McFarland function|Maiorana-McFarland bent function|MM bent function",
+    4
+   ],
+   [
+    "Kerdock function|Kerdock code function",
+    4
+   ],
+   [
+    "sum of ANDs|SOP function|sum-of-products Boolean function",
+    4
+   ],
+   [
+    "Boolean sum|Boolean OR-sum|OR-sum function",
+    4
+   ],
+   [
+    "Boolean product|Boolean AND-product|AND-product function",
+    5
+   ],
+   [
+    "sorting function|bit-sorting function|sorter gate",
+    5
+   ],
+   [
+    "selection function|k-selection function",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name an approximation algorithm or technique",
+  "a": [
+   [
+    "greedy algorithm|greedy approximation|greedy|greedy approximation algorithm",
+    1
+   ],
+   [
+    "Christofides algorithm|Christofides heuristic|Christofides-Serdyukov algorithm|Christofides",
+    2
+   ],
+   [
+    "Goemans-Williamson algorithm|Goemans-Williamson MAX-CUT|GW algorithm|GW max-cut algorithm",
+    2
+   ],
+   [
+    "PTAS|polynomial-time approximation scheme|polynomial time approximation scheme|PTAS technique",
+    2
+   ],
+   [
+    "FPTAS|fully polynomial-time approximation scheme|fully polynomial time approximation scheme",
+    2
+   ],
+   [
+    "LP rounding|linear programming rounding|LP relaxation rounding|LP-based rounding",
+    2
+   ],
+   [
+    "randomized rounding|Raghavan-Thompson randomized rounding|randomized LP rounding",
+    2
+   ],
+   [
+    "primal-dual method|primal-dual|primal dual approximation|primal-dual approximation",
+    2
+   ],
+   [
+    "local search|local search approximation|swap-based local search",
+    2
+   ],
+   [
+    "double-tree algorithm|twice-around-the-tree|MST doubling heuristic|2-approximation for metric TSP",
+    2
+   ],
+   [
+    "Chvátal greedy set cover|greedy set cover|set cover greedy|Johnson greedy set cover|Lovász-Johnson greedy",
+    2
+   ],
+   [
+    "maximal matching vertex cover|matching-based 2-approximation vertex cover|2-approximation vertex cover via matching",
+    2
+   ],
+   [
+    "local ratio technique|local ratio method|Bar-Yehuda Even algorithm|local ratio",
+    2
+   ],
+   [
+    "dual fitting|dual fitting technique",
+    2
+   ],
+   [
+    "Held-Karp bound|Held-Karp relaxation|Held-Karp lower bound",
+    2
+   ],
+   [
+    "multiplicative weights update|MWU|multiplicative weights method",
+    2
+   ],
+   [
+    "Lagrangian relaxation|Lagrangian decomposition|Lagrangian approximation",
+    3
+   ],
+   [
+    "iterative rounding|iterative LP rounding|Jain iterative rounding",
+    3
+   ],
+   [
+    "Karp-Luby estimator|Karp-Luby algorithm|FPRAS for DNF counting",
+    3
+   ],
+   [
+    "Ibarra-Kim algorithm|Ibarra-Kim knapsack FPTAS|Ibarra-Kim scaling",
+    3
+   ],
+   [
+    "Sahni approximation scheme|Sahni knapsack approximation|Sahni FPTAS",
+    3
+   ],
+   [
+    "Baker's technique|Baker's PTAS|layering technique for planar graphs|Baker's approach",
+    3
+   ],
+   [
+    "shifting technique|Hochbaum-Maass shifting|shifted dissection",
+    3
+   ],
+   [
+    "Arora-Mitchell PTAS|Arora's PTAS for Euclidean TSP|Arora's algorithm for Euclidean TSP|Mitchell's PTAS",
+    3
+   ],
+   [
+    "Arora-Rao-Vazirani algorithm|ARV algorithm|ARV SDP rounding|ARV sparsest cut",
+    3
+   ],
+   [
+    "Leighton-Rao algorithm|LP-based sparsest cut approximation|Leighton-Rao relaxation",
+    3
+   ],
+   [
+    "Garg-Konemann algorithm|Garg-Könemann|Garg-Konemann fractional packing|fractional packing via MWU",
+    3
+   ],
+   [
+    "Plotkin-Shmoys-Tardos|PST algorithm|PST framework",
+    3
+   ],
+   [
+    "Shmoys-Tardos rounding|Shmoys-Tardos algorithm for GAP|generalized assignment rounding",
+    3
+   ],
+   [
+    "Jain-Vazirani primal-dual|Jain-Vazirani algorithm|JV k-median algorithm",
+    3
+   ],
+   [
+    "Jain-Mahdian-Markakis-Saberi-Vazirani|JMMSV algorithm|Jain-Mahdian facility location|JMS algorithm",
+    3
+   ],
+   [
+    "Mettu-Plaxton algorithm|Mettu-Plaxton|MP algorithm facility location",
+    3
+   ],
+   [
+    "Lin-Vitter filtering|filtering and rounding|Lin-Vitter algorithm",
+    3
+   ],
+   [
+    "Hochbaum set cover|Hochbaum's algorithm|Hochbaum's set cover algorithm",
+    3
+   ],
+   [
+    "Bafna-Berman-Fujito algorithm|BBF 2-approximation|Bafna-Berman-Fujito",
+    3
+   ],
+   [
+    "Shmoys-Tardos-Aardal facility location|STA algorithm|Shmoys-Tardos-Aardal",
+    3
+   ],
+   [
+    "Hochbaum's greedy facility location|Hochbaum facility location",
+    3
+   ],
+   [
+    "Sviridenko algorithm|Sviridenko submodular maximization|Sviridenko's algorithm",
+    3
+   ],
+   [
+    "Nemhauser-Wolsey-Fisher greedy|NWF greedy|submodular greedy algorithm|Nemhauser-Wolsey greedy",
+    3
+   ],
+   [
+    "first-fit decreasing|FFD|First Fit Decreasing|FFD bin packing",
+    3
+   ],
+   [
+    "first-fit bin packing|FF bin packing|First Fit|first fit heuristic",
+    3
+   ],
+   [
+    "best-fit bin packing|BF heuristic|best fit heuristic",
+    3
+   ],
+   [
+    "next-fit bin packing|NF heuristic|next fit heuristic",
+    3
+   ],
+   [
+    "Harmonic algorithm bin packing|Harmonic bin packing|Lee-Lee harmonic algorithm",
+    3
+   ],
+   [
+    "APTAS|asymptotic PTAS|Fernandez de la Vega-Lueker algorithm|asymptotic polynomial-time approximation scheme",
+    3
+   ],
+   [
+    "Karmarkar-Karp bin packing|Karmarkar-Karp algorithm|differencing algorithm|Karmarkar-Karp differencing",
+    3
+   ],
+   [
+    "density greedy knapsack|greedy knapsack ratio|greedy knapsack",
+    3
+   ],
+   [
+    "Graham's list scheduling|list scheduling|Graham algorithm|Graham's algorithm",
+    3
+   ],
+   [
+    "LPT scheduling|longest processing time first|Graham LPT|LPT rule",
+    3
+   ],
+   [
+    "Hochbaum-Shmoys PTAS|Hochbaum-Shmoys dual approximation|dual approximation for scheduling",
+    3
+   ],
+   [
+    "Misra-Gries edge coloring|Misra-Gries algorithm|Misra-Gries Vizing algorithm",
+    3
+   ],
+   [
+    "nearest neighbor heuristic|nearest neighbour TSP|nearest neighbor TSP heuristic|NN heuristic",
+    3
+   ],
+   [
+    "Gonzalez farthest-first traversal|farthest-first traversal|Gonzalez k-center algorithm",
+    3
+   ],
+   [
+    "Hochbaum-Shmoys k-center|k-center 2-approximation|Hochbaum-Shmoys algorithm",
+    3
+   ],
+   [
+    "Teitz-Bart heuristic|Teitz-Bart local search|Teitz-Bart algorithm",
+    3
+   ],
+   [
+    "Arya et al. local search k-median|single-swap local search k-median|Arya-Garg-Khandekar-Meyerson-Munagala-Pandit",
+    3
+   ],
+   [
+    "Kanungo local search k-means|Kanungo et al. local search|PTAS for k-means local search",
+    3
+   ],
+   [
+    "k-means++ seeding|k-means++|Arthur-Vassilvitskii k-means++",
+    3
+   ],
+   [
+    "Clarke-Wright savings|savings algorithm|Clarke-Wright algorithm",
+    3
+   ],
+   [
+    "Kou-Markowsky-Berman algorithm|KMB heuristic|KMB Steiner tree",
+    3
+   ],
+   [
+    "Takahashi-Matsuyama heuristic|Takahashi-Matsuyama Steiner heuristic",
+    3
+   ],
+   [
+    "Zelikovsky 11/6 approximation|Zelikovsky algorithm|Zelikovsky's Steiner algorithm",
+    3
+   ],
+   [
+    "Robins-Zelikovsky algorithm|RZ algorithm|Robins-Zelikovsky Steiner",
+    3
+   ],
+   [
+    "Nemhauser-Trotter theorem|Nemhauser-Trotter LP kernel|Nemhauser-Trotter reduction",
+    3
+   ],
+   [
+    "Clarkson greedy vertex cover|Clarkson's greedy algorithm|weighted greedy vertex cover",
+    3
+   ],
+   [
+    "pipage rounding|pipage rounding technique|Ageev-Sviridenko pipage rounding",
+    4
+   ],
+   [
+    "swap rounding|swap rounding technique|Chekuri-Vondrak-Zenklusen swap rounding",
+    4
+   ],
+   [
+    "dependent rounding|Gandhi-Khuller-Parthasarathy-Srinivasan dependent rounding|GKPS rounding",
+    4
+   ],
+   [
+    "thin tree|thin trees|thin tree technique",
+    4
+   ],
+   [
+    "Asadpour-Goemans-Madry-Oveis Gharan-Saberi ATSP algorithm|Asadpour ATSP algorithm|Asadpour et al. ATSP",
+    4
+   ],
+   [
+    "Karlin-Klein-Oveis Gharan algorithm|KKO algorithm for TSP|Karlin-Klein-Oveis Gharan TSP",
+    4
+   ],
+   [
+    "Hoogeveen 3/2 algorithm|Hoogeveen path TSP algorithm|Hoogeveen's algorithm",
+    4
+   ],
+   [
+    "Sherali-Adams hierarchy|Sherali-Adams relaxation|Sherali-Adams",
+    4
+   ],
+   [
+    "Lovász-Schrijver hierarchy|LS hierarchy|LS+ hierarchy|Lovász-Schrijver",
+    4
+   ],
+   [
+    "Lasserre hierarchy|Lasserre SDP hierarchy|Lasserre relaxation",
+    4
+   ],
+   [
+    "sum-of-squares hierarchy|SoS hierarchy|Lasserre-Parrilo hierarchy",
+    4
+   ],
+   [
+    "sum-of-squares algorithm|SoS algorithm",
+    4
+   ],
+   [
+    "Räcke tree embedding|Räcke decomposition|Räcke hierarchical decomposition|oblivious routing via Räcke tree",
+    4
+   ],
+   [
+    "Bartal probabilistic tree embedding|Bartal decomposition|probabilistic tree embedding|Bartal tree",
+    4
+   ],
+   [
+    "Fakcharoenphol-Rao-Talwar embedding|FRT tree embedding|FRT",
+    4
+   ],
+   [
+    "Linial-Saks low-diameter decomposition|LDD|low-diameter decomposition|Linial-Saks decomposition",
+    4
+   ],
+   [
+    "Miller-Peng-Xu decomposition|MPX decomposition|exponential shift clustering",
+    4
+   ],
+   [
+    "Cut-matching game|Khandekar-Rao-Vazirani cut-matching|KRV cut-matching game",
+    4
+   ],
+   [
+    "region growing technique|Garg-Vazirani-Yannakakis region growing|GVY multicut",
+    4
+   ],
+   [
+    "Garg-Vazirani-Yannakakis multicut|GVY multicut algorithm|region growing multicut",
+    4
+   ],
+   [
+    "MST-based Steiner approximation|Steiner tree MST approximation",
+    4
+   ],
+   [
+    "Jain-Vazirani 3-approximation|Jain facility location algorithm",
+    4
+   ],
+   [
+    "method of conditional expectations|derandomization by conditional expectations|conditional expectation method",
+    4
+   ],
+   [
+    "pessimistic estimators|Raghavan pessimistic estimator|pessimistic estimator method",
+    4
+   ],
+   [
+    "Charikar-Khuller-Mount-Narasimhan algorithm|CKMN algorithm|robust k-center algorithm",
+    4
+   ],
+   [
+    "Vizing approximation|Vizing algorithm|Vizing's theorem algorithm",
+    4
+   ],
+   [
+    "insertion heuristic TSP|nearest insertion heuristic|farthest insertion heuristic",
+    4
+   ],
+   [
+    "greedy vertex cover|greedy vertex cover approximation|max-degree greedy vertex cover",
+    4
+   ],
+   [
+    "kernelization|kernelization technique|kernel reduction|data reduction rules",
+    5
+   ],
+   [
+    "submodular function maximization greedy|submodular greedy|greedy submodular",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name an algorithm design paradigm or technique",
+  "a": [
+   [
+    "divide and conquer|divide-and-conquer|divide and conquer algorithm|D&C",
+    1
+   ],
+   [
+    "dynamic programming|DP|dynamic programming technique|dynamic programming paradigm",
+    1
+   ],
+   [
+    "greedy algorithm|greedy method|greedy",
+    1
+   ],
+   [
+    "backtracking|backtrack search|backtracking search",
+    1
+   ],
+   [
+    "brute force|exhaustive search|brute-force search|complete enumeration",
+    1
+   ],
+   [
+    "randomized algorithm|randomization|randomized approach|randomized technique",
+    1
+   ],
+   [
+    "branch and bound|branch-and-bound|B&B",
+    1
+   ],
+   [
+    "recursion|recursive algorithm|recursive technique",
+    1
+   ],
+   [
+    "memoization|top-down dynamic programming|memoized recursion",
+    1
+   ],
+   [
+    "tabulation|bottom-up dynamic programming|table filling|iterative dynamic programming",
+    2
+   ],
+   [
+    "decrease-and-conquer|decrease and conquer",
+    2
+   ],
+   [
+    "transform-and-conquer|transform and conquer",
+    2
+   ],
+   [
+    "prune-and-search|prune and search",
+    2
+   ],
+   [
+    "meet-in-the-middle|meet in the middle|MITM",
+    2
+   ],
+   [
+    "two pointers|two-pointer technique|two-pointer method",
+    2
+   ],
+   [
+    "sliding window|sliding window technique",
+    2
+   ],
+   [
+    "sweep line|sweep-line algorithm|plane sweep|sweep technique",
+    2
+   ],
+   [
+    "hill climbing|iterative improvement|greedy local improvement",
+    2
+   ],
+   [
+    "simulated annealing|annealing|SA metaheuristic",
+    2
+   ],
+   [
+    "genetic algorithm|GA|evolutionary algorithm",
+    2
+   ],
+   [
+    "tabu search|tabu",
+    2
+   ],
+   [
+    "beam search|beam",
+    2
+   ],
+   [
+    "best-first search|best first search",
+    2
+   ],
+   [
+    "A* search|A-star search|A*",
+    2
+   ],
+   [
+    "iterative deepening|iterative deepening depth-first search|IDDFS|IDA*",
+    2
+   ],
+   [
+    "amortized analysis|amortization|amortized technique",
+    2
+   ],
+   [
+    "probabilistic method|probabilistic method for existence proofs",
+    2
+   ],
+   [
+    "Monte Carlo algorithm|Monte Carlo method|Monte Carlo technique",
+    2
+   ],
+   [
+    "Las Vegas algorithm|Las Vegas randomized algorithm|Las Vegas",
+    2
+   ],
+   [
+    "reduction|polynomial-time reduction|algorithmic reduction|problem reduction",
+    2
+   ],
+   [
+    "linear programming|LP-based algorithm|LP formulation technique",
+    2
+   ],
+   [
+    "network flow|max-flow based algorithm|flow technique|flow-based algorithm",
+    2
+   ],
+   [
+    "augmenting path method|augmenting path technique|augmenting paths",
+    2
+   ],
+   [
+    "hashing|hash-based technique|hash table technique",
+    2
+   ],
+   [
+    "reservoir sampling|sampling|random sampling technique",
+    2
+   ],
+   [
+    "scaling algorithm|capacity scaling|bit scaling|cost scaling",
+    2
+   ],
+   [
+    "incremental algorithm|incremental construction|incremental technique",
+    2
+   ],
+   [
+    "online algorithm|online algorithm technique|online computation",
+    2
+   ],
+   [
+    "offline algorithm|offline processing|offline technique",
+    2
+   ],
+   [
+    "lazy evaluation|lazy technique|lazy algorithm",
+    2
+   ],
+   [
+    "parallel prefix|prefix sum|scan primitive|parallel scan",
+    2
+   ],
+   [
+    "pointer jumping|pointer doubling",
+    2
+   ],
+   [
+    "list ranking|Wyllie's algorithm|pointer-based list ranking",
+    2
+   ],
+   [
+    "Euler tour technique|Euler tour",
+    2
+   ],
+   [
+    "centroid decomposition|centroid decomposition technique",
+    2
+   ],
+   [
+    "heavy-light decomposition|HLD|heavy path decomposition",
+    2
+   ],
+   [
+    "sqrt decomposition|square root decomposition|sqrt-decomposition",
+    2
+   ],
+   [
+    "Mo's algorithm|Mo's ordering|Mo's technique",
+    2
+   ],
+   [
+    "disjoint-set data structure|union-find|disjoint set union|DSU",
+    2
+   ],
+   [
+    "matroid greedy algorithm|matroid greedy",
+    2
+   ],
+   [
+    "exchange argument|exchange argument proof technique",
+    2
+   ],
+   [
+    "potential method|potential function method",
+    2
+   ],
+   [
+    "accounting method|amortized accounting method",
+    2
+   ],
+   [
+    "aggregate analysis|aggregate method",
+    2
+   ],
+   [
+    "derandomization|derandomized algorithm",
+    2
+   ],
+   [
+    "universal hashing|universal hash family",
+    2
+   ],
+   [
+    "fingerprinting|randomized fingerprinting|Karp-Rabin fingerprinting",
+    2
+   ],
+   [
+    "cuckoo hashing|cuckoo",
+    2
+   ],
+   [
+    "MapReduce|map-reduce|map reduce paradigm",
+    2
+   ],
+   [
+    "streaming algorithm|data stream algorithm|one-pass streaming",
+    2
+   ],
+   [
+    "linear sketching|sketching|sketch-based algorithm",
+    2
+   ],
+   [
+    "external memory algorithm|I/O-efficient algorithm|external-memory algorithm",
+    3
+   ],
+   [
+    "cache-oblivious algorithm|cache oblivious technique",
+    3
+   ],
+   [
+    "kinetic data structure|KDS technique",
+    3
+   ],
+   [
+    "parametric search|Megiddo's parametric search|Megiddo parametric search",
+    3
+   ],
+   [
+    "fractional cascading|cascading technique",
+    3
+   ],
+   [
+    "persistent data structure technique|path copying|persistence technique",
+    3
+   ],
+   [
+    "offline dynamic connectivity|segment tree over time",
+    3
+   ],
+   [
+    "CDQ divide and conquer|CDQ D&C|CDQ divide-and-conquer",
+    3
+   ],
+   [
+    "monotone queue optimization|monotone queue DP|queue-based DP optimization",
+    3
+   ],
+   [
+    "Knuth optimization|Knuth's DP optimization",
+    3
+   ],
+   [
+    "divide-and-conquer DP optimization|D&C DP optimization",
+    3
+   ],
+   [
+    "convex hull trick|CHT|convex hull optimization",
+    3
+   ],
+   [
+    "Aliens trick|Alien's trick|Lagrangian trick for DP|WQS binary search",
+    3
+   ],
+   [
+    "broken profile dynamic programming|plug DP|profile DP",
+    3
+   ],
+   [
+    "bitmask DP|bitmask dynamic programming|subset DP|subset dynamic programming",
+    3
+   ],
+   [
+    "digit DP|digit dynamic programming",
+    3
+   ],
+   [
+    "tree DP|dynamic programming on trees|tree dynamic programming",
+    3
+   ],
+   [
+    "rerooting technique|rerooting DP",
+    3
+   ],
+   [
+    "interval DP|interval dynamic programming",
+    3
+   ],
+   [
+    "column generation|Dantzig-Wolfe decomposition|Dantzig-Wolfe",
+    3
+   ],
+   [
+    "Benders decomposition|Benders",
+    3
+   ],
+   [
+    "cutting-plane method|cutting planes|cutting plane technique",
+    3
+   ],
+   [
+    "ellipsoid method|ellipsoid algorithm|Khachiyan's method",
+    3
+   ],
+   [
+    "interior-point method|interior point method|barrier method",
+    3
+   ],
+   [
+    "simplex method|simplex algorithm|Dantzig's simplex",
+    3
+   ],
+   [
+    "gradient descent|steepest descent",
+    3
+   ],
+   [
+    "Newton's method|Newton-Raphson method",
+    3
+   ],
+   [
+    "coordinate descent|block coordinate descent",
+    3
+   ],
+   [
+    "stochastic gradient descent|SGD",
+    3
+   ],
+   [
+    "mirror descent|mirror descent method",
+    3
+   ],
+   [
+    "Frank-Wolfe method|conditional gradient method|Frank-Wolfe",
+    3
+   ],
+   [
+    "proximal gradient method|ISTA|proximal method",
+    3
+   ],
+   [
+    "ADMM|alternating direction method of multipliers",
+    3
+   ],
+   [
+    "Metropolis-Hastings algorithm|Metropolis-Hastings|MCMC Metropolis",
+    3
+   ],
+   [
+    "Markov chain Monte Carlo|MCMC",
+    3
+   ],
+   [
+    "Gibbs sampling|Gibbs sampler",
+    3
+   ],
+   [
+    "importance sampling|importance sampler",
+    3
+   ],
+   [
+    "rejection sampling|accept-reject method",
+    3
+   ],
+   [
+    "random restarts|hill climbing with random restarts",
+    3
+   ],
+   [
+    "ant colony optimization|ACO|ant colony",
+    3
+   ],
+   [
+    "particle swarm optimization|PSO",
+    3
+   ],
+   [
+    "differential evolution|DE algorithm",
+    3
+   ],
+   [
+    "hyper-heuristic|hyper-heuristics",
+    3
+   ],
+   [
+    "variable neighborhood search|VNS",
+    3
+   ],
+   [
+    "iterated local search|ILS",
+    3
+   ],
+   [
+    "GRASP|greedy randomized adaptive search procedure",
+    3
+   ],
+   [
+    "bidirectional search|bidirectional BFS|bidirectional breadth-first search",
+    3
+   ],
+   [
+    "uniform-cost search|Dijkstra-style search|uniform cost search",
+    3
+   ],
+   [
+    "depth-first search|DFS",
+    3
+   ],
+   [
+    "breadth-first search|BFS",
+    3
+   ],
+   [
+    "topological sorting technique|topological ordering technique",
+    3
+   ],
+   [
+    "contraction hierarchies|contraction hierarchy technique",
+    3
+   ],
+   [
+    "landmark-based search|ALT algorithm|A* with landmarks",
+    3
+   ],
+   [
+    "Johnson's reweighting|Johnson's technique|reweighting technique",
+    3
+   ],
+   [
+    "recursive doubling|doubling technique",
+    3
+   ],
+   [
+    "bucketing|bucket-based algorithm|bucket sort technique",
+    3
+   ],
+   [
+    "radix technique|radix decomposition",
+    3
+   ],
+   [
+    "coordinate compression|coordinate compression technique",
+    3
+   ],
+   [
+    "binary search on the answer|parametric binary search",
+    3
+   ],
+   [
+    "ternary search|unimodal search",
+    3
+   ],
+   [
+    "exponential search|galloping search|doubling search",
+    3
+   ],
+   [
+    "interpolation search|interpolation technique",
+    3
+   ],
+   [
+    "rotating calipers|rotating calipers technique",
+    3
+   ],
+   [
+    "monotonic stack|monotone stack technique",
+    3
+   ],
+   [
+    "virtual tree technique|auxiliary tree technique",
+    3
+   ],
+   [
+    "Kruskal reconstruction tree|reconstruction tree technique",
+    3
+   ],
+   [
+    "edge contraction technique|graph contraction",
+    3
+   ],
+   [
+    "random contraction|Karger's contraction|Karger's algorithm",
+    3
+   ],
+   [
+    "random walk method|random walk technique",
+    3
+   ],
+   [
+    "coupling from the past|CFTP|Propp-Wilson",
+    3
+   ],
+   [
+    "sieve method|sieve technique",
+    3
+   ],
+   [
+    "dancing links|DLX|Knuth's Algorithm X|Algorithm X",
+    4
+   ],
+   [
+    "method of four Russians|Four Russians technique|Four Russians",
+    4
+   ],
+   [
+    "bit-parallel technique|bit-parallelism|word-RAM bit parallelism",
+    4
+   ],
+   [
+    "Shift-And algorithm|Baeza-Yates-Gonnet shift-and|bit-parallel string matching",
+    4
+   ],
+   [
+    "KMP failure function|Knuth-Morris-Pratt|KMP",
+    4
+   ],
+   [
+    "Aho-Corasick automaton|Aho-Corasick",
+    4
+   ],
+   [
+    "prefix doubling|prefix-doubling suffix array construction",
+    4
+   ],
+   [
+    "Ukkonen's algorithm|Ukkonen",
+    4
+   ],
+   [
+    "McCreight's algorithm|McCreight suffix tree",
+    4
+   ],
+   [
+    "link-cut tree|link/cut tree|Sleator-Tarjan link-cut trees",
+    4
+   ],
+   [
+    "Euler tour trees|ETT",
+    4
+   ],
+   [
+    "top trees|top tree technique",
+    4
+   ],
+   [
+    "small-to-large technique|small to large merging|DSU on trees|sack technique",
+    4
+   ],
+   [
+    "Rabin-Karp rolling hash|rolling hash|Rabin-Karp algorithm",
+    4
+   ],
+   [
+    "polynomial hashing|polynomial rolling hash",
+    4
+   ],
+   [
+    "baby-step giant-step|BSGS|Shanks' algorithm",
+    4
+   ],
+   [
+    "Pollard's kangaroo method|kangaroo method|Pollard lambda method",
+    4
+   ],
+   [
+    "randomized incremental construction|RIC|randomized incremental algorithm",
+    4
+   ],
+   [
+    "backward analysis|backwards analysis",
+    4
+   ],
+   [
+    "output-sensitive technique|output-sensitive algorithm",
+    4
+   ],
+   [
+    "cuttings technique|geometric cuttings",
+    4
+   ],
+   [
+    "epsilon-net method|epsilon-net technique|ε-net",
+    4
+   ],
+   [
+    "partition trees|Matousek partitioning|partitioning technique",
+    4
+   ],
+   [
+    "expander decomposition|expander-based decomposition",
+    4
+   ],
+   [
+    "spectral sparsification|spectral sparsifier technique",
+    4
+   ],
+   [
+    "graph sparsification|cut sparsification",
+    4
+   ],
+   [
+    "nested dissection|George's nested dissection|nested dissection ordering",
+    4
+   ],
+   [
+    "planar separator technique|separator-based divide and conquer",
+    4
+   ],
+   [
+    "tree decomposition dynamic programming|treewidth DP|dynamic programming over tree decompositions",
+    4
+   ],
+   [
+    "color coding|color-coding technique|Alon-Yuster-Zwick color coding",
+    4
+   ],
+   [
+    "algebraic fingerprinting|Koutis-Williams technique|algebraic subgraph detection",
+    4
+   ],
+   [
+    "kernelization|kernel reduction|data reduction rules",
+    4
+   ],
+   [
+    "iterative compression|iterative compression technique",
+    4
+   ],
+   [
+    "bounded search tree|bounded search tree technique|branching algorithm",
+    4
+   ],
+   [
+    "branch-and-reduce|branch and reduce",
+    4
+   ],
+   [
+    "measure and conquer|measure-and-conquer analysis",
+    4
+   ],
+   [
+    "inclusion-exclusion|inclusion exclusion principle|inclusion-exclusion technique",
+    4
+   ],
+   [
+    "subset convolution|fast subset convolution|zeta transform technique",
+    4
+   ],
+   [
+    "fast Walsh-Hadamard transform|FWHT|Walsh-Hadamard transform technique",
+    4
+   ],
+   [
+    "FFT-based convolution|polynomial multiplication via FFT|convolution technique",
+    4
+   ],
+   [
+    "algebraic algorithm|matrix multiplication-based algorithm",
+    4
+   ],
+   [
+    "random projection|random projection technique",
+    4
+   ],
+   [
+    "Johnson-Lindenstrauss transform|JL transform|dimension reduction",
+    4
+   ],
+   [
+    "locality-sensitive hashing|LSH",
+    4
+   ],
+   [
+    "count-min sketch|CountMin|count-min",
+    4
+   ],
+   [
+    "HyperLogLog|HLL cardinality estimation",
+    4
+   ],
+   [
+    "Flajolet-Martin sketch|FM sketch|probabilistic counting",
+    4
+   ],
+   [
+    "MinHash|min-wise hashing|min-hash",
+    4
+   ],
+   [
+    "consistent hashing|consistent hashing technique",
+    4
+   ],
+   [
+    "power of two choices|two-choice hashing|balanced allocations",
+    4
+   ],
+   [
+    "perfect hashing|FKS scheme|Fredman-Komlós-Szemerédi",
+    4
+   ],
+   [
+    "lazy propagation|lazy propagation technique",
+    4
+   ],
+   [
+    "tree contraction|parallel tree contraction|Miller-Reif tree contraction",
+    4
+   ],
+   [
+    "work stealing|work-stealing scheduler|work-stealing technique",
+    4
+   ],
+   [
+    "pipelining technique|pipelining in parallel algorithms",
+    4
+   ],
+   [
+    "Monte Carlo tree search|MCTS",
+    4
+   ],
+   [
+    "alpha-beta pruning|alpha-beta search|alpha-beta",
+    4
+   ],
+   [
+    "minimax|minimax search|minimax algorithm",
+    4
+   ],
+   [
+    "negamax|negamax algorithm",
+    4
+   ],
+   [
+    "expectation maximization|EM algorithm",
+    4
+   ],
+   [
+    "belief propagation|sum-product algorithm|message passing",
+    4
+   ],
+   [
+    "sequential Monte Carlo|particle filter|SMC",
+    4
+   ],
+   [
+    "randomized rounding technique|randomized rounding",
+    4
+   ],
+   [
+    "reverse-delete algorithm|reverse delete method",
+    4
+   ],
+   [
+    "Ford-Fulkerson method|Ford-Fulkerson augmenting paths",
+    4
+   ],
+   [
+    "Edmonds-Karp algorithm|shortest augmenting path technique",
+    4
+   ],
+   [
+    "Dinic's algorithm|Dinic blocking flow|blocking flow technique",
+    4
+   ],
+   [
+    "push-relabel method|push-relabel|preflow-push method",
+    4
+   ],
+   [
+    "Hopcroft-Karp algorithm|Hopcroft-Karp matching|augmenting phases technique",
+    4
+   ],
+   [
+    "Hungarian method|Kuhn-Munkres method|Hungarian algorithm",
+    4
+   ],
+   [
+    "Gomory-Hu tree construction|Gomory-Hu technique",
+    4
+   ],
+   [
+    "Kadane's algorithm|Kadane's technique|Kadane's maximum subarray method",
+    5
+   ],
+   [
+    "Hirschberg's divide-and-conquer|Hirschberg linear-space technique|Hirschberg's algorithm",
+    5
+   ],
+   [
+    "Teitz-Bart style local search|vertex substitution local search",
+    5
+   ],
+   [
+    "Strassen-style recursion|Strassen recursion",
+    5
+   ],
+   [
+    "Dual simplex method|dual simplex",
+    5
+   ],
+   [
+    "Multiplicative weights for zero-sum games|Freund-Schapire method",
+    5
+   ],
+   [
+    "Hamming-distance dynamic program|Levenshtein DP",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a PSPACE-complete problem",
+  "a": [
+   [
+    "QBF|TQBF|true quantified Boolean formula|quantified Boolean formula|QSAT|quantified satisfiability|quantified SAT",
+    1
+   ],
+   [
+    "generalized geography|geography game|directed vertex geography|vertex geography|GEOGRAPHY|generalized geography game",
+    2
+   ],
+   [
+    "Hex|game of Hex|Hex game|Nash's Hex|Hex board game",
+    2
+   ],
+   [
+    "generalized Hex|Hex on general graphs|Hex on arbitrary graphs",
+    2
+   ],
+   [
+    "Othello|Reversi|generalized Othello|generalized Reversi",
+    2
+   ],
+   [
+    "Sokoban|generalized Sokoban|Sokoban puzzle",
+    2
+   ],
+   [
+    "Rush Hour|generalized Rush Hour|Rush Hour puzzle",
+    2
+   ],
+   [
+    "Amazons|game of the Amazons|generalized Amazons|The Game of the Amazons",
+    2
+   ],
+   [
+    "node Kayles|generalized Kayles on graphs|Kayles on graphs|node Kayles game",
+    2
+   ],
+   [
+    "Shannon switching game|Shannon switching|Shannon's switching game",
+    2
+   ],
+   [
+    "regular expression equivalence|regex equivalence|regular expression equivalence problem",
+    2
+   ],
+   [
+    "NFA universality|universality of nondeterministic finite automata|NFA universality problem",
+    2
+   ],
+   [
+    "NFA equivalence|nondeterministic finite automata equivalence|NFA language equivalence",
+    2
+   ],
+   [
+    "DFA intersection emptiness|intersection emptiness of DFAs|DFA intersection non-emptiness|emptiness of intersection of DFAs",
+    2
+   ],
+   [
+    "regular language intersection problem|intersection non-emptiness of regular languages|regular intersection problem",
+    2
+   ],
+   [
+    "LTL satisfiability|linear temporal logic satisfiability|LTL SAT",
+    2
+   ],
+   [
+    "LTL model checking|linear temporal logic model checking|model checking of LTL",
+    2
+   ],
+   [
+    "CTL* model checking|CTL-star model checking|CTL star model checking",
+    2
+   ],
+   [
+    "context-sensitive grammar membership|context-sensitive language membership|CSL membership",
+    2
+   ],
+   [
+    "linear bounded automaton acceptance|LBA acceptance problem|LBA membership",
+    2
+   ],
+   [
+    "propositional STRIPS planning|PLANEX|STRIPS plan existence|propositional planning",
+    2
+   ],
+   [
+    "modal logic K satisfiability|K satisfiability|modal logic K|K-satisfiability",
+    2
+   ],
+   [
+    "modal logic S4 satisfiability|S4 satisfiability|modal logic S4",
+    2
+   ],
+   [
+    "intuitionistic propositional logic|IPC validity|intuitionistic logic validity",
+    2
+   ],
+   [
+    "ALC satisfiability|description logic ALC satisfiability|ALC concept satisfiability",
+    2
+   ],
+   [
+    "corridor tiling|corridor tiling problem|tiling corridor problem",
+    2
+   ],
+   [
+    "planar geography|planar generalized geography|planar vertex geography",
+    3
+   ],
+   [
+    "undirected edge geography|edge geography|undirected edge geography game",
+    3
+   ],
+   [
+    "Q3SAT|quantified 3-SAT|quantified 3CNF|quantified 3-CNF",
+    3
+   ],
+   [
+    "nondeterministic constraint logic|NCL|nondeterministic constraint logic game",
+    3
+   ],
+   [
+    "1-safe Petri net reachability|reachability in 1-safe Petri nets|1-safe Petri net reachability problem",
+    3
+   ],
+   [
+    "reversible pebble game|reversible pebbling|reversible pebble problem",
+    3
+   ],
+   [
+    "modal logic T satisfiability|T satisfiability|modal logic T",
+    3
+   ],
+   [
+    "modal logic K4 satisfiability|K4 satisfiability|modal logic K4",
+    3
+   ],
+   [
+    "modal logic D satisfiability|D satisfiability|modal logic D",
+    3
+   ],
+   [
+    "provability logic GL|GL satisfiability|Gödel-Löb logic|modal logic GL",
+    3
+   ],
+   [
+    "formula game|Stockmeyer formula game|Stockmeyer's formula game",
+    4
+   ],
+   [
+    "NFA minimization|minimal NFA problem|NFA minimality|minimization of NFAs",
+    4
+   ],
+   [
+    "regular expression universality with squaring|regex universality with squaring|regex squaring universality",
+    4
+   ],
+   [
+    "stochastic Boolean satisfiability|SSAT|stochastic SAT|stochastic satisfiability",
+    4
+   ]
+  ]
+ }
+]

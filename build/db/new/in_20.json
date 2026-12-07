@@ -1,0 +1,44 @@
+[
+ {
+  "q": "Name a machine learning researcher",
+  "hint": "Surname is enough.",
+  "g": 1,
+  "person": true
+ },
+ {
+  "q": "Name a programming language designer",
+  "hint": "Surname is enough.",
+  "g": 1,
+  "person": true
+ },
+ {
+  "q": "Name a woman who shaped computing",
+  "hint": "Surname is enough.",
+  "g": 1,
+  "person": true
+ },
+ {
+  "q": "Name a computer vision algorithm or model",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a natural language processing technique or model",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a reinforcement learning algorithm",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a neural network layer or activation function",
+  "hint": "",
+  "g": 1,
+  "person": false
+ }
+]

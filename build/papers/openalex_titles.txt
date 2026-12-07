@@ -1,0 +1,1200 @@
+STOC	A fast quantum mechanical algorithm for database search
+STOC	The complexity of theorem-proving procedures
+STOC	Fully homomorphic encryption using ideal lattices
+STOC	Approximate nearest neighbors: towards removing the curse of dimensionality
+STOC	How to play ANY mental game
+STOC	Completeness theorems for non-cryptographic fault-tolerant distributed computation
+STOC	On lattices, learning with errors, random linear codes, and cryptography
+STOC	Trapdoors for hard lattices and new cryptographic constructions
+STOC	The complexity of satisfiability problems
+STOC	Similarity estimation techniques from rounding algorithms
+STOC	Consistent hashing and random trees: distributed caching protocols for relieving hot spots on the World Wide Web
+STOC	The small-world phenomenon: an algorithmic perspective
+STOC	Generating hard instances of lattice problems (extended abstract)
+STOC	Quantum singular value transformation and beyond: exponential improvements for quantum matrix arithmetics
+STOC	The knowledge complexity of interactive proof-systems
+STOC	Multiparty unconditionally secure protocols
+STOC	The complexity of relational query languages (Extended Abstract)
+STOC	Some optimal inapproximability results
+STOC	A new polynomial-time algorithm for linear programming
+STOC	Some complexity questions related to distributive computing(Preliminary Report)
+STOC	Optimal implementation of conjunctive queries in relational data bases
+STOC	A hard-core predicate for all one-way functions
+STOC	Smooth sensitivity and sampling in private data analysis
+STOC	The computational complexity of linear optics
+STOC	Algorithms, games, and the internet
+STOC	Word problems requiring exponential time(Preliminary Report)
+STOC	Public-key cryptosystems provably secure against chosen ciphertext attacks
+STOC	Non-interactive zero-knowledge and its applications
+STOC	Low-rank matrix completion using alternating minimization
+STOC	Probabilistic encryption & how to play mental poker keeping secret all partial information
+STOC	Multiplying matrices faster than coppersmith-winograd
+STOC	Exponential algorithmic speedup by a quantum walk
+STOC	Verifiable secret sharing and multiparty protocols with honest majority
+STOC	An optimal algorithm for on-line bipartite matching
+STOC	On-the-fly multiparty computation on the cloud via multikey fully homomorphic encryption
+STOC	The space complexity of approximating the frequency moments
+STOC	Parallelism in random access machines
+STOC	Founding crytpography on oblivious transfer
+STOC	On the power of unique 2-prover 1-round games
+STOC	Nearly-linear time algorithms for graph partitioning, graph sparsification, and solving linear systems
+STOC	Public-key cryptosystems from the worst-case shortest vector problem: extended abstract
+STOC	Universal one-way hash functions and their cryptographic applications
+STOC	A random graph model for massive graphs
+STOC	Algebraic methods in the theory of lower bounds for Boolean circuit complexity
+STOC	A sub-constant error-probability low-degree test, and a sub-constant error-probability PCP characterization of NP
+STOC	Fault-tolerant quantum computation with constant error
+STOC	Quantum complexity theory
+STOC	The round complexity of secure protocols
+STOC	Differential privacy under continual observation
+STOC	Differential privacy and robust statistics
+STOC	Pseudo-random generation from one-way functions
+STOC	Trading group theory for randomness
+STOC	Graph isomorphism in quasipolynomial time [extended abstract]
+STOC	Some simplified NP-complete problems
+STOC	Matrix multiplication via arithmetic progressions
+STOC	A note on efficient zero-knowledge proofs and arguments (extended abstract)
+STOC	Non-malleable cryptography
+STOC	Similarity estimation techniques from rounding algorithms
+STOC	The random oracle methodology, revisited (preliminary version)
+STOC	Does learning require memorization? a short tale about a long tail
+STOC	Classical hardness of learning with errors
+STOC	Practical loss-resilient codes
+STOC	The complexity of pure Nash equilibria
+STOC	Local and global properties in networks of processors (Extended Abstract)
+STOC	A public-key cryptosystem with worst-case/average-case equivalence
+STOC	One-way functions are necessary and sufficient for secure signatures
+STOC	Quantum walks on graphs
+STOC	P = BPP if E requires exponential circuits: derandomizing the XOR lemma
+STOC	Some algebraic and geometric computations in PSPACE
+STOC	Almost optimal lower bounds for small depth circuits
+STOC	On coresets for k-means and k-median clustering
+STOC	How to use indistinguishability obfuscation: deniable encryption, and more
+STOC	An 0(n log n) sorting network
+STOC	Checking computations in polylogarithmic time
+STOC	Approximation algorithms for facility location problems (extended abstract)
+STOC	Analytical approach to parallel repetition
+STOC	One-dimensional quantum walks
+STOC	A quantum-inspired classical algorithm for recommendation systems
+STOC	Multi-parameter mechanism design and sequential posted pricing
+STOC	Some connections between nonuniform and uniform complexity classes
+STOC	Visibly pushdown languages
+STOC	Limits on the provable consequences of one-way permutations
+STOC	Oblivious transfer and polynomial evaluation
+STOC	A sieve algorithm for the shortest lattice vector problem
+STOC	Optimal approximation for the submodular welfare problem in the value oracle model
+STOC	Universally composable two-party and multi-party secure computation
+STOC	Receipt-free secret-ballot elections (extended abstract)
+STOC	Generating random spanning trees more quickly than the cover time
+STOC	Provably secure session key distribution: the three party case
+STOC	The shortest vector problem in L 2 is NP -hard for randomized reductions (extended abstract)
+STOC	Towards a theory of software protection and simulation by oblivious RAMs
+STOC	Algorithmic mechanism design (extended abstract)
+STOC	Adaptively secure multi-party computation
+STOC	Witness indistinguishable and witness hiding protocols
+STOC	Asymptotically good Quantum and locally testable classical LDPC codes
+STOC	Lower bounds for algebraic computation trees
+STOC	Scaling and related techniques for geometry problems
+STOC	Quantum circuits with mixed states
+STOC	Classical deterministic complexity of Edmonds' Problem and quantum entanglement
+STOC	Linear degree extractors and the inapproximability of max clique and chromatic number
+STOC	Local, Private, Efficient Protocols for Succinct Histograms
+STOC	Improved algorithms for integer programming and related lattice problems
+STOC	Limits on the security of coin flips when half the processors are faulty
+STOC	Node-and edge-deletion NP-complete problems
+STOC	Multi-armed bandits in metric spaces
+STOC	Separating succinct non-interactive arguments from all falsifiable assumptions
+STOC	On approximating arbitrary metrices by tree metrics
+STOC	A unified framework for approximating and clustering data
+STOC	The complexity of computing a Nash equilibrium
+STOC	Exponential improvement in precision for simulating sparse Hamiltonians
+STOC	Multi-prover interactive proofs: how to remove intractability
+STOC	What's decidable about hybrid automata?
+STOC	Approximate nearest neighbors and the fast Johnson-Lindenstrauss transform
+STOC	Optimal algorithms and inapproximability results for every CSP?
+STOC	Counting independent sets up to the tree threshold
+STOC	On the complexity of differentially private data release: efficient algorithms and hardness results
+STOC	The price of anarchy of finite congestion games
+STOC	Delegating computation: interactive proofs for muggles
+STOC	Zero-knowledge from secure multiparty computation
+STOC	A complexity theoretic approach to randomness
+STOC	Reusable garbled circuits and succinct functional encryption
+STOC	A learning theory approach to non-interactive database privacy
+STOC	Universal classes of hash functions (Extended Abstract)
+STOC	Canonical labeling of graphs
+STOC	On the geometry of differential privacy
+STOC	I/O complexity: The red-blue pebble game
+STOC	A new greedy approach for facility location problems
+STOC	Max flows in O(nm) time, or better
+STOC	Decidability of reachability in vector addition systems (Preliminary Version)
+STOC	Min-wise independent permutations (extended abstract)
+STOC	Low rank approximation and regression in input sparsity time
+STOC	The program-size complexity of self-assembled squares (extended abstract)
+STOC	A tight bound on approximating arbitrary metrics by tree metrics
+STOC	Quantum vs. classical communication and computation
+STOC	Random projection trees and low dimensional manifolds
+STOC	Generalized FLP impossibility result for t -resilient asynchronous computations
+STOC	Area-time complexity for VLSI
+STOC	Distributed computation in dynamic networks
+STOC	Efficient quantum tomography
+STOC	Linear time algorithm for isomorphism of planar graphs (Preliminary Report)
+STOC	Private coins versus public coins in interactive proof systems
+STOC	Community detection thresholds and the weak Ramanujan property
+STOC	Zero knowledge proofs of identity
+STOC	Some NP-complete geometric problems
+STOC	Parametric real-time reasoning
+STOC	Approximate clustering via core-sets
+STOC	Attribute-based encryption for circuits
+STOC	Numerical linear algebra in the streaming model
+STOC	Approximating s-t minimum cuts in Õ (n 2) time
+STOC	Concurrent zero-knowledge
+STOC	The cell probe complexity of dynamic data structures
+STOC	A new approach to the maximum flow problem
+STOC	Graph sparsification by effective resistances
+STOC	Preserving Statistical Validity in Adaptive Data Analysis
+STOC	A simple parallel algorithm for the maximal independent set problem
+STOC	Electrical flows, laplacian systems, and faster approximation of maximum flow in undirected graphs
+STOC	Unifying and Strengthening Hardness for Dynamic Problems via the Online Matrix-Vector Multiplication Conjecture
+STOC	Katyusha: the first direct acceleration of stochastic gradient methods
+STOC	Detecting high log-densities: an O ( n ¼ ) approximation for densest k -subgraph
+STOC	Fourier meets möbius: fast subset convolution
+STOC	Dimensionality Reduction for k-Means Clustering and Low Rank Approximation
+STOC	Witness encryption and its applications
+STOC	Trees, automata, and games
+STOC	Competitive algorithms for on-line problems
+STOC	Optimal hierarchical decompositions for congestion minimization in networks
+STOC	Computing a nonnegative matrix factorization -- provably
+STOC	Optimal distributed algorithms for minimum weight spanning tree, counting, leader election, and related problems
+STOC	Bounded-width polynomial-size branching programs recognize exactly those languages in NC 1
+STOC	The electrical resistance of a graph captures its commute and cover times
+STOC	A deterministic algorithm for sparse multivariate polynomial interpolation
+STOC	Two algorithms for maintaining order in a list
+STOC	Analyze gauss: optimal bounds for privacy-preserving principal component analysis
+STOC	An algorithm for the general Petri net reachability problem
+STOC	Edit Distance Cannot Be Computed in Strongly Subquadratic Time (unless SETH is false)
+STOC	Recursive composition and bootstrapping for SNARKS and proof-carrying data
+STOC	Calibrated Language Models Must Hallucinate
+STOC	Estimating the unseen: an n/log(n)-sample estimator for entropy and support size, shown optimal via new CLTs
+STOC	Intrinsic robustness of the price of anarchy
+STOC	Privacy-preserving statistical estimation with optimal convergence rates
+STOC	Approximation algorithms for combinatorial problems
+STOC	Matroid prophet inequalities
+STOC	Towards polynomial lower bounds for dynamic problems
+STOC	Graph expansion and the unique games conjecture
+STOC	Learning from untrusted data
+STOC	Nearly optimal sparse fourier transform
+STOC	An improved LP-based approximation for steiner tree
+STOC	Fast approximation algorithms for the diameter and radius of sparse graphs
+STOC	Multi-party protocols
+STOC	Indistinguishability obfuscation from well-founded assumptions
+STOC	Maintaining order in a linked list
+STOC	Rapid identification of repeated patterns in strings, trees and arrays
+STOC	An efficient reduction technique for degree-constrained subgraph and bidirected network flow problems
+STOC	Optimal Data-Dependent Hashing for Approximate Near Neighbors
+STOC	Online bipartite matching with random arrivals: an approach based on strongly factor-revealing LPs
+STOC	Finding approximate local minima faster than gradient descent
+STOC	Hypercontractivity, sum-of-squares proofs, and their applications
+STOC	The sample complexity of revenue maximization
+STOC	Leveled Fully Homomorphic Signatures from Standard Lattices
+STOC	A simple, combinatorial algorithm for solving SDD systems in nearly-linear time
+STOC	Polylogarithmic-time deterministic network decomposition and distributed derandomization
+FOCS	Algorithms for quantum computation: discrete logarithms and factoring
+FOCS	The temporal logic of programs
+FOCS	Protocols for secure computations
+FOCS	How to generate and exchange secrets
+FOCS	Universally composable security: a new paradigm for cryptographic protocols
+FOCS	LT codes
+FOCS	Mechanism Design via Differential Privacy
+FOCS	Theory and application of trapdoor functions
+FOCS	Gossip-based computation of aggregate information
+FOCS	Local Privacy and Statistical Minimax Rates
+FOCS	Probabilistic computations: Toward a unified measure of complexity
+FOCS	Efficient Fully Homomorphic Encryption from (Standard) LWE
+FOCS	A practical scheme for non-interactive verifiable secret sharing
+FOCS	Near-Optimal Hashing Algorithms for Approximate Nearest Neighbor in High Dimensions
+FOCS	Candidate Indistinguishability Obfuscation and Functional Encryption for all Circuits
+FOCS	A scheduling model for reduced CPU energy
+FOCS	Opportunistic data structures with applications
+FOCS	Closest-point problems
+FOCS	Boosting and Differential Privacy
+FOCS	Local Graph Partitioning using PageRank Vectors
+FOCS	Private Empirical Risk Minimization: Efficient Algorithms and Tight Error Bounds
+FOCS	An O(v|v| c |E|) algoithm for finding maximum matching in general graphs
+FOCS	Fault-tolerant quantum computation
+FOCS	Complexity of the mover's problem and generalizations
+FOCS	Improved Approximation Algorithms for Large Matrices via Random Projections
+FOCS	Cache-oblivious algorithms
+FOCS	Verifiable secret sharing and achieving simultaneity in the presence of faults
+FOCS	Universal Blind Quantum Computation
+FOCS	Private information retrieval
+FOCS	Space-efficient static trees and graphs
+FOCS	Automatic verification of probabilistic concurrent finite state programs
+FOCS	Verifiable random functions
+FOCS	Replication is not needed: single database, computationally-private information retrieval
+FOCS	A concrete security treatment of symmetric encryption
+FOCS	Quantum Speed-Up of Markov Chain Based Algorithms
+FOCS	The influence of variables on Boolean functions
+FOCS	A dichromatic framework for balanced trees
+FOCS	Proof verification and hardness of approximation problems
+FOCS	Gambling in a rigged casino: The adversarial multi-armed bandit problem
+FOCS	Topological persistence and simplification
+FOCS	Random walks, universal traversal sequences, and the complexity of maze problems
+FOCS	On the complexity of omega -automata
+FOCS	Tree automata, mu-calculus and determinacy
+FOCS	Randomized byzantine generals
+FOCS	Hamiltonian Simulation with Nearly Optimal Dependence on all Parameters
+FOCS	Spectral partitioning of random graphs
+FOCS	Separating the polynomial-time hierarchy by oracles
+FOCS	A Dichotomy Theorem for Nonuniform CSPs
+FOCS	New lower bound techniques for robot motion planning problems
+FOCS	On the security of public key protocols
+FOCS	Probabilistic approximation of metric spaces and its algorithmic applications
+FOCS	Quantum circuit complexity
+FOCS	Learning mixtures of Gaussians
+FOCS	Geometric intersection problems
+FOCS	Stochastic models for the Web graph
+FOCS	Lower bounds for natural proof systems
+FOCS	Proofs that yield nothing but their validity and a methodology of cryptographic protocol design
+FOCS	An efficient approximation scheme for the one-dimensional bin-packing problem
+FOCS	Settling the Complexity of Two-Player Nash Equilibrium
+FOCS	Leakage-Resilient Cryptography
+FOCS	Truthful mechanisms for one-parameter agents
+FOCS	On the power of quantum computation
+FOCS	Clustering data streams
+FOCS	The Price of Stability for Network Design with Fair Cost Allocation
+FOCS	What Can We Learn Privately?
+FOCS	Non-malleable non-interactive zero knowledge and adaptive chosen-ciphertext security
+FOCS	Randomized rumor spreading
+FOCS	Popular Conjectures Imply Strong Lower Bounds for Dynamic Problems
+FOCS	How to go beyond the black-box simulation barrier
+FOCS	A Multiplicative Weights Mechanism for Privacy-Preserving Data Analysis
+FOCS	A robust and verifiable cryptographically secure election scheme
+FOCS	On the approximability of trade-offs and optimal access of Web sources
+FOCS	Optimal suffix tree construction with large alphabets
+FOCS	Bounded geometries, fractals, and low-distortion embeddings
+FOCS	Maximum Flow and Minimum-Cost Flow in Almost-Linear Time
+FOCS	Community Detection in General Stochastic Block models: Fundamental Limits and Efficient Algorithms for Recovery
+FOCS	The value of knowing a demand curve: bounds on regret for online posted-price auctions
+FOCS	Quantum Tanner codes
+FOCS	The bit extraction problem or t-resilient functions
+FOCS	An approximate max-flow min-cut theorem for uniform multicommodity flow problems with applications to approximation algorithms
+FOCS	Learning Topic Models -- Going beyond SVD
+FOCS	Parallel tree contraction and its application
+FOCS	OSNAP: Faster Numerical Linear Algebra Algorithms via Sparser Subspace Embeddings
+FOCS	Generating random spanning trees
+FOCS	One-way functions are essential for complexity based cryptography
+FOCS	A Faster Cutting Plane Method and its Implications for Combinatorial and Convex Optimization
+FOCS	How to recycle random bits
+FOCS	Complexity classes in communication complexity theory
+FOCS	On the complexity of time table and multi-commodity flow problems
+FOCS	Agnostic Estimation of Mean and Covariance
+FOCS	Settling the Polynomial Learnability of Mixtures of Gaussians
+FOCS	Maximum matching in sparse random graphs
+FOCS	Online Stochastic Matching: Beating 1-1/e
+FOCS	Speeding-up linear programming using fast matrix multiplication
+FOCS	Path Finding Methods for Linear Programming: Solving Linear Programs in Õ(vrank) Iterations and Faster Algorithms for Maximum Flow
+FOCS	Network decomposition and locality in distributed computation
+FOCS	Eigenvalues and graph bisection: An average-case analysis
+FOCS	Spectral Graph Theory and its Applications
+FOCS	Algorithmic Barriers from Phase Transitions
+FOCS	Solving Connectivity Problems Parameterized by Treewidth in Single Exponential Time
+FOCS	Two theorems on random polynomial time
+FOCS	The weighted majority algorithm
+FOCS	Reasoning about infinite computation paths
+FOCS	The complexity of tree automata and logics of programs
+FOCS	Monte-Carlo algorithms for enumeration and reliability problems
+FOCS	A Unified Continuous Greedy Algorithm for Submodular Maximization
+FOCS	Budget Feasible Mechanisms
+FOCS	Coordinating Pebble Motion On Graphs, The Diameter Of Permutation Groups, And Applications
+FOCS	On simultaneous resource bounds
+FOCS	Bandits with Knapsacks
+FOCS	How To Construct Random Functions
+FOCS	Subcubic Equivalences between Path, Matrix and Triangle Problems
+FOCS	How to generate cryptographically strong sequences of pseudo random bits
+FOCS	Semantical consideration on floyo-hoare logic
+FOCS	Why Walking the Dog Takes Time: Frechet Distance Has No Strongly Subquadratic Algorithms Unless SETH Fails
+FOCS	How to Construct Quantum Random Functions
+FOCS	Tight Hardness Results for LCS and Other Sequence Similarity Measures
+FOCS	Understanding Alternating Minimization for Matrix Completion
+FOCS	Polynomial-time algorithms for permutation groups
+FOCS	Navigating Central Path with Electrical Flows: From Flows to Matchings, and Back
+FOCS	A subexponential algorithm for the discrete logarithm problem with applications to cryptography
+FOCS	Quadratic Conditional Lower Bounds for String Problems and Dynamic Time Warping
+FOCS	Statistical Query Lower Bounds for Robust Estimation of High-Dimensional Gaussians and Gaussian Mixtures
+FOCS	Efficient computation of continuous skeletons
+FOCS	Approximate Gaussian Elimination for Laplacians - Fast, Sparse, and Simple
+FOCS	Classical Verification of Quantum Computations
+FOCS	Quantum Speed-Ups for Solving Semidefinite Programs
+FOCS	Privacy Amplification by Iteration
+FOCS	Exponential Separations Between Learning With and Without Quantum Memory
+FOCS	The Power of Sum-of-Squares for Detecting Hidden Structures
+FOCS	Feature Purification: How Adversarial Training Performs Robust Deep Learning
+FOCS	Hiding Among the Clones: A Simple and Nearly Optimal Analysis of Privacy Amplification by Shuffling
+FOCS	Faster Matrix Multiplication via Asymmetric Hashing
+FOCS	Reachability in Vector Addition Systems is Ackermann-complete
+FOCS	The Reachability Problem for Petri Nets is Not Primitive Recursive
+FOCS	A Deterministic Almost-Linear Time Algorithm for Minimum-Cost Flow
+FOCS	Localization Schemes: A Framework for Proving Mixing Bounds for Markov Chains (extended abstract)
+FOCS	Sampling from the Sherrington-Kirkpatrick Gibbs measure via algorithmic stochastic localization
+FOCS	Query-optimal estimation of unitary channels in diamond distance
+FOCS	High-Temperature Gibbs States are Unentangled and Efficiently Preparable
+FOCS	Strong Bounds for 3-Progressions
+FOCS	When Does Adaptivity Help for Quantum State Learning?
+FOCS	Simple Constructions of Linear-Depth t-Designs and Pseudorandom Unitaries
+FOCS	Universal Optimality of Dijkstra Via Beyond-Worst-Case Heaps
+FOCS	Incompressibility and Spectral Gaps of Random Circuits
+FOCS	Theoretical limitations of multi-layer Transformer
+FOCS	Near-Optimal Algorithms for Omniprediction
+FOCS	Density Measures for Language Generation
+FOCS	Scheduling multithreaded computations by work stealing
+FOCS	Computing simulations on finite and infinite graphs
+FOCS	Faster and simpler algorithms for multicommodity flow and other fractional packing problems
+FOCS	Worst-Case to Average-Case Reductions Based on Gaussian Measures
+FOCS	Quantum cryptography with imperfect apparatus
+FOCS	Spectral partitioning works: planar graphs and finite element meshes
+FOCS	A probabilistic algorithm for k-SAT and constraint satisfaction problems
+FOCS	Improved combinatorial algorithms for the facility location and k-median problems
+FOCS	On the power of quantum finite state automata
+FOCS	Distributed reactive systems are hard to synthesize
+FOCS	Path coupling: A technique for proving rapid mixing in Markov chains
+FOCS	Nash equilibria in competitive societies, with applications to facility location, traffic routing and auctions
+FOCS	More on average case vs approximation complexity
+FOCS	How powerful is adiabatic quantum computation?
+FOCS	Mick gets some (the odds are on his side) (satisfiability)
+FOCS	Linear Level Lasserre Lower Bounds for Certain k-CSPs
+FOCS	Online facility location
+FOCS	Achieving oblivious transfer using weakened security assumptions
+FOCS	Probabilistic checking of proofs; a new characterization of NP
+FOCS	Maximum Matchings via Gaussian Elimination
+FOCS	On the (In)security of the Fiat-Shamir paradigm
+FOCS	Approximating clique is almost NP-complete
+FOCS	Authentication of quantum messages
+FOCS	Dependent Randomized Rounding via Exchange Properties of Combinatorial Structures
+FOCS	Computational Transition at the Uniqueness Threshold
+FOCS	Towards Sharp Inapproximability For Any 2-CSP
+FOCS	Splitters and near-optimal derandomization
+FOCS	Finding maximal repetitions in a word in linear time
+FOCS	A Simple Linear Time (1+ ∊) -Approximation Algorithm for k-Means Clustering in Any Dimensions
+FOCS	A theorem on polygon cutting with applications
+FOCS	Informational complexity and the direct sum problem for simultaneous message complexity
+FOCS	The Effectiveness of Lloyd-Type Methods for the k-Means Problem
+FOCS	Parity, circuits, and the polynomial-time hierarchy
+FOCS	Algorithmic applications of low-distortion geometric embeddings
+FOCS	Clique is hard to approximate within n/sup 1-ε/
+FOCS	Lower bounds by probabilistic arguments
+FOCS	A Recursive Greedy Algorithm for Walks in Directed Graphs
+FOCS	Fast parallel circuits for the quantum Fourier transform
+FOCS	Finding the k shortest paths
+FOCS	Minimizing congestion in general networks
+FOCS	Optimal lower bounds for quantum automata and random access codes
+FOCS	Number-theoretic constructions of efficient pseudo-random functions
+FOCS	Optimizing synchronous systems
+FOCS	A Nearly-m log n Time Solver for SDD Linear Systems
+FOCS	Sparse partitions
+FOCS	Throughput-competitive on-line routing
+FOCS	Fibonacci Heaps And Their Uses In Improved Network Optimization Algorithms
+FOCS	Randomizing polynomials: A new representation with applications to round-efficient secure computation
+FOCS	Distributive graph algorithms Global solutions from local data
+FOCS	Transforming men into mice (polynomial algorithm for genomic distance problem)
+FOCS	Safraless Decision Procedures
+FOCS	CS proofs
+SODA	k-means++: the advantages of careful seeding
+SODA	Data structures and algorithms for nearest neighbor search in general metric spaces
+SODA	Computing the shortest path: A search meets graph theory
+SODA	Authoritative Soueces in a Hyper-linked Environment
+SODA	Efficient oblivious transfer protocols
+SODA	Embedding planar graphs on the grid
+SODA	Suffix arrays: a new method for on-line string searches
+SODA	Improved Steiner tree approximation in graphs
+SODA	Algorithms for facility location problems with outliers
+SODA	Fast algorithms for sorting and searching strings
+SODA	Directed scale-free graphs
+SODA	Data structures for weighted matching and nearest common ancestors with linking
+SODA	The Bloomier filter: an efficient data structure for static support lookup tables
+SODA	Global min-cuts in RNC, and other ramifications of a simple min-cut algorithm
+SODA	Online budgeted matching in random input models with applications to Adwords
+SODA	Communication complexity of document exchange
+SODA	Reductions in streaming algorithms, with an application to counting triangles in graphs
+SODA	Succinct indexable dictionaries with applications to encoding k-ary trees and multisets
+SODA	On profit-maximizing envy-free pricing
+SODA	Sampling from a moving window over streaming data
+SODA	Skip graphs
+SODA	Analysis of random processes via And-Or tree evaluation
+SODA	The prize collecting Steiner tree problem: theory and practice
+SODA	Comparing top k lists
+SODA	Greedy optimal homotopy and homology generators
+SODA	Efficient algorithms for document retrieval problems
+SODA	Flow and stretch metrics for scheduling continuous job streams
+SODA	Competitive auctions and digital goods
+SODA	Efficient suffix trees on secondary storage
+SODA	An optimal Bloom filter replacement
+SODA	Tight bounds for worst-case equilibria
+SODA	Linear-time modular decomposition and efficient transitive orientation of comparability graphs
+SODA	Online interval scheduling
+SODA	Sublinear algorithms for (Δ + 1) vertex coloring
+SODA	Clustering in large graphs and matrices
+SODA	Adaptive set intersections, unions, and differences
+SODA	The complexity of flat origami
+SODA	Correlation Clustering: maximizing agreements via semidefinite programming
+SODA	Approximating discrete collections via local improvements
+SODA	Bidimensionality: new connections between FPT algorithms and PTASs
+SODA	Tabulation based 4-universal hashing with applications to second moment estimation
+SODA	On the satisfiability and maximum satisfiability of random 3-CNF formulas
+SODA	Approximation of functions over redundant dictionaries using coherence
+SODA	Maintaining stream statistics over sliding windows: (extended abstract)
+SODA	On the red-blue set cover problem
+SODA	Trustee-based tracing extensions to anonymous cash and the making of anonymous change
+SODA	Succinct representations of lcp information and improvements in the compressed suffix arrays
+SODA	Noisy binary search and its applications
+SODA	Approximation algorithms for constraint satisfaction problems involving at most three variables per constraint
+SODA	Computing contour trees in all dimensions
+SODA	Improved approximation algorthims for scheduling with release dates
+SODA	Analysis of first-come-first-serve parallel job scheduling
+SODA	Scheduling to minimize average completion time: off-line and on-line algorithms
+SODA	Competitive non-preemptive call control
+SODA	Reachability and distance queries via 2-hop labels
+SODA	Competitive randomized algorithms for non-uniform problems
+SODA	Shortest paths algorithms: theory and experimental evaluation
+SODA	Faster algorithms for some geometric graph problems in higher dimensions
+SODA	Subgraph isomorphism in planar graphs and related problems
+SODA	Convergence to approximate Nash equilibria in congestion games
+SODA	Why simple hash functions work: exploiting the entropy in a data stream
+SODA	Efficient routing and scheduling algorithms for optical networks
+SODA	A constant factor approximation algorithm for k-median clustering with outliers
+SODA	Improved algorithms for path, matching, and packing problems
+SODA	Independent set in P 5 -free graphs in polynomial time
+SODA	I/O-complexity of graph algorithms
+SODA	Compact labeling schemes for ancestor queries
+SODA	An optimal randomized algorithm for maximum Tukey depth
+SODA	Learning Markov networks: maximum bounded tree-width graphs
+SODA	Improved Upper Bounds for 3-SAT
+SODA	On the costs and benefits of procrastination: approximation algorithms for stochastic combinatorial optimization problems
+SODA	A 1.598 approximation algorithm for the Steiner problem in graphs
+SODA	Approximation algorithms for data placement in arbitrary networks
+SODA	Algorithms for power savings
+SODA	Graph distances in the streaming model: the value of space
+SODA	On external memory graph traversal
+SODA	Approximating the minimum degree spanning tree to within one from the optimal degree
+SODA	Distance labeling in graphs
+SODA	The Canadian Traveller Problem
+SODA	Competitive queueing policies for QoS switches
+SODA	Incentive-compatible online auctions for digital goods
+SODA	Faster dynamic matchings and vertex connectivity
+SODA	Trace reconstruction with constant deletion probability and related results
+SODA	Experiments on traveling salesman heuristics
+SODA	Linear programming relaxations of maxcut
+SODA	Finding maximum independent sets in sparse and general graphs
+SODA	On allocations that maximize fairness
+SODA	Shallow excluded minors and improved graph decompositions
+SODA	Scheduling malleable and nonmalleable parallel tasks
+SODA	A 3/2-approximation algorithm for sorting by reversals
+SODA	Zonotopes as bounding volumes
+SODA	Improved bounds for all optical routing
+SODA	On hierarchical routing in doubling metrics
+SODA	Provably good multicore cache performance for divide-and-conquer algorithms
+SODA	Optimal algorithms for tree partitioning
+SODA	Approximation alogorithms for the maximum acyclic subgraph problem
+SODA	Incremental evaluation of computational circuits
+SODA	Deterministic skip lists
+SODA	A near-optimal algorithm for computing the entropy of a stream
+SODA	On-line caching as cache size varies
+SODA	An algorithm for improving graph partitions
+SODA	Multilevel adaptive hashing
+SODA	Estimators and tail bounds for dimension reduction in l α (0 < α ≤ 2) using stable random projections
+SODA	An improved approximation algorithm for the column subset selection problem
+SODA	ACM-SIAM Symposium on Discrete Algorithms
+SODA	Pass efficient algorithms for approximating large matrices
+SODA	Polynomial-time approximation schemes for geometric graphs
+SODA	Exact and approximation algorithms for clustering
+SODA	A lower bound for DLL algorithms for k-SAT (preliminary version)
+SODA	A comparison of labeling schemes for ancestor queries
+SODA	An approximate truthful mechanism for combinatorial auctions with single parameter agents
+SODA	Sublinear time approximate clustering
+SODA	The string edit distance matching problem with moves
+SODA	The P-range tree: a new data structure for range searching in secondary memory
+SODA	Fast approximation of centrality
+SODA	Quantum algorithms for the triangle problem
+SODA	Approximating maximum independent set in bounded degree graphs
+SODA	Subgradient and sampling algorithms for l1 regression
+SODA	Identification of gene regulatory networks by strategic gene disruptions and gene overexpressions
+SODA	A new way to weigh Malnourished Euclidean graphs
+SODA	Energy efficient online deadline scheduling
+SODA	Buffer minimization using max-coloring
+SODA	Efficient pattern-matching with don't cares
+SODA	Approximation algorithms for grammar-based compression
+SODA	Efficient aggregation algorithms for probabilistic data
+SODA	Succinct indexes for strings, binary relations and multi-labeled trees
+SODA	Optimal time randomized consensus—making resilient algorithms fast in practice
+SODA	Ultra-succinct representation of ordered trees
+SODA	The complexity of game dynamics: BGP oscillations, sink equilibria, and beyond
+SODA	Constructing Laplace operator from point clouds in Rd
+SODA	A review of the literature on the effect of caustic soda and other swelling agents on the fine structure of cotton
+SODA	A tree-edit-distance algorithm for comparing simple, closed shapes
+SODA	The phase transition in 1-in-k SAT and NAE 3-SAT
+SODA	Computing strongly connected components in a linear number of symbolic steps
+SODA	On-line file caching
+SODA	On algorithms for efficient data migration
+SODA	Detecting short directed cycles using rectangular matrix multiplication and dynamic programming
+SODA	The ultimate interval graph recognition algorithm
+SODA	Selfish routing with atomic players
+SODA	Finding a large hidden clique in a random graph
+SODA	Fast convergence of selfish rerouting
+SODA	Online bin packing with lookahead
+SODA	Generating well-shaped Delaunay meshed in 3D
+SODA	Network design for information networks
+SODA	Linear-time transitive orientation
+SODA	Estimating DNA sequence entropy
+SODA	Surface approximation and geometric partitions
+SODA	A linear time 2 + ε approximation algorithm for edge connectivity
+SODA	Wavelength assignment and generalized interval graph coloring
+SODA	On the bidirected cut relaxation for the metric Steiner tree problem
+SODA	The bin-covering technique for thresholding random geometric graph properties
+SODA	How unfair is optimal routing
+SODA	Optimal routing in Chord
+SODA	Scapegoat trees
+SODA	Strong price of anarchy
+SODA	Scheduling with conflicts, and applications to traffic signal control
+SODA	On the polynomial time computation of equilibria for certain exchange economies
+SODA	Estimating the sortedness of a data stream
+SODA	A 1.875: approximation algorithm for the stable marriage problem
+SODA	Improved string reconstruction over insertion-deletion channels
+SODA	Analysis of greedy approximations with nonsubmodular potential functions
+SODA	An efficient algorithm for dynamic text indexing
+SODA	Better bounds for online load balancing on unrelated machines
+SODA	Product growth and mixing in finite groups
+SODA	The k-orientability thresholds for Gn, p
+SODA	Competitive routing of virtual circuits with unknown duration
+SODA	Efficient reductions among lattice problems
+SODA	Self-testing polynomial functions efficiently and over rational domains
+SODA	Almost) optimal coordination mechanisms for unrelated machine scheduling
+SODA	Matrix-vector multiplication in sub-quadratic time: (some preprocessing required)
+SODA	On playing “Twenty Questions” with a liar
+SODA	On the approximability of influence in social networks
+SODA	Setting lower bounds on truthfulness: extended abstract
+SODA	Decomposing graphs into regions of small diameter
+SODA	Algorithms for compile-time memory optimization
+SODA	Generating adversaries for request-answer games
+SODA	On approximability of the minimum-cost k-connected spanning subgraph problem
+SODA	Scheduling split intervals
+SODA	Improved labeling scheme for ancestor queries
+SODA	Collusion-Resistant Mechanisms for Single-Parameter Agents
+SODA	On the complexity of distance-based evolutionary tree reconstruction
+SODA	Approximation algorithms for the 0-extension problem
+SODA	Linear-time register allocation for a fixed number of registers
+SODA	A certifying algorithm for the consecutive-ones property
+SODA	A 2 + ε approximation algorithm for the k-MST problem
+SODA	Computing shortest paths with comparisons and additions
+SODA	An optimal online algorithm for packet scheduling with agreeable deadlines
+SODA	Using randomized sparsification to approximate minimum cuts
+SODA	Parameterized pattern matching by Boyer-Moore-type algorithms
+SODA	Sampling spin configurations of an Ising system
+SODA	New approximation techniques for some ordering problems
+SODA	Dimensionality reduction techniques for proximity problems
+SODA	Adaptive intersection and t-threshold problems
+SODA	On rectangle packing: maximizing benefits
+SODA	Faster approximation schemes for fractional multicommodity flow problems
+SODA	On the performance of spectral graph partitioning methods
+SODA	Shape matching using edit-distance: an implementation
+SODA	Rounding in lattices and its cryptographic applications
+SODA	Chaining multiple-alignment fragments in sub-quadratic time
+SODA	Fault-tolerant gathering algorithms for autonomous mobile robots
+COLT	A training algorithm for optimal margin classifiers
+COLT	Combining labeled and unlabeled data with co-training
+COLT	Query by committee
+COLT	Keeping the neural networks simple by minimizing the description length of the weights
+COLT	Analysis of Thompson Sampling for the multi-armed bandit problem
+COLT	Improved boosting algorithms using confidence-rated predictions
+COLT	On the Theory of Policy Gradient Methods: Optimality, Approximation, and Distribution Shift
+COLT	The Power of Depth for Feedforward Neural Networks
+COLT	Escaping From Saddle Points --- Online Stochastic Gradient for Tensor Decomposition
+COLT	Benefits of depth in neural networks
+COLT	PAC-Bayesian model averaging
+COLT	Norm-Based Capacity Control in Neural Networks
+COLT	The KL-UCB Algorithm for Bounded Stochastic Bandits and Beyond
+COLT	Gradient Descent Only Converges to Minimizers
+COLT	Non-convex learning via Stochastic Gradient Langevin Dynamics: a nonasymptotic analysis
+COLT	Learning agents for uncertain environments (extended abstract)
+COLT	A Theoretical Analysis of NDCG Type Ranking Measures
+COLT	Some PAC-Bayesian theorems
+COLT	Game theory, on-line prediction and boosting
+COLT	Large margin classification using the perceptron algorithm
+COLT	Optimal Best Arm Identification with Fixed Confidence
+COLT	Regret Bounds for the Adaptive Control of Linear Quadratic Systems
+COLT	Undetectable Watermarks for Language Models
+COLT	Optimal Algorithms for Online Convex Optimization with Multi-Point Bandit Feedback.
+COLT	Implicit Bias of Gradient Descent for Wide Two-layer Neural Networks Trained with the Logistic Loss
+COLT	Online Learning with Predictable Sequences
+COLT	Learning Non-Discriminatory Predictors
+COLT	Learning Without Mixing: Towards A Sharp Analysis of Linear System Identification
+COLT	lil' UCB : An Optimal Exploration Algorithm for Multi-Armed Bandits
+COLT	Optimal approximation of continuous functions by very deep ReLU networks
+COLT	On the Expressive Power of Deep Learning: A Tensor Analysis
+COLT	Composite objective mirror descent
+COLT	Underdamped Langevin MCMC: A non-asymptotic analysis
+COLT	Universal Approximation with Deep Narrow Networks
+COLT	Log-concave sampling: Metropolis-Hastings algorithms are fast
+COLT	Optimal Rates for Regularized Least Squares Regression.
+COLT	Private Convex Empirical Risk Minimization and High-dimensional Regression
+COLT	Algorithmic Regularization in Over-parameterized Matrix Sensing and Neural Networks with Quadratic Activations
+COLT	Finite-Time Error Bounds For Linear Stochastic Approximation and TD Learning
+COLT	Complexity Theoretic Lower Bounds for Sparse Principal Component Detection
+COLT	Online Optimization with Gradual Variations
+COLT	First-order Methods for Geodesically Convex Optimization
+COLT	An Analysis of the t-SNE Algorithm for Data Visualization
+COLT	A Method of Moments for Mixture Models and Hidden Markov Models
+COLT	Mean-field theory of two-layers neural networks: dimension-free bounds and kernel limit
+COLT	Model-based RL in Contextual Decision Processes: PAC bounds and Exponential Improvements over Model-free Approaches
+COLT	Near-Optimal Algorithms for Minimax Optimization
+COLT	Neural Networks can Learn Representations with Gradient Descent
+COLT	Regularized Linear Regression: A Precise Analysis of the Estimation Error
+COLT	Accelerated Gradient Descent Escapes Saddle Points Faster than Gradient Descent
+COLT	The implicit bias of gradient descent on nonseparable data
+COLT	Reasoning About Generalization via Conditional Mutual Information
+COLT	Sampling as optimization in the space of measures: The Langevin dynamics as a composite optimization problem
+COLT	SGD learning on neural networks: leap complexity and saddle-to-saddle dynamics
+COLT	The merged-staircase property: a necessary and nearly sufficient condition for SGD learning of sparse functions on two-layer neural networks
+COLT	Machine Unlearning via Algorithmic Stability
+COLT	Universality of empirical risk minimization
+COLT	When Is Partially Observable Reinforcement Learning Not Scary?
+COLT	Backward Feature Correction: How Deep Learning Performs Deep (Hierarchical) Learning
+COLT	Training Dynamics of Multi-Head Softmax Attention for In-Context Learning: Emergence, Convergence, and Optimality
+COLT	On Finding Small Hyper-Gradients in Bilevel Optimization: Hardness Results and Improved Analysis
+COLT	Computational-Statistical Gaps in Gaussian Single-Index Models
+COLT	Optimal score estimation via empirical Bayes smoothing
+COLT	Learning general Gaussian mixtures with efficient score matching
+COLT	Learning Mixtures of Gaussians Using Diffusion Models
+COLT	Optimal Inference Schedules for Masked Diffusion Models
+COLT	Exploring Facets of Language Generation in the Limit
+COLT	Learning Compositional Functions with Transformers from Easy-to-Hard Data
+COLT	Linear Convergence of Diffusion Models Under the Manifold Hypothesis
+COLT	A Theory of Learning with Autoregressive Chain of Thought
+COLT	The Pitfalls of Imitation Learning when Actions are Continuous
+COLT	Efficient Sampling with Discrete Diffusion Models: Sharp and Adaptive Guarantees
+COLT	Language Generation with Infinite Contamination
+COLT	DDPM Score Matching and Distribution Learning
+COLT	Adaptive Matrix Online Learning through Smoothing with Guarantees for Nonsmooth Nonconvex Optimization
+COLT	A Characterization of List Language Identification in the Limit
+COLT	Instance-optimal high-precision shadow tomography with few-copy measurements: A metrological approach
+COLT	Optimal Learning Rate Schedules under Functional Scaling Laws: Power Decay and Warmup-Stable-Decay
+COLT	Sample-Efficient Omniprediction for Proper Losses
+COLT	Efficient Swap Multicalibration of Elicitable Properties
+COLT	The matrix-vector complexity of $Ax=b$
+COLT	Information-Computation Gaps in Quantum Learning via Low-Degree Likelihood
+COLT	Optimal neural network approximation of smooth compositional functions on sets with low intrinsic dimension
+COLT	Testing Noise Assumptions of Learning Algorithms
+COLT	Faster Newton Methods for Convex and Nonconvex Optimization in Gradient Complexity
+COLT	Phase Transition for Stochastic Block Model with more than $\sqrt{n}$ Communities
+COLT	Query Efficient Structured Matrix Learning
+COLT	How Many Features Can a Language Model Store Under the Linear Representation Hypothesis?
+COLT	Differentially Private Language Generation and Identification in the Limit
+COLT	Beating the hold-out: bounds for K-fold and progressive cross-validation
+COLT	On the computational power of neural nets
+COLT	A PAC analysis of a Bayesian estimator
+COLT	The best of both worlds: stochastic and adversarial bandits
+COLT	On the Complexity of Bandit and Derivative-Free Stochastic Convex Optimization
+COLT	Genetic algorithms and machine learning
+COLT	Exact Recovery of Sparsely-Used Dictionaries
+COLT	An Asymptotically Optimal Bandit Algorithm for Bounded Support Models.
+COLT	Classification with Asymmetric Label Noise: Consistency and Maximal Denoising
+COLT	Spectral Clustering of Graphs with General Degrees in the Extended Planted Partition Model
+COLT	Divide and Conquer Kernel Ridge Regression
+COLT	A Hitting Time Analysis of Stochastic Gradient Langevin Dynamics
+COLT	Further and stronger analogy between sampling and optimization: Langevin Monte Carlo and gradient descent
+COLT	Simple, Efficient, and Neural Algorithms for Sparse Coding
+COLT	Model-Based Reinforcement Learning with a Generative Model is Minimax Optimal
+COLT	Black-Box Reductions for Parameter-free Online Learning in Banach Spaces
+COLT	Stochastic Convex Optimization.
+COLT	Tensor principal component analysis via sum-of-square proofs.
+COLT	Privately Learning High-Dimensional Distributions
+COLT	Efficient Contextual Bandits in Non-stationary Worlds
+COLT	A New Algorithm for Non-stationary Contextual Bandits: Efficient, Optimal, and Parameter-free
+COLT	Adapting to a Changing Environment: the Brownian Restless Bandits.
+COLT	Better Algorithms for Stochastic Bandits with Adversarial Corruptions
+COLT	Corralling a Band of Bandit Algorithms
+COLT	New Algorithms for Learning Incoherent and Overcomplete Dictionaries
+COLT	A Second-order Bound with Excess Losses
+COLT	Efficient Algorithms for Outlier-Robust Regression
+COLT	Differentially Private Online Learning
+COLT	Tight Analyses for Non-Smooth Stochastic Gradient Descent
+COLT	Implicit regularization for deep neural networks driven by an Ornstein-Uhlenbeck like process
+COLT	Accelerating Stochastic Gradient Descent For Least Squares Regression
+COLT	Generalization Bounds of SGLD for Non-convex Learning: Two Theoretical Viewpoints
+COLT	High probability generalization bounds for uniformly stable algorithms with nearly optimal rate
+COLT	Information Directed Sampling and Bandits with Heteroscedastic Noise
+COLT	Improper Learning for Non-Stochastic Control
+COLT	Lipschitz Bandits: Regret Lower Bound and Optimal Algorithms
+COLT	Online Learning with Feedback Graphs: Beyond Bandits
+COLT	The Gap Between Model-Based and Model-Free Methods on the Linear Quadratic Regulator: An Asymptotic Viewpoint
+COLT	Towards minimax policies for online linear optimization with bandit feedback
+COLT	How do infinite width bounded norm networks look in function space?
+COLT	VC Classes are Adversarially Robustly Learnable, but Only Improperly
+COLT	Dropping Convexity for Faster Semi-definite Optimization
+COLT	Differentially Private Feature Selection via Stability Arguments, and the Robustness of the Lasso
+COLT	Finite-Time Analysis of Asynchronous Stochastic Approximation and $Q$-Learning
+COLT	Tight (Lower) Bounds for the Fixed Budget Best Arm Identification Bandit Problem
+COLT	Online Learning for Time Series Prediction
+COLT	Reducibility and Computational Lower Bounds for Problems with Planted Sparse Structure
+COLT	Solving Empirical Risk Minimization in the Current Matrix Multiplication Time
+COLT	On the low-rank approach for semidefinite programs arising in synchronization and community detection
+COLT	On Learning Distributions from their Samples
+COLT	Distributed Learning, Communication Complexity and Privacy
+COLT	Sharper bounds for uniformly stable algorithms
+COLT	Information Complexity in Bandit Subset Selection
+COLT	Theoretical guarantees for sampling and inference in generative models with latent diffusions
+COLT	Beyond the regret minimization barrier: an optimal algorithm for stochastic strongly-convex optimization
+COLT	Optimum Statistical Estimation with Strategic Data Sources
+COLT	Lower Bounds on Regret for Noisy Gaussian Process Bandit Optimization
+COLT	Streaming PCA: Matching Matrix Bernstein and Near-Optimal Finite Sample Guarantees for Oja's Algorithm
+COLT	Computationally Efficient Robust Sparse Estimation in High Dimensions
+COLT	Monte Carlo Markov Chain Algorithms for Sampling Strongly Rayleigh Distributions and Determinantal Point Processes
+COLT	Reinforcement Learning of POMDPs using Spectral Methods
+COLT	Non-stationary Reinforcement Learning without Prior Knowledge: An Optimal Black-box Approach
+COLT	Finite Sample Analysis of Two-Timescale Stochastic Approximation with Applications to Reinforcement Learning
+COLT	Optimal Learners for Multiclass Problems
+COLT	Efficient approaches for escaping higher order saddle points in non-convex optimization
+COLT	Precise Tradeoffs in Adversarial Training for Linear Regression
+COLT	On the Multiple Descent of Minimum-Norm Interpolants and Restricted Lower Isometry of Kernels
+COLT	Private Mean Estimation of Heavy-Tailed Distributions
+COLT	Learning Linear Dynamical Systems with Semi-Parametric Least Squares
+COLT	Structured Logconcave Sampling with a Restricted Gaussian Oracle
+COLT	Offline Reinforcement Learning with Realizability and Single-policy Concentrability
+COLT	Halpern Iteration for Near-Optimal and Parameter-Free Monotone Inclusion and Strong Solutions to Variational Inequalities
+COLT	Improved analysis for a proximal algorithm for sampling
+COLT	Lower bounds on the performance of polynomial-time algorithms for sparse linear regression
+COLT	Open Problem: The landscape of the loss surfaces of multilayer networks
+COLT	On Linear Stochastic Approximation: Fine-grained Polyak-Ruppert and Non-Asymptotic Concentration
+COLT	Last Iterate is Slower than Averaged Iterate in Smooth Convex-Concave Saddle Point Problems
+COLT	Ten Steps of EM Suffice for Mixtures of Two Gaussians
+COLT	An algorithm with nearly optimal pseudo-regret for both stochastic and adversarial bandits
+COLT	Computational Lower Bounds for Community Detection on Random Graphs
+COLT	Gradient descent algorithms for Bures-Wasserstein barycenters
+COLT	Information-Theoretic Generalization Bounds for Stochastic Gradient Descent
+COLT	A Priori Generalization Analysis of the Deep Ritz Method for Solving High Dimensional Elliptic Partial Differential Equations
+COLT	Averaging Stochastic Gradient Descent on Riemannian Manifolds
+COLT	Lower Bounds for Locally Private Estimation via Communication Complexity
+COLT	Reliably Learning the ReLU in Polynomial Time
+COLT	Sharp Analysis for Nonconvex SGD Escaping from Saddle Points
+COLT	An Information-Theoretic Approach to Minimax Regret in Partial Monitoring
+COLT	Statistical Query Algorithms and Low-Degree Tests Are Almost Equivalent
+COLT	How Good is SGD with Random Shuffling?
+COLT	How catastrophic can catastrophic forgetting be in linear regression?
+COLT	Adaptively Tracking the Best Bandit Arm with an Unknown Number of Distribution Changes
+COLT	Non-asymptotic Analysis of Biased Stochastic Approximation Scheme
+COLT	Instance-Dependent Complexity of Contextual Bandits and Reinforcement Learning: A Disagreement-Based Perspective
+COLT	Learning Over-Parametrized Two-Layer ReLU Neural Networks beyond NTK
+COLT	Black-Box Control for Linear Dynamical Systems
+COLT	Shape Matters: Understanding the Implicit Bias of the Noise Covariance
+COLT	Benign Overfitting without Linearity: Neural Network Classifiers Trained by Gradient Descent for Noisy Linear Data
+COLT	Adaptive Learning in Continuous Games: Optimal Regret Bounds and Convergence to Nash Equilibrium
+COLT	Differential privacy and robust statistics in high dimensions
+COLT	Is Reinforcement Learning More Difficult Than Bandits? A Near-optimal Algorithm Escaping the Curse of Horizon
+COLT	Last-iterate Convergence of Decentralized Optimistic Gradient Descent/Ascent in Infinite-horizon Competitive Markov Games
+COLT	The Complexity of Markov Equilibrium in Stochastic Games
+COLT	Stochastic Variance Reduction for Variational Inequality Methods
+COLT	Offline Reinforcement Learning: Fundamental Barriers for Value Function Approximation
+COLT	Moment Multicalibration for Uncertainty Estimation
+COLT	Towards a Theory of Non-Log-Concave Sampling: First-Order Stationarity Guarantees for Langevin Monte Carlo
+COLT	The Power of Adaptivity in SGD: Self-Tuning Step Sizes with Unbounded Gradients and Affine Variance
+COLT	Smoothed Online Learning is as Easy as Statistical Learning
+COLT	InfoNCE Loss Provably Learns Cluster-Preserving Representations
+COLT	Beyond Uniform Smoothness: A Stopped Analysis of Adaptive SGD
+CCC	Consequences and limits of nonlocal strategies
+CCC	The Learning with Errors Problem (Invited Survey)
+CCC	On span programs
+CCC	A personal view of average-case complexity
+CCC	Quantum Copy-Protection and Quantum Money
+CCC	Near-optimal lower bounds on the multi-party communication complexity of set disjointness
+CCC	Quantum t-designs: t-wise Independence in the Quantum World
+CCC	The Quantum Moment Problem and Bounds on Entangled Multi-prover Games
+CCC	Complexity of k-SAT
+CCC	Complexity Limitations on Quantum Computation
+CCC	Vertex cover might be hard to approximate to within 2-ε
+CCC	Efficient Arguments without Short PCPs
+CCC	Communication complexity lower bounds by polynomials
+CCC	Non-uniform ACC Circuit Lower Bounds
+CCC	A Duality between Clause Width and Clause Density for SAT
+CCC	Reductions between Expansion Problems
+CCC	Goldreich's PRG: Evidence for Near-Optimal Polynomial Stretch
+CCC	On Problems as Hard as CNF-SAT
+CCC	Quantum query complexity and semi-definite programming
+CCC	The polynomial method in circuit complexity
+CCC	A short guide to approximation preserving reductions
+CCC	On Computation and Communication with Small Bias
+CCC	Short PCPs Verifiable in Polylogarithmic Time
+CCC	A Direct Product Theorem for Discrepancy
+CCC	Regularity, Boosting, and Efficiently Simulating Every High-Entropy Distribution
+CCC	Expressibility as a Complexity Measure: Results and Directions
+CCC	On the Unique Games Conjecture (Invited Survey)
+CCC	Approximation Resistant Predicates from Pairwise Independence
+CCC	Unbalanced Expanders and Randomness Extractors from Parvaresh-Vardy Codes
+CCC	The Partition Bound for Classical Communication Complexity and Query Complexity
+CCC	Linear-Algebraic List Decoding of Folded Reed-Solomon Codes
+CCC	Resolution lower bounds for the weak pigeon hole principle
+CCC	Sampling short lattice vectors and the closest lattice vector problem
+CCC	Rectangle size bounds and threshold covers in communication complexity
+CCC	The complexity of optimal queueing network control
+CCC	Parameterized complexity for the skeptic
+CCC	A Geometric Approach to Information-Theoretic Private Information Retrieval
+CCC	One-Way Functions, Robustness, and the Non-Isomorphism of NP-Complete Sets
+CCC	Oracularization and Two-Prover One-Round Interactive Proofs against Nonlocal Strategies
+CCC	Planar Graph Isomorphism is in Log-Space
+CCC	Tensor Rank: Some Lower and Upper Bounds
+CCC	Symmetry-Assisted Adversaries for Quantum State Generation
+CCC	Share Conversion and Private Information Retrieval
+CCC	Quantum Money with Classical Verification
+CCC	Superlinear Lower Bounds for Multipass Graph Processing
+CCC	A New Approach to Affine Extractors and Dispersers
+CCC	Pseudorandomness for Permutation and Regular Branching Programs
+CCC	Lower Bounds for Testing Properties of Functions over Hypergrid Domains
+CCC	Multiparty quantum coin flipping
+CCC	Zero knowledge and the chromatic number
+CCC	Nonrelativizing separations
+CCC	Quantum algorithms for element distinctness
+CCC	On the Hardness of Distinguishing Mixed-State Quantum Computations
+CCC	Randomized simultaneous messages: solution of a problem of Yao in communication complexity
+CCC	On the power of polynomial time bit-reductions
+CCC	Quantum versus Classical Proofs and Advice
+CCC	Extractors for Low-Weight Affine Sources
+CCC	Inapproximability of Vertex Cover and Independent Set in Bounded Degree Graphs
+CCC	Fooling Functions of Halfspaces under Product Distributions
+CCC	Parallel Approximation of Non-interactive Zero-sum Quantum Games
+CCC	Reconstruction of Generalized Depth-3 Arithmetic Circuits with Bounded Top Fan-in
+CCC	A Derandomized Switching Lemma and an Improved Derandomization of AC0
+CCC	A Parallel Repetition Theorem for Entangled Two-Player One-Round Games under Product Distributions
+CCC	Approaching the Chasm at Depth Four
+CCC	On the Parameterized and Approximation Hardness of Metric Dimension
+CCC	AM with Multiple Merlins
+CCC	Direct Product Testing
+CCC	On the Closest Vector Problem with a Distance Guarantee
+CCC	Complexity and expressive power of logic programming
+CCC	Extracting randomness: how and why. A survey
+CCC	An application of matroid theory to the SAT problem
+CCC	On the Hardness of Approximating Multicut and Sparsest-Cut
+CCC	Information theory methods in communication complexity
+CCC	Prior Entanglement, Message Compression and Privacy in Quantum Communication
+CCC	Understanding Parallel Repetition Requires Understanding Foams
+CCC	Relativized Separations of Worst-Case and Average-Case Complexities for NP
+CCC	Property Testing Lower Bounds via Communication Complexity
+CCC	On Arthur Merlin Games in Communication Complexity
+CCC	On Physical Problems that are Slightly More Difficult than QMA
+CCC	Comparing entropies in statistical zero knowledge with applications to the structure of SZK
+CCC	Bounded nondeterminism and alternation in parameterized complexity theory
+CCC	Limitations of quantum advice and one-way communication
+CCC	Randomization and derandomization in space-bounded computation
+CCC	NP-complete problems have a version that's hard to approximate
+CCC	Random Measurement Bases, Quantum State Distinction and Applications to the Hidden Subgroup Problem
+CCC	On Parameterized Path and Chordless Path Problems
+CCC	On Threshold Circuits and Polynomial Computation
+CCC	Exact Threshold Circuits
+CCC	Communication Complexity with Synchronized Clocks
+CCC	Poly-logarithmic Independence Fools AC^0 Circuits
+CCC	Norms, XOR Lemmas, and Lower Bounds for GF(2) Polynomials and Multiparty Protocols
+CCC	A Linear Round Lower Bound for Lovasz-Schrijver SDP Relaxations of Vertex Cover
+CCC	Every Permutation CSP of arity 3 is Approximation Resistant
+CCC	The Gaussian Surface Area and Noise Sensitivity of Degree-d Polynomial Threshold Functions
+CCC	Optimal Inapproximability for Scheduling Problems via Structural Hardness for Hypergraph Vertex Cover
+CCC	k-Independent Gaussians Fool Polynomial Threshold Functions
+CCC	Approximating AC^0 by Small Height Decision Trees and a Deterministic Algorithm for #AC^0SAT
+CCC	The Complexity of the Separable Hamiltonian Problem
+CCC	Near-Optimal and Explicit Bell Inequality Violations
+CCC	Non-negatively Weighted #CSP: An Effective Complexity Dichotomy
+CCC	Pseudorandomness and average-case complexity via uniform reductions
+CCC	On Constructing Parallel Pseudorandom Generators from One-Way Functions
+CCC	On the Complexity of Numerical Analysis
+CCC	More on Noncommutative Polynomial Identity Testing
+CCC	The Multiplicative Quantum Adversary
+CCC	The Power of Unentanglement
+CCC	The Complexity of the Annihilating Polynomial
+CCC	A Structural Theorem that Depends Quantitatively on the Complexity of SAT
+CCC	Improved Constructions of Three Source Extractors
+CCC	An Approximation Algorithm for Approximation Rank
+CCC	Derandomizing Polynomial Identity Testing for Multilinear Constant-Read Formulae
+CCC	Worst-Case Running Times for Average-Case Algorithms
+CCC	A Regularity Lemma, and Low-Weight Approximators, for Low-Degree Polynomial Threshold Functions
+CCC	Lower Bounds for Testing Function Isomorphism
+CCC	Spectral Algorithms for Unique Games
+CCC	Locally Dense Codes
+CCC	The Hardness of Being Private
+CCC	A Parallel Repetition Theorem for Entangled Projection Games
+CCC	On the Lattice Smoothing Parameter Problem
+CCC	Just a Pebble Game
+CCC	Intractability of read-once resolution
+CCC	Relativized NP search problems and propositional proof systems
+CCC	A dual version of Reimer's inequality and a proof of Rudich's conjecture
+CCC	Constraint satisfaction: the approximability of minimization problems
+CCC	Complete problems for promise classes by optimal proof systems for test sets
+CCC	List decoding with side information
+CCC	Lower bounds for randomized and quantum query complexity using Kolmogorov arguments
+CCC	Limits on the Hardness of Lattice Problems in \ell _p Norms
+CCC	Constraint Logic: A Uniform Framework for Modeling Computation as Games
+CCC	Black Box Polynomial Identity Testing of Generalized Depth-3 Arithmetic Circuits with Bounded Top Fan-In
+CCC	A Multi-Round Communication Lower Bound for Gap Hamming and Some Consequences
+CCC	Lower Bounds for Multi-Player Pointer Jumping
+CCC	Disjointness Is Hard in the Multi-party Number-on-the-Forehead Model
+CCC	Generalized Tsirelson Inequalities, Commuting-Operator Provers, and Multi-prover Interactive Proof Systems
+CCC	No Strong Parallel Repetition with Entangled and Non-signaling Provers
+CCC	Constructing Hard Functions Using Learning Algorithms
+CCC	On Medium-Uniformity and Circuit Lower Bounds
+CCC	Symmetric LDPC Codes are not Necessarily Locally Testable
+CCC	Equivalence of Polynomial Identity Testing and Deterministic Multivariate Polynomial Factorization
+CCC	A Dichotomy for Real Weighted Holant Problems
+CCC	A Pseudorandom Generator for Polynomial Threshold Functions of Gaussian with Subpolynomial Seed Length
+CCC	Algorithms for Circuits and Circuits for Algorithms
+CCC	On the power of nonlinear secret-sharing
+CCC	Quantum versus classical learnability
+CCC	Time-space tradeoffs in the counting hierarchy
+CCC	Computationally Private Randomizing Polynomials and Their Applications
+CCC	DNA models and algorithms for NP-complete problems
+CCC	Lower bounds for approximations by low degree polynomials over Z/sub m/
+CCC	On limited nondeterminism and the complexity of the V-C dimension
+CCC	Oracles Are Subtle But Not Malicious
+CCC	2-Transitivity Is Insufficient for Local Testability
+CCC	Perfect Parallel Repetition Theorem for Quantum XOR Proof Systems
+CCC	P NP [log n] and Sparse Turing-Complete Sets for NP
+CCC	NP-Hard Sets Are Exponentially Dense Unless coNP C NP/poly
+CCC	Better Condensers and New Extractors from Parvaresh-Vardy Codes
+CCC	Gaussian Noise Sensitivity and Fourier Tails
+CCC	Lipschitz Continuous Ordinary Differential Equations are Polynomial-Space Complete
+CCC	An O(n½+?)-Space and Polynomial-Time Algorithm for Directed Planar Reachability
+CCC	Non-malleable Extractors with Short Seeds and Applications to Privacy Amplification
+CCC	Junto-Symmetric Functions, Hypergraph Isomorphism and Crunching
+CCC	Two-Message Quantum Interactive Proofs and the Quantum Separability Problem
+CCC	A Composition Theorem for Parity Kill Number
+CCC	Mining Circuit Lower Bound Proofs for Meta-algorithms
+CCC	A Strong Direct Product Theorem for Quantum Query Complexity
+CCC	Better lower bounds for locally decodable codes
+CCC	Towards uncheatable benchmarks
+CCC	Tight lower bounds for certain parameterized NP-hard problems
+CCC	On the hardness of 4-coloring a 3-collorable graph
+CCC	On the power of quantum proofs
+CCC	Lower bounds for testing bipartiteness in dense graphs
+CCC	Pseudorandom generators without the XOR lemma
+CCC	A linear lower bound on the unbounded error probabilistic communication complexity
+CCC	Strengths and Weaknesses of Quantum Fingerprinting
+CCC	Minimizing DNF Formulas and AC^0_d Circuits Given a Truth Table
+CCC	An Almost Optimal Rank Bound for Depth-3 Identities
+CCC	Probabilistic Complexity Classes and Lowness
+CCC	Relationless Completeness and Separations
+CCC	Matrix Isomorphism of Matrix Lie Algebras
+CCC	Simple Affine Extractors Using Dimension Expansion
+CCC	A Strong Parallel Repetition Theorem for Projection Games on Expanders
+CCC	Short Lists with Short Programs in Short Time
+CCC	Towards a Reverse Newman's Theorem in Interactive Information Complexity
+CCC	Time-space tradeoffs for nondeterministic computation
+CCC	Much ado about functions
+CCC	Hausdorff dimension in exponential time
+CCC	Memoization and DPLL: formula caching proof systems
+CCC	Lower bounds for predecessor searching in the cell probe model
+CCC	Independent minimum length programs to translate between given strings
+CCC	On oracle builder's toolkit
+CCC	Dimension in complexity classes
+CCC	New Lower Bounds for Vertex Cover in the Lovasz-Schrijver Hierarchy
+CCC	QMA/qpoly \subseteq PSPACE/poly: De-Merlinizing Quantum Protocols
+CCC	How to Get More Mileage from Randomness Extractors
+CCC	A 3-Query Non-Adaptive PCP with Perfect Completeness
+CCC	Lower Bounds and Separations for Constant Depth Multilinear Circuits
+CCC	Self-Reducible, P-Selective, Near-Testable, and P-Cheatable Sets: The Effect of Internal Structure on the Complexity of a Set
+CCC	Directed Planar Reachability is in Unambiguous Log-Space
+CCC	S-T Connectivity on Digraphs with a Known Stationary Distribution
+CCC	Quantum Expanders: Motivation and Constructions
+CCC	New Results in the Simultaneous Message Passing Model via Information Theoretic Techniques
+ITCS	Fairness through awareness
+ITCS	(Leveled) fully homomorphic encryption without bootstrapping
+ITCS	From extractable collision resistance to succinct non-interactive arguments of knowledge, and back again
+ITCS	Strategic Classification
+ITCS	Lattice-based FHE as secure as PKE
+ITCS	Learning mixtures of spherical gaussians: moment methods and spectral decompositions
+ITCS	Differentially private data analysis of social networks via restricted sensitivity
+ITCS	Uniform Sampling for Matrix Approximation
+ITCS	Practical verified computation with streaming interactive proofs
+ITCS	Nondeterministic Extensions of the Strong Exponential Time Hypothesis and Consequences for Non-reducibility
+ITCS	Mechanism design in large games: incentives and privacy
+ITCS	Limits of local algorithms over sparse random graphs
+ITCS	Approximately optimal mechanism design via differential privacy
+ITCS	On the Communication Complexity of Secure Function Evaluation with Long Output
+ITCS	Time-Lock Puzzles from Randomized Encodings
+ITCS	Active self-assembly of algorithmic shapes and patterns in polylogarithmic time
+ITCS	Sketching Cuts in Graphs and Hypergraphs
+ITCS	No justified complaints: on fair sharing of multiple resources
+ITCS	Publicly verifiable proofs of sequential work
+ITCS	On the convergence of the Hegselmann-Krause system
+ITCS	Homophily and the Glass Ceiling Effect in Social Networks
+ITCS	Multireference alignment using semidefinite programming
+ITCS	New affine-invariant codes from lifting
+ITCS	Quantum money from knots
+ITCS	SOS Is Not Obviously Automatizable, Even Approximately
+ITCS	Relax, No Need to Round: Integrality of Clustering Formulations
+ITCS	On Multiplicative Weight Updates for Concave and Submodular Function Maximization
+ITCS	On Sketching Quadratic Forms
+ITCS	Is There an Oblivious RAM Lower Bound?
+ITCS	An energy complexity model for algorithms
+ITCS	Properties and applications of boolean function composition
+ITCS	The garden-hose model
+ITCS	Redrawing the boundaries on purchasing data from privacy-sensitive individuals
+ITCS	Is privacy compatible with truthfulness?
+ITCS	Fast reductions from RAMs to delegatable succinct constraint satisfaction problems: extended abstract
+ITCS	Linear programming, width-1 CSPs, and robust satisfaction
+ITCS	Capacity of non-malleable codes
+ITCS	Characterizing the sample complexity of private learners
+ITCS	Targeted malleability: homomorphic encryption for restricted computations
+ITCS	Simultaneous Private Learning of Multiple Concepts
+ITCS	Candidate weak pseudorandom functions in AC 0 ○ MOD 2
+ITCS	Lower Bounds: From Circuits to QBF Proof Systems
+ITCS	Accuracy for Sale: Aggregating Data with a Variance Constraint
+ITCS	Fully Succinct Garbled RAM
+ITCS	Towards deterministic tree code constructions
+ITCS	Quantum strategic game theory
+ITCS	Welfare maximization and the supermodular degree
+ITCS	The curse of simultaneity
+ITCS	Faster private release of marginals on small databases
+ITCS	High dimensional expanders and property testing
+ITCS	Can Almost Everybody be Almost Happy?
+ITCS	Secure Multiparty Computation with General Interaction Patterns
+ITCS	Local Algorithms for Block Models with Side Information
+ITCS	Barriers in cryptography with weak, correlated and leaky sources
+ITCS	Spectral sparsification via random spanners
+ITCS	Linear-time encodable codes meeting the gilbert-varshamov bound and their cryptographic applications
+ITCS	Adversary lower bound for the k-sum problem
+ITCS	On the power of conditional samples in distribution testing
+ITCS	Learning and incentives in user-generated content: multi-armed bandits with endogenous arms
+ITCS	Why do simple algorithms for triangle enumeration work in the real world?
+ITCS	Rate-independent computation in continuous chemical reaction networks
+ITCS	Obfuscating Conjunctions under Entropic Ring LWE
+ITCS	Cryptography for Parallel RAM from Indistinguishability Obfuscation
+ITCS	A PAC Approach to Application-Specific Algorithm Selection
+ITCS	Energy-Efficient Algorithms
+ITCS	From Nash Equilibria to Chain Recurrent Sets: Solution Concepts and Topology
+ITCS	Runtime guarantees for regression problems
+ITCS	On the possibilities and limitations of pseudodeterministic algorithms
+ITCS	A classical leash for a quantum system: command of quantum systems via rigidity of CHSH games
+ITCS	Welfare maximization and truthfulness in mechanism design with ordinal preferences
+ITCS	Learning mixtures of arbitrary distributions over large discrete domains
+ITCS	Quantum rejection sampling
+ITCS	Algorithms on evolving graphs
+ITCS	Parametric digital auctions
+ITCS	Approximation schemes via Sherali-Adams hierarchy for dense constraint satisfaction problems and assignment problems
+ITCS	Black-box obfuscation for d-CNFs
+ITCS	A Multiprover Interactive Proof System for the Local Hamiltonian Problem
+ITCS	The Complexity of DNF of Parities
+ITCS	Interactive Coding for Multiparty Protocols
+ITCS	The Hidden Graph Model: Communication Locality and Optimal Resiliency with Adaptive Faults
+ITCS	L p Testing and Learning of Discrete Distributions
+ITCS	Information Causality, Szemerédi-Trotter and Algebraic Variants of CHSH
+ITCS	Very Sparse Additive Spanners and Emulators
+ITCS	On the optimality of semidefinite relaxations for average-case and generalized constraint satisfaction
+ITCS	Decompositions of triangle-dense graphs
+ITCS	Coordination mechanisms from (almost) all scheduling policies
+ITCS	Rational arguments: single round delegation with sublinear verification
+ITCS	On the automorphism groups of strongly regular graphs I
+ITCS	Partial tests, universal tests and decomposability
+ITCS	On the power of nonuniformity in proofs of security
+ITCS	The Space "Just Above" BQP
+ITCS	Arithmetic Cryptography: Extended Abstract
+ITCS	Non-Interactive Proofs of Proximity
+ITCS	Tree codes and a conjecture on exponential sums
+ITCS	An Axiomatic Approach to Community Detection
+ITCS	On the Computational Complexity of Optimal Simple Mechanisms
+ITCS	Restriction access
+ITCS	Paging for multi-core shared caches
+ITCS	List decoding subspace codes from insertions and deletions
+ITCS	Integer feasibility of random polytopes
+ITCS	Testers and their applications
+ITCS	Super-polynomial quantum speed-ups for boolean evaluation trees with hidden structure
+ITCS	Instance-sensitive robustness guarantees for sequencing with unknown packing and covering constraints
+ITCS	Building one-time memories from isolated qubits
+ITCS	Compressed matrix multiplication
+ITCS	Smooth Boolean Functions are Easy: Efficient Algorithms for Low-Sensitivity Functions
+ITCS	Natural Selection as an Inhibitor of Genetic Diversity: Multiplicative Weights Updates Algorithm and a Conjecture of Haploid Genetics [Working Paper Abstract]
+ITCS	Sorting noisy data with partial information
+ITCS	On Learning Mixture Models for Permutations
+ITCS	Verifiably Truthful Mechanisms
+ITCS	Noise vs computational intractability in dynamics
+ITCS	A New Approach to the Sensitivity Conjecture
+ITCS	Non-commutative arithmetic circuits with division
+ITCS	An equational approach to secure multi-party computation
+ITCS	Streaming computations with a loquacious prover
+ITCS	On the structure of boolean functions with small spectral norm
+ITCS	Decision trees, protocols and the entropy-influence conjecture
+ITCS	On Sample-Based Testers
+ITCS	Rational Proofs with Multiple Provers
+ITCS	Adversarial hypothesis testing and a quantum stein's lemma for restricted measurements
+ITCS	Pseudo-partitions, transversality and locality: a combinatorial characterization for the space measure in algebraic proof systems
+ITCS	On persistent homotopy, knotted complexes and the Alexander module
+ITCS	Sherali-Adams relaxations and indistinguishability in counting logics
+ITCS	Approaching utopia: strong truthfulness and externality-resistant mechanisms
+ITCS	Maximal Noise in Interactive Communication over Erasure Channels and Channels with Feedback
+ITCS	Multiplicative updates in coordination games and the theory of evolution
+ITCS	Complex Contagions in Kleinberg's Small World Model
+ITCS	Timeability of Extensive-Form Games
+ITCS	A Physically Universal Cellular Automaton
+ITCS	Limits of random oracles in secure computation
+ITCS	Robust optimization in the presence of uncertainty
+ITCS	Gadgets and anti-gadgets leading to a complexity dichotomy
+ITCS	Mechanism design with approximate valuations
+ITCS	Direct Sum Testing
+ITCS	Iterated group products and leakage resilience against NC1
+ITCS	Crowdsourced Bayesian auctions
+ITCS	It'll Probably Work Out: Improved List-Decoding Through Random Operations
+ITCS	Privacy-Preserving Public Information for Sequential Games
+ITCS	Energy-efficient circuit design
+ITCS	Quantum interactive proofs with weak error bounds
+ITCS	Zero-Information Protocols and Unambiguity in Arthur-Merlin Communication
+ITCS	Sequential decision making with vector outcomes
+ITCS	Space-bounded communication complexity
+ITCS	Multicommodity flows and cuts in polymatroidal networks
+ITCS	Graph densification
+ITCS	A characterization of approximation resistance for even k-partite CSPs
+ITCS	Reachability in graph timelines
+ITCS	Evasiveness through a circuit lens
+ITCS	The Circuit-Input Game, Natural Proofs, and Testing Circuits With Data
+ITCS	Stronger methods of making quantum interactive proofs perfectly complete
+ITCS	Sparse extractor families for all the entropy
+ITCS	How To Bootstrap Anonymous Communication
+ITCS	Weighted Gate Elimination: Boolean Dispersers for Quadratic Varieties Imply Improved Circuit Lower Bounds
+ITCS	Distribution Design
+ITCS	The computational hardness of pricing compound options
+ITCS	Robust device independent quantum key distribution
+ITCS	Marginal hitting sets imply super-polynomial lower bounds for permanent
+ITCS	The truth behind the myth of the folk theorem
+ITCS	Resource-based corruptions and the combinatorics of hidden diversity
+ITCS	Deterministic compression with uncertain priors
+ITCS	Private interactive communication across an adversarial channel
+ITCS	Complexity of approximating CSP with balance / hard constraints
+ITCS	Robust Hierarchical k-Center Clustering
+ITCS	How to Incentivize Data-Driven Collaboration Among Competing Parties
+ITCS	On the Space Complexity of Linear Programming with Preprocessing
+ITCS	Attribute-efficient evolvability of linear functions
+ITCS	Simulating Noisy Channel Interaction
+ITCS	Learning hurdles for sleeping experts
+ITCS	Sunflowers and Testing Triangle-Freeness of Functions
+ITCS	Coordination Complexity: Small Information Coordinating Large Populations
+ITCS	Learnability of DNF with representation-specific queries
+ITCS	An efficient algorithm for finding the ground state of 1D gapped local hamiltonians
+ITCS	Competing provers protocols for circuit evaluation
+ITCS	Sampling Correctors
+ITCS	Cryptogenography
+ITCS	Deterministic Extractors for Additive Sources: Extended Abstract
+ITCS	Direct sum fails for zero error average communication
+ITCS	Expanders with respect to Hadamard spaces and random graphs: extended abstract
+ITCS	Separation between Estimation and Approximation
+ITCS	Can theories be tested? a cryptographic treatment of forecast testing
+ITCS	On beating the hybrid argument
+ITCS	Permanent v. Determinant: An Exponential Lower Bound Assuming Symmetry
+ITCS	On Hardness of Approximating the Parameterized Clique Problem
+ITCS	Monotone Properties of k-Uniform Hypergraphs are Weakly Evasive
+ITCS	Optimal provision-after-wait in healthcare
+ITCS	Information Complexity Density and Simulation of Protocols
+ITCS	Low-weight halfspaces for sparse boolean vectors
+ITCS	Distribution free evolvability of polynomial functions over all convex loss functions
+ITCS	Massive online teaching to bounded learners
+ITCS	Making evolution rigorous: the error threshold
+ITCS	Catch them if you can
+ITCS	The Computational Benefit of Correlated Instances
+ITCS	Dynamic Models of Reputation and Competition in Job-Market Matching
+ITCS	Parameterized testability
+ITCS	Towards an optimal query efficient PCP?
+ITCS	Time hierarchies for sampling distributions
+ITCS	H-wise independence
+ITCS	Locally testable codes and cayley graphs
+ITCS	Why are Images Smooth?
+ITCS	On the degree of univariate polynomials over the integers

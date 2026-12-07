@@ -1,0 +1,22 @@
+[
+ {
+  "q": "Name an operating system",
+  "hint": "Research kernels and teaching systems sink deepest.",
+  "person": false
+ },
+ {
+  "q": "Name a CI/CD tool or pipeline",
+  "hint": "Hosted services, self-hosted servers, deploy tools.",
+  "person": false
+ },
+ {
+  "q": "Name a compression algorithm or format",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a sorting algorithm",
+  "hint": "Serious or silly.",
+  "person": false
+ }
+]

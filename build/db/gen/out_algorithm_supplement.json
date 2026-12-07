@@ -1,0 +1,107 @@
+[
+  {
+    "q": "Name an algorithm (any)",
+    "a": [
+      [
+        "Karger–Stein algorithm|Karger-Stein min-cut algorithm",
+        3
+      ],
+      [
+        "Goemans–Williamson algorithm|GW algorithm",
+        3
+      ],
+      [
+        "Arora–Rao–Vazirani algorithm|ARV sparsest cut algorithm",
+        4
+      ],
+      [
+        "Boyer–Moore majority vote algorithm|Boyer-Moore voting algorithm",
+        3
+      ],
+      [
+        "Ukkonen’s algorithm|Ukkonen suffix tree construction",
+        3
+      ],
+      [
+        "Manacher’s algorithm|Manacher palindrome algorithm",
+        3
+      ],
+      [
+        "Z algorithm|Z-function string matching",
+        3
+      ],
+      [
+        "Berlekamp–Welch algorithm",
+        4
+      ],
+      [
+        "Lenstra–Lenstra–Lovász algorithm|LLL lattice reduction",
+        3
+      ],
+      [
+        "Edmonds’ matroid intersection algorithm",
+        4
+      ],
+      [
+        "Gabow’s algorithm for strongly connected components",
+        4
+      ],
+      [
+        "Johnson’s algorithm for all-pairs shortest paths",
+        3
+      ],
+      [
+        "Yen’s algorithm for K shortest paths",
+        4
+      ],
+      [
+        "Brent’s cycle detection algorithm",
+        4
+      ],
+      [
+        "Hirschberg’s algorithm|Hirschberg linear-space sequence alignment",
+        4
+      ],
+      [
+        "Myers’ diff algorithm|Myers difference algorithm",
+        3
+      ],
+      [
+        "Hunt–Szymanski algorithm for sequence alignment",
+        4
+      ],
+      [
+        "Miller–Rabin primality test|Miller-Rabin algorithm",
+        2
+      ],
+      [
+        "AKS primality test|Agrawal–Kayal–Saxena primality test",
+        4
+      ],
+      [
+        "Coppersmith’s method",
+        4
+      ],
+      [
+        "Wilson’s algorithm for uniform spanning trees",
+        4
+      ],
+      [
+        "Karger’s contraction algorithm",
+        3
+      ],
+      [
+        "Dancing links|Knuth’s Algorithm X with Dancing Links",
+        3
+      ],
+      [
+        "Burrows–Wheeler transform|BWT",
+        3
+      ],
+      [
+        "Fisher–Yates shuffle|Knuth shuffle",
+        3
+      ]
+    ]
+  }
+]

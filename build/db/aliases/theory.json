@@ -1,0 +1,425 @@
+[
+  {
+    "q": "Name an open problem in TCS",
+    "name": "APSP conjecture",
+    "aliases": [
+      "All-Pairs Shortest Paths conjecture"
+    ]
+  },
+  {
+    "q": "Name an open problem in TCS",
+    "name": "Small set expansion",
+    "aliases": [
+      "SSE conjecture"
+    ]
+  },
+  {
+    "q": "Name an open problem in TCS",
+    "name": "Matrix multiplication exponent",
+    "aliases": [
+      "MM exponent"
+    ]
+  },
+  {
+    "q": "Name a quantum algorithm",
+    "name": "Amplitude amplification",
+    "aliases": [
+      "Brassard-Høyer-Mosca-Tapp algorithm",
+      "BHMT algorithm"
+    ]
+  },
+  {
+    "q": "Name a probabilistic tool or inequality",
+    "name": "Chernoff bound",
+    "aliases": [
+      "Chernoff-Hoeffding bound"
+    ]
+  },
+  {
+    "q": "Name a theorem from complexity or computability",
+    "name": "Time hierarchy theorem",
+    "aliases": [
+      "Deterministic time hierarchy theorem"
+    ]
+  },
+  {
+    "q": "Name a string algorithm",
+    "name": "Boyer-Moore",
+    "aliases": [
+      "Boyer-Moore algorithm"
+    ]
+  },
+  {
+    "q": "Name a string algorithm",
+    "name": "Z algorithm",
+    "aliases": [
+      "Z-function algorithm"
+    ]
+  },
+  {
+    "q": "Name a theorem from combinatorics or graph theory",
+    "name": "Four color theorem",
+    "aliases": [
+      "Four-color theorem"
+    ]
+  },
+  {
+    "q": "Name an approximation algorithm or technique",
+    "name": "Local search",
+    "aliases": [
+      "local improvement"
+    ]
+  },
+  {
+    "q": "Name an algorithm design paradigm or technique",
+    "name": "Branch and bound",
+    "aliases": [
+      "branch-and-bound"
+    ]
+  },
+  {
+    "q": "Name a lower-bound technique or barrier",
+    "name": "Polynomial method",
+    "aliases": [
+      "polynomial method lower bound"
+    ]
+  },
+  {
+    "q": "Name a lower-bound technique or barrier",
+    "name": "Natural proofs barrier",
+    "aliases": [
+      "Razborov-Rudich barrier"
+    ]
+  },
+  {
+    "q": "Name a computational geometry algorithm or problem",
+    "name": "Convex hull",
+    "aliases": [
+      "convex hull problem"
+    ]
+  },
+  {
+    "q": "Name a computational geometry algorithm or problem",
+    "name": "Closest pair of points",
+    "aliases": [
+      "closest pair problem"
+    ]
+  },
+  {
+    "q": "Name a proof system or logic from proof complexity or logic in CS",
+    "name": "Sum of Squares",
+    "aliases": [
+      "Positivstellensatz proof system"
+    ]
+  },
+  {
+    "q": "Name a randomized algorithm",
+    "name": "Karger-Stein algorithm",
+    "aliases": [
+      "Karger-Stein contraction algorithm"
+    ]
+  },
+  {
+    "q": "Name a randomized algorithm",
+    "name": "Las Vegas algorithm",
+    "aliases": [
+      "Las Vegas method"
+    ]
+  },
+  {
+    "q": "Name an online algorithm or online problem",
+    "name": "Ski rental problem",
+    "aliases": [
+      "ski-rental"
+    ]
+  },
+  {
+    "q": "Name a streaming or sketching algorithm",
+    "name": "Bloom filter",
+    "aliases": [
+      "Bloom’s filter"
+    ]
+  },
+  {
+    "q": "Name a streaming or sketching algorithm",
+    "name": "Reservoir sampling",
+    "aliases": [
+      "reservoir sampler"
+    ]
+  },
+  {
+    "q": "Name a concept from parameterized complexity",
+    "name": "Kernelization",
+    "aliases": [
+      "kernelization algorithm"
+    ]
+  },
+  {
+    "q": "Name a concept from parameterized complexity",
+    "name": "Color coding",
+    "aliases": [
+      "color-coding"
+    ]
+  },
+  {
+    "q": "Name a concept from parameterized complexity",
+    "name": "W[1]",
+    "aliases": [
+      "W-one"
+    ]
+  },
+  {
+    "q": "Name an error-correcting code",
+    "name": "BCH code",
+    "aliases": [
+      "Bose–Chaudhuri–Hocquenghem code"
+    ]
+  },
+  {
+    "q": "Name a shortest-path algorithm",
+    "name": "A*",
+    "aliases": [
+      "A-star search",
+      "A-star"
+    ]
+  },
+  {
+    "q": "Name a max-flow or matching algorithm",
+    "name": "Hungarian algorithm",
+    "aliases": [
+      "Kuhn-Munkres algorithm",
+      "Munkres algorithm"
+    ]
+  },
+  {
+    "q": "Name a greedy algorithm",
+    "name": "Huffman coding",
+    "aliases": [
+      "Huffman algorithm"
+    ]
+  },
+  {
+    "q": "Name a greedy algorithm",
+    "name": "Activity selection problem",
+    "aliases": [
+      "activity selection algorithm"
+    ]
+  },
+  {
+    "q": "Name a divide-and-conquer algorithm",
+    "name": "Merge sort",
+    "aliases": [
+      "mergesort"
+    ]
+  },
+  {
+    "q": "Name a divide-and-conquer algorithm",
+    "name": "Quicksort",
+    "aliases": [
+      "quick sort"
+    ]
+  },
+  {
+    "q": "Name a divide-and-conquer algorithm",
+    "name": "Closest pair of points",
+    "aliases": [
+      "closest-pair divide and conquer"
+    ]
+  },
+  {
+    "q": "Name a proof technique",
+    "name": "Probabilistic method",
+    "aliases": [
+      "method of probabilistic existence"
+    ]
+  },
+  {
+    "q": "Name a distributed computing problem or impossibility result",
+    "name": "FLP impossibility",
+    "aliases": [
+      "Fischer-Lynch-Paterson impossibility"
+    ]
+  },
+  {
+    "q": "Name a distributed computing problem or impossibility result",
+    "name": "CAP theorem",
+    "aliases": [
+      "Brewer’s theorem"
+    ]
+  },
+  {
+    "q": "Name a distributed computing problem or impossibility result",
+    "name": "Consensus",
+    "aliases": [
+      "distributed consensus"
+    ]
+  },
+  {
+    "q": "Name a continuous optimization algorithm",
+    "name": "BFGS",
+    "aliases": [
+      "Broyden-Fletcher-Goldfarb-Shanno method"
+    ]
+  },
+  {
+    "q": "Name a continuous optimization algorithm",
+    "name": "Adam",
+    "aliases": [
+      "Adam optimizer"
+    ]
+  },
+  {
+    "q": "Name a SAT-solving technique or SAT solver",
+    "name": "DPLL",
+    "aliases": [
+      "Davis-Putnam-Logemann-Loveland algorithm"
+    ]
+  },
+  {
+    "q": "Name a SAT-solving technique or SAT solver",
+    "name": "Watched literals",
+    "aliases": [
+      "two-watched-literals scheme"
+    ]
+  },
+  {
+    "q": "Name a SAT-solving technique or SAT solver",
+    "name": "Clause learning",
+    "aliases": [
+      "conflict clause learning"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Treewidth",
+    "aliases": [
+      "tree-width"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Pathwidth",
+    "aliases": [
+      "path-width"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Clique-width",
+    "aliases": [
+      "cliquewidth"
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "name": "Degeneracy",
+    "aliases": [
+      "graph degeneracy"
+    ]
+  },
+  {
+    "q": "Name a concept from information theory",
+    "name": "Entropy",
+    "aliases": [
+      "information entropy"
+    ]
+  },
+  {
+    "q": "Name a concept from information theory",
+    "name": "Channel capacity",
+    "aliases": [
+      "Shannon capacity"
+    ]
+  },
+  {
+    "q": "Name a concept, problem, or result from fine-grained complexity",
+    "name": "3SUM conjecture",
+    "aliases": [
+      "3SUM hypothesis"
+    ]
+  },
+  {
+    "q": "Name a concept, problem, or result from fine-grained complexity",
+    "name": "APSP conjecture",
+    "aliases": [
+      "All-Pairs Shortest Paths hypothesis"
+    ]
+  },
+  {
+    "q": "Name a derandomization technique or result",
+    "name": "Hardness versus randomness",
+    "aliases": [
+      "hardness-vs-randomness tradeoff"
+    ]
+  },
+  {
+    "q": "Name a derandomization technique or result",
+    "name": "Method of conditional expectations",
+    "aliases": [
+      "conditional expectations derandomization"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Matroid",
+    "aliases": [
+      "independence system satisfying exchange axiom"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Complementary slackness",
+    "aliases": [
+      "KKT complementary slackness"
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "name": "Submodularity",
+    "aliases": [
+      "diminishing returns property"
+    ]
+  },
+  {
+    "q": "Name a technique or result in exact exponential-time algorithms",
+    "name": "Branch and bound",
+    "aliases": [
+      "branch-and-bound"
+    ]
+  },
+  {
+    "q": "Name a technique or result in exact exponential-time algorithms",
+    "name": "Measure and conquer",
+    "aliases": [
+      "measure-and-conquer"
+    ]
+  },
+  {
+    "q": "Name a technique or result in exact exponential-time algorithms",
+    "name": "Iterative compression",
+    "aliases": [
+      "iterative compression method"
+    ]
+  },
+  {
+    "q": "Name a type of reduction",
+    "name": "Parsimonious reduction",
+    "aliases": [
+      "solution-count preserving reduction"
+    ]
+  },
+  {
+    "q": "Name a parsing algorithm or grammar class",
+    "name": "Earley",
+    "aliases": [
+      "Earley algorithm"
+    ]
+  },
+  {
+    "q": "Name a parsing algorithm or grammar class",
+    "name": "Pratt parsing",
+    "aliases": [
+      "top-down operator precedence parser"
+    ]
+  }
+]

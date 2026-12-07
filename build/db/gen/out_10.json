@@ -1,0 +1,2038 @@
+[
+ {
+  "q": "Name a lower-bound technique or barrier",
+  "a": [
+   [
+    "Adversary method|adversary argument|adversary lower bound",
+    1
+   ],
+   [
+    "Information-theoretic lower bound|information theoretic method|information theory lower bound",
+    2
+   ],
+   [
+    "Yao's principle|Yao's minimax principle|Yao's lemma|minimax principle",
+    3
+   ],
+   [
+    "Yao's XOR lemma|XOR lemma|Yao XOR lemma",
+    3
+   ],
+   [
+    "Razborov-Smolensky method|approximate polynomial method|Razborov–Smolensky",
+    3
+   ],
+   [
+    "Polynomial method|polynomial method in lower bounds",
+    2
+   ],
+   [
+    "Approximate degree method|approximate degree lower bound",
+    4
+   ],
+   [
+    "Certificate complexity method|certificate complexity lower bound",
+    4
+   ],
+   [
+    "Sensitivity lower bound|sensitivity conjecture technique",
+    3
+   ],
+   [
+    "Block sensitivity method|block sensitivity lower bound",
+    4
+   ],
+   [
+    "Decision tree lower bound|decision tree depth lower bound",
+    3
+   ],
+   [
+    "Rank method|matrix rank method|rank lower bound",
+    3
+   ],
+   [
+    "Discrepancy method|discrepancy lower bound|discrepancy bound",
+    3
+   ],
+   [
+    "Generalized discrepancy method|generalized discrepancy",
+    5
+   ],
+   [
+    "Corruption bound|Yao's corruption bound",
+    4
+   ],
+   [
+    "Smooth rectangle bound|smooth rectangle method",
+    5
+   ],
+   [
+    "Fooling set method|fooling set argument|fooling sets|fooling set bound",
+    3
+   ],
+   [
+    "Rectangle bound|rectangle method|rectangle covering bound",
+    3
+   ],
+   [
+    "Log-rank lower bound|log-rank bound|log rank method",
+    3
+   ],
+   [
+    "Factorization norm method|gamma_2 norm lower bound|gamma-2 norm method",
+    4
+   ],
+   [
+    "Kolmogorov complexity method|incompressibility method|incompressibility argument",
+    3
+   ],
+   [
+    "Counting argument|counting method|counting lower bound",
+    1
+   ],
+   [
+    "Pigeonhole argument|pigeonhole principle lower bound",
+    1
+   ],
+   [
+    "Diagonalization|diagonal argument|Cantor diagonalization",
+    1
+   ],
+   [
+    "Hybrid argument|hybrid method|Bennett-Bernstein-Brassard-Vazirani hybrid argument",
+    2
+   ],
+   [
+    "Cell probe lower bound|cell probe model lower bound|cell-probe technique",
+    4
+   ],
+   [
+    "Round elimination|round elimination technique|round elimination method",
+    4
+   ],
+   [
+    "Circuit lower bounds|circuit complexity lower bounds",
+    2
+   ],
+   [
+    "Relativization barrier|relativization|relativizing proof barrier|relativizing barrier",
+    2
+   ],
+   [
+    "Natural proofs barrier|natural proofs|Razborov-Rudich natural proofs",
+    2
+   ],
+   [
+    "Algebrization barrier|algebrization|algebrizing barrier",
+    3
+   ],
+   [
+    "Locality barrier|locality barrier for circuit lower bounds",
+    4
+   ],
+   [
+    "Baker-Gill-Solovay barrier|Baker-Gill-Solovay oracle|BGS oracle separation",
+    3
+   ],
+   [
+    "Proof barriers|barriers in complexity theory|barriers to P versus NP",
+    2
+   ],
+   [
+    "Hardness magnification|magnification of hardness",
+    4
+   ],
+   [
+    "Hardness amplification|amplification of hardness",
+    3
+   ],
+   [
+    "Direct product theorem|direct product lower bound",
+    3
+   ],
+   [
+    "Direct sum theorem|direct sum lower bound",
+    3
+   ],
+   [
+    "Gap amplification|gap amplification technique",
+    4
+   ],
+   [
+    "Monotone circuit lower bounds|monotone circuit complexity|monotone lower bound method",
+    3
+   ],
+   [
+    "Switching lemma|Håstad switching lemma|Hastad's switching lemma",
+    3
+   ],
+   [
+    "Random restriction method|random restrictions|random restriction technique",
+    3
+   ],
+   [
+    "Gate elimination|gate elimination method|gate elimination technique",
+    3
+   ],
+   [
+    "Shrinkage method|Subbotovskaya method|formula shrinkage",
+    4
+   ],
+   [
+    "Khrapchenko's bound|Khrapchenko method|Khrapchenko's lower bound",
+    5
+   ],
+   [
+    "Nechiporuk's method|Nechiporuk bound|Nechiporuk method",
+    5
+   ],
+   [
+    "Sum-of-squares lower bounds|SOS lower bounds|SoS lower bound method",
+    4
+   ],
+   [
+    "Resolution width method|resolution width lower bound|width lower bound",
+    3
+   ],
+   [
+    "Pebbling argument|pebbling lower bound|pebbling technique",
+    4
+   ],
+   [
+    "Feasible interpolation|feasible interpolation method",
+    5
+   ],
+   [
+    "Lifting theorem|lifting method|query-to-communication lifting",
+    4
+   ],
+   [
+    "Information complexity method|information complexity lower bound|external information cost lower bound",
+    3
+   ],
+   [
+    "Richness lemma|richness method|richness-based lower bound",
+    4
+   ],
+   [
+    "Spectral method|spectral lower bound|eigenvalue method for lower bounds",
+    3
+   ],
+   [
+    "Multiplicity method|multiplicity technique",
+    5
+   ],
+   [
+    "Degree method|degree lower bound technique",
+    3
+   ],
+   [
+    "Simulation argument|simulation lower bound",
+    4
+   ],
+   [
+    "Time-space tradeoff lower bound|time-space lower bounds|tradeoff method",
+    2
+   ],
+   [
+    "Fingerprinting method|fingerprinting lower bound|fingerprinting codes lower bound",
+    4
+   ],
+   [
+    "Packing argument|packing lower bound|packing method",
+    3
+   ],
+   [
+    "Fano's inequality|Fano method|Fano lower bound",
+    2
+   ],
+   [
+    "Assouad's lemma|Assouad method|Assouad's method",
+    3
+   ],
+   [
+    "Le Cam's method|Le Cam's lemma|Le Cam's two-point method",
+    3
+   ],
+   [
+    "Two-point method|two-point lower bound",
+    3
+   ],
+   [
+    "Oracle separation|oracle separation technique",
+    3
+   ],
+   [
+    "Gap-preserving reduction|gap-preserving reductions|gap reduction",
+    3
+   ],
+   [
+    "Parallel repetition|parallel repetition theorem",
+    3
+   ],
+   [
+    "Fine-grained reductions|fine-grained complexity reduction",
+    3
+   ],
+   [
+    "Strong Exponential Time Hypothesis|SETH|strong exponential time hypothesis",
+    2
+   ],
+   [
+    "Exponential Time Hypothesis|ETH|exponential time hypothesis",
+    2
+   ],
+   [
+    "Gap-ETH|gap exponential time hypothesis",
+    3
+   ],
+   [
+    "3SUM conjecture|3SUM hypothesis|3SUM hardness",
+    3
+   ],
+   [
+    "All-pairs shortest path conjecture|APSP conjecture|APSP hypothesis",
+    3
+   ],
+   [
+    "Orthogonal vectors conjecture|OV hypothesis|OVH",
+    4
+   ],
+   [
+    "Rigidity method|Valiant's rigidity method|matrix rigidity lower bound",
+    4
+   ],
+   [
+    "Dual polynomial method|dual witness method|dual polynomials",
+    5
+   ],
+   [
+    "Nullstellensatz degree method|Nullstellensatz lower bound|Nullstellensatz degree lower bound",
+    4
+   ],
+   [
+    "Quantum adversary method|quantum adversary bound|Ambainis adversary method",
+    3
+   ],
+   [
+    "Quantum polynomial method|quantum polynomial lower bound",
+    4
+   ],
+   [
+    "Easy witness lemma|easy witness method",
+    4
+   ],
+   [
+    "Geometric complexity theory|GCT|geometric complexity theory approach",
+    3
+   ],
+   [
+    "Cross-composition|cross composition technique|kernelization lower bound technique",
+    4
+   ],
+   [
+    "Polynomial composition|composition technique for kernel lower bounds",
+    5
+   ],
+   [
+    "Integrality gap|integrality gap method|integrality gap lower bound",
+    3
+   ],
+   [
+    "Sherali-Adams gap|Sherali-Adams lower bound|Sherali-Adams integrality gap",
+    4
+   ],
+   [
+    "Partition bound|Jain-Klauck partition bound",
+    4
+   ],
+   [
+    "Flattening rank|flattening method|flattening lower bound",
+    4
+   ],
+   [
+    "Substitution method|substitution lower bound",
+    4
+   ],
+   [
+    "Averaging argument|averaging method|averaging lower bound",
+    2
+   ],
+   [
+    "Probabilistic method|probabilistic method for lower bounds",
+    2
+   ],
+   [
+    "Fourier-analytic lower bound|Fourier method|Fourier analytic technique",
+    3
+   ],
+   [
+    "Sign-rank lower bound|sign rank method",
+    4
+   ],
+   [
+    "Disjointness reduction|set disjointness lower bound|disjointness method",
+    3
+   ],
+   [
+    "Index problem lower bound|index lower bound|INDEX reduction",
+    4
+   ],
+   [
+    "Communication-based streaming lower bound|streaming lower bound via communication",
+    3
+   ],
+   [
+    "Interactive compression|interactive compression technique",
+    4
+   ],
+   [
+    "Entropy method|entropy lower bound method",
+    4
+   ],
+   [
+    "Ehrenfeucht-Fraisse games|EF games|Ehrenfeucht-Fraïssé games",
+    3
+   ],
+   [
+    "Degree of approximation lower bound|approximation degree lower bound",
+    4
+   ],
+   [
+    "Time hierarchy argument|hierarchy theorem technique",
+    3
+   ],
+   [
+    "Restriction-based lower bound|restriction method|restriction lower bound",
+    4
+   ],
+   [
+    "Rigidity lower bound|rigidity lower bounds",
+    4
+   ],
+   [
+    "Circuit depth lower bound technique|depth lower bound method",
+    4
+   ],
+   [
+    "Multiparty pointer jumping|pointer jumping lower bound",
+    5
+   ],
+   [
+    "Limits on alternation-trading proofs|alternation-trading barrier",
+    5
+   ],
+   [
+    "Hardness vs randomness paradigm|hardness versus randomness",
+    3
+   ],
+   [
+    "Ramsey-theoretic argument|Ramsey lower bound technique",
+    4
+   ],
+   [
+    "Bounded-depth Frege lower bound method|AC0-Frege lower bound method",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a computational geometry algorithm or problem",
+  "a": [
+   [
+    "Convex hull|convex hull problem|convex hull computation",
+    1
+   ],
+   [
+    "Graham scan|Graham's scan|Graham convex hull algorithm",
+    2
+   ],
+   [
+    "Jarvis march|gift wrapping|gift-wrapping algorithm",
+    2
+   ],
+   [
+    "Quickhull|quick hull algorithm",
+    2
+   ],
+   [
+    "Chan's algorithm|Chan's convex hull algorithm|optimal output-sensitive hull",
+    4
+   ],
+   [
+    "Kirkpatrick-Seidel algorithm|ultimate planar convex hull algorithm|marriage-before-conquest",
+    4
+   ],
+   [
+    "Andrew's monotone chain|monotone chain algorithm|Andrew's algorithm",
+    3
+   ],
+   [
+    "Divide and conquer convex hull|Preparata-Hong algorithm",
+    4
+   ],
+   [
+    "Dynamic convex hull|fully dynamic convex hull",
+    5
+   ],
+   [
+    "Convex layers|onion peeling|onion layers|convex onion",
+    4
+   ],
+   [
+    "Voronoi diagram|Dirichlet tessellation|Thiessen polygons|Voronoi tessellation",
+    1
+   ],
+   [
+    "Delaunay triangulation|Delaunay graph|Delaunay complex",
+    1
+   ],
+   [
+    "Fortune's algorithm|Fortune's sweep line algorithm|sweepline Voronoi",
+    3
+   ],
+   [
+    "Lloyd relaxation|Lloyd's Voronoi relaxation",
+    5
+   ],
+   [
+    "Weighted Voronoi diagram|power diagram|Laguerre Voronoi diagram|additively weighted Voronoi",
+    4
+   ],
+   [
+    "Line sweep|plane sweep|sweep line algorithm|sweep-line technique",
+    2
+   ],
+   [
+    "Bentley-Ottmann algorithm|Bentley-Ottmann sweep|all intersections of segments",
+    3
+   ],
+   [
+    "Shamos-Hoey algorithm|Shamos-Hoey test|segment intersection detection",
+    3
+   ],
+   [
+    "Line segment intersection|segment intersection problem|segment intersection",
+    2
+   ],
+   [
+    "Trapezoidal map|trapezoidal decomposition|trapezoidal map point location",
+    3
+   ],
+   [
+    "Point location problem|point location|planar point location",
+    3
+   ],
+   [
+    "Kirkpatrick's point location|Kirkpatrick point location method|triangulation hierarchy",
+    4
+   ],
+   [
+    "Ham sandwich cut|ham sandwich theorem|ham sandwich problem",
+    3
+   ],
+   [
+    "Closest pair problem|closest pair of points|closest pair",
+    2
+   ],
+   [
+    "Farthest pair problem|diameter of a point set|farthest-point Delaunay",
+    3
+   ],
+   [
+    "Rotating calipers|rotating calipers method|rotating calipers algorithm",
+    3
+   ],
+   [
+    "Minkowski sum|Minkowski addition|Minkowski difference",
+    3
+   ],
+   [
+    "Polygon triangulation|triangulation of a simple polygon|ear clipping",
+    3
+   ],
+   [
+    "Ear clipping|ear clipping triangulation",
+    3
+   ],
+   [
+    "Art gallery problem|art gallery theorem|Chvátal's art gallery theorem",
+    2
+   ],
+   [
+    "Watchman route problem|watchman route|watchman problem",
+    4
+   ],
+   [
+    "Euclidean traveling salesman problem|Euclidean TSP|geometric TSP",
+    2
+   ],
+   [
+    "Euclidean minimum spanning tree|EMST|Euclidean MST",
+    3
+   ],
+   [
+    "Euclidean Steiner tree problem|Steiner minimal tree|Euclidean Steiner tree",
+    3
+   ],
+   [
+    "Rectilinear Steiner tree problem|rectilinear Steiner tree|RSMT",
+    4
+   ],
+   [
+    "Rectilinear minimum spanning tree|rectilinear MST",
+    4
+   ],
+   [
+    "Fermat point|Torricelli point|Fermat-Torricelli point",
+    4
+   ],
+   [
+    "Geometric median|Weber problem|Fermat-Weber problem|geometric median problem",
+    3
+   ],
+   [
+    "Smallest enclosing circle|minimum enclosing circle|smallest circle problem|minimum bounding circle",
+    2
+   ],
+   [
+    "Welzl's algorithm|Welzl's randomized algorithm for minimum enclosing circle",
+    4
+   ],
+   [
+    "Smallest enclosing ball|minimum enclosing ball|Bădoiu-Clarkson minimum enclosing ball",
+    3
+   ],
+   [
+    "Smallest enclosing ellipsoid|minimum volume enclosing ellipsoid|Löwner-John ellipsoid|John ellipsoid",
+    4
+   ],
+   [
+    "Largest empty circle|maximum empty circle|largest empty disk",
+    4
+   ],
+   [
+    "Largest empty rectangle|maximal empty rectangle|maximum empty rectangle",
+    5
+   ],
+   [
+    "Shoelace formula|surveyor's formula|polygon area formula",
+    2
+   ],
+   [
+    "Point in polygon test|point-in-polygon problem|ray casting algorithm|crossing number test",
+    2
+   ],
+   [
+    "Winding number algorithm|winding number test|winding number",
+    4
+   ],
+   [
+    "Orthogonal range searching|orthogonal range query|orthogonal range reporting",
+    3
+   ],
+   [
+    "Range tree|range tree data structure|multi-level range tree",
+    3
+   ],
+   [
+    "k-d tree|kd-tree|k-dimensional tree|KD tree",
+    2
+   ],
+   [
+    "Quadtree|quad tree|quadtree data structure",
+    2
+   ],
+   [
+    "Octree|octree data structure|oct-tree",
+    2
+   ],
+   [
+    "R-tree|R tree|rectangle tree",
+    2
+   ],
+   [
+    "R*-tree|R-star tree|R* tree",
+    4
+   ],
+   [
+    "Priority search tree|priority search tree data structure",
+    5
+   ],
+   [
+    "Segment tree|segment tree data structure",
+    3
+   ],
+   [
+    "Interval tree|interval tree data structure|centered interval tree",
+    3
+   ],
+   [
+    "Kinetic data structure|kinetic Delaunay triangulation|kinetic data structures",
+    5
+   ],
+   [
+    "Fractional cascading|fractional cascading technique",
+    4
+   ],
+   [
+    "Visibility graph|visibility graph of polygon|polygon visibility graph",
+    3
+   ],
+   [
+    "Visibility polygon|visibility region|star-shaped polygon visibility",
+    4
+   ],
+   [
+    "Hidden line removal|hidden surface removal|hidden-surface algorithm",
+    3
+   ],
+   [
+    "Binary space partitioning|BSP tree|binary space partition",
+    2
+   ],
+   [
+    "Doubly connected edge list|DCEL|half-edge data structure|quad-edge data structure",
+    3
+   ],
+   [
+    "Line arrangement|arrangement of lines|hyperplane arrangement|arrangement of hyperplanes",
+    3
+   ],
+   [
+    "Zone theorem|zone of a line in an arrangement",
+    5
+   ],
+   [
+    "Epsilon-net|ε-net|epsilon net|geometric epsilon-net",
+    4
+   ],
+   [
+    "Cutting technique|cuttings|cuttings of hyperplane arrangements",
+    5
+   ],
+   [
+    "Convex decomposition|convex partition of a polygon|polygon convex decomposition",
+    3
+   ],
+   [
+    "Monotone polygon partition|monotone decomposition of polygon|monotone partitioning",
+    4
+   ],
+   [
+    "Directed Hausdorff distance|Hausdorff distance|Hausdorff metric",
+    4
+   ],
+   [
+    "Fréchet distance|discrete Fréchet distance|Fréchet distance problem|dog-leash distance",
+    3
+   ],
+   [
+    "Polygon offsetting|offset curves|parallel curves|polygon offset",
+    4
+   ],
+   [
+    "Medial axis|medial axis transform|skeleton of a polygon|symmetry axis transform",
+    3
+   ],
+   [
+    "Straight skeleton|straight skeleton of polygon",
+    5
+   ],
+   [
+    "Alpha shape|alpha complex|alpha-shape",
+    4
+   ],
+   [
+    "Čech complex|Cech complex|nerve complex",
+    4
+   ],
+   [
+    "Vietoris-Rips complex|Rips complex|Vietoris–Rips filtration",
+    3
+   ],
+   [
+    "Persistent homology|persistence diagram|persistent homology computation",
+    3
+   ],
+   [
+    "Reeb graph|Reeb graph of function",
+    5
+   ],
+   [
+    "Space-filling curve|Hilbert curve|Morton order|Z-order curve|Peano curve",
+    2
+   ],
+   [
+    "Douglas-Peucker algorithm|Ramer-Douglas-Peucker algorithm|Ramer-Douglas-Peucker|polyline simplification",
+    2
+   ],
+   [
+    "Visvalingam-Whyatt algorithm|Visvalingam-Whyatt simplification",
+    4
+   ],
+   [
+    "Nearest neighbor search|nearest neighbour problem|nearest neighbor problem",
+    2
+   ],
+   [
+    "Post-office problem|post office problem|nearest-site query",
+    3
+   ],
+   [
+    "Approximate nearest neighbor search|ANN search|approximate nearest neighbour",
+    3
+   ],
+   [
+    "Locality-sensitive hashing|LSH|locality sensitive hashing",
+    3
+   ],
+   [
+    "Reverse nearest neighbor query|reverse nearest neighbour",
+    5
+   ],
+   [
+    "Iterative closest point|ICP algorithm|iterative closest point method",
+    3
+   ],
+   [
+    "Procrustes analysis|Procrustes problem|orthogonal Procrustes problem",
+    3
+   ],
+   [
+    "Geometric pattern matching|point set pattern matching|geometric hashing",
+    4
+   ],
+   [
+    "Set of points registration|point set registration",
+    4
+   ],
+   [
+    "Klee's measure problem|Klee's measure|union volume problem",
+    3
+   ],
+   [
+    "Union of disks area|area of union of disks|union of discs problem",
+    4
+   ],
+   [
+    "Stabbing number|line stabbing problem|stabbing problem",
+    4
+   ],
+   [
+    "Piercing problem|piercing number|hitting set of disks",
+    5
+   ],
+   [
+    "Polygon clipping|boolean operations on polygons|polygon boolean operations",
+    2
+   ],
+   [
+    "Sutherland-Hodgman algorithm|Sutherland-Hodgman polygon clipping",
+    3
+   ],
+   [
+    "Weiler-Atherton algorithm|Weiler-Atherton clipping",
+    4
+   ],
+   [
+    "Cohen-Sutherland algorithm|Cohen-Sutherland line clipping|Cohen-Sutherland",
+    3
+   ],
+   [
+    "Liang-Barsky algorithm|Liang-Barsky line clipping",
+    4
+   ],
+   [
+    "Bresenham's line algorithm|Bresenham line drawing|Bresenham's algorithm",
+    2
+   ],
+   [
+    "Marching cubes|marching cubes algorithm",
+    3
+   ],
+   [
+    "Ruppert's algorithm|Delaunay refinement|Ruppert's Delaunay refinement",
+    4
+   ],
+   [
+    "Chew's second algorithm|Chew's mesh refinement",
+    5
+   ],
+   [
+    "Seidel's algorithm|randomized linear programming in fixed dimension|Seidel's LP algorithm",
+    4
+   ],
+   [
+    "Megiddo's prune and search|prune-and-search|Megiddo's linear-time LP",
+    5
+   ],
+   [
+    "Motion planning|piano mover's problem|configuration space planning",
+    2
+   ],
+   [
+    "Shortest path in a simple polygon|geodesic shortest path|Lee-Preparata algorithm|funnel algorithm",
+    4
+   ],
+   [
+    "Minimum-link path problem|minimum link path|minimum-link rectilinear path",
+    4
+   ],
+   [
+    "Gilbert-Johnson-Keerthi algorithm|GJK algorithm|GJK distance",
+    3
+   ],
+   [
+    "Separating axis theorem|SAT collision detection|separating axis test",
+    4
+   ],
+   [
+    "Guard problem|point guard problem|polygon guarding",
+    4
+   ],
+   [
+    "Ray shooting|ray shooting queries|ray shooting problem",
+    4
+   ],
+   [
+    "Erdős-Szekeres problem|happy ending problem|convex position problem|Erdős–Szekeres theorem",
+    3
+   ],
+   [
+    "Sylvester's four-point problem|Sylvester problem|Sylvester's four point theorem",
+    4
+   ],
+   [
+    "No-three-in-line problem|no three in line problem",
+    4
+   ],
+   [
+    "Heilbronn triangle problem|Heilbronn problem|minimum area triangle problem",
+    4
+   ],
+   [
+    "Unit distance problem|Erdős unit distance problem|unit distances",
+    4
+   ],
+   [
+    "Orchard problem|orchard planting problem",
+    5
+   ],
+   [
+    "Polygon containment problem|polygon containment",
+    5
+   ],
+   [
+    "Pseudo-triangulation|pseudo-triangulations",
+    5
+   ],
+   [
+    "Geometric spanner|Euclidean spanner|spanner graph|t-spanner",
+    3
+   ],
+   [
+    "Gabriel graph|Gabriel graph of point set",
+    4
+   ],
+   [
+    "Relative neighborhood graph|RNG|relative neighbourhood graph",
+    4
+   ],
+   [
+    "Yao graph|theta graph|Yao graph construction",
+    5
+   ],
+   [
+    "Visibility problem|visibility queries|visibility computation",
+    3
+   ],
+   [
+    "Separating line problem|linear separability|line separability problem",
+    3
+   ],
+   [
+    "Maximum weight triangle problem|maximum area triangle problem|largest triangle in point set",
+    5
+   ],
+   [
+    "Overlay of maps|polygon overlay|map overlay problem",
+    3
+   ],
+   [
+    "Collision detection|bounding volume hierarchy|BVH collision",
+    3
+   ],
+   [
+    "Mesh generation|triangular mesh generation|Delaunay mesh generation",
+    3
+   ],
+   [
+    "Packing problem in geometry|circle packing problem|disk packing problem",
+    3
+   ],
+   [
+    "Covering problem in geometry|disk covering problem|set cover by disks",
+    4
+   ],
+   [
+    "Dynamic point location|dynamic planar point location",
+    5
+   ],
+   [
+    "Centerpoint|center point|Tukey median|Tukey depth|halfspace depth",
+    4
+   ],
+   [
+    "Euclidean shortest path problem|shortest path among polygonal obstacles|Euclidean shortest path",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Name a proof system or logic from proof complexity or logic in CS",
+  "a": [
+   [
+    "Resolution|resolution proof system|Robinson's resolution|resolution refutation",
+    1
+   ],
+   [
+    "Tree-like resolution|tree resolution|treelike resolution",
+    3
+   ],
+   [
+    "Regular resolution|regular resolution proof system",
+    4
+   ],
+   [
+    "Davis-Putnam resolution|DP resolution|Davis-Putnam procedure",
+    3
+   ],
+   [
+    "Extended resolution|Tseitin's extended resolution|extension rule",
+    3
+   ],
+   [
+    "Frege system|Frege proof system|Frege systems|Hilbert-style Frege",
+    2
+   ],
+   [
+    "Extended Frege system|extended Frege|EF proof system",
+    3
+   ],
+   [
+    "Bounded-depth Frege|constant-depth Frege|AC0-Frege|bounded depth Frege system",
+    4
+   ],
+   [
+    "Cutting planes|cutting planes proof system|Chvátal-Gomory cutting planes|CP proof system",
+    3
+   ],
+   [
+    "Polynomial calculus|PC proof system|Gröbner proof system",
+    3
+   ],
+   [
+    "Polynomial calculus with resolution|PCR proof system|PCR",
+    4
+   ],
+   [
+    "Nullstellensatz proof system|Hilbert's Nullstellensatz refutation|Nullstellensatz refutation",
+    3
+   ],
+   [
+    "Sherali-Adams proof system|Sherali-Adams refutation",
+    5
+   ],
+   [
+    "Sum-of-squares proof system|SOS proof system|Lasserre proof system",
+    4
+   ],
+   [
+    "Lovász-Schrijver proof system|LS proof system|Lovász–Schrijver hierarchy",
+    4
+   ],
+   [
+    "Res(k)|resolution over k-DNF|Res(k) proof system",
+    5
+   ],
+   [
+    "Substitution Frege system|substitution Frege",
+    5
+   ],
+   [
+    "Stålmarck's method|Stålmarck's proof system|Stalmarck's algorithm",
+    4
+   ],
+   [
+    "Sequent calculus|Gentzen sequent calculus|sequent calculus LK|LK|Gentzen LK",
+    1
+   ],
+   [
+    "Cut-free sequent calculus|cut-free LK|sequent calculus without cut",
+    3
+   ],
+   [
+    "LJ|Gentzen LJ|intuitionistic sequent calculus",
+    3
+   ],
+   [
+    "Natural deduction|Gentzen natural deduction|NK|NJ|natural deduction system",
+    1
+   ],
+   [
+    "Hilbert system|Hilbert-style axiomatic system|Hilbert calculus|axiomatic proof system",
+    2
+   ],
+   [
+    "Analytic tableaux|semantic tableaux|tableau method|tableaux calculus",
+    2
+   ],
+   [
+    "Hyperresolution|hyper-resolution calculus|hyperresolution inference",
+    4
+   ],
+   [
+    "Paramodulation|paramodulation calculus",
+    3
+   ],
+   [
+    "Superposition calculus|superposition|superposition inference system",
+    3
+   ],
+   [
+    "Model elimination|model elimination calculus",
+    5
+   ],
+   [
+    "Connection method|Bibel's connection method|matrix connection method",
+    5
+   ],
+   [
+    "Davis-Putnam-Logemann-Loveland|DPLL|DPLL procedure|DPLL proof system",
+    2
+   ],
+   [
+    "Conflict-driven clause learning|CDCL|clause learning proof system",
+    3
+   ],
+   [
+    "Interactive proof system|IP|interactive proofs",
+    2
+   ],
+   [
+    "Arthur-Merlin protocol|AM protocol|Arthur-Merlin proof system|AM",
+    3
+   ],
+   [
+    "Merlin-Arthur proof system|MA proof system|Merlin-Arthur protocol|MA",
+    3
+   ],
+   [
+    "Probabilistically checkable proof|PCP|PCP system|PCP theorem",
+    2
+   ],
+   [
+    "Zero-knowledge proof system|zero knowledge proof|ZK proof|zero-knowledge argument",
+    2
+   ],
+   [
+    "Sigma protocol|Σ-protocol|Schnorr-style sigma protocol",
+    4
+   ],
+   [
+    "Succinct non-interactive argument|SNARG|SNARK|succinct argument of knowledge",
+    3
+   ],
+   [
+    "STARK|scalable transparent argument of knowledge|transparent succinct argument",
+    3
+   ],
+   [
+    "Interactive oracle proof|IOP|probabilistic oracle proof",
+    4
+   ],
+   [
+    "Peano arithmetic|PA|first-order Peano arithmetic",
+    2
+   ],
+   [
+    "Heyting arithmetic|HA|intuitionistic Peano arithmetic",
+    3
+   ],
+   [
+    "Bounded arithmetic|Buss's bounded arithmetic|S12 bounded arithmetic|S^1_2 theory",
+    4
+   ],
+   [
+    "Theory PV|PV|Cook's PV theory|polynomial-time arithmetic",
+    5
+   ],
+   [
+    "Simply typed lambda calculus|simply typed λ-calculus|lambda calculus|λ-calculus",
+    1
+   ],
+   [
+    "System F|Girard's System F|polymorphic lambda calculus|second-order lambda calculus",
+    3
+   ],
+   [
+    "Martin-Löf type theory|MLTT|intuitionistic type theory|Martin-Löf dependent type theory",
+    3
+   ],
+   [
+    "Calculus of constructions|CoC|Coquand's calculus of constructions",
+    4
+   ],
+   [
+    "Calculus of inductive constructions|CIC|inductive calculus of constructions",
+    4
+   ],
+   [
+    "System T|Gödel's system T|Gödel's T|primitive recursive functionals",
+    4
+   ],
+   [
+    "Lambda cube|Barendregt's lambda cube",
+    4
+   ],
+   [
+    "Hindley-Milner type system|Hindley-Milner|Damas-Milner type system|HM type inference",
+    3
+   ],
+   [
+    "Combinatory logic|SKI calculus|combinator calculus",
+    3
+   ],
+   [
+    "Church's simple type theory|higher-order logic|HOL|simple type theory",
+    3
+   ],
+   [
+    "Higher-order logic|HOL logic|classical higher-order logic",
+    3
+   ],
+   [
+    "Hoare logic|Floyd-Hoare logic|Hoare calculus|axiomatic semantics logic",
+    1
+   ],
+   [
+    "Separation logic|separation logic for heap|SL",
+    2
+   ],
+   [
+    "Concurrent separation logic|CSL|concurrent Hoare logic",
+    4
+   ],
+   [
+    "Iris separation logic|Iris framework|Iris logic",
+    5
+   ],
+   [
+    "Relational Hoare logic|relational program logic|product program logic",
+    5
+   ],
+   [
+    "Incorrectness logic|O'Hearn incorrectness logic",
+    4
+   ],
+   [
+    "Rely-guarantee logic|rely-guarantee reasoning|rely-guarantee method",
+    4
+   ],
+   [
+    "Dynamic logic|propositional dynamic logic|PDL|first-order dynamic logic",
+    3
+   ],
+   [
+    "Weakest precondition calculus|weakest precondition|Dijkstra's wp calculus|predicate transformer semantics",
+    3
+   ],
+   [
+    "Refinement calculus|Morgan's refinement calculus|refinement calculus",
+    4
+   ],
+   [
+    "Linear temporal logic|LTL|temporal logic|linear-time temporal logic",
+    1
+   ],
+   [
+    "Computation tree logic|CTL|branching-time temporal logic",
+    2
+   ],
+   [
+    "CTL*|CTL star|full computation tree logic",
+    3
+   ],
+   [
+    "Modal mu-calculus|μ-calculus|mu-calculus|Kozen's mu-calculus",
+    3
+   ],
+   [
+    "Alternating-time temporal logic|ATL|ATL*",
+    4
+   ],
+   [
+    "Metric temporal logic|MTL|metric interval temporal logic",
+    4
+   ],
+   [
+    "Signal temporal logic|STL|signal temporal logic specifications",
+    4
+   ],
+   [
+    "Timed propositional temporal logic|TPTL|timed temporal logic",
+    5
+   ],
+   [
+    "Interval temporal logic|ITL|Duration calculus",
+    5
+   ],
+   [
+    "Property specification language|PSL|Sugar specification language",
+    4
+   ],
+   [
+    "Linear dynamic logic|LDL|LDLf|linear dynamic logic on finite traces",
+    4
+   ],
+   [
+    "Hennessy-Milner logic|HML|Hennessy-Milner modal logic",
+    4
+   ],
+   [
+    "Epistemic logic|epistemic modal logic|knowledge logic",
+    3
+   ],
+   [
+    "First-order logic|FOL|predicate logic|first-order predicate calculus",
+    1
+   ],
+   [
+    "Second-order logic|SOL|second order logic",
+    2
+   ],
+   [
+    "Monadic second-order logic|MSO|monadic second order logic",
+    3
+   ],
+   [
+    "Weak monadic second-order logic|WS1S|WS2S|weak second-order monadic logic",
+    5
+   ],
+   [
+    "Modal logic|modal logics|normal modal logic",
+    1
+   ],
+   [
+    "Description logic|DL|description logics|ALC",
+    3
+   ],
+   [
+    "Web Ontology Language|OWL|OWL 2 description logic",
+    3
+   ],
+   [
+    "Propositional logic|propositional calculus|sentential logic|boolean logic",
+    1
+   ],
+   [
+    "Three-valued logic|Kleene's three-valued logic|Łukasiewicz three-valued logic|strong Kleene logic",
+    3
+   ],
+   [
+    "Fuzzy logic|Zadeh's fuzzy logic|many-valued fuzzy logic",
+    3
+   ],
+   [
+    "Intuitionistic logic|intuitionistic propositional logic|IPC|Brouwer-Heyting logic",
+    3
+   ],
+   [
+    "Linear logic|Girard's linear logic|LL|classical linear logic",
+    3
+   ],
+   [
+    "Affine logic|affine linear logic",
+    5
+   ],
+   [
+    "Relevance logic|relevant logic|R logic|relevance logics",
+    4
+   ],
+   [
+    "Substructural logic|substructural logics|structural rules logic",
+    4
+   ],
+   [
+    "Horn clause logic|Horn logic|Horn clauses|Horn-clause logic",
+    2
+   ],
+   [
+    "Datalog|Datalog language|Datalog query language",
+    2
+   ],
+   [
+    "Answer set programming|ASP|answer set semantics|stable model semantics",
+    3
+   ],
+   [
+    "Constraint Horn clauses|CHC|constrained Horn clauses",
+    4
+   ],
+   [
+    "Logic of programs|program logic|logic for programs",
+    4
+   ],
+   [
+    "Unification theory|unification algorithm|syntactic unification",
+    3
+   ],
+   [
+    "Equational logic|Birkhoff's equational logic|equational reasoning logic",
+    4
+   ],
+   [
+    "Term rewriting|rewriting logic|Maude rewriting logic",
+    3
+   ],
+   [
+    "Process calculus|pi-calculus|π-calculus|CCS",
+    3
+   ],
+   [
+    "Pi-calculus|π-calculus|Milner's pi-calculus",
+    3
+   ],
+   [
+    "Calculus of communicating systems|CCS|Milner's CCS",
+    2
+   ],
+   [
+    "Temporal logic of actions|TLA|TLA+|Lamport's TLA",
+    4
+   ],
+   [
+    "Event-B|Event B|Abrial's Event-B",
+    4
+   ],
+   [
+    "B-Method|B method|Abrial's B-Method",
+    4
+   ],
+   [
+    "Vienna Development Method|VDM|VDM-SL",
+    4
+   ],
+   [
+    "Z notation|Z specification language|Z formal notation",
+    4
+   ],
+   [
+    "Refinement logic|refinement types|refinement type system",
+    4
+   ],
+   [
+    "Type theory|dependent type theory|dependent types",
+    3
+   ],
+   [
+    "Gentzen's Hauptsatz|cut elimination|cut elimination theorem",
+    3
+   ],
+   [
+    "Herbrand's theorem|Herbrand expansion|Herbrand disjunction",
+    3
+   ],
+   [
+    "Skolemization|Skolem normal form|Skolem form",
+    3
+   ],
+   [
+    "Cook-Reckhow proof system|Cook-Reckhow framework|proof system definition",
+    3
+   ],
+   [
+    "Relational algebra|relational calculus|Codd's relational algebra",
+    2
+   ],
+   [
+    "Lambda-Pi calculus|Lambda Pi|LF|logical framework|Edinburgh LF",
+    4
+   ],
+   [
+    "Edinburgh Logical Framework|LF logical framework|Twelf logical framework",
+    5
+   ],
+   [
+    "Realizability|realizability interpretation|Kleene realizability",
+    4
+   ],
+   [
+    "Game semantics|Hyland-Ong game semantics|Abramsky game semantics",
+    4
+   ],
+   [
+    "Ehrenfeucht-Fraïssé logic|EF logic|Fraïssé-Ehrenfeucht logic",
+    4
+   ],
+   [
+    "Finite model theory|finite model theory logics|descriptive complexity logics",
+    3
+   ],
+   [
+    "Least fixed point logic|LFP|inflationary fixed-point logic|IFP",
+    4
+   ],
+   [
+    "Transitive closure logic|TC logic|FO(TC)|FO(LFP)",
+    4
+   ],
+   [
+    "Existential second-order logic|ESO|Fagin's theorem logic",
+    4
+   ],
+   [
+    "Guarded fragment|guarded first-order logic|GF",
+    5
+   ],
+   [
+    "Two-variable logic|FO2|two-variable first-order logic",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a complexity measure or resource",
+  "a": [
+   [
+    "Time|running time|time complexity|computation time",
+    1
+   ],
+   [
+    "Space|space complexity|memory usage|space usage",
+    1
+   ],
+   [
+    "Input size|problem size|instance size|input length",
+    1
+   ],
+   [
+    "Worst-case running time|worst-case complexity|worst case complexity",
+    2
+   ],
+   [
+    "Average-case complexity|average-case running time|expected running time",
+    3
+   ],
+   [
+    "Expected time|expected running time complexity|randomized running time",
+    3
+   ],
+   [
+    "Amortized complexity|amortized time|amortized cost",
+    3
+   ],
+   [
+    "Smoothed complexity|smoothed analysis|smoothed running time",
+    4
+   ],
+   [
+    "Circuit size|circuit complexity|gate count|number of gates",
+    2
+   ],
+   [
+    "Circuit depth|depth of circuit|circuit depth complexity|depth",
+    2
+   ],
+   [
+    "Formula size|formula complexity|leaf size|formula leaf count",
+    3
+   ],
+   [
+    "Circuit width|width of circuit|circuit width measure",
+    4
+   ],
+   [
+    "Fan-out|fan-out of circuit|maximum fan-out",
+    4
+   ],
+   [
+    "Fan-in|fan-in of gates|maximum fan-in",
+    4
+   ],
+   [
+    "Multiplicative complexity|number of multiplications|AND gate count",
+    3
+   ],
+   [
+    "Additive complexity|number of additions|addition complexity",
+    4
+   ],
+   [
+    "Arithmetic circuit size|arithmetic circuit complexity|algebraic circuit size",
+    3
+   ],
+   [
+    "Algebraic complexity|arithmetic complexity|algebraic complexity measure",
+    3
+   ],
+   [
+    "Bilinear complexity|bilinear rank|bilinear complexity measure",
+    4
+   ],
+   [
+    "Border rank|border rank of tensor|tensor border rank",
+    4
+   ],
+   [
+    "Tensor rank|rank of tensor|tensor rank measure",
+    3
+   ],
+   [
+    "Matrix rank|rank of matrix|rank",
+    2
+   ],
+   [
+    "Waring rank|Waring rank of polynomial|symmetric tensor rank",
+    5
+   ],
+   [
+    "Communication complexity|communication cost|communication measure",
+    2
+   ],
+   [
+    "Randomized communication complexity|public-coin communication complexity|randomized communication cost",
+    3
+   ],
+   [
+    "Quantum communication complexity|quantum communication cost",
+    4
+   ],
+   [
+    "Round complexity|number of rounds|communication rounds|round count",
+    3
+   ],
+   [
+    "Message complexity|number of messages|message count",
+    3
+   ],
+   [
+    "Message size|message length|bits per message",
+    3
+   ],
+   [
+    "Bit complexity|bit-complexity|bit cost|bit length of operations",
+    3
+   ],
+   [
+    "Query complexity|number of queries|query count|oracle query complexity",
+    2
+   ],
+   [
+    "Decision tree complexity|decision tree depth|decision tree size",
+    2
+   ],
+   [
+    "Deterministic query complexity|deterministic decision tree complexity|D(f)",
+    3
+   ],
+   [
+    "Randomized query complexity|randomized decision tree complexity|R(f)",
+    4
+   ],
+   [
+    "Quantum query complexity|quantum query count|quantum queries",
+    4
+   ],
+   [
+    "Sample complexity|number of samples|sample size",
+    2
+   ],
+   [
+    "Randomness complexity|random bits|randomness complexity|coin complexity|number of random bits",
+    3
+   ],
+   [
+    "Sensitivity|Boolean function sensitivity|sensitivity of a function",
+    3
+   ],
+   [
+    "Block sensitivity|block sensitivity measure",
+    4
+   ],
+   [
+    "Certificate complexity|certificate size|certificate complexity measure",
+    4
+   ],
+   [
+    "Approximate degree|approximate degree of Boolean function|approximate polynomial degree",
+    4
+   ],
+   [
+    "Polynomial degree|degree of polynomial|degree of Boolean function",
+    3
+   ],
+   [
+    "Fourier sparsity|spectral sparsity|Fourier spectrum sparsity",
+    4
+   ],
+   [
+    "Total influence|influence of Boolean function|average sensitivity|Boolean influence",
+    4
+   ],
+   [
+    "Noise sensitivity|noise stability|noise sensitivity of function",
+    4
+   ],
+   [
+    "Kolmogorov complexity|algorithmic complexity|Kolmogorov-Chaitin complexity|program-size complexity",
+    2
+   ],
+   [
+    "Algorithmic information content|algorithmic information|algorithmic entropy",
+    3
+   ],
+   [
+    "Descriptive complexity|descriptive complexity measure",
+    3
+   ],
+   [
+    "Logical depth|Bennett's logical depth|logical depth measure",
+    5
+   ],
+   [
+    "Sophistication|Koppel's sophistication|sophistication measure",
+    5
+   ],
+   [
+    "Shannon entropy|entropy|information entropy|Shannon information",
+    2
+   ],
+   [
+    "Min-entropy|min entropy|worst-case entropy",
+    3
+   ],
+   [
+    "Conditional entropy|conditional Shannon entropy",
+    3
+   ],
+   [
+    "Mutual information|information between variables",
+    3
+   ],
+   [
+    "Information complexity|internal information cost|external information cost|information cost",
+    4
+   ],
+   [
+    "Description length|minimum description length|MDL|description length principle",
+    3
+   ],
+   [
+    "VC dimension|Vapnik-Chervonenkis dimension|VC-dimension|shattering dimension",
+    3
+   ],
+   [
+    "Pseudo-dimension|Pollard pseudo-dimension|pseudodimension",
+    4
+   ],
+   [
+    "Fat-shattering dimension|fat shattering dimension|gamma-fat shattering",
+    5
+   ],
+   [
+    "Natarajan dimension|multiclass dimension|Natarajan dimension of class",
+    5
+   ],
+   [
+    "Littlestone dimension|Littlestone's dimension|mistake bound|online learning dimension",
+    4
+   ],
+   [
+    "Rademacher complexity|empirical Rademacher complexity",
+    4
+   ],
+   [
+    "Covering number|metric entropy|covering numbers",
+    4
+   ],
+   [
+    "Doubling dimension|doubling constant|doubling metric dimension",
+    4
+   ],
+   [
+    "Aspect ratio|spread of point set",
+    5
+   ],
+   [
+    "Treewidth|tree-width|tree width|treewidth of graph",
+    2
+   ],
+   [
+    "Pathwidth|path-width|vertex separation number|path width of graph",
+    3
+   ],
+   [
+    "Branchwidth|branch-width|branch width",
+    4
+   ],
+   [
+    "Cutwidth|cut width|cut-width of graph",
+    4
+   ],
+   [
+    "Bandwidth|graph bandwidth|bandwidth of graph",
+    4
+   ],
+   [
+    "Clique-width|cliquewidth|clique width|clique-width of graph",
+    4
+   ],
+   [
+    "Rank-width|rankwidth|rank width of graph",
+    5
+   ],
+   [
+    "Treedepth|tree-depth|elimination tree height|tree depth of graph",
+    4
+   ],
+   [
+    "Degeneracy|graph degeneracy|k-degeneracy",
+    4
+   ],
+   [
+    "Arboricity|graph arboricity",
+    4
+   ],
+   [
+    "Crossing number|crossing number of graph|graph crossing number",
+    3
+   ],
+   [
+    "Genus|genus of a graph|graph genus|embedding genus",
+    3
+   ],
+   [
+    "Metric dimension|resolving number|metric dimension of graph",
+    4
+   ],
+   [
+    "Kernel size|size of kernel|kernelization size",
+    4
+   ],
+   [
+    "Proof size|proof length|length of proofs|proof complexity measure",
+    3
+   ],
+   [
+    "Proof width|resolution width|width of resolution proof",
+    4
+   ],
+   [
+    "Proof space|space of proofs|resolution space",
+    4
+   ],
+   [
+    "Number of passes|pass complexity|streaming passes|number of passes over input",
+    3
+   ],
+   [
+    "Working space|auxiliary space|workspace|extra space|work space",
+    2
+   ],
+   [
+    "Nondeterministic space|nondeterministic space complexity|NL space",
+    3
+   ],
+   [
+    "Advice complexity|advice length|advice bits|advice size",
+    4
+   ],
+   [
+    "Alternation count|number of alternations|alternations|quantifier alternations",
+    4
+   ],
+   [
+    "State complexity|number of states|state complexity of automata",
+    3
+   ],
+   [
+    "Descriptional complexity|descriptive complexity of automata|description complexity",
+    4
+   ],
+   [
+    "Ambiguity|degree of ambiguity|automata ambiguity",
+    4
+   ],
+   [
+    "Quantum circuit size|quantum gate count|quantum circuit complexity",
+    4
+   ],
+   [
+    "T-count|T-gate count|number of T gates",
+    4
+   ],
+   [
+    "T-depth|T depth|depth of T gates",
+    5
+   ],
+   [
+    "Entanglement|entanglement entropy|entanglement measure",
+    3
+   ],
+   [
+    "Ancilla count|number of ancilla qubits|ancilla complexity|qubit count",
+    3
+   ],
+   [
+    "Magic state count|non-stabilizerness|magic resource count",
+    4
+   ],
+   [
+    "Stabilizer rank|stabilizer rank of state",
+    5
+   ],
+   [
+    "Approximation ratio|approximation factor|approximation guarantee",
+    3
+   ],
+   [
+    "Competitive ratio|competitiveness|online competitive ratio",
+    3
+   ],
+   [
+    "Regret|cumulative regret|regret bound|online regret",
+    3
+   ],
+   [
+    "Latency|response time|delay|end-to-end latency",
+    2
+   ],
+   [
+    "Throughput|processing throughput|data rate",
+    2
+   ],
+   [
+    "Cache complexity|cache misses|cache miss count|cache-oblivious complexity",
+    3
+   ],
+   [
+    "I/O complexity|external memory I/O|number of I/Os|I/O cost",
+    3
+   ],
+   [
+    "Number of comparisons|comparison count|comparison complexity",
+    3
+   ],
+   [
+    "Number of arithmetic operations|arithmetic operation count|operation count",
+    3
+   ],
+   [
+    "Register number|register need|Sethi-Ullman number|register count",
+    4
+   ],
+   [
+    "Pebbling number|pebble count|pebble complexity|black pebbles",
+    4
+   ],
+   [
+    "Stack depth|call stack depth|recursion depth|stack space",
+    3
+   ],
+   [
+    "Number of input bits read|probes|probe complexity|number of probes",
+    4
+   ],
+   [
+    "Cell probe complexity|cell probes|number of cell probes",
+    4
+   ],
+   [
+    "Sparsity|matrix sparsity|number of nonzeros|nnz",
+    3
+   ],
+   [
+    "Minimum distance|code distance|minimum Hamming distance",
+    3
+   ],
+   [
+    "Input length|input size in bits|bit length of input",
+    2
+   ],
+   [
+    "Energy complexity|energy cost|energy consumption complexity",
+    5
+   ],
+   [
+    "Quantum advice|quantum advice length",
+    5
+   ],
+   [
+    "Number of bits of precision|precision|numerical precision",
+    3
+   ],
+   [
+    "Gate complexity|number of quantum gates",
+    4
+   ],
+   [
+    "Witness size|certificate length|NP witness length",
+    3
+   ],
+   [
+    "Nondeterministic time|nondeterministic running time",
+    3
+   ],
+   [
+    "Parallel time|parallel running time|depth of parallel algorithm|critical path length",
+    3
+   ],
+   [
+    "Work|total work|work complexity|parallel work",
+    3
+   ],
+   [
+    "Span|critical path|depth in work-span model",
+    3
+   ],
+   [
+    "Graph density|edge density|density of graph",
+    3
+   ],
+   [
+    "Number of edges|edge count|size of graph",
+    2
+   ],
+   [
+    "Number of vertices|vertex count|order of graph",
+    2
+   ],
+   [
+    "Hamming weight|weight of codeword|code weight",
+    3
+   ],
+   [
+    "Redundancy|code redundancy|redundancy of code",
+    4
+   ],
+   [
+    "Query depth|adaptivity|number of adaptive rounds",
+    4
+   ],
+   [
+    "Number of bits output|output length|output size",
+    3
+   ],
+   [
+    "Entropy rate|entropy rate of process",
+    4
+   ],
+   [
+    "Channel capacity|capacity of channel|information capacity",
+    3
+   ]
+  ]
+ }
+]

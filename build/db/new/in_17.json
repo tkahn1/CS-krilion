@@ -1,0 +1,37 @@
+[
+ {
+  "q": "Name a famously fast- or slow-growing function",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a paradox",
+  "hint": "Logic, probability, CS, set theory.",
+  "person": false
+ },
+ {
+  "q": "Name a famous thought experiment or toy problem in CS",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a classic algorithmic puzzle",
+  "hint": "Tower of Hanoi, eight queens...",
+  "person": false
+ },
+ {
+  "q": "Name a combinatorial object",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a functional programming concept",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a combinator",
+  "hint": "S, K, I, Y...",
+  "person": false
+ }
+]

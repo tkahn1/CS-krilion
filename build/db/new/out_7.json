@@ -1,0 +1,2097 @@
+[
+ {
+  "q": "Name a random graph model",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Erdős–Rényi|ER|Gnp|Gnm|Gilbert model|Erdős–Rényi–Gilbert",
+    1
+   ],
+   [
+    "Barabási–Albert|BA|Preferential attachment|Scale-free model",
+    1
+   ],
+   [
+    "Watts–Strogatz|WS|Small-world model",
+    1
+   ],
+   [
+    "Stochastic block model|SBM|Planted partition model|Planted partition",
+    2
+   ],
+   [
+    "Configuration model|Molloy–Reed|Molloy Reed model",
+    3
+   ],
+   [
+    "Chung–Lu model|Chung Lu",
+    4
+   ],
+   [
+    "Expected degree model|Expected degree sequence model",
+    5
+   ],
+   [
+    "Random geometric graph|RGG|Geometric random graph",
+    3
+   ],
+   [
+    "Random regular graph|Random d-regular graph",
+    3
+   ],
+   [
+    "Random cubic graph|Random 3-regular graph",
+    5
+   ],
+   [
+    "Random dot product graph|RDPG",
+    4
+   ],
+   [
+    "Stochastic Kronecker graph|Kronecker graph|SKG|Kronecker random graph",
+    4
+   ],
+   [
+    "R-MAT|Recursive matrix model|Graph500 generator",
+    4
+   ],
+   [
+    "Random hyperbolic graph|RHG|Hyperbolic random graph",
+    4
+   ],
+   [
+    "Geometric inhomogeneous random graph|GIRG",
+    5
+   ],
+   [
+    "Rank-1 inhomogeneous random graph|Inhomogeneous random graph|Soft random graph",
+    5
+   ],
+   [
+    "Norros–Reittu model|Norros Reittu",
+    5
+   ],
+   [
+    "Exponential random graph model|ERGM|p star model|p* model|Exponential family random graph",
+    3
+   ],
+   [
+    "Holme–Kim model|Holme Kim|Holme-Kim growing network",
+    5
+   ],
+   [
+    "Price model|Price's model|Cumulative advantage model|Price model of citation networks",
+    4
+   ],
+   [
+    "Waxman model|Waxman graph",
+    4
+   ],
+   [
+    "Kleinberg model|Kleinberg small-world model|Navigable small world model",
+    4
+   ],
+   [
+    "Newman–Watts model|Newman Watts|NW model|Newman-Watts-Strogatz model",
+    4
+   ],
+   [
+    "Lancichinetti–Fortunato–Radicchi benchmark|LFR benchmark|LFR graph|LFR model",
+    5
+   ],
+   [
+    "Girvan–Newman benchmark|GN benchmark|Girvan Newman model",
+    5
+   ],
+   [
+    "Copying model|Kumar copying model|Kleinberg copying model",
+    5
+   ],
+   [
+    "Forest fire model|Leskovec forest fire model",
+    5
+   ],
+   [
+    "Bollobás–Riordan model",
+    5
+   ],
+   [
+    "Random intersection graph|RIG model|Random intersection graph model",
+    5
+   ],
+   [
+    "Random k-out graph|k-out graph",
+    5
+   ],
+   [
+    "Random recursive tree|Recursive tree model|Random recursive tree model",
+    4
+   ],
+   [
+    "Random labelled tree|Cayley tree|Uniform random tree|Random tree model",
+    4
+   ],
+   [
+    "Galton–Watson tree|Galton Watson process|Galton-Watson branching process|Branching process",
+    3
+   ],
+   [
+    "Random cluster model|FK model|Fortuin–Kasteleyn model",
+    4
+   ],
+   [
+    "Bernoulli percolation|Bond percolation|Site percolation",
+    3
+   ],
+   [
+    "Degree-corrected stochastic block model|DC-SBM|Degree corrected SBM",
+    4
+   ],
+   [
+    "Mixed membership stochastic block model|MMSBM|Mixed-membership SBM",
+    5
+   ],
+   [
+    "Random bipartite graph|Bipartite random graph",
+    4
+   ],
+   [
+    "Random uniform hypergraph|Random hypergraph|Hypergraph random model",
+    5
+   ],
+   [
+    "Poisson random graph|Poisson graph|Poisson random graph model",
+    5
+   ],
+   [
+    "Stochastic actor-oriented model|SAOM|Actor-oriented model|SIENA model|RSiena model",
+    5
+   ],
+   [
+    "Affiliation graph model|AGM|Community affiliation model",
+    5
+   ],
+   [
+    "Multiplicative attribute graph|MAG model|MAG",
+    5
+   ],
+   [
+    "Fitness model|Bianconi–Barabási model",
+    5
+   ],
+   [
+    "Duplication–divergence model|Duplication model",
+    4
+   ],
+   [
+    "Vertex copying model|Vertex copying",
+    5
+   ],
+   [
+    "Preferential attachment with aging|Aging model|Aging preferential attachment",
+    5
+   ],
+   [
+    "Nonlinear preferential attachment|Krapivsky–Redner model",
+    5
+   ],
+   [
+    "Latent space model|Hoff latent space model|Latent position model",
+    4
+   ],
+   [
+    "Hidden variable model|Hidden variable graph|Hidden variable network model",
+    4
+   ],
+   [
+    "Hierarchical configuration model|HCM",
+    5
+   ],
+   [
+    "Random threshold graph|Threshold graph|Threshold graph model",
+    5
+   ],
+   [
+    "Random interval graph|Interval graph model",
+    5
+   ],
+   [
+    "Random permutation graph|Permutation graph model",
+    5
+   ],
+   [
+    "Random chordal graph|Chordal graph model",
+    5
+   ],
+   [
+    "Random planar graph|Planar random graph",
+    5
+   ],
+   [
+    "Random Delaunay graph|Delaunay random graph",
+    5
+   ],
+   [
+    "Random Voronoi graph|Voronoi random graph",
+    5
+   ],
+   [
+    "Soft random geometric graph|Soft RGG",
+    5
+   ],
+   [
+    "Random Apollonian network|Apollonian network",
+    5
+   ],
+   [
+    "Pólya urn graph|Polya urn model",
+    5
+   ],
+   [
+    "Activity-driven model|Activity driven network|Temporal activity-driven network",
+    5
+   ],
+   [
+    "Beta model|β-model|Dyadic model",
+    5
+   ],
+   [
+    "p1 model|Holland–Leinhardt p1 model|Holland Leinhardt p1",
+    5
+   ],
+   [
+    "Random Boolean network|RBN|Kauffman network",
+    5
+   ],
+   [
+    "Dorogovtsev–Mendes–Samukhin model|DMS model",
+    5
+   ],
+   [
+    "Uniform random graph model|Uniform random graph",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a version control system",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Git",
+    1
+   ],
+   [
+    "Subversion|SVN|Apache Subversion",
+    1
+   ],
+   [
+    "Mercurial|hg",
+    1
+   ],
+   [
+    "CVS|Concurrent Versions System|Concurrent Versions System (CVS)",
+    1
+   ],
+   [
+    "Perforce|Helix Core|P4|Perforce Helix|Perforce Helix Core",
+    2
+   ],
+   [
+    "Team Foundation Version Control|TFVC|Team Foundation Server|TFS",
+    2
+   ],
+   [
+    "Bazaar|bzr|Bazaar VCS",
+    3
+   ],
+   [
+    "Darcs|darcs VCS",
+    3
+   ],
+   [
+    "Fossil|Fossil SCM|Fossil VCS",
+    3
+   ],
+   [
+    "Pijul|Pijul VCS",
+    4
+   ],
+   [
+    "Monotone|mtn|Monotone VCS",
+    4
+   ],
+   [
+    "GNU Arch|tla|GNU arch VCS|Arch VCS",
+    4
+   ],
+   [
+    "BitKeeper|BK",
+    4
+   ],
+   [
+    "ClearCase|IBM Rational ClearCase|Rational ClearCase",
+    3
+   ],
+   [
+    "Plastic SCM|Plastic|Codice Plastic SCM",
+    4
+   ],
+   [
+    "Visual SourceSafe|VSS|SourceSafe|Microsoft Visual SourceSafe",
+    3
+   ],
+   [
+    "StarTeam|Borland StarTeam",
+    4
+   ],
+   [
+    "Surround SCM|Surround",
+    4
+   ],
+   [
+    "Veracity|Veracity VCS",
+    5
+   ],
+   [
+    "Sapling|Sapling SCM|Meta Sapling",
+    4
+   ],
+   [
+    "Jujutsu|jj|Jujutsu VCS",
+    4
+   ],
+   [
+    "RCS|Revision Control System|GNU RCS",
+    4
+   ],
+   [
+    "SCCS|Source Code Control System",
+    5
+   ],
+   [
+    "Aegis|Aegis VCS",
+    5
+   ],
+   [
+    "Codeville|Codeville VCS",
+    5
+   ],
+   [
+    "Vesta|Vesta SCM",
+    5
+   ],
+   [
+    "AccuRev",
+    4
+   ],
+   [
+    "Telelogic Synergy|Synergy|IBM Synergy",
+    5
+   ],
+   [
+    "PVCS|Merant PVCS|Intersolv PVCS|Serena PVCS",
+    4
+   ],
+   [
+    "Continuus|Continuus CM",
+    5
+   ],
+   [
+    "Gitless|Gitless VCS",
+    5
+   ],
+   [
+    "Breezy|Breezy VCS",
+    5
+   ],
+   [
+    "DVC|Data Version Control|DVC data versioning",
+    3
+   ],
+   [
+    "MKS Source Integrity|MKS SI|MKS Integrity",
+    5
+   ],
+   [
+    "CA Harvest|Harvest SCM|Harvest",
+    5
+   ],
+   [
+    "Rational Team Concert|RTC|IBM Rational Team Concert",
+    4
+   ],
+   [
+    "CVSNT|cvsnt VCS",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a cloud platform or cloud service",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Amazon Web Services|AWS|Amazon AWS",
+    1
+   ],
+   [
+    "Microsoft Azure|Azure|Windows Azure",
+    1
+   ],
+   [
+    "Google Cloud Platform|GCP|Google Cloud|Google Cloud Platform (GCP)",
+    1
+   ],
+   [
+    "IBM Cloud|IBM Bluemix|Bluemix|IBM SoftLayer|SoftLayer",
+    3
+   ],
+   [
+    "Oracle Cloud|OCI|Oracle Cloud Infrastructure|Oracle Cloud Platform",
+    2
+   ],
+   [
+    "Alibaba Cloud|Aliyun",
+    2
+   ],
+   [
+    "Tencent Cloud|Tencent Cloud Platform",
+    3
+   ],
+   [
+    "Huawei Cloud|Huawei Cloud Platform",
+    3
+   ],
+   [
+    "DigitalOcean|DO",
+    2
+   ],
+   [
+    "Linode|Akamai Cloud|Akamai Connected Cloud",
+    3
+   ],
+   [
+    "Vultr|Vultr Cloud",
+    4
+   ],
+   [
+    "Hetzner|Hetzner Cloud",
+    3
+   ],
+   [
+    "OVHcloud|OVH",
+    3
+   ],
+   [
+    "Rackspace|Rackspace Cloud",
+    3
+   ],
+   [
+    "Heroku|Salesforce Heroku",
+    2
+   ],
+   [
+    "Netlify|Netlify Edge",
+    3
+   ],
+   [
+    "Vercel|ZEIT|Zeit Now",
+    3
+   ],
+   [
+    "Cloudflare|Cloudflare Workers|CF",
+    2
+   ],
+   [
+    "Fly.io|Fly",
+    4
+   ],
+   [
+    "Render|Render.com|Render cloud",
+    4
+   ],
+   [
+    "Railway|Railway.app",
+    4
+   ],
+   [
+    "Google App Engine|GAE|App Engine",
+    3
+   ],
+   [
+    "Google Cloud Run|Cloud Run",
+    4
+   ],
+   [
+    "Google Compute Engine|GCE|Compute Engine",
+    4
+   ],
+   [
+    "Google Kubernetes Engine|GKE",
+    3
+   ],
+   [
+    "Amazon EC2|EC2|Elastic Compute Cloud",
+    2
+   ],
+   [
+    "Amazon S3|S3|Simple Storage Service",
+    2
+   ],
+   [
+    "AWS Lambda|Lambda|Lambda functions",
+    2
+   ],
+   [
+    "Amazon DynamoDB|DynamoDB|Dynamo",
+    3
+   ],
+   [
+    "Amazon RDS|RDS|Relational Database Service",
+    3
+   ],
+   [
+    "Amazon CloudFront|CloudFront",
+    3
+   ],
+   [
+    "Amazon Route 53|Route 53",
+    3
+   ],
+   [
+    "Amazon SQS|SQS|Simple Queue Service",
+    3
+   ],
+   [
+    "Amazon SNS|SNS|Simple Notification Service",
+    3
+   ],
+   [
+    "Amazon EKS|EKS|Elastic Kubernetes Service",
+    3
+   ],
+   [
+    "Amazon ECS|ECS|Elastic Container Service",
+    3
+   ],
+   [
+    "AWS Fargate|Fargate",
+    3
+   ],
+   [
+    "Amazon Lightsail|Lightsail",
+    4
+   ],
+   [
+    "Amazon Aurora|Aurora|Aurora DB",
+    3
+   ],
+   [
+    "Amazon Redshift|Redshift",
+    3
+   ],
+   [
+    "Amazon Kinesis|Kinesis",
+    4
+   ],
+   [
+    "Amazon S3 Glacier|Glacier|S3 Glacier",
+    3
+   ],
+   [
+    "Amazon EBS|EBS|Elastic Block Store",
+    4
+   ],
+   [
+    "Amazon EFS|Elastic File System|AWS EFS",
+    4
+   ],
+   [
+    "AWS IAM|IAM|Identity and Access Management",
+    4
+   ],
+   [
+    "Amazon Cognito|Cognito",
+    4
+   ],
+   [
+    "Amazon API Gateway|API Gateway",
+    4
+   ],
+   [
+    "AWS Elastic Beanstalk|Elastic Beanstalk|Beanstalk",
+    4
+   ],
+   [
+    "AWS Cloud9|Cloud9",
+    5
+   ],
+   [
+    "Amazon SageMaker|SageMaker",
+    4
+   ],
+   [
+    "Amazon Bedrock|Bedrock",
+    4
+   ],
+   [
+    "Amazon CloudWatch|CloudWatch",
+    3
+   ],
+   [
+    "AWS CloudFormation|CloudFormation|CFN",
+    4
+   ],
+   [
+    "AWS Outposts|Outposts",
+    5
+   ],
+   [
+    "AWS Snowball|Snowball",
+    5
+   ],
+   [
+    "Amazon Athena|Athena",
+    4
+   ],
+   [
+    "Amazon EMR|EMR|Elastic MapReduce",
+    4
+   ],
+   [
+    "AWS Glue|Glue",
+    4
+   ],
+   [
+    "Amazon OpenSearch Service|Amazon Elasticsearch Service|OpenSearch Service",
+    4
+   ],
+   [
+    "Amazon ElastiCache|ElastiCache",
+    4
+   ],
+   [
+    "Amazon MQ",
+    5
+   ],
+   [
+    "Amazon Cloud Directory|Cloud Directory",
+    5
+   ],
+   [
+    "Amazon SimpleDB|SimpleDB|SDB",
+    5
+   ],
+   [
+    "AWS Amplify|Amplify",
+    4
+   ],
+   [
+    "AWS Step Functions|Step Functions",
+    4
+   ],
+   [
+    "AWS App Runner|App Runner",
+    5
+   ],
+   [
+    "AWS Batch|Batch",
+    5
+   ],
+   [
+    "AWS Greengrass|Greengrass",
+    5
+   ],
+   [
+    "AWS IoT Core|IoT Core",
+    4
+   ],
+   [
+    "AWS Organizations|Organizations",
+    5
+   ],
+   [
+    "AWS Config|AWS Config service",
+    5
+   ],
+   [
+    "AWS Secrets Manager|Secrets Manager",
+    4
+   ],
+   [
+    "AWS KMS|KMS|Key Management Service",
+    4
+   ],
+   [
+    "AWS CloudTrail|CloudTrail",
+    4
+   ],
+   [
+    "AWS Global Accelerator|Global Accelerator",
+    5
+   ],
+   [
+    "AWS Direct Connect|Direct Connect",
+    5
+   ],
+   [
+    "AWS Ground Station|Ground Station",
+    5
+   ],
+   [
+    "AWS RoboMaker|RoboMaker",
+    5
+   ],
+   [
+    "Azure Blob Storage|Blob Storage|Azure Storage",
+    3
+   ],
+   [
+    "Azure Functions|Azure Function App",
+    3
+   ],
+   [
+    "Azure Kubernetes Service|AKS",
+    3
+   ],
+   [
+    "Azure SQL Database|Azure SQL|SQL Azure",
+    3
+   ],
+   [
+    "Azure Cosmos DB|Cosmos DB",
+    3
+   ],
+   [
+    "Azure DevOps|Azure Pipelines|VSTS|Visual Studio Team Services",
+    3
+   ],
+   [
+    "Microsoft Entra ID|Azure Active Directory|Azure AD|AAD|Entra ID",
+    3
+   ],
+   [
+    "Azure App Service|App Service",
+    4
+   ],
+   [
+    "Azure Service Bus|Service Bus",
+    4
+   ],
+   [
+    "Azure Event Hubs|Event Hubs",
+    4
+   ],
+   [
+    "Azure Logic Apps|Logic Apps",
+    4
+   ],
+   [
+    "Azure Machine Learning|Azure ML",
+    4
+   ],
+   [
+    "Azure Stack Hub|Azure Stack",
+    4
+   ],
+   [
+    "Azure Synapse Analytics|Azure Synapse|Synapse Analytics",
+    4
+   ],
+   [
+    "Azure Cloud Services|Cloud Services",
+    4
+   ],
+   [
+    "Azure Container Instances|ACI",
+    4
+   ],
+   [
+    "Azure Resource Manager|ARM",
+    4
+   ],
+   [
+    "Azure Front Door|Front Door",
+    5
+   ],
+   [
+    "Azure Table Storage|Table Storage",
+    5
+   ],
+   [
+    "Azure Data Lake Storage|ADLS|Azure Data Lake",
+    4
+   ],
+   [
+    "Google BigQuery|BigQuery",
+    3
+   ],
+   [
+    "Google Cloud Storage|GCS",
+    3
+   ],
+   [
+    "Google Cloud Functions|Cloud Functions",
+    3
+   ],
+   [
+    "Google Cloud Spanner|Cloud Spanner|Spanner",
+    4
+   ],
+   [
+    "Google Cloud Bigtable|Bigtable|Cloud Bigtable",
+    3
+   ],
+   [
+    "Google Cloud Firestore|Cloud Firestore|Firestore",
+    3
+   ],
+   [
+    "Firebase|Google Firebase",
+    2
+   ],
+   [
+    "Google Cloud Pub/Sub|Pub/Sub|Cloud Pub/Sub",
+    4
+   ],
+   [
+    "Google Cloud SQL|Cloud SQL",
+    4
+   ],
+   [
+    "Google Cloud Dataflow|Cloud Dataflow|Dataflow",
+    4
+   ],
+   [
+    "Google Cloud Dataproc|Dataproc",
+    5
+   ],
+   [
+    "Google Vertex AI|Vertex AI",
+    4
+   ],
+   [
+    "Google Colab|Colaboratory|Colab",
+    3
+   ],
+   [
+    "Google Drive|Drive",
+    2
+   ],
+   [
+    "Google Workspace|G Suite|Google Apps",
+    3
+   ],
+   [
+    "Google Cloud Endpoints|Cloud Endpoints",
+    5
+   ],
+   [
+    "Google Anthos|Anthos",
+    5
+   ],
+   [
+    "Google Cloud Load Balancing|Cloud Load Balancing",
+    5
+   ],
+   [
+    "Google Cloud Build|Cloud Build",
+    4
+   ],
+   [
+    "Google Cloud Source Repositories|Cloud Source Repositories",
+    5
+   ],
+   [
+    "Google Container Registry|GCR",
+    4
+   ],
+   [
+    "Google Artifact Registry|Artifact Registry",
+    5
+   ],
+   [
+    "Google Cloud Shell|Cloud Shell",
+    4
+   ],
+   [
+    "Google Cloud Armor|Cloud Armor",
+    5
+   ],
+   [
+    "Google Cloud IAM|Cloud IAM",
+    4
+   ],
+   [
+    "Google Cloud Memorystore|Memorystore",
+    5
+   ],
+   [
+    "Dropbox|Dropbox Cloud",
+    2
+   ],
+   [
+    "Box|Box.com|Box Inc",
+    2
+   ],
+   [
+    "Microsoft OneDrive|OneDrive",
+    2
+   ],
+   [
+    "iCloud|iCloud Drive|Apple iCloud",
+    2
+   ],
+   [
+    "Microsoft 365|Office 365|O365|Microsoft Office 365",
+    2
+   ],
+   [
+    "Microsoft SharePoint|SharePoint|SharePoint Online",
+    3
+   ],
+   [
+    "Microsoft Teams|Teams|MS Teams",
+    3
+   ],
+   [
+    "Salesforce|Salesforce.com|Salesforce CRM",
+    2
+   ],
+   [
+    "ServiceNow|Now Platform",
+    4
+   ],
+   [
+    "Workday|Workday HCM",
+    4
+   ],
+   [
+    "Slack|Slack cloud",
+    2
+   ],
+   [
+    "Snowflake|Snowflake Data Cloud|Snowflake Cloud Data Platform",
+    3
+   ],
+   [
+    "Databricks|Databricks Lakehouse",
+    3
+   ],
+   [
+    "Confluent Cloud|Confluent",
+    4
+   ],
+   [
+    "MongoDB Atlas|Atlas|MongoDB Cloud",
+    3
+   ],
+   [
+    "Redis Cloud|Redis Enterprise Cloud|Redis Labs",
+    4
+   ],
+   [
+    "Elastic Cloud|Elasticsearch Service",
+    4
+   ],
+   [
+    "Couchbase Capella|Capella",
+    5
+   ],
+   [
+    "PlanetScale|PlanetScale DB",
+    4
+   ],
+   [
+    "CockroachDB Cloud|Cockroach Cloud",
+    5
+   ],
+   [
+    "Neon|Neon Postgres",
+    4
+   ],
+   [
+    "Supabase|Supabase cloud",
+    4
+   ],
+   [
+    "Backblaze B2|Backblaze|B2 Cloud Storage|Backblaze Cloud Storage",
+    3
+   ],
+   [
+    "Wasabi|Wasabi Hot Cloud Storage",
+    4
+   ],
+   [
+    "Storj|Storj DCS",
+    5
+   ],
+   [
+    "Joyent Triton|Joyent|Triton",
+    5
+   ],
+   [
+    "Scaleway|Scaleway Cloud",
+    4
+   ],
+   [
+    "Exoscale|Exoscale Cloud",
+    5
+   ],
+   [
+    "UpCloud|UpCloud Cloud",
+    5
+   ],
+   [
+    "Kamatera|Kamatera Cloud",
+    5
+   ],
+   [
+    "IONOS|1&1 IONOS|IONOS Cloud",
+    4
+   ],
+   [
+    "Contabo|Contabo VPS",
+    5
+   ],
+   [
+    "Civo|Civo Cloud",
+    5
+   ],
+   [
+    "Platform.sh|Upsun",
+    5
+   ],
+   [
+    "Okteto|Okteto Cloud",
+    5
+   ],
+   [
+    "Pivotal Cloud Foundry|PCF|Cloud Foundry",
+    4
+   ],
+   [
+    "OpenStack",
+    3
+   ],
+   [
+    "Apache CloudStack|CloudStack",
+    4
+   ],
+   [
+    "Eucalyptus|Eucalyptus Cloud",
+    5
+   ],
+   [
+    "OpenNebula",
+    4
+   ],
+   [
+    "Nimbus|Nimbus cloud",
+    5
+   ],
+   [
+    "Proxmox VE|Proxmox|Proxmox Virtual Environment",
+    4
+   ],
+   [
+    "VMware vCloud Director|vCloud Director|vCloud",
+    4
+   ],
+   [
+    "VMware Cloud on AWS|VMware Cloud",
+    5
+   ],
+   [
+    "Fastly|Fastly Compute",
+    4
+   ],
+   [
+    "Bunny.net|BunnyCDN|Bunny",
+    5
+   ],
+   [
+    "Cloudinary|Cloudinary cloud",
+    4
+   ],
+   [
+    "Twilio|Twilio Cloud",
+    4
+   ],
+   [
+    "Okta|Okta Identity Cloud",
+    4
+   ],
+   [
+    "Cloudways|Cloudways cloud",
+    5
+   ],
+   [
+    "Baidu AI Cloud|Baidu Cloud|BCE",
+    5
+   ],
+   [
+    "Yandex Cloud|Yandex",
+    4
+   ],
+   [
+    "Naver Cloud Platform|NCP|Naver Cloud",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a DevOps or container tool",
+  "hint": "Docker, Kubernetes, Terraform...",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Docker|Docker Engine|Docker CE|Moby",
+    1
+   ],
+   [
+    "Kubernetes|K8s|kube",
+    1
+   ],
+   [
+    "Terraform|TF|Terraform Cloud",
+    1
+   ],
+   [
+    "Ansible|AWX|Ansible Tower|Ansible Automation Platform",
+    1
+   ],
+   [
+    "Puppet|Puppet Enterprise|Puppet Labs",
+    2
+   ],
+   [
+    "Chef|Chef Infra|Chef Server",
+    2
+   ],
+   [
+    "SaltStack|Salt|Salt Project",
+    2
+   ],
+   [
+    "Vagrant|HashiCorp Vagrant",
+    2
+   ],
+   [
+    "Packer|HashiCorp Packer",
+    3
+   ],
+   [
+    "Jenkins|Hudson|Jenkins CI",
+    1
+   ],
+   [
+    "GitLab CI|GitLab CI/CD|GitLab Pipelines",
+    2
+   ],
+   [
+    "GitHub Actions|Actions|GH Actions",
+    2
+   ],
+   [
+    "CircleCI|Circle",
+    2
+   ],
+   [
+    "Travis CI|Travis",
+    3
+   ],
+   [
+    "Argo CD|Argo",
+    3
+   ],
+   [
+    "Helm|Helm charts|Helm package manager",
+    2
+   ],
+   [
+    "Podman|Podman engine",
+    2
+   ],
+   [
+    "containerd",
+    3
+   ],
+   [
+    "CRI-O",
+    3
+   ],
+   [
+    "runc|Open Container Initiative runc|OCI runc",
+    3
+   ],
+   [
+    "LXC|Linux Containers",
+    3
+   ],
+   [
+    "LXD|LXD hypervisor",
+    4
+   ],
+   [
+    "Nomad|HashiCorp Nomad",
+    3
+   ],
+   [
+    "Apache Mesos|Mesos|Mesosphere DC/OS|DC/OS",
+    3
+   ],
+   [
+    "Docker Swarm|Swarm|Swarm mode",
+    3
+   ],
+   [
+    "Docker Compose|Compose",
+    2
+   ],
+   [
+    "Consul|HashiCorp Consul",
+    3
+   ],
+   [
+    "HashiCorp Vault|Vault",
+    3
+   ],
+   [
+    "Prometheus|Prometheus monitoring",
+    2
+   ],
+   [
+    "Grafana|Grafana Labs|Grafana dashboards",
+    2
+   ],
+   [
+    "Elastic Stack|ELK|ELK stack|Elasticsearch Logstash Kibana",
+    2
+   ],
+   [
+    "Nagios|Nagios Core",
+    3
+   ],
+   [
+    "Zabbix|Zabbix monitoring",
+    4
+   ],
+   [
+    "Icinga|Icinga 2",
+    4
+   ],
+   [
+    "Datadog|DD|Datadog APM",
+    2
+   ],
+   [
+    "New Relic|NR|New Relic APM",
+    3
+   ],
+   [
+    "Splunk|Splunk Enterprise",
+    3
+   ],
+   [
+    "Sensu|Sensu Go",
+    5
+   ],
+   [
+    "Pulumi|Pulumi IaC",
+    3
+   ],
+   [
+    "Azure Bicep|Bicep",
+    4
+   ],
+   [
+    "Google Cloud Deployment Manager|Deployment Manager",
+    5
+   ],
+   [
+    "Spinnaker|Netflix Spinnaker",
+    4
+   ],
+   [
+    "Tekton|Tekton Pipelines",
+    4
+   ],
+   [
+    "Flux|Flux CD",
+    3
+   ],
+   [
+    "Skaffold|Google Skaffold",
+    4
+   ],
+   [
+    "Kaniko|Google Kaniko",
+    4
+   ],
+   [
+    "Buildah|Buildah tool",
+    4
+   ],
+   [
+    "BuildKit|Docker BuildKit",
+    4
+   ],
+   [
+    "Istio|Istio service mesh",
+    3
+   ],
+   [
+    "Linkerd|Linkerd2|Linkerd service mesh",
+    4
+   ],
+   [
+    "Envoy|Envoy Proxy|Envoy service proxy",
+    3
+   ],
+   [
+    "Traefik|Traefik Proxy",
+    3
+   ],
+   [
+    "Rancher|SUSE Rancher|Rancher Labs",
+    3
+   ],
+   [
+    "OpenShift|Red Hat OpenShift|OKD",
+    3
+   ],
+   [
+    "Kustomize|Kustomize tool",
+    4
+   ],
+   [
+    "Minikube",
+    4
+   ],
+   [
+    "kind|Kubernetes in Docker",
+    5
+   ],
+   [
+    "k3s|Lightweight Kubernetes",
+    4
+   ],
+   [
+    "MicroK8s|Canonical MicroK8s",
+    5
+   ],
+   [
+    "k0s",
+    5
+   ],
+   [
+    "rkt|Rocket|CoreOS rkt",
+    4
+   ],
+   [
+    "Firecracker|AWS Firecracker",
+    4
+   ],
+   [
+    "gVisor|runsc",
+    5
+   ],
+   [
+    "Kata Containers|Kata",
+    5
+   ],
+   [
+    "Singularity|Apptainer|Singularity containers",
+    4
+   ],
+   [
+    "Cloud Native Buildpacks|Buildpacks|CNB|Heroku buildpacks",
+    4
+   ],
+   [
+    "Bazel|Google Bazel|Blaze",
+    4
+   ],
+   [
+    "Concourse|Concourse CI",
+    4
+   ],
+   [
+    "Drone|Drone CI|Harness Drone",
+    4
+   ],
+   [
+    "Buildbot|Buildbot CI",
+    5
+   ],
+   [
+    "Octopus Deploy|Octopus",
+    5
+   ],
+   [
+    "Harness|Harness.io|Harness CD",
+    4
+   ],
+   [
+    "Rundeck|PagerDuty Rundeck",
+    5
+   ],
+   [
+    "Fabric|Python Fabric",
+    5
+   ],
+   [
+    "Capistrano|Cap|Capistrano deploy",
+    5
+   ],
+   [
+    "Cloud Foundry|CF|Cloud Foundry PaaS",
+    4
+   ],
+   [
+    "Dokku|Dokku PaaS",
+    5
+   ],
+   [
+    "CFEngine|cfengine3",
+    4
+   ],
+   [
+    "Rudder|Rudder config",
+    5
+   ],
+   [
+    "Bcfg2|Bcfg2 config",
+    5
+   ],
+   [
+    "Sysdig|Sysdig Secure",
+    4
+   ],
+   [
+    "Falco|Falco runtime security",
+    4
+   ],
+   [
+    "Fluentd|Fluentd logging",
+    4
+   ],
+   [
+    "Fluent Bit",
+    4
+   ],
+   [
+    "Logstash|Logstash ELK",
+    3
+   ],
+   [
+    "Kibana|Kibana UI",
+    4
+   ],
+   [
+    "Jaeger|Jaeger tracing",
+    4
+   ],
+   [
+    "Zipkin|OpenZipkin",
+    4
+   ],
+   [
+    "OpenTelemetry|OTel",
+    3
+   ],
+   [
+    "Thanos|Thanos metrics",
+    5
+   ],
+   [
+    "Cortex|Cortex metrics",
+    5
+   ],
+   [
+    "Grafana Mimir|Mimir",
+    5
+   ],
+   [
+    "Grafana Loki|Loki",
+    4
+   ],
+   [
+    "Grafana Tempo|Tempo",
+    5
+   ],
+   [
+    "HashiCorp Boundary|Boundary",
+    5
+   ],
+   [
+    "HashiCorp Waypoint|Waypoint",
+    5
+   ],
+   [
+    "HashiCorp Serf|Serf",
+    5
+   ],
+   [
+    "Chaos Monkey|Chaos Engineering|Simian Army",
+    4
+   ],
+   [
+    "Gremlin|Gremlin chaos",
+    4
+   ],
+   [
+    "LitmusChaos|Litmus",
+    5
+   ],
+   [
+    "Cloud Custodian|Custodian",
+    5
+   ],
+   [
+    "Velero|Heptio Velero",
+    5
+   ],
+   [
+    "Longhorn|Rancher Longhorn",
+    5
+   ],
+   [
+    "Rook|Rook Ceph",
+    5
+   ],
+   [
+    "Kubeflow|Kubeflow Pipelines",
+    4
+   ],
+   [
+    "Knative|Knative Serving",
+    4
+   ],
+   [
+    "OpenFaaS|OpenFaaS functions",
+    5
+   ],
+   [
+    "Kubeless|Kubeless functions",
+    5
+   ],
+   [
+    "Fission|Fission FaaS",
+    5
+   ],
+   [
+    "Dapr|Distributed Application Runtime|Dapr runtime",
+    4
+   ],
+   [
+    "Crossplane|Crossplane Kubernetes",
+    5
+   ],
+   [
+    "KEDA|Kubernetes Event-driven Autoscaling",
+    5
+   ],
+   [
+    "Cilium|Cilium CNI",
+    4
+   ],
+   [
+    "Calico|Project Calico|Tigera Calico",
+    4
+   ],
+   [
+    "Flannel|Flannel CNI",
+    4
+   ],
+   [
+    "Weave Net|Weaveworks Weave",
+    4
+   ],
+   [
+    "Antrea|VMware Antrea",
+    5
+   ],
+   [
+    "Multus|Multus CNI",
+    5
+   ],
+   [
+    "Ingress NGINX|NGINX Ingress|Nginx Ingress Controller",
+    4
+   ],
+   [
+    "Contour|Heptio Contour|Projectcontour",
+    5
+   ],
+   [
+    "Kong|Kong Gateway|Kong API gateway",
+    3
+   ],
+   [
+    "Gloo|Solo.io Gloo",
+    5
+   ],
+   [
+    "cert-manager|Jetstack cert-manager",
+    4
+   ],
+   [
+    "Sealed Secrets|Bitnami Sealed Secrets",
+    5
+   ],
+   [
+    "Argo Workflows|Argo Rollouts",
+    4
+   ],
+   [
+    "Jenkins X|JX",
+    4
+   ],
+   [
+    "Codefresh|Codefresh CI",
+    5
+   ],
+   [
+    "Semaphore|Semaphore CI",
+    4
+   ],
+   [
+    "Buddy|Buddy.Works",
+    5
+   ],
+   [
+    "Bitbucket Pipelines|Bitbucket CI",
+    4
+   ],
+   [
+    "TeamCity|JetBrains TeamCity|TC",
+    3
+   ],
+   [
+    "Bamboo|Atlassian Bamboo",
+    4
+   ],
+   [
+    "GoCD|Thoughtworks GoCD",
+    5
+   ],
+   [
+    "AppVeyor",
+    4
+   ],
+   [
+    "Cirrus CI|Cirrus",
+    5
+   ],
+   [
+    "Woodpecker CI|Woodpecker",
+    5
+   ],
+   [
+    "Red Hat Quay|Quay|Quay.io",
+    4
+   ],
+   [
+    "Harbor|Harbor registry|VMware Harbor",
+    4
+   ],
+   [
+    "Sonatype Nexus|Nexus|Nexus Repository",
+    3
+   ],
+   [
+    "JFrog Artifactory|Artifactory",
+    3
+   ],
+   [
+    "Docker Hub|Docker Registry|Hub",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Name a file system",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "FAT32|FAT|File Allocation Table",
+    1
+   ],
+   [
+    "ext4|ext4fs|Fourth extended file system",
+    1
+   ],
+   [
+    "NTFS|New Technology File System",
+    1
+   ],
+   [
+    "ZFS|Zettabyte File System|OpenZFS",
+    1
+   ],
+   [
+    "exFAT|Extended FAT",
+    2
+   ],
+   [
+    "APFS|Apple File System",
+    2
+   ],
+   [
+    "HFS+|HFS Plus|Mac OS Extended",
+    2
+   ],
+   [
+    "XFS|SGI XFS|Silicon Graphics XFS",
+    2
+   ],
+   [
+    "Btrfs|B-tree FS|Butter FS|Better FS|B-tree file system",
+    2
+   ],
+   [
+    "ext3|Third extended file system",
+    2
+   ],
+   [
+    "ext2|Second extended file system",
+    3
+   ],
+   [
+    "UFS|Unix File System|UNIX FS|UFS2",
+    3
+   ],
+   [
+    "FFS|Fast File System|BSD Fast File System",
+    3
+   ],
+   [
+    "ReiserFS|Reiser File System|Reiser3",
+    3
+   ],
+   [
+    "Reiser4|ReiserFS 4",
+    4
+   ],
+   [
+    "JFS|IBM JFS|Journaled File System|Journalled File System",
+    3
+   ],
+   [
+    "JFS2|Enhanced Journaled File System|EJFS",
+    4
+   ],
+   [
+    "F2FS|Flash-Friendly File System",
+    4
+   ],
+   [
+    "UDF|Universal Disk Format|UDF filesystem",
+    3
+   ],
+   [
+    "ISO 9660|ISO|CD-ROM filesystem",
+    2
+   ],
+   [
+    "Joliet|Joliet extension",
+    4
+   ],
+   [
+    "Rock Ridge|Rock Ridge extensions",
+    5
+   ],
+   [
+    "HAMMER|HAMMER2|DragonFly HAMMER",
+    5
+   ],
+   [
+    "bcachefs|Bcache filesystem",
+    5
+   ],
+   [
+    "tmpfs|temporary file system",
+    3
+   ],
+   [
+    "procfs|proc filesystem|/proc",
+    3
+   ],
+   [
+    "sysfs|sys filesystem|/sys",
+    4
+   ],
+   [
+    "devfs|device filesystem",
+    4
+   ],
+   [
+    "devtmpfs",
+    5
+   ],
+   [
+    "ramfs|RAM file system",
+    4
+   ],
+   [
+    "OverlayFS|Overlay filesystem|Union mount",
+    3
+   ],
+   [
+    "AUFS|Another Union FS|Advanced multi-layered Unification Filesystem",
+    5
+   ],
+   [
+    "UnionFS|Union File System",
+    5
+   ],
+   [
+    "FUSE|Filesystem in Userspace|FUSE filesystem",
+    3
+   ],
+   [
+    "SSHFS|SSH file system",
+    4
+   ],
+   [
+    "NFS|Network File System|NFSv4|NFSv3",
+    2
+   ],
+   [
+    "SMB|CIFS|SMB/CIFS|Server Message Block|Common Internet File System|SMB2|SMB3",
+    2
+   ],
+   [
+    "Samba|Samba server",
+    4
+   ],
+   [
+    "AFS|Andrew File System|OpenAFS|Andrew FS",
+    4
+   ],
+   [
+    "Coda|Coda file system",
+    5
+   ],
+   [
+    "9P|Plan 9 filesystem|Plan 9 file protocol|9P2000|Plan9 FS",
+    5
+   ],
+   [
+    "Fossil|Plan 9 Fossil|Fossil file system",
+    5
+   ],
+   [
+    "GFS|Google File System|GoogleFS",
+    3
+   ],
+   [
+    "GFS2|Global File System 2|Red Hat GFS2",
+    4
+   ],
+   [
+    "HDFS|Hadoop Distributed File System|Hadoop FS",
+    2
+   ],
+   [
+    "Ceph|CephFS|Ceph file system",
+    3
+   ],
+   [
+    "GlusterFS|Gluster|Gluster file system",
+    3
+   ],
+   [
+    "Lustre|Lustre file system|Lustre FS",
+    4
+   ],
+   [
+    "GPFS|Spectrum Scale|IBM Spectrum Scale|General Parallel File System",
+    4
+   ],
+   [
+    "BeeGFS|FhGFS|Fraunhofer BeeGFS",
+    5
+   ],
+   [
+    "OrangeFS|PVFS2|Parallel Virtual File System|PVFS",
+    5
+   ],
+   [
+    "Panasas|PanFS|Panasas file system",
+    5
+   ],
+   [
+    "MooseFS|MFS",
+    5
+   ],
+   [
+    "LizardFS",
+    5
+   ],
+   [
+    "Quobyte|Quobyte FS",
+    5
+   ],
+   [
+    "OneFS|Isilon OneFS|Dell EMC Isilon",
+    4
+   ],
+   [
+    "WAFL|Write Anywhere File Layout|NetApp WAFL",
+    4
+   ],
+   [
+    "Amazon EFS|Elastic File System|AWS EFS",
+    3
+   ],
+   [
+    "Azure Files|Azure File Storage|Azure File Share",
+    4
+   ],
+   [
+    "Google Filestore|Filestore|Cloud Filestore",
+    4
+   ],
+   [
+    "OCFS2|Oracle Cluster File System 2|Oracle Cluster FS",
+    4
+   ],
+   [
+    "OCFS|Oracle Cluster File System",
+    5
+   ],
+   [
+    "VxFS|Veritas File System|Veritas VxFS|Symantec VxFS",
+    4
+   ],
+   [
+    "AdvFS|Advanced File System|Tru64 AdvFS|Digital AdvFS",
+    5
+   ],
+   [
+    "SGI EFS|Extent File System|Extent FS",
+    5
+   ],
+   [
+    "Minix FS|Minix filesystem|Minix 3 FS",
+    4
+   ],
+   [
+    "Amiga FFS|Amiga Fast File System|AmigaOS FFS",
+    5
+   ],
+   [
+    "ProDOS|Apple ProDOS filesystem|ProDOS FS",
+    4
+   ],
+   [
+    "HPFS|High Performance File System|OS/2 HPFS",
+    4
+   ],
+   [
+    "ReFS|Resilient File System|Microsoft ReFS",
+    3
+   ],
+   [
+    "VFAT|Virtual FAT|Windows FAT",
+    4
+   ],
+   [
+    "CP/M filesystem|CP/M FS",
+    5
+   ],
+   [
+    "RT-11|RT11 file system",
+    5
+   ],
+   [
+    "RSTS/E|RSTS filesystem",
+    5
+   ],
+   [
+    "Files-11|ODS-2|ODS-5",
+    5
+   ],
+   [
+    "Unix V6 filesystem|V6 file system|Sixth Edition filesystem",
+    5
+   ],
+   [
+    "Unix V7 filesystem|V7 FS|Version 7 filesystem",
+    5
+   ],
+   [
+    "NetWare Storage Services|Novell Storage Services|NSS",
+    5
+   ],
+   [
+    "JFFS2|Journaling Flash File System 2|Journalling Flash File System v2",
+    4
+   ],
+   [
+    "YAFFS|Yet Another Flash File System|YAFFS2",
+    4
+   ],
+   [
+    "UBIFS|Unsorted Block Image File System",
+    5
+   ],
+   [
+    "LittleFS",
+    4
+   ],
+   [
+    "SquashFS",
+    3
+   ],
+   [
+    "cramfs|Compressed ROM file system",
+    4
+   ],
+   [
+    "NILFS|NILFS2|New Implementation of a Log-structured FS",
+    5
+   ],
+   [
+    "LogFS|Log-structured file system|LFS",
+    4
+   ],
+   [
+    "WinFS|Windows Future Storage|WinFS database filesystem",
+    5
+   ],
+   [
+    "SeaweedFS|Seaweed|SeaweedFS filesystem",
+    5
+   ],
+   [
+    "JuiceFS",
+    5
+   ],
+   [
+    "Alluxio|Alluxio FS",
+    5
+   ],
+   [
+    "Tahoe-LAFS|Tahoe",
+    5
+   ],
+   [
+    "virtiofs",
+    5
+   ]
+  ]
+ }
+]

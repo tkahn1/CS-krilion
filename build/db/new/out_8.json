@@ -1,0 +1,1138 @@
+[
+ {
+  "q": "Name a software design pattern",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Singleton",
+    1
+   ],
+   [
+    "Factory Method",
+    1
+   ],
+   [
+    "Abstract Factory",
+    1
+   ],
+   [
+    "Observer",
+    1
+   ],
+   [
+    "Strategy",
+    1
+   ],
+   [
+    "Adapter",
+    1
+   ],
+   [
+    "Builder",
+    1
+   ],
+   [
+    "Decorator",
+    1
+   ],
+   [
+    "Facade",
+    1
+   ],
+   [
+    "Proxy",
+    1
+   ],
+   [
+    "Iterator",
+    1
+   ],
+   [
+    "Command",
+    1
+   ],
+   [
+    "Composite",
+    1
+   ],
+   [
+    "Visitor",
+    2
+   ],
+   [
+    "Template Method",
+    2
+   ],
+   [
+    "State",
+    2
+   ],
+   [
+    "Mediator",
+    2
+   ],
+   [
+    "Bridge",
+    2
+   ],
+   [
+    "Prototype",
+    2
+   ],
+   [
+    "Flyweight",
+    2
+   ],
+   [
+    "Memento",
+    2
+   ],
+   [
+    "Chain of Responsibility",
+    2
+   ],
+   [
+    "Interpreter",
+    2
+   ],
+   [
+    "Dependency Injection",
+    2
+   ],
+   [
+    "Repository",
+    2
+   ],
+   [
+    "Unit of Work",
+    3
+   ],
+   [
+    "Service Locator",
+    3
+   ],
+   [
+    "Null Object",
+    3
+   ],
+   [
+    "Object Pool",
+    3
+   ],
+   [
+    "Model View Controller|MVC",
+    3
+   ],
+   [
+    "Model View Presenter|MVP",
+    3
+   ],
+   [
+    "Model View ViewModel|MVVM",
+    3
+   ],
+   [
+    "Active Record",
+    3
+   ],
+   [
+    "Data Mapper",
+    3
+   ],
+   [
+    "Lazy Initialization",
+    3
+   ],
+   [
+    "Double Dispatch",
+    3
+   ],
+   [
+    "Circuit Breaker",
+    3
+   ],
+   [
+    "Bulkhead",
+    3
+   ],
+   [
+    "Retry",
+    4
+   ],
+   [
+    "Saga",
+    4
+   ],
+   [
+    "Transactional Outbox",
+    4
+   ],
+   [
+    "Event Sourcing",
+    4
+   ],
+   [
+    "CQRS|Command Query Responsibility Segregation",
+    4
+   ],
+   [
+    "Publish Subscribe|Pub Sub",
+    4
+   ],
+   [
+    "Read Through Cache",
+    4
+   ],
+   [
+    "Cache Aside",
+    4
+   ],
+   [
+    "Write Behind Cache",
+    4
+   ],
+   [
+    "Front Controller",
+    4
+   ],
+   [
+    "Specification Pattern",
+    4
+   ],
+   [
+    "Identity Map",
+    4
+   ],
+   [
+    "Table Data Gateway",
+    5
+   ],
+   [
+    "Registry",
+    5
+   ],
+   [
+    "Multiton",
+    5
+   ],
+   [
+    "Monostate",
+    5
+   ],
+   [
+    "Reactor",
+    5
+   ],
+   [
+    "Proactor",
+    5
+   ],
+   [
+    "Half Sync Half Async",
+    5
+   ],
+   [
+    "Leader Followers",
+    5
+   ],
+   [
+    "Blackboard",
+    5
+   ],
+   [
+    "Pipes and Filters",
+    5
+   ],
+   [
+    "Microkernel",
+    5
+   ],
+   [
+    "Ports and Adapters|Hexagonal Architecture",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a software license",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "MIT License|MIT|Expat|Expat License",
+    1
+   ],
+   [
+    "Apache License 2.0|Apache 2.0|Apache|Apache License|Apache-2.0|Apache v2|Apache version 2.0",
+    1
+   ],
+   [
+    "GNU GPL v3|GPLv3|GPL|GNU GPL|General Public License|GNU General Public License|GPL 3|GPL-3.0|GPL version 3|GNU General Public License v3|GNU General Public License version 3|GPL-3.0-only|GPL-3.0-or-later|GPL-3.0+",
+    1
+   ],
+   [
+    "GNU GPL v2|GPLv2|GPL 2|GPL-2.0|GPL version 2|GNU General Public License v2|GNU General Public License version 2|GPL-2.0-only|GPL-2.0-or-later|GPL-2.0+",
+    1
+   ],
+   [
+    "BSD 3-Clause|New BSD|BSD|BSD License|Modified BSD|Revised BSD|3-Clause BSD|BSD 3",
+    1
+   ],
+   [
+    "BSD 2-Clause|Simplified BSD|FreeBSD License|2-Clause BSD|BSD 2",
+    1
+   ],
+   [
+    "Mozilla Public License 2.0|MPL 2.0|MPL|Mozilla Public License|Mozilla License|MPLv2",
+    1
+   ],
+   [
+    "GNU AGPL v3|AGPLv3|AGPL|GNU AGPL|Affero GPL|GNU Affero GPL|Affero General Public License|GNU Affero General Public License|AGPL 3|AGPL-3.0|GNU Affero General Public License version 3|AGPL-3.0-only|AGPL-3.0-or-later",
+    1
+   ],
+   [
+    "GNU LGPL v3|LGPLv3|LGPL|GNU LGPL|Lesser GPL|GNU Lesser GPL|Lesser General Public License|GNU Lesser General Public License|LGPL 3|LGPL-3.0|GNU Lesser General Public License version 3|LGPL-3.0-only|LGPL-3.0-or-later",
+    1
+   ],
+   [
+    "ISC License|ISC",
+    2
+   ],
+   [
+    "Unlicense",
+    2
+   ],
+   [
+    "zlib License",
+    2
+   ],
+   [
+    "Boost Software License|BSL 1.0|Boost License|BSL",
+    2
+   ],
+   [
+    "Eclipse Public License 2.0|EPL 2.0|EPL|Eclipse Public License|EPLv2",
+    2
+   ],
+   [
+    "Common Development and Distribution License|CDDL",
+    2
+   ],
+   [
+    "Artistic License 2.0",
+    2
+   ],
+   [
+    "Python Software Foundation License|PSF License",
+    2
+   ],
+   [
+    "Open Software License|OSL",
+    3
+   ],
+   [
+    "Academic Free License|AFL",
+    3
+   ],
+   [
+    "European Union Public Licence|EUPL",
+    3
+   ],
+   [
+    "WTFPL",
+    3
+   ],
+   [
+    "Zero-Clause BSD|0BSD",
+    3
+   ],
+   [
+    "Universal Permissive License|UPL",
+    3
+   ],
+   [
+    "NCSA License",
+    3
+   ],
+   [
+    "Microsoft Public License|MS-PL",
+    3
+   ],
+   [
+    "Microsoft Reciprocal License|MS-RL",
+    4
+   ],
+   [
+    "OpenSSL License",
+    4
+   ],
+   [
+    "PHP License",
+    4
+   ],
+   [
+    "Perl Artistic License",
+    4
+   ],
+   [
+    "PostgreSQL License",
+    4
+   ],
+   [
+    "Q Public License|QPL",
+    4
+   ],
+   [
+    "Sleepycat License",
+    4
+   ],
+   [
+    "CeCILL",
+    4
+   ],
+   [
+    "IPA Font License",
+    5
+   ],
+   [
+    "SIL Open Font License|OFL",
+    5
+   ],
+   [
+    "W3C Software Notice and License",
+    5
+   ],
+   [
+    "Apple Public Source License|APSL",
+    5
+   ],
+   [
+    "CDLA Permissive",
+    5
+   ],
+   [
+    "NASA Open Source Agreement|NOSA",
+    5
+   ],
+   [
+    "Server Side Public License|SSPL",
+    5
+   ],
+   [
+    "Business Source License|BUSL",
+    5
+   ],
+   [
+    "GNU GPL v1|GPLv1|GPL 1|GPL-1.0|GPL version 1|GNU General Public License v1|GNU General Public License version 1|GPL-1.0-only|GPL-1.0-or-later",
+    3
+   ],
+   [
+    "GNU LGPL v2.1|LGPLv2.1|LGPL 2.1|GNU Lesser General Public License v2.1|GNU Lesser General Public License version 2.1|LGPL-2.1-only|LGPL-2.1-or-later",
+    2
+   ],
+   [
+    "GNU LGPL v2|LGPLv2|LGPL 2|LGPL-2.0|GNU Library General Public License|GNU Library General Public License version 2|LGPL-2.0-only|LGPL-2.0-or-later",
+    3
+   ],
+   [
+    "Apache License 1.1|Apache-1.1|Apache v1.1",
+    3
+   ],
+   [
+    "Mozilla Public License 1.1|MPL-1.1|MPLv1.1",
+    3
+   ],
+   [
+    "Eclipse Public License 1.0|EPL-1.0|EPLv1",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Name a command-line shell",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Bash|Bourne Again Shell",
+    1
+   ],
+   [
+    "Zsh|Z Shell",
+    1
+   ],
+   [
+    "Fish|Friendly Interactive Shell",
+    1
+   ],
+   [
+    "PowerShell|pwsh",
+    1
+   ],
+   [
+    "Bourne shell|sh",
+    1
+   ],
+   [
+    "KornShell|ksh",
+    1
+   ],
+   [
+    "C shell|csh",
+    1
+   ],
+   [
+    "tcsh",
+    1
+   ],
+   [
+    "dash|Debian Almquist shell",
+    2
+   ],
+   [
+    "ash|Almquist shell",
+    2
+   ],
+   [
+    "BusyBox ash",
+    2
+   ],
+   [
+    "Windows Command Prompt|cmd.exe",
+    2
+   ],
+   [
+    "Nushell|nu",
+    2
+   ],
+   [
+    "Xonsh",
+    2
+   ],
+   [
+    "Elvish",
+    2
+   ],
+   [
+    "Oil Shell|OSH",
+    3
+   ],
+   [
+    "YSH",
+    3
+   ],
+   [
+    "Ion",
+    3
+   ],
+   [
+    "rc",
+    3
+   ],
+   [
+    "es shell",
+    3
+   ],
+   [
+    "akanga",
+    3
+   ],
+   [
+    "mksh|MirBSD Korn Shell",
+    3
+   ],
+   [
+    "pdksh",
+    4
+   ],
+   [
+    "oksh",
+    4
+   ],
+   [
+    "loksh",
+    4
+   ],
+   [
+    "posh",
+    4
+   ],
+   [
+    "Yash|Yet Another Shell",
+    4
+   ],
+   [
+    "Hush",
+    4
+   ],
+   [
+    "Thompson shell",
+    4
+   ],
+   [
+    "PWB shell",
+    5
+   ],
+   [
+    "Hamilton C shell",
+    5
+   ],
+   [
+    "Ammonite",
+    5
+   ],
+   [
+    "Scsh|Scheme shell",
+    5
+   ],
+   [
+    "Sash|Stand-alone shell",
+    5
+   ],
+   [
+    "Wosh",
+    5
+   ],
+   [
+    "UWIN ksh",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a web browser or browser engine",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Chrome|Google Chrome",
+    1
+   ],
+   [
+    "Firefox|Mozilla Firefox",
+    1
+   ],
+   [
+    "Safari|Apple Safari",
+    1
+   ],
+   [
+    "Microsoft Edge|Edge",
+    1
+   ],
+   [
+    "Opera",
+    1
+   ],
+   [
+    "Internet Explorer|IE",
+    1
+   ],
+   [
+    "Chromium",
+    1
+   ],
+   [
+    "Brave",
+    1
+   ],
+   [
+    "Vivaldi",
+    1
+   ],
+   [
+    "Tor Browser",
+    1
+   ],
+   [
+    "WebKit",
+    1
+   ],
+   [
+    "Blink",
+    1
+   ],
+   [
+    "Gecko",
+    1
+   ],
+   [
+    "Trident",
+    1
+   ],
+   [
+    "EdgeHTML",
+    2
+   ],
+   [
+    "Servo",
+    2
+   ],
+   [
+    "Ladybird",
+    2
+   ],
+   [
+    "Konqueror",
+    2
+   ],
+   [
+    "KHTML",
+    2
+   ],
+   [
+    "Lynx",
+    2
+   ],
+   [
+    "Links",
+    2
+   ],
+   [
+    "ELinks",
+    2
+   ],
+   [
+    "w3m",
+    2
+   ],
+   [
+    "Dillo",
+    2
+   ],
+   [
+    "NetSurf",
+    2
+   ],
+   [
+    "Midori",
+    2
+   ],
+   [
+    "Epiphany|GNOME Web",
+    2
+   ],
+   [
+    "Falkon",
+    3
+   ],
+   [
+    "Qutebrowser",
+    3
+   ],
+   [
+    "Waterfox",
+    3
+   ],
+   [
+    "Pale Moon",
+    3
+   ],
+   [
+    "SeaMonkey",
+    3
+   ],
+   [
+    "LibreWolf",
+    3
+   ],
+   [
+    "Floorp",
+    3
+   ],
+   [
+    "Mullvad Browser",
+    3
+   ],
+   [
+    "DuckDuckGo Browser",
+    3
+   ],
+   [
+    "Samsung Internet",
+    3
+   ],
+   [
+    "UC Browser",
+    3
+   ],
+   [
+    "Yandex Browser",
+    3
+   ],
+   [
+    "Cốc Cốc",
+    3
+   ],
+   [
+    "Aloha Browser",
+    3
+   ],
+   [
+    "Maxthon",
+    4
+   ],
+   [
+    "Netscape Navigator",
+    4
+   ],
+   [
+    "NCSA Mosaic",
+    4
+   ],
+   [
+    "WorldWideWeb|Nexus",
+    4
+   ],
+   [
+    "Galeon",
+    4
+   ],
+   [
+    "Camino",
+    4
+   ],
+   [
+    "Shiira",
+    4
+   ],
+   [
+    "iCab",
+    4
+   ],
+   [
+    "OmniWeb",
+    4
+   ],
+   [
+    "K-Meleon",
+    4
+   ],
+   [
+    "Flock",
+    4
+   ],
+   [
+    "IceCat|GNU IceCat",
+    4
+   ],
+   [
+    "Iceweasel",
+    4
+   ],
+   [
+    "Otter Browser",
+    5
+   ],
+   [
+    "Dooble",
+    5
+   ],
+   [
+    "Basilisk",
+    5
+   ],
+   [
+    "Browsh",
+    5
+   ],
+   [
+    "Ghostery Private Browser",
+    5
+   ],
+   [
+    "Orion Browser",
+    5
+   ],
+   [
+    "Arc Browser",
+    5
+   ],
+   [
+    "Silk|Amazon Silk",
+    5
+   ],
+   [
+    "QtWebEngine",
+    5
+   ],
+   [
+    "Goanna",
+    5
+   ],
+   [
+    "Presto",
+    5
+   ],
+   [
+    "Tasman",
+    5
+   ],
+   [
+    "Textuality|Arena",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name an HTTP status code",
+  "hint": "Number or name.",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "100 Continue|100|Continue",
+    3
+   ],
+   [
+    "101 Switching Protocols|101|Switching Protocols",
+    3
+   ],
+   [
+    "102 Processing|102|Processing",
+    3
+   ],
+   [
+    "103 Early Hints|103|Early Hints",
+    3
+   ],
+   [
+    "200 OK|200|OK",
+    1
+   ],
+   [
+    "201 Created|201|Created",
+    2
+   ],
+   [
+    "202 Accepted|202|Accepted",
+    3
+   ],
+   [
+    "203 Non-Authoritative Information|203|Non-Authoritative Information",
+    3
+   ],
+   [
+    "204 No Content|204|No Content",
+    2
+   ],
+   [
+    "205 Reset Content|205|Reset Content",
+    3
+   ],
+   [
+    "206 Partial Content|206|Partial Content",
+    3
+   ],
+   [
+    "207 Multi-Status|207|Multi-Status",
+    3
+   ],
+   [
+    "208 Already Reported|208|Already Reported",
+    3
+   ],
+   [
+    "226 IM Used|226|IM Used",
+    4
+   ],
+   [
+    "300 Multiple Choices|300|Multiple Choices",
+    3
+   ],
+   [
+    "301 Moved Permanently|301|Moved Permanently",
+    1
+   ],
+   [
+    "302 Found|302|Found",
+    2
+   ],
+   [
+    "303 See Other|303|See Other",
+    3
+   ],
+   [
+    "304 Not Modified|304|Not Modified",
+    2
+   ],
+   [
+    "305 Use Proxy|305|Use Proxy",
+    3
+   ],
+   [
+    "307 Temporary Redirect|307|Temporary Redirect",
+    3
+   ],
+   [
+    "308 Permanent Redirect|308|Permanent Redirect",
+    3
+   ],
+   [
+    "400 Bad Request|400|Bad Request",
+    1
+   ],
+   [
+    "401 Unauthorized|401|Unauthorized",
+    1
+   ],
+   [
+    "402 Payment Required|402|Payment Required",
+    3
+   ],
+   [
+    "403 Forbidden|403|Forbidden",
+    1
+   ],
+   [
+    "404 Not Found|404|Not Found",
+    1
+   ],
+   [
+    "405 Method Not Allowed|405|Method Not Allowed",
+    2
+   ],
+   [
+    "406 Not Acceptable|406|Not Acceptable",
+    3
+   ],
+   [
+    "407 Proxy Authentication Required|407|Proxy Authentication Required",
+    3
+   ],
+   [
+    "408 Request Timeout|408|Request Timeout",
+    3
+   ],
+   [
+    "409 Conflict|409|Conflict",
+    3
+   ],
+   [
+    "410 Gone|410|Gone",
+    3
+   ],
+   [
+    "411 Length Required|411|Length Required",
+    3
+   ],
+   [
+    "412 Precondition Failed|412|Precondition Failed",
+    3
+   ],
+   [
+    "413 Content Too Large|413|Content Too Large",
+    3
+   ],
+   [
+    "414 URI Too Long|414|URI Too Long",
+    3
+   ],
+   [
+    "415 Unsupported Media Type|415|Unsupported Media Type",
+    3
+   ],
+   [
+    "416 Range Not Satisfiable|416|Range Not Satisfiable",
+    3
+   ],
+   [
+    "417 Expectation Failed|417|Expectation Failed",
+    3
+   ],
+   [
+    "418 I'm a Teapot|418|I'm a Teapot",
+    1
+   ],
+   [
+    "421 Misdirected Request|421|Misdirected Request",
+    4
+   ],
+   [
+    "422 Unprocessable Content|422|Unprocessable Content",
+    4
+   ],
+   [
+    "423 Locked|423|Locked",
+    4
+   ],
+   [
+    "424 Failed Dependency|424|Failed Dependency",
+    4
+   ],
+   [
+    "425 Too Early|425|Too Early",
+    4
+   ],
+   [
+    "426 Upgrade Required|426|Upgrade Required",
+    4
+   ],
+   [
+    "428 Precondition Required|428|Precondition Required",
+    4
+   ],
+   [
+    "429 Too Many Requests|429|Too Many Requests",
+    2
+   ],
+   [
+    "431 Request Header Fields Too Large|431|Request Header Fields Too Large",
+    4
+   ],
+   [
+    "451 Unavailable For Legal Reasons|451|Unavailable For Legal Reasons",
+    4
+   ],
+   [
+    "500 Internal Server Error|500|Internal Server Error",
+    1
+   ],
+   [
+    "501 Not Implemented|501|Not Implemented",
+    4
+   ],
+   [
+    "502 Bad Gateway|502|Bad Gateway",
+    2
+   ],
+   [
+    "503 Service Unavailable|503|Service Unavailable",
+    2
+   ],
+   [
+    "504 Gateway Timeout|504|Gateway Timeout",
+    2
+   ],
+   [
+    "505 HTTP Version Not Supported|505|HTTP Version Not Supported",
+    4
+   ],
+   [
+    "506 Variant Also Negotiates|506|Variant Also Negotiates",
+    4
+   ],
+   [
+    "507 Insufficient Storage|507|Insufficient Storage",
+    4
+   ],
+   [
+    "508 Loop Detected|508|Loop Detected",
+    4
+   ],
+   [
+    "510 Not Extended|510|Not Extended",
+    4
+   ],
+   [
+    "511 Network Authentication Required|511|Network Authentication Required",
+    4
+   ]
+  ]
+ }
+]

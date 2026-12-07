@@ -1,0 +1,3310 @@
+[
+ {
+  "q": "Name an HTTP request or response header",
+  "hint": "Headers carry metadata in HTTP messages.",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Content-Type|MIME type header",
+    1
+   ],
+   [
+    "Content-Length",
+    1
+   ],
+   [
+    "Authorization|Auth header",
+    1
+   ],
+   [
+    "Accept",
+    1
+   ],
+   [
+    "Host",
+    1
+   ],
+   [
+    "User-Agent|UA",
+    1
+   ],
+   [
+    "Cookie|Cookie header",
+    1
+   ],
+   [
+    "Set-Cookie",
+    1
+   ],
+   [
+    "Cache-Control",
+    1
+   ],
+   [
+    "Location",
+    1
+   ],
+   [
+    "Referer|Referrer header",
+    2
+   ],
+   [
+    "Origin|Origin header",
+    2
+   ],
+   [
+    "ETag|Entity tag",
+    2
+   ],
+   [
+    "If-None-Match",
+    2
+   ],
+   [
+    "Last-Modified",
+    2
+   ],
+   [
+    "If-Modified-Since",
+    2
+   ],
+   [
+    "Content-Encoding",
+    2
+   ],
+   [
+    "Accept-Encoding",
+    2
+   ],
+   [
+    "Accept-Language",
+    2
+   ],
+   [
+    "Connection",
+    2
+   ],
+   [
+    "Access-Control-Allow-Origin|ACAO",
+    3
+   ],
+   [
+    "Access-Control-Allow-Methods",
+    3
+   ],
+   [
+    "Access-Control-Allow-Headers",
+    3
+   ],
+   [
+    "Access-Control-Expose-Headers",
+    3
+   ],
+   [
+    "Access-Control-Allow-Credentials",
+    3
+   ],
+   [
+    "Vary",
+    3
+   ],
+   [
+    "Forwarded",
+    3
+   ],
+   [
+    "X-Forwarded-For",
+    3
+   ],
+   [
+    "X-Forwarded-Proto",
+    3
+   ],
+   [
+    "X-Request-ID|Request ID header",
+    3
+   ],
+   [
+    "Content-Security-Policy|CSP",
+    4
+   ],
+   [
+    "Strict-Transport-Security|HSTS",
+    4
+   ],
+   [
+    "X-Content-Type-Options",
+    4
+   ],
+   [
+    "X-Frame-Options",
+    4
+   ],
+   [
+    "Cross-Origin-Resource-Policy|CORP",
+    4
+   ],
+   [
+    "Cross-Origin-Opener-Policy|COOP",
+    4
+   ],
+   [
+    "Cross-Origin-Embedder-Policy|COEP",
+    4
+   ],
+   [
+    "Permissions-Policy|Feature-Policy",
+    4
+   ],
+   [
+    "Transfer-Encoding",
+    4
+   ],
+   [
+    "Content-Disposition",
+    4
+   ],
+   [
+    "Sec-Fetch-Site",
+    5
+   ],
+   [
+    "Sec-Fetch-Mode",
+    5
+   ],
+   [
+    "Sec-CH-UA",
+    5
+   ],
+   [
+    "Priority",
+    5
+   ],
+   [
+    "Alt-Svc",
+    5
+   ],
+   [
+    "TE",
+    5
+   ],
+   [
+    "Trailer",
+    5
+   ],
+   [
+    "Want-Digest",
+    5
+   ],
+   [
+    "DNT|Do Not Track header",
+    5
+   ],
+   [
+    "X-DNS-Prefetch-Control",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a component of a URL",
+  "hint": "Think of the parts parsed from a web address.",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Scheme|Protocol",
+    1
+   ],
+   [
+    "Host|Hostname",
+    1
+   ],
+   [
+    "Domain name|Domain",
+    1
+   ],
+   [
+    "Path|URL path",
+    1
+   ],
+   [
+    "Query string|Query",
+    1
+   ],
+   [
+    "Fragment|Fragment identifier|Hash",
+    1
+   ],
+   [
+    "Port|Port number",
+    1
+   ],
+   [
+    "Username",
+    1
+   ],
+   [
+    "Password",
+    1
+   ],
+   [
+    "Authority",
+    1
+   ],
+   [
+    "Origin",
+    2
+   ],
+   [
+    "Userinfo|User information",
+    2
+   ],
+   [
+    "Top-level domain|TLD",
+    2
+   ],
+   [
+    "Second-level domain",
+    2
+   ],
+   [
+    "Subdomain",
+    2
+   ],
+   [
+    "Absolute URL",
+    2
+   ],
+   [
+    "Relative URL",
+    2
+   ],
+   [
+    "Base URL",
+    2
+   ],
+   [
+    "URI|Uniform Resource Identifier",
+    2
+   ],
+   [
+    "Percent-encoding|URL encoding",
+    2
+   ],
+   [
+    "Percent-encoded octet",
+    3
+   ],
+   [
+    "Path segment",
+    3
+   ],
+   [
+    "Matrix parameter",
+    3
+   ],
+   [
+    "Query parameter",
+    3
+   ],
+   [
+    "Empty path",
+    3
+   ],
+   [
+    "Default port",
+    3
+   ],
+   [
+    "IPv4 literal",
+    3
+   ],
+   [
+    "IPv6 literal",
+    3
+   ],
+   [
+    "Internationalized domain name|IDN",
+    3
+   ],
+   [
+    "Punycode",
+    3
+   ],
+   [
+    "Opaque path",
+    4
+   ],
+   [
+    "Hierarchical URL",
+    4
+   ],
+   [
+    "Relative reference",
+    4
+   ],
+   [
+    "Network-path reference|Protocol-relative URL",
+    4
+   ],
+   [
+    "Dot segment",
+    4
+   ],
+   [
+    "URL template",
+    4
+   ],
+   [
+    "URN|Uniform Resource Name",
+    4
+   ],
+   [
+    "Authority component",
+    4
+   ],
+   [
+    "Registered name",
+    4
+   ],
+   [
+    "Zone identifier",
+    4
+   ],
+   [
+    "WHATWG URL",
+    5
+   ],
+   [
+    "IETF URI reference",
+    5
+   ],
+   [
+    "Data URL",
+    5
+   ],
+   [
+    "Blob URL",
+    5
+   ],
+   [
+    "File URL",
+    5
+   ],
+   [
+    "mailto URL",
+    5
+   ],
+   [
+    "JavaScript URL",
+    5
+   ],
+   [
+    "Trailing slash",
+    5
+   ],
+   [
+    "Fragment directive",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name an attribute of an HTTP cookie",
+  "hint": "Name a standard cookie property or attribute.",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Expires",
+    1
+   ],
+   [
+    "Max-Age",
+    1
+   ],
+   [
+    "Domain",
+    1
+   ],
+   [
+    "Path",
+    1
+   ],
+   [
+    "Secure",
+    1
+   ],
+   [
+    "HttpOnly",
+    1
+   ],
+   [
+    "SameSite",
+    1
+   ],
+   [
+    "SameSite=Lax",
+    1
+   ],
+   [
+    "SameSite=Strict",
+    1
+   ],
+   [
+    "SameSite=None",
+    1
+   ],
+   [
+    "Partitioned",
+    2
+   ],
+   [
+    "Priority",
+    2
+   ],
+   [
+    "Cookie name",
+    2
+   ],
+   [
+    "Cookie value",
+    2
+   ],
+   [
+    "Host-only cookie",
+    2
+   ],
+   [
+    "Session cookie",
+    2
+   ],
+   [
+    "Persistent cookie",
+    2
+   ],
+   [
+    "First-party cookie",
+    2
+   ],
+   [
+    "Third-party cookie",
+    2
+   ],
+   [
+    "Cookie prefix",
+    2
+   ],
+   [
+    "__Host- prefix",
+    3
+   ],
+   [
+    "__Secure- prefix",
+    3
+   ],
+   [
+    "SameSite default",
+    3
+   ],
+   [
+    "Cookie scope",
+    3
+   ],
+   [
+    "Cookie expiration",
+    3
+   ],
+   [
+    "Cookie jar",
+    3
+   ],
+   [
+    "Partitioned cookie",
+    3
+   ],
+   [
+    "CHIPS|Cookies Having Independent Partitioned State",
+    3
+   ],
+   [
+    "Cookie tossing",
+    3
+   ],
+   [
+    "Cookie fixation",
+    3
+   ],
+   [
+    "RFC 6265",
+    4
+   ],
+   [
+    "Set-Cookie attribute",
+    4
+   ],
+   [
+    "Cookie header",
+    4
+   ],
+   [
+    "Public suffix restriction",
+    4
+   ],
+   [
+    "Path-match",
+    4
+   ],
+   [
+    "Domain-match",
+    4
+   ],
+   [
+    "Cookie eviction",
+    4
+   ],
+   [
+    "Cookie size limit",
+    4
+   ],
+   [
+    "Third-party cookie blocking",
+    4
+   ],
+   [
+    "Bounce tracking mitigation",
+    4
+   ],
+   [
+    "SameParty attribute",
+    5
+   ],
+   [
+    "Cookie Priority attribute",
+    5
+   ],
+   [
+    "First-Party Sets",
+    5
+   ],
+   [
+    "Related Website Sets",
+    5
+   ],
+   [
+    "Cookie partition key",
+    5
+   ],
+   [
+    "Schemeful Same-Site",
+    5
+   ],
+   [
+    "Lax-allowing-unsafe",
+    5
+   ],
+   [
+    "Cookie Store API",
+    5
+   ],
+   [
+    "Cookie change event",
+    5
+   ],
+   [
+    "Cookie deprecation",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a browser storage API or mechanism",
+  "hint": "Think of client-side data storage available to web pages.",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Cookies",
+    1
+   ],
+   [
+    "localStorage|Local Storage",
+    1
+   ],
+   [
+    "sessionStorage|Session Storage",
+    1
+   ],
+   [
+    "IndexedDB|IDB",
+    1
+   ],
+   [
+    "Cache API",
+    1
+   ],
+   [
+    "HTTP cache",
+    1
+   ],
+   [
+    "Service worker cache",
+    1
+   ],
+   [
+    "Web Storage API",
+    1
+   ],
+   [
+    "File System Access API",
+    1
+   ],
+   [
+    "OPFS|Origin Private File System",
+    1
+   ],
+   [
+    "WebSQL",
+    2
+   ],
+   [
+    "Application cache|AppCache",
+    2
+   ],
+   [
+    "Cache Storage",
+    2
+   ],
+   [
+    "Storage interface",
+    2
+   ],
+   [
+    "Storage Buckets API",
+    2
+   ],
+   [
+    "BroadcastChannel",
+    2
+   ],
+   [
+    "SharedWorker storage",
+    2
+   ],
+   [
+    "File API",
+    2
+   ],
+   [
+    "Origin private file system",
+    2
+   ],
+   [
+    "Storage quota",
+    2
+   ],
+   [
+    "Storage Access API",
+    3
+   ],
+   [
+    "Persistent storage|navigator.storage.persist",
+    3
+   ],
+   [
+    "StorageManager API",
+    3
+   ],
+   [
+    "Partitioned storage",
+    3
+   ],
+   [
+    "Browser profile storage",
+    3
+   ],
+   [
+    "Credential Management API",
+    3
+   ],
+   [
+    "Password manager storage",
+    3
+   ],
+   [
+    "Clipboard API",
+    3
+   ],
+   [
+    "Web Locks API",
+    3
+   ],
+   [
+    "Shared storage API",
+    3
+   ],
+   [
+    "Storage Foundation API",
+    4
+   ],
+   [
+    "File System API",
+    4
+   ],
+   [
+    "Origin storage partition",
+    4
+   ],
+   [
+    "Quota Management API",
+    4
+   ],
+   [
+    "Storage estimate API",
+    4
+   ],
+   [
+    "Storage pressure",
+    4
+   ],
+   [
+    "Cache-Control cache",
+    4
+   ],
+   [
+    "Back-forward cache|bfcache",
+    4
+   ],
+   [
+    "Prerender cache",
+    4
+   ],
+   [
+    "Speculation Rules cache",
+    4
+   ],
+   [
+    "Storage Buckets",
+    5
+   ],
+   [
+    "Durable storage",
+    5
+   ],
+   [
+    "Transient storage",
+    5
+   ],
+   [
+    "Site storage partition",
+    5
+   ],
+   [
+    "Storage key",
+    5
+   ],
+   [
+    "Cookie store",
+    5
+   ],
+   [
+    "Service Worker CacheStorage",
+    5
+   ],
+   [
+    "IndexedDB object store",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a web accessibility concept or standard",
+  "hint": "Give a recognized accessibility guideline, technique, or concept.",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "WCAG|Web Content Accessibility Guidelines",
+    1
+   ],
+   [
+    "ARIA|Accessible Rich Internet Applications",
+    1
+   ],
+   [
+    "Screen reader",
+    1
+   ],
+   [
+    "Keyboard accessibility",
+    1
+   ],
+   [
+    "Alternative text|Alt text",
+    1
+   ],
+   [
+    "Semantic HTML",
+    1
+   ],
+   [
+    "Focus indicator",
+    1
+   ],
+   [
+    "Color contrast",
+    1
+   ],
+   [
+    "Accessible name",
+    1
+   ],
+   [
+    "WAI-ARIA",
+    1
+   ],
+   [
+    "Section 508",
+    2
+   ],
+   [
+    "WebAIM",
+    2
+   ],
+   [
+    "Accessible Rich Internet Applications",
+    2
+   ],
+   [
+    "Landmark role",
+    2
+   ],
+   [
+    "Live region",
+    2
+   ],
+   [
+    "Tab order",
+    2
+   ],
+   [
+    "Skip link|Skip navigation link",
+    2
+   ],
+   [
+    "Captions",
+    2
+   ],
+   [
+    "Audio description",
+    2
+   ],
+   [
+    "Reduced motion",
+    2
+   ],
+   [
+    "WCAG 2.1",
+    3
+   ],
+   [
+    "WCAG 2.2",
+    3
+   ],
+   [
+    "Accessible description",
+    3
+   ],
+   [
+    "Accessible Name and Description Computation|AccName",
+    3
+   ],
+   [
+    "ARIA Authoring Practices Guide|APG",
+    3
+   ],
+   [
+    "Accessible Rich Internet Applications Suite|ARIA suite",
+    3
+   ],
+   [
+    "Focus management",
+    3
+   ],
+   [
+    "Roving tabindex",
+    3
+   ],
+   [
+    "Text resizing",
+    3
+   ],
+   [
+    "Cognitive accessibility",
+    3
+   ],
+   [
+    "EN 301 549",
+    4
+   ],
+   [
+    "PDF/UA",
+    4
+   ],
+   [
+    "ATAG|Authoring Tool Accessibility Guidelines",
+    4
+   ],
+   [
+    "UAAG|User Agent Accessibility Guidelines",
+    4
+   ],
+   [
+    "WAI-ARIA Practices",
+    4
+   ],
+   [
+    "Accessible authentication",
+    4
+   ],
+   [
+    "Pointer cancellation",
+    4
+   ],
+   [
+    "Target size",
+    4
+   ],
+   [
+    "Reflow",
+    4
+   ],
+   [
+    "Status message role",
+    4
+   ],
+   [
+    "WCAG-EM",
+    5
+   ],
+   [
+    "Accessibility Conformance Testing|ACT Rules",
+    5
+   ],
+   [
+    "Accessibility tree",
+    5
+   ],
+   [
+    "Name role value",
+    5
+   ],
+   [
+    "Forced colors mode",
+    5
+   ],
+   [
+    "Braille display",
+    5
+   ],
+   [
+    "Switch access",
+    5
+   ],
+   [
+    "Voice control",
+    5
+   ],
+   [
+    "Dyslexia-friendly design",
+    5
+   ],
+   [
+    "Curb-cut effect",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a web authentication method or standard",
+  "hint": "Think of how websites and APIs establish identity or grant access.",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "OAuth 2.0|OAuth",
+    1
+   ],
+   [
+    "OpenID Connect|OIDC",
+    1
+   ],
+   [
+    "SAML|Security Assertion Markup Language",
+    1
+   ],
+   [
+    "HTTP Basic authentication|Basic auth",
+    1
+   ],
+   [
+    "HTTP Digest authentication|Digest auth",
+    1
+   ],
+   [
+    "Passkey|Passkeys",
+    1
+   ],
+   [
+    "WebAuthn|Web Authentication",
+    1
+   ],
+   [
+    "Multi-factor authentication|MFA",
+    1
+   ],
+   [
+    "Single sign-on|SSO",
+    1
+   ],
+   [
+    "JSON Web Token|JWT",
+    1
+   ],
+   [
+    "TOTP|Time-based One-Time Password",
+    2
+   ],
+   [
+    "HOTP|HMAC-based One-Time Password",
+    2
+   ],
+   [
+    "FIDO2",
+    2
+   ],
+   [
+    "FIDO U2F",
+    2
+   ],
+   [
+    "Client certificate authentication|mTLS authentication",
+    2
+   ],
+   [
+    "API key",
+    2
+   ],
+   [
+    "Bearer token",
+    2
+   ],
+   [
+    "Kerberos",
+    2
+   ],
+   [
+    "LDAP authentication",
+    2
+   ],
+   [
+    "Passwordless authentication",
+    2
+   ],
+   [
+    "SCRAM",
+    3
+   ],
+   [
+    "SPNEGO",
+    3
+   ],
+   [
+    "NTLM",
+    3
+   ],
+   [
+    "Negotiate authentication",
+    3
+   ],
+   [
+    "RADIUS",
+    3
+   ],
+   [
+    "PASETO",
+    3
+   ],
+   [
+    "Macaroon token",
+    3
+   ],
+   [
+    "Device authorization grant",
+    3
+   ],
+   [
+    "Authorization Code flow",
+    3
+   ],
+   [
+    "PKCE|Proof Key for Code Exchange",
+    3
+   ],
+   [
+    "Implicit grant",
+    4
+   ],
+   [
+    "Client Credentials grant",
+    4
+   ],
+   [
+    "Resource Owner Password Credentials grant",
+    4
+   ],
+   [
+    "JWT bearer grant",
+    4
+   ],
+   [
+    "SASL",
+    4
+   ],
+   [
+    "Mutual TLS|mTLS",
+    4
+   ],
+   [
+    "DPoP|Demonstrating Proof of Possession",
+    4
+   ],
+   [
+    "Token Binding",
+    4
+   ],
+   [
+    "OAuth 1.0a",
+    4
+   ],
+   [
+    "X.509 certificate authentication",
+    4
+   ],
+   [
+    "Security Assertion Markup Language 2.0",
+    5
+   ],
+   [
+    "OpenID Connect Core",
+    5
+   ],
+   [
+    "FIDO Client to Authenticator Protocol|CTAP",
+    5
+   ],
+   [
+    "WebAuthn resident credential",
+    5
+   ],
+   [
+    "FIDO Device Onboard",
+    5
+   ],
+   [
+    "SPAKE2",
+    5
+   ],
+   [
+    "OPAQUE password-authenticated key exchange",
+    5
+   ],
+   [
+    "Biscuit token",
+    5
+   ],
+   [
+    "GNAP",
+    5
+   ],
+   [
+    "OAuth 2.1",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a software versioning scheme",
+  "hint": "Give a convention used to label software releases.",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Semantic Versioning|SemVer",
+    1
+   ],
+   [
+    "Calendar Versioning|CalVer",
+    1
+   ],
+   [
+    "Major.Minor.Patch",
+    1
+   ],
+   [
+    "Version number",
+    1
+   ],
+   [
+    "Build number",
+    1
+   ],
+   [
+    "Release candidate|RC",
+    1
+   ],
+   [
+    "Alpha release",
+    1
+   ],
+   [
+    "Beta release",
+    1
+   ],
+   [
+    "Nightly build",
+    1
+   ],
+   [
+    "Rolling release",
+    1
+   ],
+   [
+    "GNU-style versioning",
+    2
+   ],
+   [
+    "Python versioning scheme",
+    2
+   ],
+   [
+    "PEP 440",
+    2
+   ],
+   [
+    "Maven version order",
+    2
+   ],
+   [
+    "Debian versioning",
+    2
+   ],
+   [
+    "Ubuntu versioning",
+    2
+   ],
+   [
+    "Go module versioning",
+    2
+   ],
+   [
+    "Rust crate versioning",
+    2
+   ],
+   [
+    "Android version code",
+    2
+   ],
+   [
+    "Windows build number",
+    2
+   ],
+   [
+    "Four-component versioning",
+    3
+   ],
+   [
+    "Date-based versioning",
+    3
+   ],
+   [
+    "Epoch version",
+    3
+   ],
+   [
+    "Pre-release version",
+    3
+   ],
+   [
+    "Post-release version",
+    3
+   ],
+   [
+    "Development release",
+    3
+   ],
+   [
+    "Snapshot version",
+    3
+   ],
+   [
+    "Long-term support release|LTS release",
+    3
+   ],
+   [
+    "Extended support release|ESR",
+    3
+   ],
+   [
+    "CalVer YYYY.MM",
+    3
+   ],
+   [
+    "Semantic Versioning 2.0.0",
+    4
+   ],
+   [
+    "Zero-based versioning",
+    4
+   ],
+   [
+    "Odd-even versioning",
+    4
+   ],
+   [
+    "Sentinel versioning",
+    4
+   ],
+   [
+    "Marketing version",
+    4
+   ],
+   [
+    "Internal version",
+    4
+   ],
+   [
+    "File version",
+    4
+   ],
+   [
+    "Assembly version",
+    4
+   ],
+   [
+    "API version",
+    4
+   ],
+   [
+    "Schema versioning",
+    4
+   ],
+   [
+    "PEP 440 post release",
+    5
+   ],
+   [
+    "Debian epoch",
+    5
+   ],
+   [
+    "RPM version-release",
+    5
+   ],
+   [
+    "Gentoo versioning",
+    5
+   ],
+   [
+    "Java package versioning",
+    5
+   ],
+   [
+    "RubyGems versioning",
+    5
+   ],
+   [
+    "npm semver range",
+    5
+   ],
+   [
+    "Go pseudo-version",
+    5
+   ],
+   [
+    "Linux kernel versioning",
+    5
+   ],
+   [
+    "Mozilla rapid release cycle",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a software deployment strategy",
+  "hint": "How can a team roll out a software release?",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Blue-green deployment",
+    1
+   ],
+   [
+    "Canary release|Canary deployment",
+    1
+   ],
+   [
+    "Rolling deployment|Rolling update",
+    1
+   ],
+   [
+    "Recreate deployment",
+    1
+   ],
+   [
+    "Feature flag rollout",
+    1
+   ],
+   [
+    "Big bang deployment",
+    1
+   ],
+   [
+    "Phased rollout",
+    1
+   ],
+   [
+    "Shadow deployment",
+    1
+   ],
+   [
+    "A/B deployment",
+    1
+   ],
+   [
+    "Progressive delivery",
+    1
+   ],
+   [
+    "Dark launch",
+    2
+   ],
+   [
+    "Ring deployment",
+    2
+   ],
+   [
+    "Traffic shifting",
+    2
+   ],
+   [
+    "Weighted routing",
+    2
+   ],
+   [
+    "Red-black deployment",
+    2
+   ],
+   [
+    "In-place deployment",
+    2
+   ],
+   [
+    "Immutable deployment",
+    2
+   ],
+   [
+    "Rolling back",
+    2
+   ],
+   [
+    "Zero-downtime deployment",
+    2
+   ],
+   [
+    "Hot deployment",
+    2
+   ],
+   [
+    "Blue-green release",
+    3
+   ],
+   [
+    "Canary analysis",
+    3
+   ],
+   [
+    "Progressive rollout",
+    3
+   ],
+   [
+    "Cell-based rollout",
+    3
+   ],
+   [
+    "Regional rollout",
+    3
+   ],
+   [
+    "Expand-and-contract migration",
+    3
+   ],
+   [
+    "Strangler fig migration",
+    3
+   ],
+   [
+    "Shadow traffic",
+    3
+   ],
+   [
+    "Mirrored traffic",
+    3
+   ],
+   [
+    "Dark traffic",
+    3
+   ],
+   [
+    "GitOps deployment",
+    4
+   ],
+   [
+    "Push-based deployment",
+    4
+   ],
+   [
+    "Pull-based deployment",
+    4
+   ],
+   [
+    "Git-based promotion",
+    4
+   ],
+   [
+    "Continuous deployment",
+    4
+   ],
+   [
+    "Continuous delivery",
+    4
+   ],
+   [
+    "Manual approval gate",
+    4
+   ],
+   [
+    "Recreate strategy",
+    4
+   ],
+   [
+    "Surge deployment",
+    4
+   ],
+   [
+    "Drain-and-replace",
+    4
+   ],
+   [
+    "A/B testing rollout",
+    5
+   ],
+   [
+    "Feature toggle rollout",
+    5
+   ],
+   [
+    "Kill switch rollout",
+    5
+   ],
+   [
+    "Traffic splitting",
+    5
+   ],
+   [
+    "Release train",
+    5
+   ],
+   [
+    "Train-based release",
+    5
+   ],
+   [
+    "Big-bang release",
+    5
+   ],
+   [
+    "Immutable infrastructure rollout",
+    5
+   ],
+   [
+    "Deployment wave",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a source code hosting or code review service",
+  "hint": "Think of a service teams use to host repositories and review changes.",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "GitHub",
+    1
+   ],
+   [
+    "GitLab",
+    1
+   ],
+   [
+    "Bitbucket",
+    1
+   ],
+   [
+    "Gerrit",
+    1
+   ],
+   [
+    "SourceForge",
+    1
+   ],
+   [
+    "Codeberg",
+    1
+   ],
+   [
+    "Azure Repos",
+    1
+   ],
+   [
+    "Gitea",
+    1
+   ],
+   [
+    "Phabricator",
+    1
+   ],
+   [
+    "Launchpad",
+    1
+   ],
+   [
+    "Gitee",
+    2
+   ],
+   [
+    "Gitiles",
+    2
+   ],
+   [
+    "RhodeCode",
+    2
+   ],
+   [
+    "Pagure",
+    2
+   ],
+   [
+    "Savannah",
+    2
+   ],
+   [
+    "GNU Savannah",
+    2
+   ],
+   [
+    "SourceHut|sr.ht",
+    2
+   ],
+   [
+    "GitBucket",
+    2
+   ],
+   [
+    "Forgejo",
+    2
+   ],
+   [
+    "AWS CodeCommit",
+    2
+   ],
+   [
+    "Review Board",
+    3
+   ],
+   [
+    "Crucible",
+    3
+   ],
+   [
+    "Upsource",
+    3
+   ],
+   [
+    "Collaborator",
+    3
+   ],
+   [
+    "Phorge",
+    3
+   ],
+   [
+    "Fossil SCM web interface",
+    3
+   ],
+   [
+    "Google Cloud Source Repositories",
+    3
+   ],
+   [
+    "Beanstalk",
+    3
+   ],
+   [
+    "RhodeCode Enterprise",
+    3
+   ],
+   [
+    "Assembla",
+    3
+   ],
+   [
+    "Kallithea",
+    4
+   ],
+   [
+    "Allura",
+    4
+   ],
+   [
+    "GitPrep",
+    4
+   ],
+   [
+    "Gitweb",
+    4
+   ],
+   [
+    "cgit",
+    4
+   ],
+   [
+    "Gitolite",
+    4
+   ],
+   [
+    "RhodeCode Community Edition",
+    4
+   ],
+   [
+    "Gerrit Code Review",
+    4
+   ],
+   [
+    "Azure DevOps Repos",
+    4
+   ],
+   [
+    "Codeberg.org",
+    4
+   ],
+   [
+    "NotABug.org",
+    5
+   ],
+   [
+    "Pagure.io",
+    5
+   ],
+   [
+    "Radicle",
+    5
+   ],
+   [
+    "OneDev",
+    5
+   ],
+   [
+    "Tuleap",
+    5
+   ],
+   [
+    "Kallithea Code Review",
+    5
+   ],
+   [
+    "GerritHub",
+    5
+   ],
+   [
+    "Review Board",
+    5
+   ],
+   [
+    "GitHub Enterprise",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a package artifact or distribution format",
+  "hint": "Give a file format used to distribute software or libraries.",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    ".deb|Debian package",
+    1
+   ],
+   [
+    ".rpm|RPM Package Manager file",
+    1
+   ],
+   [
+    ".whl|Python wheel",
+    1
+   ],
+   [
+    ".tar.gz|tarball",
+    1
+   ],
+   [
+    ".zip archive",
+    1
+   ],
+   [
+    ".jar|Java archive",
+    1
+   ],
+   [
+    ".war|Web application archive",
+    1
+   ],
+   [
+    ".apk|Android Package Kit",
+    1
+   ],
+   [
+    ".msi|Windows Installer package",
+    1
+   ],
+   [
+    ".dmg|Apple disk image",
+    1
+   ],
+   [
+    ".pkg",
+    2
+   ],
+   [
+    ".AppImage|AppImage",
+    2
+   ],
+   [
+    ".snap|Snap package",
+    2
+   ],
+   [
+    ".flatpak|Flatpak bundle",
+    2
+   ],
+   [
+    ".crate|Rust crate archive",
+    2
+   ],
+   [
+    ".gem|Ruby gem",
+    2
+   ],
+   [
+    ".whl wheel",
+    2
+   ],
+   [
+    ".egg|Python egg",
+    2
+   ],
+   [
+    ".nupkg|NuGet package",
+    2
+   ],
+   [
+    ".vsix|Visual Studio extension",
+    2
+   ],
+   [
+    ".cab|Cabinet file",
+    3
+   ],
+   [
+    ".exe installer",
+    3
+   ],
+   [
+    ".7z archive",
+    3
+   ],
+   [
+    ".tar.xz|XZ tarball",
+    3
+   ],
+   [
+    ".tar.bz2|Bzip2 tarball",
+    3
+   ],
+   [
+    ".tgz|Gzip tarball",
+    3
+   ],
+   [
+    ".conda|Conda package",
+    3
+   ],
+   [
+    ".sif|Singularity image",
+    3
+   ],
+   [
+    ".oci image|OCI artifact",
+    3
+   ],
+   [
+    ".crx|Chrome extension package",
+    3
+   ],
+   [
+    ".deb package",
+    4
+   ],
+   [
+    ".rpm package",
+    4
+   ],
+   [
+    ".aab|Android App Bundle",
+    4
+   ],
+   [
+    ".ipa|iOS App Store package",
+    4
+   ],
+   [
+    ".xcarchive|Xcode archive",
+    4
+   ],
+   [
+    ".appx|Windows app package",
+    4
+   ],
+   [
+    ".msix|MSIX package",
+    4
+   ],
+   [
+    ".ear|Enterprise archive",
+    4
+   ],
+   [
+    ".nar|NAR package",
+    4
+   ],
+   [
+    ".par|Perl archive toolkit",
+    4
+   ],
+   [
+    ".whl universal wheel",
+    5
+   ],
+   [
+    ".conda package",
+    5
+   ],
+   [
+    ".spkg|Sage package",
+    5
+   ],
+   [
+    ".xbps package",
+    5
+   ],
+   [
+    ".apk Alpine package",
+    5
+   ],
+   [
+    ".pisi package",
+    5
+   ],
+   [
+    ".txz Slackware package",
+    5
+   ],
+   [
+    ".pkg.tar.zst|Arch Linux package",
+    5
+   ],
+   [
+    ".dSYM bundle",
+    5
+   ],
+   [
+    ".nupkg NuGet archive",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a web API for browser applications",
+  "hint": "Give a capability exposed to JavaScript running in a browser.",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "DOM API|Document Object Model API",
+    1
+   ],
+   [
+    "Fetch API",
+    1
+   ],
+   [
+    "Geolocation API",
+    1
+   ],
+   [
+    "Web Storage API",
+    1
+   ],
+   [
+    "Canvas API",
+    1
+   ],
+   [
+    "Web Audio API",
+    1
+   ],
+   [
+    "Clipboard API",
+    1
+   ],
+   [
+    "WebSocket API",
+    1
+   ],
+   [
+    "Intersection Observer API",
+    1
+   ],
+   [
+    "Web Workers API",
+    1
+   ],
+   [
+    "Notification API",
+    2
+   ],
+   [
+    "History API",
+    2
+   ],
+   [
+    "Drag and Drop API",
+    2
+   ],
+   [
+    "Web Animations API",
+    2
+   ],
+   [
+    "MediaDevices API",
+    2
+   ],
+   [
+    "WebRTC API",
+    2
+   ],
+   [
+    "Payment Request API",
+    2
+   ],
+   [
+    "Credential Management API",
+    2
+   ],
+   [
+    "Fullscreen API",
+    2
+   ],
+   [
+    "Page Visibility API",
+    2
+   ],
+   [
+    "Resize Observer API",
+    3
+   ],
+   [
+    "Mutation Observer API",
+    3
+   ],
+   [
+    "Performance API",
+    3
+   ],
+   [
+    "Battery Status API",
+    3
+   ],
+   [
+    "Vibration API",
+    3
+   ],
+   [
+    "Gamepad API",
+    3
+   ],
+   [
+    "Web Bluetooth API",
+    3
+   ],
+   [
+    "WebUSB API",
+    3
+   ],
+   [
+    "Web MIDI API",
+    3
+   ],
+   [
+    "Web Serial API",
+    3
+   ],
+   [
+    "WebXR Device API",
+    4
+   ],
+   [
+    "WebGPU API",
+    4
+   ],
+   [
+    "WebGL API",
+    4
+   ],
+   [
+    "WebNN API",
+    4
+   ],
+   [
+    "File System Access API",
+    4
+   ],
+   [
+    "Contact Picker API",
+    4
+   ],
+   [
+    "EyeDropper API",
+    4
+   ],
+   [
+    "Screen Wake Lock API",
+    4
+   ],
+   [
+    "Idle Detection API",
+    4
+   ],
+   [
+    "Web Share API",
+    4
+   ],
+   [
+    "View Transition API",
+    5
+   ],
+   [
+    "Navigation API",
+    5
+   ],
+   [
+    "Popover API",
+    5
+   ],
+   [
+    "Prioritized Task Scheduling API",
+    5
+   ],
+   [
+    "Speculation Rules API",
+    5
+   ],
+   [
+    "Web Locks API",
+    5
+   ],
+   [
+    "Broadcast Channel API",
+    5
+   ],
+   [
+    "Reporting API",
+    5
+   ],
+   [
+    "WebCodecs API",
+    5
+   ],
+   [
+    "WebTransport API",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a software debugging technique",
+  "hint": "Give a concrete way developers locate or diagnose a defect.",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Print debugging|printf debugging",
+    1
+   ],
+   [
+    "Step-through debugging",
+    1
+   ],
+   [
+    "Breakpoint",
+    1
+   ],
+   [
+    "Logging",
+    1
+   ],
+   [
+    "Reproduce the bug",
+    1
+   ],
+   [
+    "Rubber duck debugging",
+    1
+   ],
+   [
+    "Binary search debugging",
+    1
+   ],
+   [
+    "Unit test",
+    1
+   ],
+   [
+    "Stack trace analysis",
+    1
+   ],
+   [
+    "Core dump analysis",
+    1
+   ],
+   [
+    "Delta debugging",
+    2
+   ],
+   [
+    "Bisecting|Git bisect",
+    2
+   ],
+   [
+    "Watchpoint",
+    2
+   ],
+   [
+    "Conditional breakpoint",
+    2
+   ],
+   [
+    "Remote debugging",
+    2
+   ],
+   [
+    "Postmortem debugging",
+    2
+   ],
+   [
+    "Tracing",
+    2
+   ],
+   [
+    "Heap profiling",
+    2
+   ],
+   [
+    "CPU profiling",
+    2
+   ],
+   [
+    "Memory leak detection",
+    2
+   ],
+   [
+    "Time-travel debugging",
+    3
+   ],
+   [
+    "Record and replay debugging",
+    3
+   ],
+   [
+    "Reverse debugging",
+    3
+   ],
+   [
+    "Fault injection",
+    3
+   ],
+   [
+    "Crash dump debugging",
+    3
+   ],
+   [
+    "System call tracing",
+    3
+   ],
+   [
+    "Strace debugging",
+    3
+   ],
+   [
+    "Minidump analysis",
+    3
+   ],
+   [
+    "Symbolication",
+    3
+   ],
+   [
+    "Assertions",
+    3
+   ],
+   [
+    "Differential debugging",
+    4
+   ],
+   [
+    "Causal tracing",
+    4
+   ],
+   [
+    "Heisenbug isolation",
+    4
+   ],
+   [
+    "Race condition detection",
+    4
+   ],
+   [
+    "Lock-order analysis",
+    4
+   ],
+   [
+    "Sanitizer run",
+    4
+   ],
+   [
+    "AddressSanitizer",
+    4
+   ],
+   [
+    "UndefinedBehaviorSanitizer",
+    4
+   ],
+   [
+    "ThreadSanitizer",
+    4
+   ],
+   [
+    "Valgrind analysis",
+    4
+   ],
+   [
+    "Delta debugging algorithm",
+    5
+   ],
+   [
+    "Statistical debugging",
+    5
+   ],
+   [
+    "Spectrum-based fault localization",
+    5
+   ],
+   [
+    "Program slicing",
+    5
+   ],
+   [
+    "Taint analysis",
+    5
+   ],
+   [
+    "Predicate checking",
+    5
+   ],
+   [
+    "Invariant checking",
+    5
+   ],
+   [
+    "Watchpoint debugging",
+    5
+   ],
+   [
+    "JTAG debugging",
+    5
+   ],
+   [
+    "Hardware-assisted tracing",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a web form control",
+  "hint": "Give an interactive input element commonly used in a web form.",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Text input",
+    1
+   ],
+   [
+    "Password input",
+    1
+   ],
+   [
+    "Checkbox",
+    1
+   ],
+   [
+    "Radio button",
+    1
+   ],
+   [
+    "Submit button",
+    1
+   ],
+   [
+    "Text area|Textarea",
+    1
+   ],
+   [
+    "Select menu|Dropdown",
+    1
+   ],
+   [
+    "File input",
+    1
+   ],
+   [
+    "Button",
+    1
+   ],
+   [
+    "Hidden input",
+    1
+   ],
+   [
+    "Email input",
+    2
+   ],
+   [
+    "Number input",
+    2
+   ],
+   [
+    "Date input",
+    2
+   ],
+   [
+    "Search input",
+    2
+   ],
+   [
+    "Range slider",
+    2
+   ],
+   [
+    "Color picker",
+    2
+   ],
+   [
+    "Telephone input",
+    2
+   ],
+   [
+    "URL input",
+    2
+   ],
+   [
+    "Reset button",
+    2
+   ],
+   [
+    "Fieldset",
+    2
+   ],
+   [
+    "Month input",
+    3
+   ],
+   [
+    "Week input",
+    3
+   ],
+   [
+    "Time input",
+    3
+   ],
+   [
+    "Datetime-local input",
+    3
+   ],
+   [
+    "Datalist",
+    3
+   ],
+   [
+    "Output element",
+    3
+   ],
+   [
+    "Progress element",
+    3
+   ],
+   [
+    "Meter element",
+    3
+   ],
+   [
+    "Label element",
+    3
+   ],
+   [
+    "Optgroup",
+    3
+   ],
+   [
+    "Input type=week",
+    4
+   ],
+   [
+    "Input type=month",
+    4
+   ],
+   [
+    "Input type=datetime-local",
+    4
+   ],
+   [
+    "Input type=range",
+    4
+   ],
+   [
+    "Input type=color",
+    4
+   ],
+   [
+    "Multiple select",
+    4
+   ],
+   [
+    "Combo box",
+    4
+   ],
+   [
+    "Autocomplete field",
+    4
+   ],
+   [
+    "Native date picker",
+    4
+   ],
+   [
+    "Indeterminate checkbox",
+    4
+   ],
+   [
+    "Form-associated custom element",
+    5
+   ],
+   [
+    "Menu button",
+    5
+   ],
+   [
+    "Disclosure widget",
+    5
+   ],
+   [
+    "Spinbutton",
+    5
+   ],
+   [
+    "Combobox",
+    5
+   ],
+   [
+    "Listbox",
+    5
+   ],
+   [
+    "Radiogroup",
+    5
+   ],
+   [
+    "Switch control",
+    5
+   ],
+   [
+    "Search box",
+    5
+   ],
+   [
+    "File upload control",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a common software configuration file",
+  "hint": "Give a widely recognized filename or format used for application settings.",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    ".env|dotenv",
+    1
+   ],
+   [
+    ".ini|INI file",
+    1
+   ],
+   [
+    ".yaml|YAML file",
+    1
+   ],
+   [
+    ".yml|YAML file",
+    1
+   ],
+   [
+    ".toml|TOML file",
+    1
+   ],
+   [
+    ".json|JSON config",
+    1
+   ],
+   [
+    ".xml|XML config",
+    1
+   ],
+   [
+    ".properties|Java properties",
+    1
+   ],
+   [
+    "config.yaml",
+    1
+   ],
+   [
+    "package.json",
+    1
+   ],
+   [
+    ".conf|configuration file",
+    2
+   ],
+   [
+    ".cfg|config file",
+    2
+   ],
+   [
+    ".config|configuration file",
+    2
+   ],
+   [
+    ".editorconfig|EditorConfig",
+    2
+   ],
+   [
+    ".gitconfig|Git config",
+    2
+   ],
+   [
+    ".npmrc|npm config",
+    2
+   ],
+   [
+    ".pypirc|PyPI config",
+    2
+   ],
+   [
+    "pyproject.toml",
+    2
+   ],
+   [
+    "Cargo.toml",
+    2
+   ],
+   [
+    "tsconfig.json",
+    2
+   ],
+   [
+    "webpack.config.js",
+    3
+   ],
+   [
+    "vite.config.js",
+    3
+   ],
+   [
+    "jest.config.js",
+    3
+   ],
+   [
+    "babel.config.js",
+    3
+   ],
+   [
+    "eslint.config.js",
+    3
+   ],
+   [
+    ".eslintrc",
+    3
+   ],
+   [
+    ".prettierrc",
+    3
+   ],
+   [
+    "docker-compose.yml",
+    3
+   ],
+   [
+    "compose.yaml",
+    3
+   ],
+   [
+    "Makefile",
+    3
+   ],
+   [
+    ".htaccess|Apache configuration",
+    4
+   ],
+   [
+    "nginx.conf",
+    4
+   ],
+   [
+    "sshd_config",
+    4
+   ],
+   [
+    "settings.py",
+    4
+   ],
+   [
+    "application.properties",
+    4
+   ],
+   [
+    "application.yml",
+    4
+   ],
+   [
+    "web.config",
+    4
+   ],
+   [
+    "pom.xml",
+    4
+   ],
+   [
+    "build.gradle",
+    4
+   ],
+   [
+    "Gemfile",
+    4
+   ],
+   [
+    "flake.nix",
+    5
+   ],
+   [
+    "shell.nix",
+    5
+   ],
+   [
+    ".clang-format",
+    5
+   ],
+   [
+    ".clang-tidy",
+    5
+   ],
+   [
+    ".gitattributes",
+    5
+   ],
+   [
+    ".mailmap",
+    5
+   ],
+   [
+    ".npmignore",
+    5
+   ],
+   [
+    ".dockerignore",
+    5
+   ],
+   [
+    ".browserslistrc",
+    5
+   ],
+   [
+    "renovate.json",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a software testing double",
+  "hint": "Give a test-only substitute for a dependency or collaborator.",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Mock",
+    1
+   ],
+   [
+    "Stub",
+    1
+   ],
+   [
+    "Fake",
+    1
+   ],
+   [
+    "Spy",
+    1
+   ],
+   [
+    "Dummy",
+    1
+   ],
+   [
+    "Test double",
+    1
+   ],
+   [
+    "Mock object",
+    1
+   ],
+   [
+    "Fake object",
+    1
+   ],
+   [
+    "Stub object",
+    1
+   ],
+   [
+    "Mock service",
+    1
+   ],
+   [
+    "HTTP mock",
+    2
+   ],
+   [
+    "Service virtualization",
+    2
+   ],
+   [
+    "In-memory fake",
+    2
+   ],
+   [
+    "Mock server",
+    2
+   ],
+   [
+    "Test fixture",
+    2
+   ],
+   [
+    "Fake database",
+    2
+   ],
+   [
+    "Test spy",
+    2
+   ],
+   [
+    "Null object",
+    2
+   ],
+   [
+    "Mock function",
+    2
+   ],
+   [
+    "Mock API",
+    2
+   ],
+   [
+    "Strict mock",
+    3
+   ],
+   [
+    "Nice mock",
+    3
+   ],
+   [
+    "Partial mock",
+    3
+   ],
+   [
+    "Mock repository",
+    3
+   ],
+   [
+    "Mock object framework",
+    3
+   ],
+   [
+    "Fake clock",
+    3
+   ],
+   [
+    "Fake filesystem",
+    3
+   ],
+   [
+    "Fake message queue",
+    3
+   ],
+   [
+    "Fake payment gateway",
+    3
+   ],
+   [
+    "Request interceptor",
+    3
+   ],
+   [
+    "Dependency injection override",
+    4
+   ],
+   [
+    "Monkey patch",
+    4
+   ],
+   [
+    "Patch object",
+    4
+   ],
+   [
+    "Record-replay stub",
+    4
+   ],
+   [
+    "WireMock stub",
+    4
+   ],
+   [
+    "VCR cassette",
+    4
+   ],
+   [
+    "Contract test stub",
+    4
+   ],
+   [
+    "In-process fake",
+    4
+   ],
+   [
+    "Handwritten fake",
+    4
+   ],
+   [
+    "Generated mock",
+    4
+   ],
+   [
+    "Port-and-adapter test double",
+    5
+   ],
+   [
+    "Dynamic proxy mock",
+    5
+   ],
+   [
+    "Inline mock",
+    5
+   ],
+   [
+    "Class mock",
+    5
+   ],
+   [
+    "Object mock",
+    5
+   ],
+   [
+    "Protocol mock",
+    5
+   ],
+   [
+    "Fake implementation",
+    5
+   ],
+   [
+    "Spy assertion",
+    5
+   ],
+   [
+    "Stub mapping",
+    5
+   ],
+   [
+    "Mock expectation",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a programming language runtime",
+  "hint": "Give an implementation environment that executes programs.",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Java Virtual Machine|JVM",
+    1
+   ],
+   [
+    ".NET Common Language Runtime|CLR",
+    1
+   ],
+   [
+    "Node.js|Node",
+    1
+   ],
+   [
+    "Python interpreter|CPython",
+    1
+   ],
+   [
+    "JavaScript engine",
+    1
+   ],
+   [
+    "V8",
+    1
+   ],
+   [
+    "WebAssembly runtime|Wasm runtime",
+    1
+   ],
+   [
+    "Ruby interpreter|MRI",
+    1
+   ],
+   [
+    "PHP runtime|Zend Engine",
+    1
+   ],
+   [
+    "Java Runtime Environment|JRE",
+    1
+   ],
+   [
+    "Deno",
+    2
+   ],
+   [
+    "Bun",
+    2
+   ],
+   [
+    "GraalVM",
+    2
+   ],
+   [
+    "PyPy",
+    2
+   ],
+   [
+    "JRuby",
+    2
+   ],
+   [
+    "LuaJIT",
+    2
+   ],
+   [
+    "QuickJS",
+    2
+   ],
+   [
+    "SpiderMonkey",
+    2
+   ],
+   [
+    "JavaScriptCore|JSC",
+    2
+   ],
+   [
+    "Microsoft .NET runtime|CoreCLR",
+    2
+   ],
+   [
+    "BEAM|Erlang VM",
+    3
+   ],
+   [
+    "GHC runtime system|GHC RTS",
+    3
+   ],
+   [
+    "HHVM",
+    3
+   ],
+   [
+    "Parrot VM",
+    3
+   ],
+   [
+    "Mono runtime",
+    3
+   ],
+   [
+    "Dalvik",
+    3
+   ],
+   [
+    "Android Runtime|ART",
+    3
+   ],
+   [
+    "WASI runtime",
+    3
+   ],
+   [
+    "Wasmtime",
+    3
+   ],
+   [
+    "Wasmer",
+    3
+   ],
+   [
+    "Chakra JavaScript engine",
+    4
+   ],
+   [
+    "Hermes JavaScript engine",
+    4
+   ],
+   [
+    "V8 JavaScript engine",
+    4
+   ],
+   [
+    "Java HotSpot VM",
+    4
+   ],
+   [
+    "OpenJ9",
+    4
+   ],
+   [
+    "Eclipse OpenJ9",
+    4
+   ],
+   [
+    "Rubinius",
+    4
+   ],
+   [
+    "TruffleRuby",
+    4
+   ],
+   [
+    "MRuby",
+    4
+   ],
+   [
+    "Racket virtual machine",
+    4
+   ],
+   [
+    "CPython",
+    5
+   ],
+   [
+    "MicroPython",
+    5
+   ],
+   [
+    "CircuitPython",
+    5
+   ],
+   [
+    "Stackless Python",
+    5
+   ],
+   [
+    "Neko VM",
+    5
+   ],
+   [
+    "Squirrel VM",
+    5
+   ],
+   [
+    "Wren VM",
+    5
+   ],
+   [
+    "Kotlin/Native runtime",
+    5
+   ],
+   [
+    "Objective-C runtime",
+    5
+   ],
+   [
+    "WebAssembly Micro Runtime|WAMR",
+    5
+   ]
+  ]
+ }
+]

@@ -1,0 +1,442 @@
+[
+  {
+    "q": "Name a compiler or interpreter",
+    "hint": "A specific implementation counts, such as GCC or CPython.",
+    "g": 1,
+    "a": [
+      [
+        "GCC|GNU Compiler Collection",
+        1
+      ],
+      [
+        "Clang",
+        1
+      ],
+      [
+        "CPython",
+        1
+      ],
+      [
+        "Javac",
+        1
+      ],
+      [
+        "Microsoft Visual C++ compiler|MSVC",
+        1
+      ],
+      [
+        "V8",
+        2
+      ],
+      [
+        "Rustc",
+        2
+      ],
+      [
+        "Go compiler|gc",
+        2
+      ],
+      [
+        "TypeScript compiler|tsc",
+        2
+      ],
+      [
+        "Babel",
+        2
+      ],
+      [
+        "GHC|Glasgow Haskell Compiler",
+        2
+      ],
+      [
+        "OCaml compiler|ocamlopt|ocamlc",
+        2
+      ],
+      [
+        "Tiny C Compiler|TCC",
+        3
+      ],
+      [
+        "Intel C++ Compiler|ICC",
+        3
+      ],
+      [
+        "Intel oneAPI DPC++ Compiler|ICX",
+        3
+      ],
+      [
+        "Free Pascal Compiler|FPC",
+        3
+      ],
+      [
+        "Kotlin compiler|kotlinc",
+        3
+      ],
+      [
+        "Scala compiler|scalac",
+        3
+      ],
+      [
+        "Swift compiler|swiftc",
+        3
+      ],
+      [
+        "GFortran|GNU Fortran",
+        3
+      ],
+      [
+        "Flang",
+        3
+      ],
+      [
+        "Fujitsu Fortran Compiler",
+        3
+      ],
+      [
+        "PyPy",
+        4
+      ],
+      [
+        "Jython",
+        4
+      ],
+      [
+        "IronPython",
+        4
+      ],
+      [
+        "JRuby",
+        4
+      ],
+      [
+        "CRuby|MRI|Matz Ruby Interpreter",
+        4
+      ],
+      [
+        "TruffleRuby",
+        4
+      ],
+      [
+        "LuaJIT",
+        4
+      ],
+      [
+        "Guile|GNU Guile",
+        4
+      ],
+      [
+        "Racket",
+        5
+      ],
+      [
+        "Chez Scheme",
+        5
+      ],
+      [
+        "SBCL|Steel Bank Common Lisp",
+        5
+      ],
+      [
+        "Emscripten",
+        5
+      ],
+      [
+        "WebAssembly Binary Toolkit interpreter|wasm-interp",
+        5
+      ],
+      [
+        "Open Watcom C Compiler",
+        5
+      ],
+      [
+        "SDCC|Small Device C Compiler",
+        5
+      ],
+      [
+        "Nuitka",
+        5
+      ],
+      [
+        "Transcrypt",
+        5
+      ],
+      [
+        "Pyston",
+        5
+      ],
+      [
+        "MicroPython",
+        5
+      ],
+      [
+        "CircuitPython",
+        5
+      ],
+      [
+        "Bun",
+        5
+      ],
+      [
+        "Deno",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a file transfer protocol",
+    "hint": "Name a protocol specified for transferring files or file objects.",
+    "g": 1,
+    "a": [
+      [
+        "FTP|File Transfer Protocol",
+        1
+      ],
+      [
+        "SFTP|SSH File Transfer Protocol",
+        1
+      ],
+      [
+        "SCP|Secure Copy Protocol",
+        1
+      ],
+      [
+        "TFTP|Trivial File Transfer Protocol",
+        1
+      ],
+      [
+        "FTPS|FTP over TLS|FTP over SSL",
+        1
+      ],
+      [
+        "BitTorrent",
+        2
+      ],
+      [
+        "WebDAV|Web Distributed Authoring and Versioning",
+        2
+      ],
+      [
+        "Rsync protocol",
+        2
+      ],
+      [
+        "SMB|Server Message Block",
+        2
+      ],
+      [
+        "NFS|Network File System",
+        2
+      ],
+      [
+        "AFP|Apple Filing Protocol",
+        2
+      ],
+      [
+        "MTP|Media Transfer Protocol",
+        2
+      ],
+      [
+        "PTP|Picture Transfer Protocol",
+        3
+      ],
+      [
+        "XMODEM",
+        3
+      ],
+      [
+        "YMODEM",
+        3
+      ],
+      [
+        "ZMODEM",
+        3
+      ],
+      [
+        "Kermit file transfer protocol|Kermit",
+        3
+      ],
+      [
+        "UUCP|Unix to Unix Copy Protocol",
+        3
+      ],
+      [
+        "FSP|File Service Protocol",
+        3
+      ],
+      [
+        "GridFTP",
+        3
+      ],
+      [
+        "Aspera FASP|Fast Adaptive Secure Protocol",
+        3
+      ],
+      [
+        "FISH|Files transferred over Shell protocol",
+        3
+      ],
+      [
+        "IPFS Bitswap|Bitswap",
+        4
+      ],
+      [
+        "OBEX|Object Exchange protocol",
+        4
+      ],
+      [
+        "Bluetooth Object Push Profile|OPP",
+        4
+      ],
+      [
+        "Bluetooth File Transfer Profile",
+        4
+      ],
+      [
+        "HTTP|Hypertext Transfer Protocol",
+        4
+      ],
+      [
+        "HTTPS|HTTP over TLS",
+        4
+      ]
+    ]
+  },
+  {
+    "q": "Name a data structure for representing or indexing strings",
+    "hint": "Examples include structures that store editable text or support string lookups.",
+    "a": [
+      [
+        "Trie|Prefix tree",
+        1
+      ],
+      [
+        "Suffix tree",
+        1
+      ],
+      [
+        "Suffix array",
+        1
+      ],
+      [
+        "Rope",
+        1
+      ],
+      [
+        "Gap buffer",
+        1
+      ],
+      [
+        "Piece table",
+        2
+      ],
+      [
+        "Radix tree|Patricia trie",
+        2
+      ],
+      [
+        "Ternary search tree",
+        2
+      ],
+      [
+        "Suffix automaton|DAWG",
+        2
+      ],
+      [
+        "FM index|Ferragina–Manzini index",
+        2
+      ],
+      [
+        "Wavelet tree",
+        2
+      ],
+      [
+        "Aho–Corasick automaton",
+        2
+      ],
+      [
+        "String hash table",
+        3
+      ],
+      [
+        "Compressed suffix array|CSA",
+        3
+      ],
+      [
+        "Compressed suffix tree|CST",
+        3
+      ],
+      [
+        "Wavelet matrix",
+        3
+      ],
+      [
+        "LCP array|Longest common prefix array",
+        3
+      ],
+      [
+        "Lyndon array",
+        3
+      ],
+      [
+        "Bidirectional FM index",
+        3
+      ],
+      [
+        "Run-length FM index",
+        3
+      ],
+      [
+        "Suffix binary search tree",
+        3
+      ],
+      [
+        "Packed compact trie",
+        3
+      ],
+      [
+        "Burst trie",
+        4
+      ],
+      [
+        "Double array trie",
+        4
+      ],
+      [
+        "Judy string array|JudySL",
+        4
+      ],
+      [
+        "Factor oracle",
+        4
+      ],
+      [
+        "Q-gram index|Qgram index",
+        4
+      ],
+      [
+        "String B-tree",
+        4
+      ],
+      [
+        "Piece tree",
+        4
+      ],
+      [
+        "Finger tree text buffer",
+        4
+      ],
+      [
+        "De Bruijn graph",
+        5
+      ],
+      [
+        "Minimizer index",
+        5
+      ],
+      [
+        "Spaced seed index",
+        5
+      ]
+    ]
+  }
+]

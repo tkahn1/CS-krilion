@@ -1,0 +1,107 @@
+[
+  {
+    "q": "Name a TCS conference",
+    "a": [
+      [
+        "SAND|Symposium on Algorithmic Foundations of Dynamic Networks",
+        4
+      ],
+      [
+        "TIME|International Symposium on Temporal Representation and Reasoning",
+        4
+      ],
+      [
+        "SNAPL|Summit on Advances in Programming Languages",
+        4
+      ],
+      [
+        "AFT|Conference on Advances in Financial Technologies",
+        4
+      ],
+      [
+        "COSIT|Conference on Spatial Information Theory|International Conference on Spatial Information Theory",
+        4
+      ],
+      [
+        "ECRTS|Euromicro Conference on Real-Time Systems",
+        4
+      ],
+      [
+        "ECOOP|European Conference on Object-Oriented Programming",
+        3
+      ],
+      [
+        "PPDP|International Symposium on Principles and Practice of Declarative Programming",
+        4
+      ],
+      [
+        "LOPSTR|International Symposium on Logic-Based Program Synthesis and Transformation",
+        4
+      ],
+      [
+        "PEPM|Workshop on Partial Evaluation and Program Manipulation",
+        4
+      ],
+      [
+        "GPCE|International Conference on Generative Programming: Concepts and Experiences",
+        4
+      ],
+      [
+        "OOPSLA|Object-Oriented Programming, Systems, Languages, and Applications",
+        3
+      ],
+      [
+        "Haskell Symposium|ACM SIGPLAN Haskell Symposium",
+        4
+      ],
+      [
+        "Scheme Workshop|Workshop on Scheme and Functional Programming",
+        5
+      ],
+      [
+        "FUNARCH|International Workshop on Functional Software Architecture",
+        5
+      ],
+      [
+        "ML Family Workshop|ACM SIGPLAN ML Family Workshop",
+        5
+      ],
+      [
+        "miniKanren Workshop|Workshop on miniKanren and Relational Programming",
+        5
+      ],
+      [
+        "HOPE|ACM SIGPLAN Workshop on Higher-Order Programming with Effects",
+        5
+      ],
+      [
+        "FARM|Workshop on Functional Art, Music, Modelling and Design",
+        5
+      ],
+      [
+        "PriSC|Workshop on Principles of Secure Compilation",
+        4
+      ],
+      [
+        "PLanQC|Programming Languages for Quantum Computing workshop",
+        5
+      ],
+      [
+        "TPSA|Tools for Proof Search and Automation workshop",
+        5
+      ],
+      [
+        "LAFI|Languages for Inference workshop",
+        5
+      ],
+      [
+        "APOCS|SIAM Symposium on Algorithmic Principles of Computer Systems",
+        4
+      ],
+      [
+        "CSC|SIAM Workshop on Combinatorial Scientific Computing",
+        4
+      ]
+    ]
+  }
+]

@@ -1,0 +1,3234 @@
+[
+ {
+  "q": "Name a machine learning dataset or benchmark",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "MNIST|MNIST handwritten digits",
+    1
+   ],
+   [
+    "ImageNet",
+    1
+   ],
+   [
+    "CIFAR-10",
+    1
+   ],
+   [
+    "COCO|MS COCO|Common Objects in Context",
+    1
+   ],
+   [
+    "CIFAR-100",
+    2
+   ],
+   [
+    "Fashion-MNIST",
+    2
+   ],
+   [
+    "SVHN|Street View House Numbers",
+    2
+   ],
+   [
+    "PASCAL VOC",
+    2
+   ],
+   [
+    "SQuAD|Stanford Question Answering Dataset",
+    2
+   ],
+   [
+    "GLUE",
+    2
+   ],
+   [
+    "SuperGLUE",
+    2
+   ],
+   [
+    "MMLU",
+    2
+   ],
+   [
+    "Iris|Fisher's Iris",
+    2
+   ],
+   [
+    "Titanic",
+    2
+   ],
+   [
+    "UCI Adult|Census Income",
+    3
+   ],
+   [
+    "Wine Quality",
+    3
+   ],
+   [
+    "Breast Cancer Wisconsin",
+    3
+   ],
+   [
+    "California Housing",
+    3
+   ],
+   [
+    "Digits",
+    3
+   ],
+   [
+    "LSUN",
+    3
+   ],
+   [
+    "CelebA",
+    3
+   ],
+   [
+    "FFHQ",
+    3
+   ],
+   [
+    "Cityscapes",
+    3
+   ],
+   [
+    "KITTI",
+    3
+   ],
+   [
+    "nuScenes",
+    3
+   ],
+   [
+    "Waymo Open Dataset",
+    3
+   ],
+   [
+    "Open Images",
+    3
+   ],
+   [
+    "Places365",
+    3
+   ],
+   [
+    "ADE20K",
+    3
+   ],
+   [
+    "ImageNet-R",
+    3
+   ],
+   [
+    "ImageNet-C",
+    3
+   ],
+   [
+    "ImageNet-V2",
+    3
+   ],
+   [
+    "iNaturalist",
+    3
+   ],
+   [
+    "LAION-5B",
+    3
+   ],
+   [
+    "LAION-400M",
+    3
+   ],
+   [
+    "The Pile",
+    3
+   ],
+   [
+    "C4|Colossal Clean Crawled Corpus",
+    3
+   ],
+   [
+    "Common Crawl",
+    3
+   ],
+   [
+    "WikiText-2",
+    3
+   ],
+   [
+    "WikiText-103",
+    3
+   ],
+   [
+    "OpenWebText",
+    3
+   ],
+   [
+    "Text8",
+    3
+   ],
+   [
+    "enwik8",
+    3
+   ],
+   [
+    "BookCorpus",
+    3
+   ],
+   [
+    "Penn Treebank|PTB",
+    3
+   ],
+   [
+    "Universal Dependencies",
+    3
+   ],
+   [
+    "CoNLL-2003",
+    3
+   ],
+   [
+    "OntoNotes",
+    3
+   ],
+   [
+    "IMDb Reviews",
+    3
+   ],
+   [
+    "SST-2|Stanford Sentiment Treebank binary",
+    3
+   ],
+   [
+    "Yelp Reviews",
+    3
+   ],
+   [
+    "AG News",
+    3
+   ],
+   [
+    "20 Newsgroups",
+    3
+   ],
+   [
+    "DBpedia Ontology",
+    3
+   ],
+   [
+    "TREC Question Classification",
+    3
+   ],
+   [
+    "SNLI",
+    3
+   ],
+   [
+    "MNLI",
+    3
+   ],
+   [
+    "QNLI",
+    3
+   ],
+   [
+    "RTE",
+    3
+   ],
+   [
+    "WNLI",
+    3
+   ],
+   [
+    "QQP",
+    3
+   ],
+   [
+    "MRPC",
+    3
+   ],
+   [
+    "STS-B",
+    3
+   ],
+   [
+    "CoLA",
+    3
+   ],
+   [
+    "GSM8K",
+    4
+   ],
+   [
+    "MATH",
+    4
+   ],
+   [
+    "HumanEval",
+    4
+   ],
+   [
+    "MBPP",
+    4
+   ],
+   [
+    "ARC|AI2 Reasoning Challenge",
+    4
+   ],
+   [
+    "HellaSwag",
+    4
+   ],
+   [
+    "Winogrande",
+    4
+   ],
+   [
+    "Winograd Schema Challenge|WSC",
+    4
+   ],
+   [
+    "PIQA",
+    4
+   ],
+   [
+    "Social IQa",
+    4
+   ],
+   [
+    "CommonsenseQA",
+    4
+   ],
+   [
+    "OpenBookQA",
+    4
+   ],
+   [
+    "TruthfulQA",
+    4
+   ],
+   [
+    "BIG-bench",
+    4
+   ],
+   [
+    "BBH|BIG-bench Hard",
+    4
+   ],
+   [
+    "DROP",
+    4
+   ],
+   [
+    "RACE",
+    4
+   ],
+   [
+    "TriviaQA",
+    4
+   ],
+   [
+    "Natural Questions",
+    4
+   ],
+   [
+    "HotpotQA",
+    4
+   ],
+   [
+    "BoolQ",
+    4
+   ],
+   [
+    "MultiRC",
+    4
+   ],
+   [
+    "ReCoRD",
+    4
+   ],
+   [
+    "COPA",
+    4
+   ],
+   [
+    "WiC|Word in Context",
+    4
+   ],
+   [
+    "WinoBias",
+    4
+   ],
+   [
+    "WinoGender",
+    4
+   ],
+   [
+    "LAMBADA",
+    4
+   ],
+   [
+    "QuAC",
+    4
+   ],
+   [
+    "CoQA",
+    4
+   ],
+   [
+    "WebQuestions",
+    4
+   ],
+   [
+    "TyDi QA",
+    4
+   ],
+   [
+    "XQuAD",
+    4
+   ],
+   [
+    "XNLI",
+    4
+   ],
+   [
+    "PAWS",
+    4
+   ],
+   [
+    "PAWS-X",
+    4
+   ],
+   [
+    "SQuAD 2.0",
+    4
+   ],
+   [
+    "GPQA",
+    4
+   ],
+   [
+    "MMLU-Pro",
+    4
+   ],
+   [
+    "IFEval",
+    4
+   ],
+   [
+    "SWE-bench",
+    4
+   ],
+   [
+    "LiveCodeBench",
+    4
+   ],
+   [
+    "TAU-bench",
+    4
+   ],
+   [
+    "AgentBench",
+    4
+   ],
+   [
+    "BrowseComp",
+    4
+   ],
+   [
+    "ARC-AGI",
+    4
+   ],
+   [
+    "MedQA",
+    4
+   ],
+   [
+    "PubMedQA",
+    4
+   ],
+   [
+    "MedMCQA",
+    4
+   ],
+   [
+    "LibriSpeech",
+    5
+   ],
+   [
+    "Common Voice",
+    5
+   ],
+   [
+    "VoxCeleb",
+    5
+   ],
+   [
+    "TIMIT",
+    5
+   ],
+   [
+    "AudioSet",
+    5
+   ],
+   [
+    "ESC-50",
+    5
+   ],
+   [
+    "UrbanSound8K",
+    5
+   ],
+   [
+    "Google Speech Commands",
+    5
+   ],
+   [
+    "FSD50K",
+    5
+   ],
+   [
+    "MUSDB18",
+    5
+   ],
+   [
+    "GTZAN",
+    5
+   ],
+   [
+    "MAESTRO",
+    5
+   ],
+   [
+    "LJSpeech",
+    5
+   ],
+   [
+    "VCTK",
+    5
+   ],
+   [
+    "AISHELL-1",
+    5
+   ],
+   [
+    "VoxPopuli",
+    5
+   ],
+   [
+    "TED-LIUM",
+    5
+   ],
+   [
+    "CHiME-6",
+    5
+   ],
+   [
+    "Kinetics-400",
+    5
+   ],
+   [
+    "Something-Something V2",
+    5
+   ],
+   [
+    "UCF101",
+    5
+   ],
+   [
+    "HMDB51",
+    5
+   ],
+   [
+    "ActivityNet",
+    5
+   ],
+   [
+    "AVA Actions",
+    5
+   ],
+   [
+    "YouTube-8M",
+    5
+   ],
+   [
+    "DAVIS",
+    5
+   ],
+   [
+    "YouTube-VOS",
+    5
+   ],
+   [
+    "GOT-10k",
+    5
+   ],
+   [
+    "Sintel",
+    5
+   ],
+   [
+    "Flying Chairs",
+    5
+   ],
+   [
+    "FlyingThings3D",
+    5
+   ],
+   [
+    "MPII Human Pose",
+    5
+   ],
+   [
+    "Human3.6M",
+    5
+   ],
+   [
+    "ShapeNet",
+    5
+   ],
+   [
+    "ModelNet40",
+    5
+   ],
+   [
+    "ScanNet",
+    5
+   ],
+   [
+    "S3DIS",
+    5
+   ],
+   [
+    "SUN RGB-D",
+    5
+   ],
+   [
+    "NYU Depth V2",
+    5
+   ],
+   [
+    "ImageNet-Sketch",
+    5
+   ],
+   [
+    "Waterbirds",
+    5
+   ],
+   [
+    "DomainNet",
+    5
+   ],
+   [
+    "PACS",
+    5
+   ],
+   [
+    "Office-Home",
+    5
+   ],
+   [
+    "WILDS",
+    5
+   ],
+   [
+    "Camelyon17",
+    5
+   ],
+   [
+    "PovertyMap",
+    5
+   ],
+   [
+    "CivilComments",
+    5
+   ],
+   [
+    "Amazon Polarity",
+    5
+   ],
+   [
+    "Cora",
+    5
+   ],
+   [
+    "CiteSeer",
+    5
+   ],
+   [
+    "PubMed citation dataset",
+    5
+   ],
+   [
+    "ogbn-arxiv",
+    5
+   ],
+   [
+    "ogbn-products",
+    5
+   ],
+   [
+    "QM9",
+    5
+   ],
+   [
+    "ZINC",
+    5
+   ],
+   [
+    "Tox21",
+    5
+   ],
+   [
+    "HIV MoleculeNet",
+    5
+   ],
+   [
+    "ESOL",
+    5
+   ],
+   [
+    "BBBP",
+    5
+   ],
+   [
+    "PDBbind",
+    5
+   ],
+   [
+    "OGBG-MolPCBA",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a search engine",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Google Search|Google",
+    1
+   ],
+   [
+    "Bing",
+    1
+   ],
+   [
+    "DuckDuckGo|DDG",
+    1
+   ],
+   [
+    "Yahoo Search|Yahoo",
+    1
+   ],
+   [
+    "Brave Search",
+    2
+   ],
+   [
+    "Startpage",
+    2
+   ],
+   [
+    "Ecosia",
+    2
+   ],
+   [
+    "Yandex",
+    2
+   ],
+   [
+    "Baidu",
+    2
+   ],
+   [
+    "Ask.com|Ask Jeeves",
+    2
+   ],
+   [
+    "WolframAlpha",
+    2
+   ],
+   [
+    "SearXNG",
+    3
+   ],
+   [
+    "Searx",
+    3
+   ],
+   [
+    "Qwant",
+    3
+   ],
+   [
+    "Mojeek",
+    3
+   ],
+   [
+    "Kagi",
+    3
+   ],
+   [
+    "Naver",
+    3
+   ],
+   [
+    "Seznam",
+    3
+   ],
+   [
+    "Daum",
+    3
+   ],
+   [
+    "Sogou",
+    3
+   ],
+   [
+    "Shenma",
+    3
+   ],
+   [
+    "Petal Search",
+    3
+   ],
+   [
+    "Swisscows",
+    3
+   ],
+   [
+    "You.com",
+    3
+   ],
+   [
+    "Yep",
+    3
+   ],
+   [
+    "MetaGer",
+    3
+   ],
+   [
+    "Dogpile",
+    3
+   ],
+   [
+    "WebCrawler",
+    3
+   ],
+   [
+    "Lycos",
+    3
+   ],
+   [
+    "Excite",
+    3
+   ],
+   [
+    "AOL Search",
+    3
+   ],
+   [
+    "Search Encrypt",
+    3
+   ],
+   [
+    "Gibiru",
+    3
+   ],
+   [
+    "Wiby",
+    3
+   ],
+   [
+    "Marginalia Search",
+    3
+   ],
+   [
+    "Curlie",
+    3
+   ],
+   [
+    "AltaVista",
+    4
+   ],
+   [
+    "AlltheWeb|FAST Search",
+    4
+   ],
+   [
+    "Infoseek",
+    4
+   ],
+   [
+    "HotBot",
+    4
+   ],
+   [
+    "Inktomi",
+    4
+   ],
+   [
+    "Northern Light",
+    4
+   ],
+   [
+    "AllTheInternet",
+    4
+   ],
+   [
+    "MetaCrawler",
+    4
+   ],
+   [
+    "KartOO",
+    4
+   ],
+   [
+    "Teoma",
+    4
+   ],
+   [
+    "Cuil",
+    4
+   ],
+   [
+    "Gigablast",
+    4
+   ],
+   [
+    "Blekko",
+    4
+   ],
+   [
+    "Clusty|Yippy",
+    4
+   ],
+   [
+    "Mamma.com",
+    4
+   ],
+   [
+    "Ixquick",
+    4
+   ],
+   [
+    "Peekier",
+    4
+   ],
+   [
+    "Neeva",
+    4
+   ],
+   [
+    "Sproose",
+    4
+   ],
+   [
+    "Entireweb",
+    4
+   ],
+   [
+    "Search.com",
+    4
+   ],
+   [
+    "GoodSearch",
+    4
+   ],
+   [
+    "Goo",
+    4
+   ],
+   [
+    "BIGLOBE Search",
+    4
+   ],
+   [
+    "Rakuten Web Search",
+    4
+   ],
+   [
+    "Rediff Search",
+    4
+   ],
+   [
+    "Onet Szukaj",
+    4
+   ],
+   [
+    "Wirtualna Polska Szukaj",
+    4
+   ],
+   [
+    "Najdi.si",
+    4
+   ],
+   [
+    "Google Scholar",
+    5
+   ],
+   [
+    "Semantic Scholar",
+    5
+   ],
+   [
+    "BASE|Bielefeld Academic Search Engine",
+    5
+   ],
+   [
+    "CORE",
+    5
+   ],
+   [
+    "OpenAlex",
+    5
+   ],
+   [
+    "PubMed",
+    5
+   ],
+   [
+    "Europe PMC",
+    5
+   ],
+   [
+    "DBLP",
+    5
+   ],
+   [
+    "CiteSeerX",
+    5
+   ],
+   [
+    "WorldCat",
+    5
+   ],
+   [
+    "Science.gov",
+    5
+   ],
+   [
+    "ScienceOpen",
+    5
+   ],
+   [
+    "ERIC",
+    5
+   ],
+   [
+    "OAIster",
+    5
+   ],
+   [
+    "NASA ADS|Astrophysics Data System",
+    5
+   ],
+   [
+    "ResearchGate search",
+    5
+   ],
+   [
+    "CC Search|Openverse",
+    5
+   ],
+   [
+    "TinEye",
+    5
+   ],
+   [
+    "Yandex Images",
+    5
+   ],
+   [
+    "Google Images",
+    5
+   ],
+   [
+    "Bing Images",
+    5
+   ],
+   [
+    "Google Books",
+    5
+   ],
+   [
+    "Searchcode",
+    5
+   ],
+   [
+    "grep.app",
+    5
+   ],
+   [
+    "GitHub Code Search",
+    5
+   ],
+   [
+    "Sourcegraph",
+    5
+   ],
+   [
+    "Krugle",
+    5
+   ],
+   [
+    "Debian Code Search",
+    5
+   ],
+   [
+    "Hoogle",
+    5
+   ],
+   [
+    "Hoogλe",
+    5
+   ],
+   [
+    "Maven Central Search",
+    5
+   ],
+   [
+    "Libraries.io",
+    5
+   ],
+   [
+    "Shodan",
+    5
+   ],
+   [
+    "Censys",
+    5
+   ],
+   [
+    "Zoomeye",
+    5
+   ],
+   [
+    "FOFA",
+    5
+   ],
+   [
+    "GreyNoise Visualizer",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a game engine",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Unity|Unity3D",
+    1
+   ],
+   [
+    "Unreal Engine|UE",
+    1
+   ],
+   [
+    "Godot|Godot Engine",
+    1
+   ],
+   [
+    "GameMaker|GameMaker Studio",
+    1
+   ],
+   [
+    "Source|Source Engine",
+    2
+   ],
+   [
+    "Source 2",
+    2
+   ],
+   [
+    "id Tech",
+    2
+   ],
+   [
+    "CryEngine",
+    2
+   ],
+   [
+    "Frostbite",
+    2
+   ],
+   [
+    "RE Engine",
+    2
+   ],
+   [
+    "RPG Maker",
+    2
+   ],
+   [
+    "Ren'Py",
+    2
+   ],
+   [
+    "Construct",
+    2
+   ],
+   [
+    "PICO-8",
+    2
+   ],
+   [
+    "Defold",
+    3
+   ],
+   [
+    "LÖVE|Love2D",
+    3
+   ],
+   [
+    "Phaser",
+    3
+   ],
+   [
+    "MonoGame",
+    3
+   ],
+   [
+    "XNA",
+    3
+   ],
+   [
+    "FNA",
+    3
+   ],
+   [
+    "libGDX",
+    3
+   ],
+   [
+    "Unigine",
+    3
+   ],
+   [
+    "Cocos2d-x",
+    3
+   ],
+   [
+    "Cocos Creator",
+    3
+   ],
+   [
+    "Solar2D|Corona SDK",
+    3
+   ],
+   [
+    "Panda3D",
+    3
+   ],
+   [
+    "Urho3D",
+    3
+   ],
+   [
+    "Stride|Xenko|Paradox",
+    3
+   ],
+   [
+    "Flax Engine",
+    3
+   ],
+   [
+    "O3DE|Open 3D Engine",
+    3
+   ],
+   [
+    "Amazon Lumberyard",
+    3
+   ],
+   [
+    "Torque 3D",
+    3
+   ],
+   [
+    "Torque 2D",
+    3
+   ],
+   [
+    "Ogre3D",
+    3
+   ],
+   [
+    "Irrlicht",
+    3
+   ],
+   [
+    "Adventure Game Studio|AGS",
+    3
+   ],
+   [
+    "RPG in a Box",
+    3
+   ],
+   [
+    "GB Studio",
+    3
+   ],
+   [
+    "GDevelop",
+    3
+   ],
+   [
+    "Bevy",
+    3
+   ],
+   [
+    "Axmol Engine",
+    3
+   ],
+   [
+    "Creation Engine",
+    4
+   ],
+   [
+    "Creation Engine 2",
+    4
+   ],
+   [
+    "Gamebryo",
+    4
+   ],
+   [
+    "RenderWare",
+    4
+   ],
+   [
+    "Havok Vision",
+    4
+   ],
+   [
+    "Anvil|AnvilNext|Scimitar",
+    4
+   ],
+   [
+    "Snowdrop",
+    4
+   ],
+   [
+    "Dunia",
+    4
+   ],
+   [
+    "Decima",
+    4
+   ],
+   [
+    "IW Engine",
+    4
+   ],
+   [
+    "Tiger Engine",
+    4
+   ],
+   [
+    "Slipspace Engine",
+    4
+   ],
+   [
+    "Blam!",
+    4
+   ],
+   [
+    "Saber3D",
+    4
+   ],
+   [
+    "4A Engine",
+    4
+   ],
+   [
+    "X-Ray Engine",
+    4
+   ],
+   [
+    "REDengine",
+    4
+   ],
+   [
+    "Chrome Engine",
+    4
+   ],
+   [
+    "C-Engine",
+    4
+   ],
+   [
+    "Dagor Engine",
+    4
+   ],
+   [
+    "Essence Engine",
+    4
+   ],
+   [
+    "EGO Engine",
+    4
+   ],
+   [
+    "RAGE|Rockstar Advanced Game Engine",
+    4
+   ],
+   [
+    "EAGL",
+    4
+   ],
+   [
+    "NGD Engine",
+    4
+   ],
+   [
+    "Prism3D",
+    4
+   ],
+   [
+    "Clausewitz Engine",
+    4
+   ],
+   [
+    "Jomini",
+    4
+   ],
+   [
+    "Nitrous Engine",
+    4
+   ],
+   [
+    "Bitsquid|Autodesk Stingray",
+    4
+   ],
+   [
+    "S2 Engine HD",
+    4
+   ],
+   [
+    "Leadwerks",
+    4
+   ],
+   [
+    "Ultra Engine",
+    4
+   ],
+   [
+    "NeoAxis",
+    4
+   ],
+   [
+    "Esenthel|Titan Engine",
+    4
+   ],
+   [
+    "Sauerbraten|Cube 2",
+    4
+   ],
+   [
+    "Cube Engine",
+    4
+   ],
+   [
+    "DarkPlaces",
+    4
+   ],
+   [
+    "ioquake3",
+    4
+   ],
+   [
+    "id Tech 1|Doom Engine",
+    4
+   ],
+   [
+    "id Tech 2|Quake II Engine",
+    4
+   ],
+   [
+    "id Tech 3|Quake III Engine",
+    4
+   ],
+   [
+    "id Tech 4|Doom 3 Engine",
+    4
+   ],
+   [
+    "id Tech 5",
+    4
+   ],
+   [
+    "id Tech 6",
+    4
+   ],
+   [
+    "id Tech 7",
+    4
+   ],
+   [
+    "Quake Engine|id Tech 0",
+    4
+   ],
+   [
+    "GoldSrc|GoldSource",
+    4
+   ],
+   [
+    "Build Engine",
+    4
+   ],
+   [
+    "Unreal Engine 1|UE1",
+    4
+   ],
+   [
+    "Unreal Engine 2|UE2",
+    4
+   ],
+   [
+    "Unreal Engine 3|UE3",
+    4
+   ],
+   [
+    "Unreal Engine 4|UE4",
+    4
+   ],
+   [
+    "Unreal Engine 5|UE5",
+    4
+   ],
+   [
+    "LithTech",
+    4
+   ],
+   [
+    "Serious Engine",
+    4
+   ],
+   [
+    "Serious Engine 4",
+    4
+   ],
+   [
+    "Serious Engine 2",
+    4
+   ],
+   [
+    "HPL Engine",
+    4
+   ],
+   [
+    "Hedgehog Engine",
+    4
+   ],
+   [
+    "Hedgehog Engine 2",
+    4
+   ],
+   [
+    "Fox Engine",
+    4
+   ],
+   [
+    "MT Framework",
+    4
+   ],
+   [
+    "Luminous Engine",
+    4
+   ],
+   [
+    "Crystal Tools",
+    4
+   ],
+   [
+    "SMILE GAME BUILDER",
+    4
+   ],
+   [
+    "raylib",
+    5
+   ],
+   [
+    "Amulet",
+    5
+   ],
+   [
+    "HaxeFlixel",
+    5
+   ],
+   [
+    "Heaps.io",
+    5
+   ],
+   [
+    "Luxe Engine",
+    5
+   ],
+   [
+    "Kha",
+    5
+   ],
+   [
+    "Armory3D",
+    5
+   ],
+   [
+    "UPBGE",
+    5
+   ],
+   [
+    "Blender Game Engine|BGE",
+    5
+   ],
+   [
+    "Cocos2d",
+    5
+   ],
+   [
+    "Cocos2d-objc",
+    5
+   ],
+   [
+    "JMonkeyEngine|jME",
+    5
+   ],
+   [
+    "JPCT",
+    5
+   ],
+   [
+    "PlayCanvas",
+    5
+   ],
+   [
+    "Babylon.js",
+    5
+   ],
+   [
+    "Three.js",
+    5
+   ],
+   [
+    "PixiJS",
+    5
+   ],
+   [
+    "ImpactJS",
+    5
+   ],
+   [
+    "enchant.js",
+    5
+   ],
+   [
+    "MelonJS",
+    5
+   ],
+   [
+    "Kaboom.js",
+    5
+   ],
+   [
+    "KAPLAY",
+    5
+   ],
+   [
+    "ct.js",
+    5
+   ],
+   [
+    "Piston",
+    5
+   ],
+   [
+    "Fyrox|rg3d",
+    5
+   ],
+   [
+    "Amethyst",
+    5
+   ],
+   [
+    "ggez",
+    5
+   ],
+   [
+    "macroquad",
+    5
+   ],
+   [
+    "Miniquad",
+    5
+   ],
+   [
+    "Unreal Engine for Fortnite|UEFN",
+    5
+   ],
+   [
+    "Roblox Studio|Roblox engine",
+    5
+   ],
+   [
+    "M.U.G.E.N",
+    5
+   ],
+   [
+    "Ikemen GO",
+    5
+   ],
+   [
+    "ScummVM",
+    5
+   ],
+   [
+    "EasyRPG Player",
+    5
+   ],
+   [
+    "OpenMW",
+    5
+   ],
+   [
+    "GemRB",
+    5
+   ],
+   [
+    "FreeSCI",
+    5
+   ],
+   [
+    "Adventure Game Interpreter|AGI",
+    5
+   ],
+   [
+    "Sierra Creative Interpreter|SCI",
+    5
+   ],
+   [
+    "SCUMM",
+    5
+   ],
+   [
+    "GrimE",
+    5
+   ],
+   [
+    "TADS",
+    5
+   ],
+   [
+    "Inform",
+    5
+   ],
+   [
+    "Twine",
+    5
+   ],
+   [
+    "Ink",
+    5
+   ],
+   [
+    "Yarn Spinner",
+    5
+   ],
+   [
+    "Z-machine",
+    5
+   ],
+   [
+    "Glulx",
+    5
+   ],
+   [
+    "Quest",
+    5
+   ],
+   [
+    "ChoiceScript",
+    5
+   ],
+   [
+    "Fungus",
+    5
+   ],
+   [
+    "TIC-80",
+    5
+   ],
+   [
+    "WASM-4",
+    5
+   ],
+   [
+    "LIKO-12",
+    5
+   ],
+   [
+    "Bitsy",
+    5
+   ],
+   [
+    "PuzzleScript",
+    5
+   ],
+   [
+    "RPG Toolkit",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a piece of programmer slang or jargon",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Bug",
+    1
+   ],
+   [
+    "Debugging",
+    1
+   ],
+   [
+    "Foo and bar|Foobar",
+    1
+   ],
+   [
+    "Spaghetti code",
+    1
+   ],
+   [
+    "Technical debt|Tech debt",
+    1
+   ],
+   [
+    "Refactoring",
+    1
+   ],
+   [
+    "Hello world",
+    1
+   ],
+   [
+    "Rubber duck debugging|Rubber ducking",
+    1
+   ],
+   [
+    "Boilerplate",
+    2
+   ],
+   [
+    "Legacy code",
+    2
+   ],
+   [
+    "Hardcoded|Hardcoding",
+    2
+   ],
+   [
+    "Magic number",
+    2
+   ],
+   [
+    "Code smell",
+    2
+   ],
+   [
+    "Yak shaving",
+    2
+   ],
+   [
+    "Bikeshedding",
+    2
+   ],
+   [
+    "Dogfooding|Eat your own dog food",
+    2
+   ],
+   [
+    "Heisenbug",
+    2
+   ],
+   [
+    "Race condition",
+    2
+   ],
+   [
+    "Memory leak",
+    2
+   ],
+   [
+    "Breaking change",
+    2
+   ],
+   [
+    "Patch",
+    2
+   ],
+   [
+    "Hotfix",
+    2
+   ],
+   [
+    "Repro|Repro case",
+    2
+   ],
+   [
+    "Stack trace",
+    2
+   ],
+   [
+    "Crash",
+    2
+   ],
+   [
+    "Crashing bug",
+    2
+   ],
+   [
+    "Sanity check",
+    3
+   ],
+   [
+    "Dead code",
+    3
+   ],
+   [
+    "Zombie process",
+    3
+   ],
+   [
+    "Stale closure",
+    3
+   ],
+   [
+    "Bit rot",
+    3
+   ],
+   [
+    "Bus factor|Truck factor",
+    3
+   ],
+   [
+    "Cargo cult programming",
+    3
+   ],
+   [
+    "God object|God class",
+    3
+   ],
+   [
+    "Big ball of mud",
+    3
+   ],
+   [
+    "Footgun",
+    3
+   ],
+   [
+    "Sharp edge",
+    3
+   ],
+   [
+    "Silver bullet",
+    3
+   ],
+   [
+    "Impossible state",
+    3
+   ],
+   [
+    "Undefined behavior|UB",
+    3
+   ],
+   [
+    "Segfault|Segmentation fault",
+    3
+   ],
+   [
+    "Buffer overflow",
+    3
+   ],
+   [
+    "Stack overflow",
+    3
+   ],
+   [
+    "Off-by-one error|OBOE",
+    3
+   ],
+   [
+    "Fencepost error",
+    3
+   ],
+   [
+    "Null pointer exception|NPE",
+    3
+   ],
+   [
+    "Code monkey",
+    3
+   ],
+   [
+    "Script kiddie",
+    3
+   ],
+   [
+    "Hack",
+    3
+   ],
+   [
+    "Kludge",
+    3
+   ],
+   [
+    "Quick and dirty",
+    3
+   ],
+   [
+    "One-liner",
+    3
+   ],
+   [
+    "Syntactic sugar",
+    3
+   ],
+   [
+    "Syntactic salt",
+    3
+   ],
+   [
+    "Syntactic vinegar",
+    3
+   ],
+   [
+    "Glue code",
+    3
+   ],
+   [
+    "Monkey patching",
+    3
+   ],
+   [
+    "Duck typing",
+    3
+   ],
+   [
+    "Greenfield",
+    3
+   ],
+   [
+    "Brownfield",
+    3
+   ],
+   [
+    "Death march",
+    3
+   ],
+   [
+    "Sunk cost",
+    3
+   ],
+   [
+    "Gold plating",
+    3
+   ],
+   [
+    "Scope creep",
+    3
+   ],
+   [
+    "Premature optimization",
+    3
+   ],
+   [
+    "Featuritis|Feature creep",
+    3
+   ],
+   [
+    "Feature flag|Feature toggle",
+    3
+   ],
+   [
+    "Dark launch",
+    3
+   ],
+   [
+    "Canary release",
+    3
+   ],
+   [
+    "Blue-green deployment",
+    3
+   ],
+   [
+    "Dogfood build",
+    3
+   ],
+   [
+    "Nightly build",
+    3
+   ],
+   [
+    "Release candidate|RC",
+    3
+   ],
+   [
+    "Stable build",
+    3
+   ],
+   [
+    "Rolling release",
+    3
+   ],
+   [
+    "Ship it",
+    3
+   ],
+   [
+    "Works on my machine",
+    3
+   ],
+   [
+    "LGTM|Looks good to me",
+    3
+   ],
+   [
+    "WIP|Work in progress",
+    3
+   ],
+   [
+    "PR|Pull request",
+    3
+   ],
+   [
+    "MR|Merge request",
+    3
+   ],
+   [
+    "CI|Continuous integration",
+    3
+   ],
+   [
+    "CD|Continuous delivery",
+    3
+   ],
+   [
+    "DevOps",
+    3
+   ],
+   [
+    "DevEx|Developer experience",
+    3
+   ],
+   [
+    "DX",
+    3
+   ],
+   [
+    "Singleton",
+    4
+   ],
+   [
+    "Factory",
+    4
+   ],
+   [
+    "Builder",
+    4
+   ],
+   [
+    "Visitor",
+    4
+   ],
+   [
+    "Polymorphism",
+    4
+   ],
+   [
+    "Encapsulation",
+    4
+   ],
+   [
+    "Abstraction",
+    4
+   ],
+   [
+    "Composition over inheritance",
+    4
+   ],
+   [
+    "Copy-paste programming",
+    4
+   ],
+   [
+    "DRY|Don't repeat yourself",
+    4
+   ],
+   [
+    "WET|Write everything twice",
+    4
+   ],
+   [
+    "KISS|Keep it simple stupid",
+    4
+   ],
+   [
+    "YAGNI|You aren't gonna need it",
+    4
+   ],
+   [
+    "SOLID",
+    4
+   ],
+   [
+    "Dependency hell",
+    4
+   ],
+   [
+    "DLL hell",
+    4
+   ],
+   [
+    "Callback hell",
+    4
+   ],
+   [
+    "Pyramid of doom",
+    4
+   ],
+   [
+    "Boolean trap",
+    4
+   ],
+   [
+    "Leaky abstraction",
+    4
+   ],
+   [
+    "Shotgun surgery",
+    4
+   ],
+   [
+    "Feature envy",
+    4
+   ],
+   [
+    "Primitive obsession",
+    4
+   ],
+   [
+    "Anemic domain model",
+    4
+   ],
+   [
+    "Temporal coupling",
+    4
+   ],
+   [
+    "Data clump",
+    4
+   ],
+   [
+    "Railroad diagram",
+    4
+   ],
+   [
+    "Happy path",
+    4
+   ],
+   [
+    "Unhappy path",
+    4
+   ],
+   [
+    "Edge case",
+    4
+   ],
+   [
+    "Corner case",
+    4
+   ],
+   [
+    "Nondeterminism",
+    4
+   ],
+   [
+    "Flaky test|Flake",
+    4
+   ],
+   [
+    "Golden master test",
+    4
+   ],
+   [
+    "Snapshot test",
+    4
+   ],
+   [
+    "Regression",
+    4
+   ],
+   [
+    "Bisecting",
+    4
+   ],
+   [
+    "Rebasing",
+    4
+   ],
+   [
+    "Squashing",
+    4
+   ],
+   [
+    "Cherry-picking",
+    4
+   ],
+   [
+    "Code freeze",
+    4
+   ],
+   [
+    "Semantic versioning|SemVer",
+    4
+   ],
+   [
+    "Reproducible build",
+    4
+   ],
+   [
+    "Deterministic build",
+    4
+   ],
+   [
+    "Evergreen browser",
+    4
+   ],
+   [
+    "Built from source",
+    4
+   ],
+   [
+    "Upstream",
+    4
+   ],
+   [
+    "Downstream",
+    4
+   ],
+   [
+    "Vendoring",
+    4
+   ],
+   [
+    "Shimming",
+    4
+   ],
+   [
+    "Polyfill",
+    4
+   ],
+   [
+    "Stub",
+    4
+   ],
+   [
+    "Mock",
+    4
+   ],
+   [
+    "Fake",
+    4
+   ],
+   [
+    "Fixture",
+    4
+   ],
+   [
+    "Test double",
+    4
+   ],
+   [
+    "Test harness",
+    4
+   ],
+   [
+    "Fuzzing",
+    4
+   ],
+   [
+    "Smoke test",
+    4
+   ],
+   [
+    "Integration test",
+    4
+   ],
+   [
+    "End-to-end test|E2E test",
+    4
+   ],
+   [
+    "Schrödinbug",
+    5
+   ],
+   [
+    "Bohrbug",
+    5
+   ],
+   [
+    "Mandelbug",
+    5
+   ],
+   [
+    "Hindenbug",
+    5
+   ],
+   [
+    "Hyrum's Law",
+    5
+   ],
+   [
+    "Law of Demeter",
+    5
+   ],
+   [
+    "Rule of three",
+    5
+   ],
+   [
+    "Ninety-ninety rule|90-90 rule",
+    5
+   ],
+   [
+    "Brooks's Law",
+    5
+   ],
+   [
+    "Conway's Law",
+    5
+   ],
+   [
+    "Postel's Law|Robustness principle",
+    5
+   ],
+   [
+    "Worse is better",
+    5
+   ],
+   [
+    "Second-system effect",
+    5
+   ],
+   [
+    "Inner-platform effect",
+    5
+   ],
+   [
+    "NIH syndrome|Not invented here",
+    5
+   ],
+   [
+    "Greenspun's tenth rule",
+    5
+   ],
+   [
+    "Zawinski's law",
+    5
+   ],
+   [
+    "Jenga code",
+    5
+   ],
+   [
+    "Lava flow",
+    5
+   ],
+   [
+    "Golden hammer",
+    5
+   ],
+   [
+    "Deadlock",
+    5
+   ],
+   [
+    "Livelock",
+    5
+   ],
+   [
+    "Spinning",
+    5
+   ],
+   [
+    "Busy waiting",
+    5
+   ],
+   [
+    "Priority inversion",
+    5
+   ],
+   [
+    "Thundering herd",
+    5
+   ],
+   [
+    "Cache stampede",
+    5
+   ],
+   [
+    "Poison pill",
+    5
+   ],
+   [
+    "Billion-dollar mistake",
+    5
+   ],
+   [
+    "Trampoline",
+    5
+   ],
+   [
+    "Thunk",
+    5
+   ],
+   [
+    "Continuation",
+    5
+   ],
+   [
+    "Thunking",
+    5
+   ],
+   [
+    "Tail call",
+    5
+   ],
+   [
+    "Tail-call optimization|TCO",
+    5
+   ],
+   [
+    "Stack frame",
+    5
+   ],
+   [
+    "Stack smashing",
+    5
+   ],
+   [
+    "Double free",
+    5
+   ],
+   [
+    "Use after free|UAF",
+    5
+   ],
+   [
+    "Dangling pointer",
+    5
+   ],
+   [
+    "Wild pointer",
+    5
+   ],
+   [
+    "Pointer swizzling",
+    5
+   ],
+   [
+    "Pointer tagging",
+    5
+   ],
+   [
+    "NaN boxing",
+    5
+   ],
+   [
+    "String interning",
+    5
+   ],
+   [
+    "Symbol table",
+    5
+   ],
+   [
+    "Compiler pass",
+    5
+   ],
+   [
+    "AST|Abstract syntax tree",
+    5
+   ],
+   [
+    "IR|Intermediate representation",
+    5
+   ],
+   [
+    "SSA|Static single assignment",
+    5
+   ],
+   [
+    "Tombstone",
+    5
+   ],
+   [
+    "Write amplification",
+    5
+   ],
+   [
+    "Read repair",
+    5
+   ],
+   [
+    "Head-of-line blocking|HOL blocking",
+    5
+   ],
+   [
+    "Backpressure",
+    5
+   ],
+   [
+    "Cache busting",
+    5
+   ],
+   [
+    "Cache poisoning",
+    5
+   ],
+   [
+    "Data race",
+    5
+   ],
+   [
+    "Stale read",
+    5
+   ],
+   [
+    "Split brain",
+    5
+   ],
+   [
+    "Lock convoy",
+    5
+   ],
+   [
+    "Convoy effect",
+    5
+   ],
+   [
+    "ABA problem",
+    5
+   ],
+   [
+    "Memory wall",
+    5
+   ],
+   [
+    "Nop sled",
+    5
+   ],
+   [
+    "No-op|NOP",
+    5
+   ],
+   [
+    "Smoke and mirrors",
+    5
+   ],
+   [
+    "Bit twiddling",
+    5
+   ],
+   [
+    "Bit banging",
+    5
+   ],
+   [
+    "Write-only code",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a software architecture or API style",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "REST|Representational State Transfer",
+    1
+   ],
+   [
+    "Microservices",
+    1
+   ],
+   [
+    "Monolith|Monolithic architecture",
+    1
+   ],
+   [
+    "GraphQL",
+    1
+   ],
+   [
+    "SOAP|Simple Object Access Protocol",
+    1
+   ],
+   [
+    "RPC|Remote Procedure Call",
+    1
+   ],
+   [
+    "Layered architecture|N-tier architecture",
+    2
+   ],
+   [
+    "Client-server",
+    2
+   ],
+   [
+    "Event-driven architecture|EDA",
+    2
+   ],
+   [
+    "SOA|Service-oriented architecture",
+    2
+   ],
+   [
+    "MVC|Model-view-controller",
+    2
+   ],
+   [
+    "gRPC",
+    2
+   ],
+   [
+    "Serverless",
+    2
+   ],
+   [
+    "Peer-to-peer|P2P",
+    2
+   ],
+   [
+    "API gateway",
+    2
+   ],
+   [
+    "Publish-subscribe|Pub-sub",
+    2
+   ],
+   [
+    "Request-response",
+    2
+   ],
+   [
+    "WebSocket",
+    2
+   ],
+   [
+    "Hexagonal architecture|Ports and adapters",
+    3
+   ],
+   [
+    "Clean architecture",
+    3
+   ],
+   [
+    "Onion architecture",
+    3
+   ],
+   [
+    "Modular monolith",
+    3
+   ],
+   [
+    "Distributed monolith",
+    3
+   ],
+   [
+    "Service mesh",
+    3
+   ],
+   [
+    "Sidecar architecture",
+    3
+   ],
+   [
+    "Pipes and filters",
+    3
+   ],
+   [
+    "Dataflow architecture",
+    3
+   ],
+   [
+    "Blackboard architecture",
+    3
+   ],
+   [
+    "Broker architecture",
+    3
+   ],
+   [
+    "Microkernel architecture|Plug-in architecture",
+    3
+   ],
+   [
+    "Interpreter architecture",
+    3
+   ],
+   [
+    "Batch processing",
+    3
+   ],
+   [
+    "Stream processing",
+    3
+   ],
+   [
+    "Space-based architecture",
+    3
+   ],
+   [
+    "Master-worker|Manager-worker",
+    3
+   ],
+   [
+    "Leader-follower",
+    3
+   ],
+   [
+    "Primary-replica|Master-slave",
+    3
+   ],
+   [
+    "Shared-nothing architecture",
+    3
+   ],
+   [
+    "Shared-disk architecture",
+    3
+   ],
+   [
+    "Shared-memory architecture",
+    3
+   ],
+   [
+    "Federated architecture",
+    3
+   ],
+   [
+    "Event sourcing",
+    3
+   ],
+   [
+    "CQRS|Command query responsibility segregation",
+    3
+   ],
+   [
+    "Sagas|Saga pattern",
+    3
+   ],
+   [
+    "Data mesh",
+    3
+   ],
+   [
+    "Data fabric",
+    3
+   ],
+   [
+    "Data lakehouse",
+    3
+   ],
+   [
+    "Lambda architecture",
+    3
+   ],
+   [
+    "Kappa architecture",
+    3
+   ],
+   [
+    "MapReduce",
+    3
+   ],
+   [
+    "Micro frontend",
+    4
+   ],
+   [
+    "JAMstack",
+    4
+   ],
+   [
+    "BFF|Backend for frontend",
+    4
+   ],
+   [
+    "Backend as a service|BaaS",
+    4
+   ],
+   [
+    "Functions as a service|FaaS",
+    4
+   ],
+   [
+    "Actor model",
+    4
+   ],
+   [
+    "Reactive architecture",
+    4
+   ],
+   [
+    "Reactor pattern",
+    4
+   ],
+   [
+    "Proactor pattern",
+    4
+   ],
+   [
+    "SEDA|Staged event-driven architecture",
+    4
+   ],
+   [
+    "ETL|Extract transform load",
+    4
+   ],
+   [
+    "ELT|Extract load transform",
+    4
+   ],
+   [
+    "MVP|Model-view-presenter",
+    4
+   ],
+   [
+    "MVVM|Model-view-viewmodel",
+    4
+   ],
+   [
+    "MVI|Model-view-intent",
+    4
+   ],
+   [
+    "Flux architecture",
+    4
+   ],
+   [
+    "Redux architecture",
+    4
+   ],
+   [
+    "Elm architecture|TEA",
+    4
+   ],
+   [
+    "PAC|Presentation-abstraction-control",
+    4
+   ],
+   [
+    "Domain-driven design|DDD",
+    4
+   ],
+   [
+    "Screaming architecture",
+    4
+   ],
+   [
+    "Feature-sliced design",
+    4
+   ],
+   [
+    "Vertical slice architecture",
+    4
+   ],
+   [
+    "Component-based architecture",
+    4
+   ],
+   [
+    "Entity-component-system|ECS",
+    4
+   ],
+   [
+    "Data-oriented design",
+    4
+   ],
+   [
+    "Model-driven architecture|MDA",
+    4
+   ],
+   [
+    "Service component architecture|SCA",
+    4
+   ],
+   [
+    "Event-carried state transfer",
+    4
+   ],
+   [
+    "Event notification",
+    4
+   ],
+   [
+    "Event collaboration",
+    4
+   ],
+   [
+    "JSON-RPC",
+    5
+   ],
+   [
+    "XML-RPC",
+    5
+   ],
+   [
+    "Apache Thrift",
+    5
+   ],
+   [
+    "CORBA|Common Object Request Broker Architecture",
+    5
+   ],
+   [
+    "Java RMI",
+    5
+   ],
+   [
+    "DCOM|Distributed Component Object Model",
+    5
+   ],
+   [
+    "DCE/RPC",
+    5
+   ],
+   [
+    "ONC RPC|Sun RPC",
+    5
+   ],
+   [
+    "Cap'n Proto RPC",
+    5
+   ],
+   [
+    "Avro RPC",
+    5
+   ],
+   [
+    "Dubbo",
+    5
+   ],
+   [
+    "Finagle",
+    5
+   ],
+   [
+    "Twirp",
+    5
+   ],
+   [
+    "tRPC",
+    5
+   ],
+   [
+    "Connect RPC",
+    5
+   ],
+   [
+    "WAMP|Web Application Messaging Protocol",
+    5
+   ],
+   [
+    "STOMP|Simple Text Oriented Messaging Protocol",
+    5
+   ],
+   [
+    "OData|Open Data Protocol",
+    5
+   ],
+   [
+    "JSON:API",
+    5
+   ],
+   [
+    "HAL|Hypertext Application Language",
+    5
+   ],
+   [
+    "Siren",
+    5
+   ],
+   [
+    "Hydra",
+    5
+   ],
+   [
+    "HATEOAS|Hypermedia as the Engine of Application State",
+    5
+   ],
+   [
+    "Linked Data Platform|LDP",
+    5
+   ],
+   [
+    "Webhooks",
+    5
+   ],
+   [
+    "Server-sent events|SSE",
+    5
+   ],
+   [
+    "Long polling",
+    5
+   ],
+   [
+    "HTTP polling",
+    5
+   ],
+   [
+    "Falcor",
+    5
+   ],
+   [
+    "SPARQL endpoint",
+    5
+   ],
+   [
+    "SCIM|System for Cross-domain Identity Management",
+    5
+   ],
+   [
+    "AsyncAPI",
+    5
+   ],
+   [
+    "CloudEvents",
+    5
+   ],
+   [
+    "AtomPub|Atom Publishing Protocol",
+    5
+   ],
+   [
+    "GData",
+    5
+   ],
+   [
+    "WebDAV",
+    5
+   ],
+   [
+    "CalDAV",
+    5
+   ],
+   [
+    "CardDAV",
+    5
+   ],
+   [
+    "Open Host Service",
+    5
+   ],
+   [
+    "Anti-corruption layer",
+    5
+   ],
+   [
+    "Strangler fig pattern",
+    5
+   ],
+   [
+    "Message bus",
+    5
+   ],
+   [
+    "Event bus",
+    5
+   ],
+   [
+    "Message broker",
+    5
+   ],
+   [
+    "Message passing",
+    5
+   ],
+   [
+    "Datagram API",
+    5
+   ],
+   [
+    "Named pipe API",
+    5
+   ],
+   [
+    "Fluent API",
+    5
+   ],
+   [
+    "Procedural API",
+    5
+   ],
+   [
+    "Object-oriented API",
+    5
+   ],
+   [
+    "Resource-oriented architecture|ROA",
+    5
+   ],
+   [
+    "Data-centric architecture",
+    5
+   ],
+   [
+    "Event-driven microservices",
+    5
+   ],
+   [
+    "Shared database architecture",
+    5
+   ],
+   [
+    "Database-per-service",
+    5
+   ],
+   [
+    "Cell-based architecture",
+    5
+   ],
+   [
+    "Stamp architecture|Deployment stamps",
+    5
+   ],
+   [
+    "Ambassador pattern",
+    5
+   ]
+  ]
+ }
+]

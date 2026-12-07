@@ -1,0 +1,2482 @@
+[
+ {
+  "q": "Name a file format or file extension",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "PNG",
+    1
+   ],
+   [
+    "JPEG|JPG",
+    1
+   ],
+   [
+    "GIF",
+    1
+   ],
+   [
+    "PDF",
+    1
+   ],
+   [
+    "ZIP",
+    1
+   ],
+   [
+    "MP3",
+    1
+   ],
+   [
+    "MP4",
+    1
+   ],
+   [
+    "HTML",
+    1
+   ],
+   [
+    "CSS",
+    1
+   ],
+   [
+    "JSON",
+    1
+   ],
+   [
+    "XML",
+    1
+   ],
+   [
+    "CSV",
+    1
+   ],
+   [
+    "TXT|plain text",
+    1
+   ],
+   [
+    "Markdown|MD",
+    1
+   ],
+   [
+    "SVG",
+    1
+   ],
+   [
+    "WebP",
+    1
+   ],
+   [
+    "AVIF",
+    1
+   ],
+   [
+    "TIFF",
+    1
+   ],
+   [
+    "BMP",
+    1
+   ],
+   [
+    "ICO",
+    1
+   ],
+   [
+    "HEIF|HEIC",
+    1
+   ],
+   [
+    "JPEG XL|JXL",
+    1
+   ],
+   [
+    "FLIF",
+    1
+   ],
+   [
+    "APNG",
+    1
+   ],
+   [
+    "PPM",
+    1
+   ],
+   [
+    "PGM",
+    1
+   ],
+   [
+    "PBM",
+    1
+   ],
+   [
+    "DDS",
+    1
+   ],
+   [
+    "TGA",
+    1
+   ],
+   [
+    "OpenEXR|EXR",
+    2
+   ],
+   [
+    "PSD",
+    2
+   ],
+   [
+    "XCF",
+    2
+   ],
+   [
+    "GIF89a",
+    2
+   ],
+   [
+    "WAV",
+    2
+   ],
+   [
+    "FLAC",
+    2
+   ],
+   [
+    "AAC",
+    2
+   ],
+   [
+    "Ogg",
+    2
+   ],
+   [
+    "Opus",
+    2
+   ],
+   [
+    "MIDI",
+    2
+   ],
+   [
+    "AIFF",
+    2
+   ],
+   [
+    "ALAC",
+    2
+   ],
+   [
+    "WMA",
+    2
+   ],
+   [
+    "Matroska|MKV",
+    2
+   ],
+   [
+    "WebM",
+    2
+   ],
+   [
+    "AVI",
+    2
+   ],
+   [
+    "QuickTime MOV|MOV",
+    2
+   ],
+   [
+    "MPEG-TS",
+    2
+   ],
+   [
+    "FLV",
+    2
+   ],
+   [
+    "3GP",
+    2
+   ],
+   [
+    "VOB",
+    2
+   ],
+   [
+    "SRT",
+    2
+   ],
+   [
+    "WebVTT",
+    2
+   ],
+   [
+    "ASS",
+    2
+   ],
+   [
+    "TAR",
+    2
+   ],
+   [
+    "GZIP|GZ",
+    2
+   ],
+   [
+    "BZIP2|BZ2",
+    2
+   ],
+   [
+    "XZ",
+    2
+   ],
+   [
+    "Zstandard|ZST",
+    3
+   ],
+   [
+    "7z",
+    3
+   ],
+   [
+    "RAR",
+    3
+   ],
+   [
+    "CAB",
+    3
+   ],
+   [
+    "AR",
+    3
+   ],
+   [
+    "CPIO",
+    3
+   ],
+   [
+    "LHA",
+    3
+   ],
+   [
+    "ISO 9660",
+    3
+   ],
+   [
+    "DMG",
+    3
+   ],
+   [
+    "VHD",
+    3
+   ],
+   [
+    "VMDK",
+    3
+   ],
+   [
+    "QCOW2",
+    3
+   ],
+   [
+    "EPUB",
+    3
+   ],
+   [
+    "MOBI",
+    3
+   ],
+   [
+    "DOCX",
+    3
+   ],
+   [
+    "ODT",
+    3
+   ],
+   [
+    "RTF",
+    3
+   ],
+   [
+    "XLSX",
+    3
+   ],
+   [
+    "ODS",
+    3
+   ],
+   [
+    "PPTX",
+    3
+   ],
+   [
+    "ODP",
+    3
+   ],
+   [
+    "TeX",
+    3
+   ],
+   [
+    "DVI",
+    3
+   ],
+   [
+    "PostScript|PS",
+    3
+   ],
+   [
+    "EPS",
+    3
+   ],
+   [
+    "DjVu",
+    3
+   ],
+   [
+    "YAML",
+    3
+   ],
+   [
+    "TOML",
+    3
+   ],
+   [
+    "INI",
+    4
+   ],
+   [
+    "MessagePack",
+    4
+   ],
+   [
+    "CBOR",
+    4
+   ],
+   [
+    "BSON",
+    4
+   ],
+   [
+    "Apache Avro",
+    4
+   ],
+   [
+    "Parquet",
+    4
+   ],
+   [
+    "ORC",
+    4
+   ],
+   [
+    "Feather",
+    4
+   ],
+   [
+    "HDF5",
+    4
+   ],
+   [
+    "NetCDF",
+    4
+   ],
+   [
+    "FITS",
+    4
+   ],
+   [
+    "FASTQ",
+    4
+   ],
+   [
+    "FASTA",
+    4
+   ],
+   [
+    "BAM",
+    4
+   ],
+   [
+    "CRAM",
+    4
+   ],
+   [
+    "VCF",
+    4
+   ],
+   [
+    "SAM",
+    4
+   ],
+   [
+    "GeoJSON",
+    4
+   ],
+   [
+    "Shapefile",
+    4
+   ],
+   [
+    "KML",
+    4
+   ],
+   [
+    "GPX",
+    4
+   ],
+   [
+    "OBJ",
+    4
+   ],
+   [
+    "STL",
+    4
+   ],
+   [
+    "PLY",
+    4
+   ],
+   [
+    "FBX",
+    4
+   ],
+   [
+    "glTF|GLB",
+    4
+   ],
+   [
+    "COLLADA|DAE",
+    4
+   ],
+   [
+    "USDZ",
+    4
+   ],
+   [
+    "ELF",
+    5
+   ],
+   [
+    "PE",
+    5
+   ],
+   [
+    "Mach-O",
+    5
+   ],
+   [
+    "Java Class File",
+    5
+   ],
+   [
+    "JAR",
+    5
+   ],
+   [
+    "APK",
+    5
+   ],
+   [
+    "DEX",
+    5
+   ],
+   [
+    "WebAssembly|WASM",
+    5
+   ],
+   [
+    "LLVM Bitcode",
+    5
+   ],
+   [
+    "DWARF",
+    5
+   ],
+   [
+    "PDB",
+    5
+   ],
+   [
+    "WOFF",
+    5
+   ],
+   [
+    "WOFF2",
+    5
+   ],
+   [
+    "TTF",
+    5
+   ],
+   [
+    "OTF",
+    5
+   ],
+   [
+    "PCF",
+    5
+   ],
+   [
+    "BDF",
+    5
+   ],
+   [
+    "SQLite database",
+    5
+   ],
+   [
+    "DBF",
+    5
+   ],
+   [
+    "SAS XPORT",
+    5
+   ],
+   [
+    "SPSS SAV",
+    5
+   ],
+   [
+    "Stata DTA",
+    5
+   ],
+   [
+    "NumPy NPY",
+    5
+   ],
+   [
+    "NPZ",
+    5
+   ],
+   [
+    "TFRecord",
+    5
+   ],
+   [
+    "ONNX",
+    5
+   ],
+   [
+    "GGUF",
+    5
+   ],
+   [
+    "Safetensors",
+    5
+   ],
+   [
+    "Exif|Exchangeable Image File Format|.exif",
+    3
+   ],
+   [
+    "Brotli|br",
+    2
+   ],
+   [
+    "Jupyter Notebook|ipynb",
+    2
+   ],
+   [
+    "JSON Lines|JSONL|NDJSON|Newline Delimited JSON",
+    2
+   ],
+   [
+    "DICOM|dcm|Digital Imaging and Communications in Medicine",
+    3
+   ],
+   [
+    "Web App Manifest|webmanifest",
+    3
+   ],
+   [
+    "Timed Text Markup Language|TTML",
+    3
+   ],
+   [
+    "Digital Negative|DNG",
+    3
+   ],
+   [
+    "Canon RAW 2|CR2",
+    3
+   ],
+   [
+    "Canon RAW 3|CR3",
+    3
+   ],
+   [
+    "Nikon Electronic Format|NEF",
+    3
+   ],
+   [
+    "Sony Alpha RAW|ARW",
+    3
+   ],
+   [
+    "OpenRaster|ORA",
+    3
+   ],
+   [
+    "Android App Bundle|AAB",
+    3
+   ],
+   [
+    "Apple ProRAW",
+    3
+   ],
+   [
+    "MPEG-DASH Media Presentation Description|MPD",
+    3
+   ],
+   [
+    "Olympus RAW Format|ORF",
+    4
+   ],
+   [
+    "Fujifilm RAW|RAF",
+    4
+   ],
+   [
+    "Panasonic RAW|RW2",
+    4
+   ],
+   [
+    "Pentax Electronic File|PEF",
+    4
+   ],
+   [
+    "Sigma X3F|X3F",
+    4
+   ],
+   [
+    "Canon Raw CIFF|CRW",
+    4
+   ],
+   [
+    "Nikon RAW NRW|NRW",
+    4
+   ],
+   [
+    "Hasselblad 3FR|3FR",
+    4
+   ],
+   [
+    "Phase One IIQ|IIQ",
+    4
+   ],
+   [
+    "Samsung RAW|SRW",
+    4
+   ],
+   [
+    "Epson RAW File|ERF",
+    4
+   ],
+   [
+    "Kodak Digital Camera Raw|DCR",
+    4
+   ],
+   [
+    "Minolta RAW|MRW",
+    4
+   ],
+   [
+    "Leica RAW|RWL",
+    4
+   ],
+   [
+    "Paint.NET Image|PDN",
+    4
+   ],
+   [
+    "Krita Document|KRA",
+    4
+   ],
+   [
+    "OpenDocument Graphics|ODG",
+    4
+   ],
+   [
+    "Zarr",
+    4
+   ],
+   [
+    "Pandas Pickle|PKL",
+    4
+   ],
+   [
+    "PyTorch Checkpoint|PTH",
+    4
+   ],
+   [
+    "Julia JLD2|JLD2",
+    4
+   ],
+   [
+    "MATLAB MAT-file|MAT",
+    4
+   ],
+   [
+    "Apple Property List|PLIST",
+    4
+   ],
+   [
+    "Windows Registry File|REG",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a famous computer virus, worm or piece of malware",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "ILOVEYOU|Love Bug",
+    1
+   ],
+   [
+    "Morris Worm",
+    1
+   ],
+   [
+    "WannaCry",
+    1
+   ],
+   [
+    "Stuxnet",
+    1
+   ],
+   [
+    "Conficker",
+    1
+   ],
+   [
+    "Mydoom",
+    1
+   ],
+   [
+    "Melissa",
+    1
+   ],
+   [
+    "Code Red",
+    1
+   ],
+   [
+    "Nimda",
+    1
+   ],
+   [
+    "Sasser",
+    1
+   ],
+   [
+    "SQL Slammer|Sapphire Worm",
+    1
+   ],
+   [
+    "Blaster",
+    1
+   ],
+   [
+    "Sobig",
+    1
+   ],
+   [
+    "Zeus|Zbot",
+    1
+   ],
+   [
+    "CryptoLocker",
+    1
+   ],
+   [
+    "NotPetya",
+    1
+   ],
+   [
+    "Petya",
+    1
+   ],
+   [
+    "LockBit",
+    1
+   ],
+   [
+    "Ryuk",
+    1
+   ],
+   [
+    "REvil|Sodinokibi",
+    1
+   ],
+   [
+    "Emotet",
+    1
+   ],
+   [
+    "TrickBot",
+    2
+   ],
+   [
+    "QakBot|Qbot",
+    2
+   ],
+   [
+    "Mirai",
+    2
+   ],
+   [
+    "Bashlite|Gafgyt",
+    2
+   ],
+   [
+    "Hajime",
+    2
+   ],
+   [
+    "Mozi",
+    2
+   ],
+   [
+    "GameOver Zeus",
+    2
+   ],
+   [
+    "Storm Worm",
+    2
+   ],
+   [
+    "Waledac",
+    2
+   ],
+   [
+    "Sality",
+    2
+   ],
+   [
+    "Virut",
+    2
+   ],
+   [
+    "Ramnit",
+    2
+   ],
+   [
+    "Necurs",
+    2
+   ],
+   [
+    "Agent Tesla",
+    2
+   ],
+   [
+    "FormBook",
+    2
+   ],
+   [
+    "XLoader",
+    2
+   ],
+   [
+    "RedLine Stealer",
+    2
+   ],
+   [
+    "Raccoon Stealer",
+    2
+   ],
+   [
+    "Dridex",
+    2
+   ],
+   [
+    "Dyre",
+    2
+   ],
+   [
+    "Tinba",
+    2
+   ],
+   [
+    "Ursnif|Gozi",
+    3
+   ],
+   [
+    "Carberp",
+    3
+   ],
+   [
+    "SpyEye",
+    3
+   ],
+   [
+    "BlackEnergy",
+    3
+   ],
+   [
+    "Industroyer|CrashOverride",
+    3
+   ],
+   [
+    "Triton|Trisis",
+    3
+   ],
+   [
+    "Duqu",
+    3
+   ],
+   [
+    "Flame",
+    3
+   ],
+   [
+    "Gauss",
+    3
+   ],
+   [
+    "Regin",
+    3
+   ],
+   [
+    "PlugX",
+    3
+   ],
+   [
+    "ShadowPad",
+    3
+   ],
+   [
+    "Sunburst",
+    3
+   ],
+   [
+    "Pegasus",
+    3
+   ],
+   [
+    "FinFisher|FinSpy",
+    3
+   ],
+   [
+    "Poison Ivy",
+    3
+   ],
+   [
+    "Gh0st RAT",
+    3
+   ],
+   [
+    "DarkComet",
+    3
+   ],
+   [
+    "NetWire",
+    3
+   ],
+   [
+    "njRAT",
+    3
+   ],
+   [
+    "BlackCat|ALPHV",
+    3
+   ],
+   [
+    "Conti",
+    4
+   ],
+   [
+    "DarkSide",
+    4
+   ],
+   [
+    "Clop",
+    4
+   ],
+   [
+    "GandCrab",
+    4
+   ],
+   [
+    "Cerber",
+    4
+   ],
+   [
+    "TeslaCrypt",
+    4
+   ],
+   [
+    "CryptoWall",
+    4
+   ],
+   [
+    "Bad Rabbit",
+    4
+   ],
+   [
+    "Maze",
+    4
+   ],
+   [
+    "Dharma|Crysis",
+    4
+   ],
+   [
+    "SamSam",
+    4
+   ],
+   [
+    "Jigsaw",
+    4
+   ],
+   [
+    "Locky",
+    4
+   ],
+   [
+    "REvil",
+    4
+   ],
+   [
+    "Michelangelo",
+    4
+   ],
+   [
+    "Brain",
+    4
+   ],
+   [
+    "Jerusalem",
+    4
+   ],
+   [
+    "Cascade",
+    4
+   ],
+   [
+    "CIH|Chernobyl virus",
+    4
+   ],
+   [
+    "Happy99",
+    4
+   ],
+   [
+    "Anna Kournikova worm",
+    4
+   ],
+   [
+    "Klez",
+    5
+   ],
+   [
+    "Magistr",
+    5
+   ],
+   [
+    "Bagle",
+    5
+   ],
+   [
+    "Netsky",
+    5
+   ],
+   [
+    "Welchia|Nachi",
+    5
+   ],
+   [
+    "Swen",
+    5
+   ],
+   [
+    "Sadmind worm",
+    5
+   ],
+   [
+    "Lion worm",
+    5
+   ],
+   [
+    "Ramen worm",
+    5
+   ],
+   [
+    "Witty worm",
+    5
+   ],
+   [
+    "Santy",
+    5
+   ],
+   [
+    "Koobface",
+    5
+   ],
+   [
+    "Brontok",
+    5
+   ],
+   [
+    "Sality",
+    5
+   ],
+   [
+    "Vundo",
+    5
+   ],
+   [
+    "Adrozek",
+    5
+   ],
+   [
+    "Joker malware",
+    5
+   ],
+   [
+    "XcodeGhost",
+    5
+   ],
+   [
+    "WireLurker",
+    5
+   ],
+   [
+    "Silver Sparrow",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a famous software bug, outage or disaster",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Y2K|Millennium bug",
+    1
+   ],
+   [
+    "Heartbleed",
+    1
+   ],
+   [
+    "CrowdStrike July 2024 outage",
+    1
+   ],
+   [
+    "Ariane 5 Flight 501 failure",
+    1
+   ],
+   [
+    "Therac-25 accidents",
+    1
+   ],
+   [
+    "Intel Pentium FDIV bug",
+    1
+   ],
+   [
+    "Shellshock",
+    1
+   ],
+   [
+    "Mars Climate Orbiter loss",
+    1
+   ],
+   [
+    "Knight Capital trading glitch",
+    1
+   ],
+   [
+    "Patriot missile software error at Dhahran",
+    1
+   ],
+   [
+    "Mariner 1 guidance failure",
+    2
+   ],
+   [
+    "Y2K22 Exchange mail bug",
+    2
+   ],
+   [
+    "Year 2038 problem|Y2038",
+    2
+   ],
+   [
+    "Year 2000 leap year bug",
+    2
+   ],
+   [
+    "Zune 30 leap year freeze",
+    2
+   ],
+   [
+    "AT&T 1990 network outage",
+    2
+   ],
+   [
+    "Facebook October 2021 outage",
+    2
+   ],
+   [
+    "Fastly June 2021 outage",
+    2
+   ],
+   [
+    "GitLab 2017 database incident",
+    2
+   ],
+   [
+    "GitHub October 2018 outage",
+    2
+   ],
+   [
+    "AWS S3 February 2017 outage",
+    3
+   ],
+   [
+    "Cloudflare July 2019 outage",
+    3
+   ],
+   [
+    "Cloudflare June 2022 outage",
+    3
+   ],
+   [
+    "Cloudbleed",
+    3
+   ],
+   [
+    "Log4Shell",
+    3
+   ],
+   [
+    "OpenSSL Debian predictable random number generator bug",
+    3
+   ],
+   [
+    "goto fail bug",
+    3
+   ],
+   [
+    "Apple root login bug",
+    3
+   ],
+   [
+    "Sony BMG rootkit scandal",
+    3
+   ],
+   [
+    "Toyota unintended acceleration software controversy",
+    4
+   ],
+   [
+    "Boeing 737 MAX MCAS failures",
+    4
+   ],
+   [
+    "TSB 2018 IT migration outage",
+    4
+   ],
+   [
+    "UK Post Office Horizon scandal",
+    4
+   ],
+   [
+    "Healthcare.gov launch failure",
+    4
+   ],
+   [
+    "Equifax 2017 breach",
+    4
+   ],
+   [
+    "SolarWinds supply chain compromise",
+    4
+   ],
+   [
+    "DigiNotar certificate authority compromise",
+    4
+   ],
+   [
+    "Bitfinex 2016 hack",
+    4
+   ],
+   [
+    "DAO hack",
+    5
+   ],
+   [
+    "Mt. Gox collapse",
+    5
+   ],
+   [
+    "WannaCry NHS outage",
+    5
+   ],
+   [
+    "NotPetya Maersk outage",
+    5
+   ],
+   [
+    "GPS week number rollover",
+    5
+   ],
+   [
+    "Leap second 2012 Linux incidents",
+    5
+   ],
+   [
+    "Leap second 2015 Twitter incident",
+    5
+   ],
+   [
+    "MIM-104 Patriot timing bug",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a security vulnerability or attack",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "SQL injection|SQLi",
+    1
+   ],
+   [
+    "Cross-site scripting|XSS",
+    1
+   ],
+   [
+    "Cross-site request forgery|CSRF",
+    1
+   ],
+   [
+    "Buffer overflow",
+    1
+   ],
+   [
+    "Use after free|UAF",
+    1
+   ],
+   [
+    "Double free",
+    1
+   ],
+   [
+    "Integer overflow",
+    1
+   ],
+   [
+    "Integer underflow",
+    1
+   ],
+   [
+    "Race condition",
+    1
+   ],
+   [
+    "Time of check to time of use|TOCTOU",
+    1
+   ],
+   [
+    "Directory traversal|Path traversal",
+    1
+   ],
+   [
+    "Command injection",
+    1
+   ],
+   [
+    "Server-side request forgery|SSRF",
+    1
+   ],
+   [
+    "XML external entity injection|XXE",
+    1
+   ],
+   [
+    "Deserialization vulnerability",
+    1
+   ],
+   [
+    "Insecure direct object reference|IDOR",
+    1
+   ],
+   [
+    "Broken object level authorization|BOLA",
+    1
+   ],
+   [
+    "Session fixation",
+    1
+   ],
+   [
+    "Session hijacking",
+    1
+   ],
+   [
+    "Clickjacking",
+    1
+   ],
+   [
+    "Open redirect",
+    1
+   ],
+   [
+    "DNS cache poisoning",
+    1
+   ],
+   [
+    "ARP spoofing",
+    1
+   ],
+   [
+    "IP spoofing",
+    1
+   ],
+   [
+    "Man in the middle|MITM",
+    1
+   ],
+   [
+    "Replay attack",
+    2
+   ],
+   [
+    "Downgrade attack",
+    2
+   ],
+   [
+    "Padding oracle",
+    2
+   ],
+   [
+    "Timing attack",
+    2
+   ],
+   [
+    "Cache side channel",
+    2
+   ],
+   [
+    "Speculative execution side channel",
+    2
+   ],
+   [
+    "Spectre",
+    2
+   ],
+   [
+    "Meltdown",
+    2
+   ],
+   [
+    "Rowhammer",
+    2
+   ],
+   [
+    "Heartbleed",
+    2
+   ],
+   [
+    "Log4Shell",
+    2
+   ],
+   [
+    "Shellshock",
+    2
+   ],
+   [
+    "Dirty COW",
+    2
+   ],
+   [
+    "KRACK",
+    2
+   ],
+   [
+    "POODLE",
+    2
+   ],
+   [
+    "BEAST",
+    2
+   ],
+   [
+    "CRIME",
+    2
+   ],
+   [
+    "BREACH",
+    2
+   ],
+   [
+    "FREAK",
+    2
+   ],
+   [
+    "Logjam",
+    2
+   ],
+   [
+    "DROWN",
+    2
+   ],
+   [
+    "ROBOT",
+    2
+   ],
+   [
+    "SWEET32",
+    2
+   ],
+   [
+    "EternalBlue",
+    2
+   ],
+   [
+    "BlueKeep",
+    3
+   ],
+   [
+    "PrintNightmare",
+    3
+   ],
+   [
+    "ProxyLogon",
+    3
+   ],
+   [
+    "ProxyShell",
+    3
+   ],
+   [
+    "Foreshadow|L1TF",
+    3
+   ],
+   [
+    "ZombieLoad",
+    3
+   ],
+   [
+    "RIDL",
+    3
+   ],
+   [
+    "Fallout",
+    3
+   ],
+   [
+    "Downfall",
+    3
+   ],
+   [
+    "Zenbleed",
+    3
+   ],
+   [
+    "Retbleed",
+    3
+   ],
+   [
+    "Branch History Injection|BHI",
+    3
+   ],
+   [
+    "Return-oriented programming|ROP",
+    3
+   ],
+   [
+    "Stack smashing",
+    3
+   ],
+   [
+    "Format string vulnerability",
+    3
+   ],
+   [
+    "Null pointer dereference",
+    3
+   ],
+   [
+    "Out-of-bounds read",
+    3
+   ],
+   [
+    "Out-of-bounds write",
+    3
+   ],
+   [
+    "Type confusion",
+    3
+   ],
+   [
+    "Prototype pollution",
+    3
+   ],
+   [
+    "ReDoS|Regular expression denial of service",
+    3
+   ],
+   [
+    "HTTP request smuggling",
+    3
+   ],
+   [
+    "HTTP response splitting",
+    3
+   ],
+   [
+    "Web cache poisoning",
+    3
+   ],
+   [
+    "Web cache deception",
+    4
+   ],
+   [
+    "Host header injection",
+    4
+   ],
+   [
+    "LDAP injection",
+    4
+   ],
+   [
+    "XPath injection",
+    4
+   ],
+   [
+    "Template injection|SSTI",
+    4
+   ],
+   [
+    "CSV injection",
+    4
+   ],
+   [
+    "CRLF injection",
+    4
+   ],
+   [
+    "Zip Slip",
+    4
+   ],
+   [
+    "Zip bomb",
+    4
+   ],
+   [
+    "Dependency confusion",
+    4
+   ],
+   [
+    "Typosquatting",
+    4
+   ],
+   [
+    "Supply chain attack",
+    4
+   ],
+   [
+    "Credential stuffing",
+    4
+   ],
+   [
+    "Password spraying",
+    4
+   ],
+   [
+    "Phishing",
+    4
+   ],
+   [
+    "Spear phishing",
+    4
+   ],
+   [
+    "Watering hole attack",
+    4
+   ],
+   [
+    "Rainbow table attack",
+    4
+   ],
+   [
+    "Birthday attack",
+    4
+   ],
+   [
+    "Length extension attack",
+    4
+   ],
+   [
+    "Chosen plaintext attack",
+    4
+   ],
+   [
+    "Chosen ciphertext attack",
+    4
+   ],
+   [
+    "Meet in the middle attack",
+    4
+   ],
+   [
+    "Differential cryptanalysis",
+    4
+   ],
+   [
+    "Linear cryptanalysis",
+    5
+   ],
+   [
+    "Fault injection",
+    5
+   ],
+   [
+    "Power analysis",
+    5
+   ],
+   [
+    "Cold boot attack",
+    5
+   ],
+   [
+    "Evil maid attack",
+    5
+   ],
+   [
+    "DDoS|Distributed denial of service",
+    5
+   ],
+   [
+    "SYN flood",
+    5
+   ],
+   [
+    "Smurf attack",
+    5
+   ],
+   [
+    "DNS amplification",
+    5
+   ],
+   [
+    "Slowloris",
+    5
+   ],
+   [
+    "BGP hijacking",
+    5
+   ],
+   [
+    "Route leak",
+    5
+   ],
+   [
+    "Eclipse attack",
+    5
+   ],
+   [
+    "Sybil attack",
+    5
+   ],
+   [
+    "51 percent attack",
+    5
+   ],
+   [
+    "Selfish mining",
+    5
+   ],
+   [
+    "Sandwich attack",
+    5
+   ],
+   [
+    "Reentrancy",
+    5
+   ],
+   [
+    "DNS rebinding",
+    5
+   ],
+   [
+    "Unicode homograph attack",
+    5
+   ],
+   [
+    "Tabnabbing",
+    5
+   ],
+   [
+    "Pass the hash",
+    5
+   ],
+   [
+    "Kerberoasting",
+    5
+   ],
+   [
+    "Golden ticket attack",
+    5
+   ],
+   [
+    "Prompt injection|LLM prompt injection|AI prompt injection|direct prompt injection|indirect prompt injection",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Name a git command",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "git add|add",
+    1
+   ],
+   [
+    "git write-tree|write-tree",
+    3
+   ],
+   [
+    "git am|am",
+    3
+   ],
+   [
+    "git annotate|annotate",
+    3
+   ],
+   [
+    "git apply|apply",
+    3
+   ],
+   [
+    "git archive|archive",
+    3
+   ],
+   [
+    "git bisect|bisect",
+    3
+   ],
+   [
+    "git worktree|worktree",
+    3
+   ],
+   [
+    "git blame|blame",
+    3
+   ],
+   [
+    "git branch|branch",
+    1
+   ],
+   [
+    "git bugreport|bugreport",
+    3
+   ],
+   [
+    "git bundle|bundle",
+    3
+   ],
+   [
+    "git cat-file|cat-file",
+    3
+   ],
+   [
+    "git check-attr|check-attr",
+    3
+   ],
+   [
+    "git check-ignore|check-ignore",
+    5
+   ],
+   [
+    "git check-mailmap|check-mailmap",
+    5
+   ],
+   [
+    "git check-ref-format|check-ref-format",
+    5
+   ],
+   [
+    "git checkout|checkout",
+    1
+   ],
+   [
+    "git whatchanged|whatchanged",
+    3
+   ],
+   [
+    "git checkout-index|checkout-index",
+    5
+   ],
+   [
+    "git cherry|cherry",
+    3
+   ],
+   [
+    "git cherry-pick|cherry-pick",
+    3
+   ],
+   [
+    "git clean|clean",
+    3
+   ],
+   [
+    "git clone|clone",
+    1
+   ],
+   [
+    "git column|column",
+    3
+   ],
+   [
+    "git commit|commit",
+    1
+   ],
+   [
+    "git commit-graph|commit-graph",
+    5
+   ],
+   [
+    "git commit-tree|commit-tree",
+    3
+   ],
+   [
+    "git config|config",
+    3
+   ],
+   [
+    "git count-objects|count-objects",
+    5
+   ],
+   [
+    "git credential|credential",
+    3
+   ],
+   [
+    "git credential-cache|credential-cache",
+    5
+   ],
+   [
+    "git version|version",
+    3
+   ],
+   [
+    "git credential-osxkeychain|credential-osxkeychain",
+    5
+   ],
+   [
+    "git credential-store|credential-store",
+    5
+   ],
+   [
+    "git daemon|daemon",
+    3
+   ],
+   [
+    "git describe|describe",
+    3
+   ],
+   [
+    "git diagnose|diagnose",
+    3
+   ],
+   [
+    "git diff|diff",
+    1
+   ],
+   [
+    "git diff-files|diff-files",
+    3
+   ],
+   [
+    "git diff-index|diff-index",
+    3
+   ],
+   [
+    "git diff-tree|diff-tree",
+    3
+   ],
+   [
+    "git difftool|difftool",
+    3
+   ],
+   [
+    "git verify-tag|verify-tag",
+    3
+   ],
+   [
+    "git verify-pack|verify-pack",
+    3
+   ],
+   [
+    "git fast-export|fast-export",
+    3
+   ],
+   [
+    "git fast-import|fast-import",
+    3
+   ],
+   [
+    "git fetch|fetch",
+    1
+   ],
+   [
+    "git fetch-pack|fetch-pack",
+    3
+   ],
+   [
+    "git filter-branch|filter-branch",
+    5
+   ],
+   [
+    "git fmt-merge-msg|fmt-merge-msg",
+    5
+   ],
+   [
+    "git for-each-ref|for-each-ref",
+    5
+   ],
+   [
+    "git for-each-repo|for-each-repo",
+    5
+   ],
+   [
+    "git format-patch|format-patch",
+    5
+   ],
+   [
+    "git fsck|fsck",
+    3
+   ],
+   [
+    "git fsck-objects|fsck-objects",
+    5
+   ],
+   [
+    "git verify-commit|verify-commit",
+    5
+   ],
+   [
+    "git gc|gc",
+    3
+   ],
+   [
+    "git get-tar-commit-id|get-tar-commit-id",
+    5
+   ],
+   [
+    "git grep|grep",
+    3
+   ],
+   [
+    "git var|var",
+    3
+   ],
+   [
+    "git hash-object|hash-object",
+    3
+   ],
+   [
+    "git help|help",
+    3
+   ],
+   [
+    "git hook|hook",
+    3
+   ],
+   [
+    "git http-backend|http-backend",
+    5
+   ],
+   [
+    "git http-fetch|http-fetch",
+    3
+   ],
+   [
+    "git http-push|http-push",
+    3
+   ],
+   [
+    "git imap-send|imap-send",
+    3
+   ],
+   [
+    "git index-pack|index-pack",
+    3
+   ],
+   [
+    "git init|init",
+    1
+   ],
+   [
+    "git init-db|init-db",
+    3
+   ],
+   [
+    "git interpret-trailers|interpret-trailers",
+    5
+   ],
+   [
+    "git log|log",
+    1
+   ],
+   [
+    "git ls-files|ls-files",
+    3
+   ],
+   [
+    "git ls-remote|ls-remote",
+    3
+   ],
+   [
+    "git ls-tree|ls-tree",
+    3
+   ],
+   [
+    "git mailinfo|mailinfo",
+    3
+   ],
+   [
+    "git mailsplit|mailsplit",
+    3
+   ],
+   [
+    "git maintenance|maintenance",
+    3
+   ],
+   [
+    "git merge|merge",
+    1
+   ],
+   [
+    "git merge-base|merge-base",
+    3
+   ],
+   [
+    "git merge-file|merge-file",
+    3
+   ],
+   [
+    "git merge-index|merge-index",
+    3
+   ],
+   [
+    "git merge-octopus|merge-octopus",
+    5
+   ],
+   [
+    "git merge-one-file|merge-one-file",
+    5
+   ],
+   [
+    "git merge-ours|merge-ours",
+    3
+   ],
+   [
+    "git merge-recursive|merge-recursive",
+    5
+   ],
+   [
+    "git merge-recursive-ours|merge-recursive-ours",
+    5
+   ],
+   [
+    "git merge-recursive-theirs|merge-recursive-theirs",
+    5
+   ],
+   [
+    "git merge-resolve|merge-resolve",
+    5
+   ],
+   [
+    "git merge-subtree|merge-subtree",
+    5
+   ],
+   [
+    "git merge-tree|merge-tree",
+    3
+   ],
+   [
+    "git mergetool|mergetool",
+    3
+   ],
+   [
+    "git mktag|mktag",
+    3
+   ],
+   [
+    "git mktree|mktree",
+    3
+   ],
+   [
+    "git multi-pack-index|multi-pack-index",
+    5
+   ],
+   [
+    "git mv|mv",
+    1
+   ],
+   [
+    "git name-rev|name-rev",
+    3
+   ],
+   [
+    "git notes|notes",
+    3
+   ],
+   [
+    "git p4|p4",
+    3
+   ],
+   [
+    "git pack-objects|pack-objects",
+    5
+   ],
+   [
+    "git pack-redundant|pack-redundant",
+    5
+   ],
+   [
+    "git pack-refs|pack-refs",
+    3
+   ],
+   [
+    "git patch-id|patch-id",
+    3
+   ],
+   [
+    "git pickaxe|pickaxe",
+    3
+   ],
+   [
+    "git prune|prune",
+    3
+   ],
+   [
+    "git prune-packed|prune-packed",
+    5
+   ],
+   [
+    "git pull|pull",
+    1
+   ],
+   [
+    "git push|push",
+    1
+   ],
+   [
+    "git quiltimport|quiltimport",
+    3
+   ],
+   [
+    "git range-diff|range-diff",
+    3
+   ],
+   [
+    "git read-tree|read-tree",
+    3
+   ],
+   [
+    "git rebase|rebase",
+    1
+   ],
+   [
+    "git receive-pack|receive-pack",
+    5
+   ],
+   [
+    "git reflog|reflog",
+    3
+   ],
+   [
+    "git remote|remote",
+    3
+   ],
+   [
+    "git remote-ext|remote-ext",
+    3
+   ],
+   [
+    "git remote-fd|remote-fd",
+    3
+   ],
+   [
+    "git remote-ftp|remote-ftp",
+    3
+   ],
+   [
+    "git remote-ftps|remote-ftps",
+    3
+   ],
+   [
+    "git remote-http|remote-http",
+    3
+   ],
+   [
+    "git remote-https|remote-https",
+    5
+   ],
+   [
+    "git repack|repack",
+    3
+   ],
+   [
+    "git replace|replace",
+    3
+   ],
+   [
+    "git request-pull|request-pull",
+    5
+   ],
+   [
+    "git rerere|rerere",
+    3
+   ],
+   [
+    "git reset|reset",
+    1
+   ],
+   [
+    "git restore|restore",
+    1
+   ],
+   [
+    "git rev-list|rev-list",
+    3
+   ],
+   [
+    "git rev-parse|rev-parse",
+    3
+   ],
+   [
+    "git revert|revert",
+    3
+   ],
+   [
+    "git rm|rm",
+    1
+   ],
+   [
+    "git send-email|send-email",
+    3
+   ],
+   [
+    "git send-pack|send-pack",
+    3
+   ],
+   [
+    "git upload-pack|upload-pack",
+    3
+   ],
+   [
+    "git shell|shell",
+    3
+   ],
+   [
+    "git shortlog|shortlog",
+    3
+   ],
+   [
+    "git show|show",
+    1
+   ],
+   [
+    "git show-branch|show-branch",
+    3
+   ],
+   [
+    "git show-index|show-index",
+    3
+   ],
+   [
+    "git show-ref|show-ref",
+    3
+   ],
+   [
+    "git sparse-checkout|sparse-checkout",
+    5
+   ],
+   [
+    "git stage|stage",
+    3
+   ],
+   [
+    "git stash|stash",
+    1
+   ],
+   [
+    "git status|status",
+    1
+   ],
+   [
+    "git stripspace|stripspace",
+    3
+   ],
+   [
+    "git submodule|submodule",
+    3
+   ],
+   [
+    "git upload-archive|upload-archive",
+    5
+   ],
+   [
+    "git subtree|subtree",
+    3
+   ],
+   [
+    "git switch|switch",
+    1
+   ],
+   [
+    "git symbolic-ref|symbolic-ref",
+    5
+   ],
+   [
+    "git tag|tag",
+    1
+   ],
+   [
+    "git unpack-file|unpack-file",
+    3
+   ],
+   [
+    "git unpack-objects|unpack-objects",
+    5
+   ],
+   [
+    "git update-index|update-index",
+    5
+   ],
+   [
+    "git update-ref|update-ref",
+    3
+   ],
+   [
+    "git update-server-info|update-server-info",
+    5
+   ]
+  ]
+ }
+]

@@ -1,0 +1,3367 @@
+[
+ {
+  "q": "Name a proof technique",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Direct proof|direct",
+    1
+   ],
+   [
+    "Proof by contradiction|contradiction|reductio ad absurdum|reductio|indirect proof|indirect",
+    1
+   ],
+   [
+    "Proof by induction|induction|mathematical induction|weak induction",
+    1
+   ],
+   [
+    "Strong induction|complete induction|course-of-values induction",
+    2
+   ],
+   [
+    "Structural induction|induction on structure",
+    2
+   ],
+   [
+    "Well-founded induction|noetherian induction",
+    4
+   ],
+   [
+    "Transfinite induction|transfinite recursion proof",
+    4
+   ],
+   [
+    "Contrapositive|proof by contrapositive|contraposition",
+    2
+   ],
+   [
+    "Proof by cases|case analysis|case split",
+    1
+   ],
+   [
+    "Proof by exhaustion|exhaustion|exhaustive proof",
+    2
+   ],
+   [
+    "Constructive proof|constructive existence proof",
+    3
+   ],
+   [
+    "Non-constructive proof|nonconstructive proof|existence proof by contradiction",
+    3
+   ],
+   [
+    "Probabilistic method|probabilistic proof|probabilistic existence proof",
+    3
+   ],
+   [
+    "Double counting|double counting argument|double-counting",
+    2
+   ],
+   [
+    "Pigeonhole principle|pigeonhole|pigeonhole argument|Dirichlet box principle|box principle|pigeon hole",
+    1
+   ],
+   [
+    "Diagonal argument|diagonalization|diagonalisation|Cantor diagonal argument|Cantor's diagonal argument|diagonal proof",
+    2
+   ],
+   [
+    "Proof by counterexample|counterexample|disproof by counterexample",
+    1
+   ],
+   [
+    "Infinite descent|proof by infinite descent|Fermat's descent|descent argument",
+    3
+   ],
+   [
+    "Minimal counterexample|least counterexample|proof by minimal counterexample",
+    3
+   ],
+   [
+    "Extremal principle|extremal argument|extremal method",
+    3
+   ],
+   [
+    "Invariant method|invariant argument|invariants|loop invariant argument",
+    3
+   ],
+   [
+    "Potential function method|potential function argument|potential method|potential",
+    4
+   ],
+   [
+    "Reduction proof|proof by reduction|reduction",
+    2
+   ],
+   [
+    "Simulation argument|simulation proof",
+    4
+   ],
+   [
+    "Hybrid argument|hybrid method",
+    4
+   ],
+   [
+    "Averaging argument|averaging method|averaging",
+    3
+   ],
+   [
+    "Coupling method|coupling argument|coupling",
+    4
+   ],
+   [
+    "Entropy method|entropy argument|entropy proof",
+    4
+   ],
+   [
+    "Information-theoretic argument|information-theoretic proof|information theoretic lower bound",
+    4
+   ],
+   [
+    "Adversary argument|adversary method|adversarial argument|adversary lower bound",
+    3
+   ],
+   [
+    "Bisection argument|bisection",
+    4
+   ],
+   [
+    "Pumping lemma|pumping argument|pumping",
+    4
+   ],
+   [
+    "Squeeze theorem|sandwich argument|squeeze argument|sandwiching",
+    3
+   ],
+   [
+    "Telescoping sum|telescoping series|telescoping",
+    3
+   ],
+   [
+    "Polynomial method|polynomial method proof",
+    4
+   ],
+   [
+    "Linear algebraic method|linear algebra method|linear algebra argument",
+    4
+   ],
+   [
+    "Fourier analytic method|Fourier method|Fourier-analytic method",
+    5
+   ],
+   [
+    "Duality argument|LP duality argument|weak duality argument",
+    4
+   ],
+   [
+    "Bijective proof|bijection|bijective argument|combinatorial bijection",
+    2
+   ],
+   [
+    "Combinatorial proof|combinatorial argument",
+    2
+   ],
+   [
+    "Generating function proof|generating functions|generating function argument",
+    3
+   ],
+   [
+    "Proof without words|visual proof|pictorial proof|proof by picture",
+    3
+   ],
+   [
+    "Vacuous proof|vacuous truth|vacuously true",
+    3
+   ],
+   [
+    "Trivial proof|trivial argument|trivial proof",
+    3
+   ],
+   [
+    "Smoothing argument|smoothing",
+    4
+   ],
+   [
+    "Compactness argument|compactness|compactness proof",
+    4
+   ],
+   [
+    "Alteration method|deletion method|probabilistic deletion method",
+    5
+   ],
+   [
+    "Lovasz local lemma|local lemma|LLL|Lovasz Local Lemma",
+    4
+   ],
+   [
+    "Second moment method|second moment",
+    4
+   ],
+   [
+    "First moment method|first moment",
+    4
+   ],
+   [
+    "Martingale method|martingale argument|Doob martingale method|Azuma argument",
+    4
+   ],
+   [
+    "Algebraic method|algebraic proof|algebraic argument",
+    4
+   ],
+   [
+    "Parity argument|parity",
+    3
+   ],
+   [
+    "Well-ordering principle|well ordering principle|well-ordering",
+    4
+   ],
+   [
+    "Zorn's lemma|Zorn's lemma argument|Zorn lemma|transfinite Zorn argument",
+    4
+   ],
+   [
+    "Gadget reduction|gadget-based reduction|gadget construction",
+    5
+   ],
+   [
+    "Exchange argument|interchange argument|cut-and-paste argument|swapping argument",
+    4
+   ],
+   [
+    "Greedy stays ahead|greedy stays ahead argument",
+    4
+   ],
+   [
+    "Fooling set method|fooling set argument|fooling set",
+    5
+   ],
+   [
+    "Rank method|rank argument|matrix rank method",
+    5
+   ],
+   [
+    "Encoding argument|incompressibility argument|incompressibility method",
+    5
+   ],
+   [
+    "Kolmogorov complexity argument|Kolmogorov method|incompressibility proof",
+    5
+   ],
+   [
+    "Epsilon-delta argument|epsilon-delta proof|epsilon delta proof|ε-δ proof",
+    3
+   ],
+   [
+    "Fixed point argument|fixed point method|fixed point theorem proof",
+    4
+   ],
+   [
+    "Proof by induction on the number of variables|induction on variables",
+    4
+   ],
+   [
+    "Halting problem reduction|diagonalization halting argument",
+    4
+   ],
+   [
+    "Bootstrap argument|bootstrapping argument",
+    5
+   ],
+   [
+    "Continuity argument|continuity method",
+    4
+   ],
+   [
+    "Dominance argument|domination argument",
+    5
+   ],
+   [
+    "Sperner's lemma|Sperner lemma|Sperner argument",
+    5
+   ],
+   [
+    "Ramsey argument|Ramsey-theoretic argument|Ramsey method",
+    4
+   ],
+   [
+    "Lagrangian method|Lagrange multiplier argument",
+    4
+   ],
+   [
+    "Interpolation argument|interpolation method",
+    5
+   ],
+   [
+    "Method of moments|moment method",
+    4
+   ],
+   [
+    "Stein's method|Stein method",
+    5
+   ],
+   [
+    "Chen-Stein method|Chen Stein method",
+    5
+   ],
+   [
+    "Lindeberg method|Lindeberg swapping",
+    5
+   ],
+   [
+    "Cauchy-Schwarz argument|Cauchy-Schwarz method",
+    3
+   ],
+   [
+    "Convexity argument|convex combination argument",
+    4
+   ],
+   [
+    "Symmetrization|symmetrization argument|symmetrisation",
+    4
+   ],
+   [
+    "Shifting argument|shifting method",
+    5
+   ],
+   [
+    "Compression argument|compression method",
+    5
+   ],
+   [
+    "Stability argument|stability method",
+    5
+   ],
+   [
+    "Bootstrap percolation argument|bootstrap percolation",
+    5
+   ],
+   [
+    "Abstract nonsense|category-theoretic argument|nonsense argument",
+    4
+   ],
+   [
+    "Brute force verification|computer-assisted proof|computer-assisted verification",
+    3
+   ],
+   [
+    "Proof by exhaustive computation|exhaustive computation",
+    3
+   ],
+   [
+    "Mathematical induction on graphs|graph induction",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a competitive programming technique",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Brute force|brute-force search|exhaustive search|complete search|brute force search",
+    1
+   ],
+   [
+    "Greedy|greedy algorithm|greedy approach|greedy strategy",
+    1
+   ],
+   [
+    "Dynamic programming|DP|dynamic programming technique",
+    1
+   ],
+   [
+    "Memoization|memoisation|top-down DP|memoized recursion",
+    1
+   ],
+   [
+    "Binary search|bisection search|binary search technique|bisect",
+    1
+   ],
+   [
+    "Binary search on the answer|answer binary search|parametric search|binary search on result",
+    3
+   ],
+   [
+    "Two pointers|two-pointer technique|two pointer technique|two-pointer",
+    1
+   ],
+   [
+    "Sliding window|sliding window technique|sliding window algorithm",
+    1
+   ],
+   [
+    "Prefix sums|prefix sum|cumulative sums|running sums|prefix sum array",
+    1
+   ],
+   [
+    "Difference array|difference arrays|imos method|imos",
+    2
+   ],
+   [
+    "Sorting|sort|sorting algorithm",
+    1
+   ],
+   [
+    "Coordinate compression|coordinate compression technique|value compression",
+    2
+   ],
+   [
+    "Bitmasking|bit masking|bit manipulation|bitmask|bit tricks",
+    2
+   ],
+   [
+    "Bitmask DP|bitmask dynamic programming|bitmasked DP|subset DP",
+    3
+   ],
+   [
+    "Subset enumeration|submask enumeration|submask iteration|submask enumeration technique",
+    4
+   ],
+   [
+    "Sweep line|sweep line algorithm|plane sweep|sweepline",
+    3
+   ],
+   [
+    "Divide and conquer|D&C|divide & conquer|divide and conquer algorithm",
+    2
+   ],
+   [
+    "Meet in the middle|meet-in-the-middle|MITM|meet in middle",
+    3
+   ],
+   [
+    "Backtracking|backtrack|backtrack search|backtracking search",
+    2
+   ],
+   [
+    "Recursion|recursive search|recursive approach",
+    1
+   ],
+   [
+    "Breadth-first search|BFS|breadth first search|BFS traversal",
+    1
+   ],
+   [
+    "Depth-first search|DFS|depth first search|DFS traversal",
+    1
+   ],
+   [
+    "Dijkstra's algorithm|Dijkstra|Dijkstra shortest path|Dijkstra's shortest path",
+    1
+   ],
+   [
+    "Bellman-Ford algorithm|Bellman-Ford|Bellman Ford|Bellman Ford algorithm",
+    2
+   ],
+   [
+    "SPFA|Shortest Path Faster Algorithm|Bellman-Ford queue|shortest path faster",
+    4
+   ],
+   [
+    "Floyd-Warshall algorithm|Floyd-Warshall|Floyd Warshall|Floyd's algorithm|Warshall algorithm",
+    2
+   ],
+   [
+    "Topological sort|topological ordering|topo sort|topological order",
+    2
+   ],
+   [
+    "Kahn's algorithm|Kahn algorithm|Kahn's topological sort",
+    4
+   ],
+   [
+    "Tarjan's algorithm|Tarjan|Tarjan's SCC algorithm|Tarjan SCC",
+    4
+   ],
+   [
+    "Kosaraju's algorithm|Kosaraju|Kosaraju-Sharir algorithm|Kosaraju Sharir",
+    4
+   ],
+   [
+    "Strongly connected components|SCC|strongly connected components algorithm",
+    3
+   ],
+   [
+    "Union-find|union find|disjoint set union|DSU|disjoint-set|union by rank",
+    2
+   ],
+   [
+    "Kruskal's algorithm|Kruskal|Kruskal's MST|Kruskal MST",
+    2
+   ],
+   [
+    "Prim's algorithm|Prim|Prim's MST|Prim MST|Jarník's algorithm|Jarnik algorithm",
+    2
+   ],
+   [
+    "Minimum spanning tree|MST|minimum spanning tree algorithm",
+    2
+   ],
+   [
+    "Lowest common ancestor|LCA|lowest common ancestor algorithm",
+    2
+   ],
+   [
+    "Binary lifting|binary lifting technique|jump pointers|binary jumping",
+    3
+   ],
+   [
+    "Heavy-light decomposition|HLD|heavy path decomposition|heavy light decomposition",
+    4
+   ],
+   [
+    "Centroid decomposition|centroid decomposition technique",
+    4
+   ],
+   [
+    "Euler tour technique|Euler tour|Euler tour trick",
+    3
+   ],
+   [
+    "Segment tree|seg tree|segment tree data structure",
+    2
+   ],
+   [
+    "Lazy propagation|lazy segment tree|lazy propagation technique|lazy seg tree",
+    4
+   ],
+   [
+    "Fenwick tree|binary indexed tree|BIT|Fenwick|Fenwick tree data structure",
+    2
+   ],
+   [
+    "Sparse table|sparse table RMQ|sparse table data structure",
+    3
+   ],
+   [
+    "Range minimum query|RMQ|range minimum queries",
+    2
+   ],
+   [
+    "Square root decomposition|sqrt decomposition|sqrt-decomposition|sqrt technique",
+    3
+   ],
+   [
+    "Mo's algorithm|Mo's|Mo algorithm|Mo's technique",
+    4
+   ],
+   [
+    "Monotonic stack|monotone stack|next greater element|stack-based technique",
+    2
+   ],
+   [
+    "Monotonic queue|monotone queue|deque optimization|sliding window maximum",
+    3
+   ],
+   [
+    "Convex hull trick|CHT|convex hull optimization|CHT optimization",
+    3
+   ],
+   [
+    "Li Chao tree|Li Chao|Li Chao segment tree",
+    4
+   ],
+   [
+    "Knuth optimization|Knuth's optimization|Knuth DP optimization",
+    5
+   ],
+   [
+    "Divide and conquer optimization|D&C optimization|DnC optimization|divide-and-conquer DP optimization",
+    4
+   ],
+   [
+    "Matrix exponentiation|fast matrix power|matrix power|matrix exponent",
+    2
+   ],
+   [
+    "Fast exponentiation|binary exponentiation|exponentiation by squaring|binary power",
+    1
+   ],
+   [
+    "Modular inverse|modular multiplicative inverse|inverse modulo",
+    3
+   ],
+   [
+    "Fermat's little theorem|Fermat little theorem|Fermat inverse",
+    4
+   ],
+   [
+    "Extended Euclidean algorithm|extended GCD|ext GCD|extended Euclid",
+    3
+   ],
+   [
+    "Euclidean algorithm|Euclid's algorithm|GCD|greatest common divisor algorithm",
+    1
+   ],
+   [
+    "Sieve of Eratosthenes|Eratosthenes sieve|sieve|prime sieve",
+    1
+   ],
+   [
+    "Linear sieve|linear sieve algorithm|Euler sieve|sieve of Euler",
+    4
+   ],
+   [
+    "Chinese remainder theorem|CRT|Chinese remainder|generalized CRT",
+    3
+   ],
+   [
+    "Inclusion-exclusion|inclusion exclusion|inclusion exclusion principle|PIE|principle of inclusion-exclusion",
+    3
+   ],
+   [
+    "Stars and bars|stars and bars method|balls into bins",
+    3
+   ],
+   [
+    "Modular arithmetic|mod arithmetic|modular reduction",
+    2
+   ],
+   [
+    "Hashing|hash technique|hash tables|hash maps",
+    2
+   ],
+   [
+    "Rolling hash|polynomial rolling hash|rolling hash function",
+    3
+   ],
+   [
+    "Rabin-Karp algorithm|Rabin-Karp|Rabin Karp|Rabin Karp algorithm|Rabin Karp hash",
+    2
+   ],
+   [
+    "KMP algorithm|KMP|Knuth-Morris-Pratt|prefix function|failure function|Knuth Morris Pratt",
+    3
+   ],
+   [
+    "Z-function|Z algorithm|Z-algorithm|Z array",
+    4
+   ],
+   [
+    "Suffix array|suffix arrays|suffix array construction",
+    4
+   ],
+   [
+    "Suffix automaton|DAWG|suffix automata|directed acyclic word graph",
+    5
+   ],
+   [
+    "Aho-Corasick|Aho Corasick|Aho-Corasick automaton|Aho Corasick automaton",
+    4
+   ],
+   [
+    "Trie|prefix tree|digital tree|trie data structure",
+    2
+   ],
+   [
+    "Bitset|bitset optimization|std::bitset|bitset trick",
+    3
+   ],
+   [
+    "Ternary search|ternary search on function|golden section search|unimodal search",
+    3
+   ],
+   [
+    "2D prefix sums|2D prefix sum|two-dimensional prefix sums|prefix sums 2D",
+    3
+   ],
+   [
+    "Simulated annealing|annealing|SA heuristic|annealing heuristic",
+    3
+   ],
+   [
+    "Hill climbing|hill-climbing|greedy local search|local search",
+    3
+   ],
+   [
+    "Randomized algorithm|randomization|random shuffle|randomized technique",
+    2
+   ],
+   [
+    "Reservoir sampling|reservoir",
+    4
+   ],
+   [
+    "Sprague-Grundy theorem|Sprague-Grundy|Grundy numbers|Grundy|Grundy theory",
+    4
+   ],
+   [
+    "Nim|nim game|nim theory|Nim-sum|nim sum",
+    3
+   ],
+   [
+    "Minimax|minimax search|minimax algorithm",
+    3
+   ],
+   [
+    "Alpha-beta pruning|alpha-beta|alpha beta pruning|alpha beta",
+    3
+   ],
+   [
+    "Maximum flow|max flow|network flow|flow algorithm|max-flow",
+    2
+   ],
+   [
+    "Dinic's algorithm|Dinic|Dinic's max flow|Dinitz algorithm",
+    4
+   ],
+   [
+    "Ford-Fulkerson|Ford Fulkerson|Ford-Fulkerson method|augmenting paths|Ford-Fulkerson algorithm",
+    3
+   ],
+   [
+    "Edmonds-Karp|Edmonds Karp|Edmonds-Karp algorithm",
+    4
+   ],
+   [
+    "Minimum cut|min cut|max-flow min-cut|minimum s-t cut",
+    3
+   ],
+   [
+    "Bipartite matching|maximum bipartite matching|maximum matching|bipartite matching algorithm",
+    3
+   ],
+   [
+    "Hopcroft-Karp|Hopcroft Karp|Hopcroft-Karp algorithm",
+    4
+   ],
+   [
+    "Hungarian algorithm|Kuhn-Munkres|Munkres algorithm|Hungarian method|Kuhn Munkres",
+    4
+   ],
+   [
+    "2-SAT|2SAT|two-SAT|two satisfiability|2 SAT",
+    4
+   ],
+   [
+    "Eulerian path|Euler path|Eulerian trail|Euler trail",
+    3
+   ],
+   [
+    "Eulerian circuit|Euler circuit|Hierholzer's algorithm|Hierholzer|Hierholzer algorithm",
+    4
+   ],
+   [
+    "Tortoise and hare|Floyd's cycle detection|Floyd cycle detection|cycle detection|Brent's algorithm",
+    3
+   ],
+   [
+    "Dynamic connectivity|offline dynamic connectivity|dynamic graph connectivity",
+    5
+   ],
+   [
+    "Persistent data structure|persistent segment tree|persistent structure|persistent trie",
+    4
+   ],
+   [
+    "Offline queries|offline processing|offline algorithm|offline technique",
+    3
+   ],
+   [
+    "Parallel binary search|parallel binary search technique|offline binary search",
+    4
+   ],
+   [
+    "Rotating calipers|calipers|rotating calipers technique",
+    4
+   ],
+   [
+    "Graham scan|Graham's scan|Graham convex hull",
+    3
+   ],
+   [
+    "Andrew's monotone chain|monotone chain|Andrew's algorithm|monotone chain convex hull",
+    4
+   ],
+   [
+    "Jarvis march|gift wrapping|Jarvis's march|gift-wrapping algorithm",
+    4
+   ],
+   [
+    "DAG shortest path|shortest path on DAG|DAG shortest paths",
+    3
+   ],
+   [
+    "0-1 BFS|01 BFS|zero-one BFS|0/1 BFS",
+    4
+   ],
+   [
+    "Dial's algorithm|bucket queue|Dial algorithm",
+    5
+   ],
+   [
+    "A* search|A star|A*|A-star|A star search",
+    3
+   ],
+   [
+    "Iterative deepening|iterative deepening DFS|IDDFS|IDA*|iterative deepening A*",
+    4
+   ],
+   [
+    "Branch and bound|branch-and-bound|B&B|branch and bound search",
+    3
+   ],
+   [
+    "Dancing links|Algorithm X|DLX|Knuth's dancing links",
+    5
+   ],
+   [
+    "Linear basis|XOR basis|xor basis|GF(2) basis|linear basis over GF(2)",
+    4
+   ],
+   [
+    "Gaussian elimination|Gauss elimination|Gauss-Jordan|Gauss-Jordan elimination|Gaussian elimination over GF(2)",
+    3
+   ],
+   [
+    "Digit DP|digit dynamic programming|digit-based DP",
+    3
+   ],
+   [
+    "Broken profile DP|profile DP|plug DP|broken profile dynamic programming",
+    5
+   ],
+   [
+    "Tree DP|DP on trees|tree dynamic programming|tree DP technique",
+    3
+   ],
+   [
+    "DP on DAG|DAG DP|DP over DAG",
+    3
+   ],
+   [
+    "Interval DP|range DP|interval dynamic programming|interval DP technique",
+    3
+   ],
+   [
+    "Probability DP|expected value DP|DP with probabilities|expectation DP",
+    4
+   ],
+   [
+    "Rerooting DP|rerooting technique|rerooting",
+    4
+   ],
+   [
+    "Kadane's algorithm|Kadane|maximum subarray|Kadane algorithm",
+    2
+   ],
+   [
+    "Floyd's cycle-finding|Floyd cycle-finding",
+    5
+   ],
+   [
+    "Next permutation|next_permutation|lexicographic next permutation",
+    2
+   ],
+   [
+    "Permutation generation|permutation enumeration|Heap's algorithm|Heap algorithm",
+    3
+   ],
+   [
+    "Gray code enumeration|subset Gray code",
+    5
+   ],
+   [
+    "Scanline|scanline algorithm|scan line",
+    3
+   ],
+   [
+    "Hashing with random base|random base hashing|anti-hash test avoidance",
+    5
+   ],
+   [
+    "Dinic's blocking flow|blocking flow|Dinic blocking flow",
+    5
+   ],
+   [
+    "Min-cost max-flow|min cost flow|minimum cost flow|successive shortest path",
+    4
+   ],
+   [
+    "Cycle canceling|negative cycle canceling|cycle cancelling",
+    5
+   ],
+   [
+    "Stoer-Wagner algorithm|Stoer-Wagner|Stoer Wagner min cut",
+    5
+   ],
+   [
+    "Karger's algorithm|Karger|Karger min cut|randomized contraction",
+    4
+   ],
+   [
+    "Bit-parallel algorithm|bit-parallel DP|bit-parallelism",
+    5
+   ],
+   [
+    "Fast Walsh-Hadamard transform|FWHT|Walsh-Hadamard transform",
+    4
+   ],
+   [
+    "Fast Fourier transform|FFT|NTT|number theoretic transform|convolution via FFT",
+    3
+   ],
+   [
+    "Convolution trick|online convolution|convolution|polynomial multiplication",
+    3
+   ],
+   [
+    "Polynomial interpolation|Lagrange interpolation|Lagrange interpolation trick",
+    3
+   ],
+   [
+    "Mod-inverse via extended Euclid|modular inverse via extended Euclid",
+    5
+   ],
+   [
+    "Sqrt-tree|sqrt tree|sqrt tree data structure",
+    5
+   ],
+   [
+    "Wavelet tree|wavelet matrix",
+    5
+   ],
+   [
+    "Merge sort tree|merge sort tree technique",
+    4
+   ],
+   [
+    "Order statistics tree|order statistic tree|PBDS tree",
+    4
+   ],
+   [
+    "Treap|treap data structure|randomized binary search tree",
+    3
+   ],
+   [
+    "Splay tree|splay tree data structure|splay",
+    4
+   ],
+   [
+    "Link-cut tree|LCT|link cut tree",
+    5
+   ],
+   [
+    "Euler tour tree|ETT|Euler tour tree data structure",
+    5
+   ],
+   [
+    "Ternary lifting|ternary search lifting",
+    5
+   ],
+   [
+    "Two-dimensional Fenwick tree|2D BIT|2D Fenwick|2D Fenwick tree",
+    4
+   ],
+   [
+    "Cartesian tree|cartesian tree construction",
+    4
+   ],
+   [
+    "Mex technique|mex computation|minimum excludant",
+    4
+   ],
+   [
+    "Small-to-large merging|small to large|DSU on tree|small-to-large technique|sack",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a subfield of computer science",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Algorithms|algorithm design|algorithm analysis|algorithmics",
+    1
+   ],
+   [
+    "Data structures|data structure design|data structure",
+    1
+   ],
+   [
+    "Programming languages|PL|programming language theory|PLT",
+    2
+   ],
+   [
+    "Compilers|compiler design|compiler construction|compiler",
+    1
+   ],
+   [
+    "Operating systems|OS|operating system design|operating system",
+    1
+   ],
+   [
+    "Computer networks|networking|networks|computer networking",
+    1
+   ],
+   [
+    "Databases|database systems|DBMS|database management systems|database",
+    1
+   ],
+   [
+    "Artificial intelligence|AI|machine intelligence",
+    1
+   ],
+   [
+    "Machine learning|ML|statistical learning|statistical machine learning",
+    1
+   ],
+   [
+    "Deep learning|neural networks|DL|deep neural networks",
+    2
+   ],
+   [
+    "Computer vision|CV|machine vision|computer visual perception",
+    2
+   ],
+   [
+    "Natural language processing|NLP|computational linguistics|natural language understanding",
+    2
+   ],
+   [
+    "Robotics|robotics research|robots|robotic systems",
+    2
+   ],
+   [
+    "Computer graphics|graphics|CG|computer graphic",
+    1
+   ],
+   [
+    "Human-computer interaction|HCI|human computer interaction|human-machine interaction|HMI",
+    1
+   ],
+   [
+    "Software engineering|SE|software development|software engineering discipline",
+    1
+   ],
+   [
+    "Cybersecurity|computer security|security|infosec|information security|cyber security",
+    1
+   ],
+   [
+    "Cryptography|crypto|cryptology|cryptographic engineering",
+    1
+   ],
+   [
+    "Theory of computation|computability theory|computation theory|computability",
+    2
+   ],
+   [
+    "Computational complexity theory|complexity theory|complexity",
+    2
+   ],
+   [
+    "Automata theory|automata|automata and formal languages",
+    2
+   ],
+   [
+    "Formal languages|formal language theory|language theory|formal language",
+    2
+   ],
+   [
+    "Logic in computer science|computational logic|logic in CS|logic",
+    2
+   ],
+   [
+    "Type theory|type systems|type theory in computing",
+    3
+   ],
+   [
+    "Concurrency|concurrent programming|concurrency theory|concurrent computing",
+    2
+   ],
+   [
+    "Parallel computing|parallel programming|parallelism|parallel processing",
+    2
+   ],
+   [
+    "High-performance computing|HPC|supercomputing|high performance computing",
+    2
+   ],
+   [
+    "Distributed systems|distributed computing|DS|distributed computation",
+    2
+   ],
+   [
+    "Cloud computing|cloud|cloud systems",
+    2
+   ],
+   [
+    "Computer architecture|architecture|processor design|computer organization",
+    2
+   ],
+   [
+    "Microarchitecture|micro-architecture|CPU microarchitecture",
+    4
+   ],
+   [
+    "Embedded systems|embedded computing|embedded software|embedded computing systems",
+    2
+   ],
+   [
+    "Real-time systems|real time systems|real-time computing",
+    3
+   ],
+   [
+    "Real-time operating systems|RTOS|real time operating systems",
+    4
+   ],
+   [
+    "Information retrieval|IR|search engines|information retrieval systems",
+    2
+   ],
+   [
+    "Data mining|knowledge discovery|KDD|knowledge discovery in databases",
+    3
+   ],
+   [
+    "Big data|big data systems|big data analytics",
+    2
+   ],
+   [
+    "Bioinformatics|computational biology|comp bio|computational genomics",
+    2
+   ],
+   [
+    "Computational geometry|comp geom|computational geometry algorithms",
+    3
+   ],
+   [
+    "Numerical analysis|scientific computing|numerical methods|numerical computing",
+    3
+   ],
+   [
+    "Computer algebra|symbolic computation|symbolic algebra|CAS|computer algebra systems",
+    3
+   ],
+   [
+    "Quantum computing|quantum information|quantum computation|QC|quantum computer science",
+    2
+   ],
+   [
+    "Information theory|IT|Shannon information theory|information-theoretic methods",
+    3
+   ],
+   [
+    "Coding theory|algebraic coding theory|error-correcting codes|code theory",
+    4
+   ],
+   [
+    "Digital signal processing|DSP|signal processing",
+    3
+   ],
+   [
+    "Image processing|digital image processing|image analysis",
+    2
+   ],
+   [
+    "Audio processing|audio signal processing|audio computing",
+    3
+   ],
+   [
+    "Speech recognition|ASR|automatic speech recognition|speech processing",
+    2
+   ],
+   [
+    "Computer music|music technology|music informatics|computational musicology",
+    4
+   ],
+   [
+    "Game development|game programming|game design|video game development",
+    2
+   ],
+   [
+    "Game theory|algorithmic game theory|AGT",
+    3
+   ],
+   [
+    "Computational social choice|social choice|computational social choice theory",
+    5
+   ],
+   [
+    "Mechanism design|algorithmic mechanism design|AMD",
+    4
+   ],
+   [
+    "Approximation algorithms|approximation|approximation algorithm theory",
+    3
+   ],
+   [
+    "Randomized algorithms|randomized computation|randomised algorithms",
+    3
+   ],
+   [
+    "Online algorithms|online computation|online algorithm theory",
+    4
+   ],
+   [
+    "Streaming algorithms|data stream algorithms|streaming|stream processing algorithms",
+    4
+   ],
+   [
+    "Property testing|sublinear algorithms|sublinear time algorithms",
+    5
+   ],
+   [
+    "Parameterized complexity|fixed-parameter tractability|FPT|parameterized algorithms",
+    4
+   ],
+   [
+    "Descriptive complexity|finite model theory|descriptive complexity theory",
+    5
+   ],
+   [
+    "Proof complexity|proof systems|propositional proof complexity",
+    5
+   ],
+   [
+    "Communication complexity|comm complexity|two-party communication complexity",
+    4
+   ],
+   [
+    "Circuit complexity|boolean circuit complexity|circuit lower bounds",
+    4
+   ],
+   [
+    "Quantum complexity theory|quantum complexity|BQP theory",
+    5
+   ],
+   [
+    "Computational learning theory|learning theory|COLT|PAC learning",
+    4
+   ],
+   [
+    "Cryptographic protocols|crypto protocols|cryptographic protocol design",
+    4
+   ],
+   [
+    "Zero-knowledge proofs|zero knowledge|zero-knowledge|ZKP|ZK",
+    4
+   ],
+   [
+    "Blockchain|distributed ledgers|distributed ledger technology|DLT|blockchain systems",
+    2
+   ],
+   [
+    "Usability engineering|usability|usability research",
+    3
+   ],
+   [
+    "Accessibility|accessible computing|accessibility engineering",
+    4
+   ],
+   [
+    "Computer-supported cooperative work|CSCW|cooperative computing",
+    4
+   ],
+   [
+    "Social computing|social informatics|social computing systems",
+    4
+   ],
+   [
+    "Ubiquitous computing|pervasive computing|ubicomp|ubiquitous systems",
+    4
+   ],
+   [
+    "Wearable computing|wearables|wearable technology",
+    4
+   ],
+   [
+    "Virtual reality|VR|virtual environments|virtual reality systems",
+    2
+   ],
+   [
+    "Augmented reality|AR|augmented reality systems",
+    2
+   ],
+   [
+    "Mixed reality|MR|mixed reality systems",
+    3
+   ],
+   [
+    "Computer-aided design|CAD|computer aided design|computer-aided engineering|CAE",
+    3
+   ],
+   [
+    "Computational photography|computational imaging|computational photography techniques",
+    4
+   ],
+   [
+    "Visualization|information visualization|InfoVis|scientific visualization|data visualization",
+    3
+   ],
+   [
+    "Operations research|OR|mathematical programming|management science",
+    3
+   ],
+   [
+    "Software testing|testing|QA|software quality assurance|software test",
+    2
+   ],
+   [
+    "Formal methods|formal verification|program verification|formal specification",
+    3
+   ],
+   [
+    "Model checking|model-checking|model checker|model checking",
+    4
+   ],
+   [
+    "Program analysis|static analysis|program analyses|dataflow analysis",
+    3
+   ],
+   [
+    "Program synthesis|synthesis|automatic programming",
+    4
+   ],
+   [
+    "Software architecture|software design|system architecture",
+    3
+   ],
+   [
+    "Requirements engineering|requirements analysis|requirements",
+    4
+   ],
+   [
+    "Software maintenance|software evolution|software maintenance engineering",
+    4
+   ],
+   [
+    "Reinforcement learning|RL|reinforcement-learning",
+    2
+   ],
+   [
+    "Knowledge representation|KR|knowledge representation and reasoning|KRR|knowledge engineering",
+    3
+   ],
+   [
+    "Automated reasoning|automated theorem proving|ATP|theorem proving|automatic theorem proving",
+    3
+   ],
+   [
+    "Multi-agent systems|MAS|agent-based systems|multiagent systems",
+    4
+   ],
+   [
+    "Evolutionary computation|genetic algorithms|EC|evolutionary algorithms|genetic programming",
+    3
+   ],
+   [
+    "Fuzzy logic|fuzzy systems|fuzzy computing|fuzzy set theory",
+    4
+   ],
+   [
+    "Constraint programming|constraint satisfaction|CP|constraint satisfaction problems",
+    4
+   ],
+   [
+    "Logic programming|LP|logic programming languages",
+    4
+   ],
+   [
+    "Functional programming|FP|functional languages",
+    3
+   ],
+   [
+    "Object-oriented programming|OOP|object oriented programming|object-oriented design",
+    3
+   ],
+   [
+    "File systems|filesystems|file system design|storage systems",
+    4
+   ],
+   [
+    "Virtualization|virtual machines|hypervisors|virtual machine monitors",
+    3
+   ],
+   [
+    "Computer science education|CS education|computing education|CS ed",
+    3
+   ],
+   [
+    "Digital libraries|digital humanities|DH|digital humanities computing",
+    4
+   ],
+   [
+    "Information systems|management information systems|MIS|information systems research",
+    3
+   ],
+   [
+    "Enterprise computing|enterprise systems|enterprise software",
+    4
+   ],
+   [
+    "Health informatics|medical informatics|clinical informatics|biomedical informatics",
+    3
+   ],
+   [
+    "Geographic information systems|GIS|geoinformatics|geospatial computing",
+    3
+   ],
+   [
+    "Motion planning|robot motion planning|path planning|robot path planning",
+    4
+   ],
+   [
+    "Computational neuroscience|neural computation|computational neural science",
+    4
+   ],
+   [
+    "Cognitive computing|cognitive science|cognitive computing research",
+    4
+   ],
+   [
+    "Computational chemistry|cheminformatics|computational chemistry methods",
+    4
+   ],
+   [
+    "Computational finance|quantitative finance|computational economics|financial computing",
+    4
+   ],
+   [
+    "Autonomous systems|autonomy|autonomous computing",
+    4
+   ],
+   [
+    "Cyber-physical systems|CPS|cyber physical systems",
+    4
+   ],
+   [
+    "Internet of Things|IoT|internet of things systems",
+    2
+   ],
+   [
+    "Mobile computing|mobile systems|mobile computing systems",
+    3
+   ],
+   [
+    "Web development|web engineering|web programming|web application development",
+    2
+   ],
+   [
+    "Digital forensics|computer forensics|DFIR|digital investigation",
+    3
+   ],
+   [
+    "Privacy|privacy engineering|data privacy|information privacy",
+    3
+   ],
+   [
+    "Trusted execution|trusted computing|trusted computing base|TEE",
+    5
+   ],
+   [
+    "Human-robot interaction|HRI|human robot interaction",
+    4
+   ],
+   [
+    "Speech synthesis|text-to-speech|TTS|speech generation",
+    4
+   ],
+   [
+    "GPU computing|GPGPU|general-purpose GPU computing|GPU programming",
+    3
+   ],
+   [
+    "Computational topology|topological data analysis|TDA",
+    5
+   ],
+   [
+    "Algorithmic information theory|Kolmogorov complexity|algorithmic randomness",
+    5
+   ],
+   [
+    "Lambda calculus|lambda-calculus|λ-calculus|lambda calc",
+    3
+   ],
+   [
+    "Category theory in computer science|categorical semantics|category theory for CS",
+    5
+   ],
+   [
+    "Program semantics|semantics|denotational semantics|operational semantics",
+    4
+   ],
+   [
+    "Domain theory|domain-theoretic semantics",
+    5
+   ],
+   [
+    "Process calculi|process algebra|CCS|process calculus",
+    5
+   ],
+   [
+    "Hybrid systems|hybrid automata|hybrid systems theory",
+    5
+   ],
+   [
+    "Reversible computing|reversible computation|reversible logic",
+    5
+   ],
+   [
+    "Molecular computing|DNA computing|biocomputing|biomolecular computing",
+    5
+   ],
+   [
+    "Neuromorphic computing|neuromorphic engineering|brain-inspired computing",
+    4
+   ],
+   [
+    "Approximate computing|approximate computation",
+    5
+   ],
+   [
+    "Green computing|energy-efficient computing|sustainable computing",
+    4
+   ],
+   [
+    "Computer science theory|theoretical computer science|TCS|theory of computing",
+    2
+   ],
+   [
+    "Quantum algorithms|quantum algorithm design|quantum algorithmics",
+    3
+   ],
+   [
+    "Quantum error correction|QEC|quantum codes",
+    4
+   ],
+   [
+    "Parallel algorithms|parallel algorithm design|PRAM algorithms",
+    4
+   ],
+   [
+    "Scheduling theory|scheduling|job scheduling|task scheduling",
+    3
+   ],
+   [
+    "Operating system kernels|kernel development|kernel design",
+    4
+   ],
+   [
+    "Compiler optimization|compiler optimizations|code optimization",
+    3
+   ],
+   [
+    "Interactive theorem proving|proof assistants|interactive proof",
+    4
+   ],
+   [
+    "Type inference|type inference systems",
+    4
+   ],
+   [
+    "Garbage collection|GC|garbage collectors|automatic memory management",
+    3
+   ],
+   [
+    "Memory management|memory systems|memory allocation",
+    3
+   ],
+   [
+    "Network security|network protocols security|network security protocols",
+    3
+   ],
+   [
+    "Information flow|information flow control|IFC",
+    4
+   ],
+   [
+    "Access control|access control models|authorization models",
+    4
+   ],
+   [
+    "Intrusion detection|IDS|intrusion detection systems",
+    3
+   ],
+   [
+    "Malware analysis|malware research|malware detection",
+    3
+   ],
+   [
+    "Reverse engineering|binary analysis|software reverse engineering",
+    3
+   ],
+   [
+    "Fault-tolerant computing|fault tolerance|resilient computing",
+    3
+   ],
+   [
+    "Reliability engineering|software reliability|dependable computing",
+    4
+   ],
+   [
+    "Performance engineering|performance analysis|performance evaluation",
+    3
+   ],
+   [
+    "Queueing theory|queueing systems|queueing networks",
+    3
+   ],
+   [
+    "Stochastic processes in computing|stochastic modelling|stochastic modeling",
+    4
+   ],
+   [
+    "Simulation|computer simulation|discrete-event simulation",
+    3
+   ],
+   [
+    "Agent-based modeling|agent based modelling|ABM",
+    4
+   ],
+   [
+    "Computational fluid dynamics|CFD|fluid simulation",
+    3
+   ],
+   [
+    "Finite element method|FEM|finite element analysis",
+    3
+   ],
+   [
+    "Computational mechanics|computational engineering",
+    4
+   ],
+   [
+    "Computational materials science|materials informatics",
+    5
+   ],
+   [
+    "Crowdsourcing|human computation|crowd computing",
+    4
+   ],
+   [
+    "Social network analysis|network science|social networks",
+    3
+   ],
+   [
+    "Graph theory|graph algorithms|graph mining",
+    2
+   ],
+   [
+    "Combinatorics|combinatorial optimization|discrete mathematics",
+    3
+   ],
+   [
+    "Linear algebra in computing|numerical linear algebra|matrix computations",
+    3
+   ],
+   [
+    "Optimization|mathematical optimization|combinatorial optimization problems",
+    3
+   ],
+   [
+    "Convex optimization|convex programming|convex analysis for computing",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a computer graphics algorithm",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Rasterization|rasterisation|raster conversion",
+    1
+   ],
+   [
+    "Bresenham's line algorithm|Bresenham|Bresenham line|Bresenham's algorithm|Bresenham line drawing",
+    2
+   ],
+   [
+    "Midpoint circle algorithm|Bresenham circle|midpoint circle|midpoint circle drawing",
+    3
+   ],
+   [
+    "DDA algorithm|digital differential analyzer|DDA|DDA line algorithm",
+    4
+   ],
+   [
+    "Scanline rendering|scanline algorithm|scan conversion|scan line rendering",
+    3
+   ],
+   [
+    "Z-buffering|z-buffer|Z buffer|depth buffer|depth buffer algorithm|depth buffering",
+    1
+   ],
+   [
+    "Painter's algorithm|painters algorithm|depth sorting|back-to-front rendering|painter algorithm",
+    2
+   ],
+   [
+    "Binary space partitioning|BSP tree|BSP|binary space partition|BSP trees",
+    3
+   ],
+   [
+    "Warnock's algorithm|Warnock|Warnock algorithm",
+    5
+   ],
+   [
+    "Ray tracing|raytracing|ray-tracing|ray tracer",
+    1
+   ],
+   [
+    "Ray casting|ray-casting|raycasting|raycaster",
+    2
+   ],
+   [
+    "Ray marching|raymarching|sphere tracing|sphere marching",
+    3
+   ],
+   [
+    "Path tracing|pathtracing|path tracer|Monte Carlo path tracing",
+    2
+   ],
+   [
+    "Rendering equation|Kajiya rendering equation|Kajiya's rendering equation",
+    4
+   ],
+   [
+    "Bidirectional path tracing|BDPT|bidirectional path tracer|bidirectional path tracing algorithm",
+    4
+   ],
+   [
+    "Metropolis light transport|MLT|Metropolis light transport algorithm|Metropolis sampling",
+    5
+   ],
+   [
+    "Photon mapping|photon map|photon tracing|photon mapping algorithm",
+    3
+   ],
+   [
+    "Radiosity|radiosity method|radiosity rendering|radiosity algorithm",
+    3
+   ],
+   [
+    "Global illumination|GI|indirect illumination|full global illumination",
+    2
+   ],
+   [
+    "Ambient occlusion|AO|ambient occlusion term",
+    2
+   ],
+   [
+    "Screen-space ambient occlusion|SSAO|screen space ambient occlusion",
+    3
+   ],
+   [
+    "Shadow mapping|shadow map|shadow maps|depth map shadows",
+    2
+   ],
+   [
+    "Shadow volumes|stencil shadows|shadow volume algorithm|stencil shadow volumes",
+    4
+   ],
+   [
+    "Percentage-closer filtering|PCF|percentage closer filtering",
+    4
+   ],
+   [
+    "Variance shadow maps|VSM|variance shadow mapping",
+    5
+   ],
+   [
+    "Cascaded shadow maps|CSM|cascaded shadow mapping",
+    4
+   ],
+   [
+    "Phong shading|Phong|Phong reflection model|Phong lighting",
+    2
+   ],
+   [
+    "Gouraud shading|Gouraud|Gouraud interpolation|Gouraud smooth shading",
+    3
+   ],
+   [
+    "Flat shading|flat-shading|constant shading",
+    4
+   ],
+   [
+    "Blinn-Phong shading|Blinn-Phong|Blinn Phong|Blinn-Phong reflection model|Blinn Phong shading",
+    3
+   ],
+   [
+    "Lambertian reflectance|Lambertian shading|Lambert's cosine law|Lambertian model",
+    3
+   ],
+   [
+    "Cook-Torrance model|Cook-Torrance|Cook Torrance BRDF|Cook-Torrance BRDF",
+    5
+   ],
+   [
+    "Physically based rendering|PBR|physically-based rendering|PBR shading",
+    3
+   ],
+   [
+    "BRDF|bidirectional reflectance distribution function|BRDFs",
+    3
+   ],
+   [
+    "Subsurface scattering|SSS|subsurface light transport",
+    4
+   ],
+   [
+    "Tone mapping|HDR tone mapping|tonemapping|tone mapping operator",
+    3
+   ],
+   [
+    "Gamma correction|gamma encoding|sRGB gamma",
+    4
+   ],
+   [
+    "Texture mapping|texturing|texture|UV mapping",
+    1
+   ],
+   [
+    "Mipmapping|mip mapping|mipmaps|mipmap|mip-mapping",
+    1
+   ],
+   [
+    "Anisotropic filtering|AF|anisotropic texture filtering",
+    3
+   ],
+   [
+    "Bilinear filtering|bilinear interpolation|bilinear texture filtering",
+    2
+   ],
+   [
+    "Trilinear filtering|trilinear interpolation|trilinear filter",
+    3
+   ],
+   [
+    "Bump mapping|bump map|bump-mapping|bump maps",
+    3
+   ],
+   [
+    "Normal mapping|normal map|normal-mapping|normal maps",
+    2
+   ],
+   [
+    "Parallax occlusion mapping|parallax mapping|POM|parallax",
+    4
+   ],
+   [
+    "Displacement mapping|displacement map|displacement maps",
+    3
+   ],
+   [
+    "Environment mapping|reflection mapping|sphere mapping|env map|environment maps",
+    3
+   ],
+   [
+    "Cube mapping|cube map|cubemapping|cube maps",
+    3
+   ],
+   [
+    "Image-based lighting|IBL|image based lighting",
+    4
+   ],
+   [
+    "3D Gaussian splatting|Gaussian splatting|3DGS|Gaussian splats",
+    3
+   ],
+   [
+    "Splatting|surface splatting|point splatting|EWA splatting",
+    4
+   ],
+   [
+    "Marching cubes|marching cube|Marching Cubes algorithm|marching cubes algorithm",
+    2
+   ],
+   [
+    "Marching tetrahedra|marching tetrahedrons|marching tetrahedral algorithm",
+    4
+   ],
+   [
+    "Dual contouring|dual contouring algorithm|dual contouring method",
+    4
+   ],
+   [
+    "Poisson surface reconstruction|Poisson reconstruction|PSR|Poisson reconstruction algorithm",
+    4
+   ],
+   [
+    "Surface reconstruction|surface reconstruction algorithm|mesh reconstruction",
+    4
+   ],
+   [
+    "Catmull-Clark subdivision|Catmull-Clark|Catmull Clark|Catmull-Clark surfaces",
+    3
+   ],
+   [
+    "Loop subdivision|Loop subdivision surfaces|Loop scheme",
+    4
+   ],
+   [
+    "Doo-Sabin subdivision|Doo-Sabin|Doo Sabin|Doo-Sabin surfaces",
+    5
+   ],
+   [
+    "Chaikin's algorithm|Chaikin subdivision|Chaikin's corner cutting|Chaikin curve",
+    4
+   ],
+   [
+    "De Casteljau's algorithm|de Casteljau|de Casteljau evaluation|de Casteljau algorithm",
+    3
+   ],
+   [
+    "Bezier curve|Bézier curve|Bezier curves|Bezier|Bézier|cubic Bezier",
+    2
+   ],
+   [
+    "B-spline|B-splines|B spline|basis spline|B-spline curve",
+    2
+   ],
+   [
+    "NURBS|non-uniform rational B-spline|non uniform rational basis spline|NURBS surfaces",
+    2
+   ],
+   [
+    "Cox-de Boor algorithm|Cox de Boor|de Boor's algorithm|de Boor algorithm",
+    5
+   ],
+   [
+    "Catmull-Rom spline|Catmull-Rom|Catmull Rom|Catmull-Rom curve",
+    3
+   ],
+   [
+    "Cubic Hermite spline|Hermite spline|Hermite curve",
+    4
+   ],
+   [
+    "Perlin noise|Perlin|improved Perlin noise|gradient noise",
+    2
+   ],
+   [
+    "Simplex noise|simplex noise algorithm|Simplex noise algorithm|Simplex",
+    3
+   ],
+   [
+    "Worley noise|cellular noise|Voronoi noise|Worley",
+    4
+   ],
+   [
+    "Value noise|value-noise|lattice value noise",
+    4
+   ],
+   [
+    "Fractal noise|fBm|fractional Brownian motion|fractal Brownian motion|fractal noise algorithm",
+    3
+   ],
+   [
+    "Diamond-square algorithm|diamond-square|diamond square|plasma fractal|diamond square algorithm",
+    4
+   ],
+   [
+    "Midpoint displacement|midpoint displacement algorithm|midpoint subdivision terrain",
+    4
+   ],
+   [
+    "L-system|L-systems|Lindenmayer system|L system|Lindenmayer systems",
+    3
+   ],
+   [
+    "Gray-Scott model|reaction-diffusion|reaction diffusion|Turing patterns|Turing pattern",
+    5
+   ],
+   [
+    "Boids|flocking|flocking algorithm|Reynolds flocking|boids algorithm",
+    3
+   ],
+   [
+    "Verlet integration|Verlet|position Verlet|Verlet method",
+    3
+   ],
+   [
+    "Euler method|Euler integration|forward Euler|explicit Euler|Euler's method",
+    2
+   ],
+   [
+    "Runge-Kutta methods|RK4|Runge Kutta|Runge-Kutta 4|Runge-Kutta method",
+    3
+   ],
+   [
+    "Semi-implicit Euler|symplectic Euler|semi-implicit Euler method|symplectic Euler method",
+    4
+   ],
+   [
+    "Moller-Trumbore algorithm|Möller-Trumbore|Moller Trumbore|Moller-Trumbore intersection|MT algorithm",
+    4
+   ],
+   [
+    "Ray-sphere intersection|ray sphere intersection|ray-sphere test",
+    3
+   ],
+   [
+    "Slab method|slab test|Kay-Kajiya slab test|ray AABB test|ray-AABB intersection",
+    4
+   ],
+   [
+    "Bounding volume hierarchy|BVH|bounding volume hierarchies|BVHs",
+    2
+   ],
+   [
+    "k-d tree|kd-tree|kd tree|k-d tree traversal|k-dimensional tree",
+    2
+   ],
+   [
+    "Octree|octrees|octree partitioning|octree data structure",
+    2
+   ],
+   [
+    "Quadtree|quad tree|quadtrees|quad-tree",
+    2
+   ],
+   [
+    "Spatial hashing|spatial hash grid|uniform grid|spatial hash|spatial grid",
+    3
+   ],
+   [
+    "Sweep and prune|sort and sweep|broad phase sweep and prune|sweep-and-prune",
+    4
+   ],
+   [
+    "Separating axis theorem|SAT|separating axis test|separating axis",
+    3
+   ],
+   [
+    "Gilbert-Johnson-Keerthi|GJK|GJK algorithm|Gilbert Johnson Keerthi|GJK distance",
+    4
+   ],
+   [
+    "Expanding polytope algorithm|EPA|EPA algorithm|Expanding Polytope Algorithm",
+    5
+   ],
+   [
+    "Quickhull|quick hull|Quickhull algorithm|quickhull convex hull",
+    4
+   ],
+   [
+    "Delaunay triangulation|Delaunay|Delaunay mesh|Delaunay mesh generation",
+    3
+   ],
+   [
+    "Voronoi diagram|Voronoi tessellation|Voronoi|Voronoi partition",
+    3
+   ],
+   [
+    "Fortune's algorithm|sweep line Voronoi|Fortune's sweep|Fortune sweep",
+    5
+   ],
+   [
+    "Lloyd's algorithm|Lloyd relaxation|Lloyd's relaxation|Lloyd iteration",
+    5
+   ],
+   [
+    "Mesh simplification|mesh decimation|polygon reduction|mesh reduction",
+    3
+   ],
+   [
+    "Quadric error metrics|QEM|quadric error metric|Garland-Heckbert simplification",
+    5
+   ],
+   [
+    "Progressive meshes|progressive mesh|Hoppe progressive meshes|progressive mesh simplification",
+    5
+   ],
+   [
+    "Level of detail|LOD|levels of detail|LODs",
+    2
+   ],
+   [
+    "Occlusion culling|visibility culling|hierarchical Z-buffer occlusion culling|occlusion query",
+    3
+   ],
+   [
+    "Frustum culling|view frustum culling|frustum cull",
+    3
+   ],
+   [
+    "Backface culling|back-face culling|back face culling|backface cull",
+    2
+   ],
+   [
+    "Cohen-Sutherland algorithm|Cohen-Sutherland|Cohen Sutherland|Cohen-Sutherland line clipping",
+    3
+   ],
+   [
+    "Liang-Barsky algorithm|Liang-Barsky|Liang Barsky|Liang-Barsky clipping",
+    4
+   ],
+   [
+    "Sutherland-Hodgman algorithm|Sutherland-Hodgman|Sutherland Hodgman|Sutherland-Hodgman clipping",
+    4
+   ],
+   [
+    "Weiler-Atherton clipping|Weiler-Atherton|Weiler Atherton|Weiler-Atherton algorithm",
+    5
+   ],
+   [
+    "Scanline polygon fill|polygon fill|scanline fill|polygon filling",
+    2
+   ],
+   [
+    "Flood fill|flood-fill|seed fill|boundary fill|flood filling",
+    2
+   ],
+   [
+    "Anti-aliasing|AA|antialiasing|anti aliasing",
+    1
+   ],
+   [
+    "Multisample anti-aliasing|MSAA|multisampling anti-aliasing|multisample antialiasing",
+    3
+   ],
+   [
+    "Supersampling anti-aliasing|SSAA|supersampling|supersample antialiasing",
+    3
+   ],
+   [
+    "Fast approximate anti-aliasing|FXAA|FXAA anti-aliasing",
+    4
+   ],
+   [
+    "Temporal anti-aliasing|TAA|temporal antialiasing",
+    3
+   ],
+   [
+    "Morphological anti-aliasing|MLAA|morphological antialiasing",
+    5
+   ],
+   [
+    "Deferred shading|deferred rendering|G-buffer|deferred lighting",
+    3
+   ],
+   [
+    "Forward rendering|forward shading|forward renderer",
+    3
+   ],
+   [
+    "Clustered shading|clustered forward rendering|clustered deferred shading",
+    5
+   ],
+   [
+    "Screen-space reflections|SSR|screen space reflections",
+    4
+   ],
+   [
+    "Signed distance fields|SDF|signed distance function|signed distance field|SDFs",
+    3
+   ],
+   [
+    "Constructive solid geometry|CSG|constructive solid geometry modeling|CSG modeling",
+    3
+   ],
+   [
+    "Slerp|spherical linear interpolation|quaternion slerp|slerp interpolation",
+    3
+   ],
+   [
+    "Barycentric coordinates|barycentric interpolation|barycentric coordinate|barycentric",
+    3
+   ],
+   [
+    "Perspective-correct interpolation|perspective correct texture mapping|perspective correct interpolation|perspective-correct texture mapping",
+    4
+   ],
+   [
+    "Edge functions|half-space test|edge function rasterization|half-space rasterization",
+    4
+   ],
+   [
+    "Marching squares|marching squares algorithm|marching square",
+    3
+   ],
+   [
+    "Moore-neighbor tracing|Moore neighbour tracing|contour tracing|boundary tracing",
+    5
+   ],
+   [
+    "Connected component labeling|two-pass labeling|CCL|connected components labeling|connected-component labeling",
+    4
+   ],
+   [
+    "Hough transform|Hough|Hough line detection|generalized Hough transform",
+    4
+   ],
+   [
+    "Seam carving|content-aware image resizing|seam carving algorithm|content aware resizing",
+    3
+   ],
+   [
+    "Poisson image editing|gradient domain editing|gradient-domain image editing",
+    5
+   ],
+   [
+    "Image pyramid|Gaussian pyramid|Laplacian pyramid|image pyramids",
+    4
+   ],
+   [
+    "Bilateral filter|bilateral filtering|bilateral filter technique",
+    4
+   ],
+   [
+    "Gaussian blur|Gaussian filter|Gaussian smoothing|Gaussian filtering",
+    2
+   ],
+   [
+    "Unsharp masking|unsharp mask|unsharp mask filter",
+    4
+   ],
+   [
+    "Median filter|median filtering|median filter technique",
+    4
+   ],
+   [
+    "Sobel operator|Sobel filter|Sobel edge detection|Sobel edge detector",
+    3
+   ],
+   [
+    "Canny edge detector|Canny|Canny edge detection|Canny algorithm",
+    3
+   ],
+   [
+    "Harris corner detector|Harris corner detection|Harris detector|Harris-Stephens corner detector",
+    4
+   ],
+   [
+    "Non-maximum suppression|NMS|non-max suppression|non maximum suppression",
+    4
+   ],
+   [
+    "Bloom effect|bloom|bloom rendering|bloom post-processing",
+    3
+   ],
+   [
+    "Motion blur|motion blur rendering|motion blur effect",
+    3
+   ],
+   [
+    "Depth of field|DOF|depth-of-field|depth of field effect",
+    3
+   ],
+   [
+    "Level set method|level sets|level-set method|level set",
+    5
+   ],
+   [
+    "Scene graph|scene graph traversal|scene graphs",
+    4
+   ],
+   [
+    "Morton code|Morton order|Z-order curve|Z-order|Morton ordering|Z order curve",
+    4
+   ],
+   [
+    "Hilbert curve|Hilbert order|Hilbert space-filling curve|Hilbert ordering",
+    5
+   ],
+   [
+    "Quaternion rotation|quaternion-based rotation|quaternion interpolation",
+    3
+   ],
+   [
+    "Matrix transforms|affine transforms|homogeneous transforms|transformation matrices",
+    2
+   ],
+   [
+    "Tessellation|adaptive tessellation|hardware tessellation",
+    3
+   ],
+   [
+    "Geometry shader|geometry shading|geometry shaders",
+    4
+   ],
+   [
+    "Hidden surface removal|hidden surface elimination|hidden line removal",
+    3
+   ],
+   [
+    "Oren-Nayar model|Oren-Nayar|Oren Nayar reflectance",
+    5
+   ],
+   [
+    "Ward reflectance model|Ward model|anisotropic Ward model",
+    5
+   ],
+   [
+    "Lambertian diffuse shading|diffuse shading|Lambert shading",
+    4
+   ],
+   [
+    "Specular highlighting|specular reflection|specular lighting",
+    3
+   ],
+   [
+    "Light culling|light cull|tile light culling",
+    5
+   ],
+   [
+    "Voxel cone tracing|VCT|cone tracing",
+    5
+   ],
+   [
+    "Sparse voxel octree|SVO|sparse voxel octrees",
+    5
+   ],
+   [
+    "Ambient occlusion baking|baked ambient occlusion|lightmap baking",
+    4
+   ],
+   [
+    "Lightmapping|lightmaps|lightmap",
+    3
+   ],
+   [
+    "Photon splatting|photon splatting technique",
+    5
+   ],
+   [
+    "Monte Carlo integration|Monte Carlo rendering|Monte Carlo methods",
+    3
+   ],
+   [
+    "Importance sampling|importance sampling technique|importance-sampled rendering",
+    3
+   ],
+   [
+    "Stratified sampling|jittered sampling|stratification",
+    4
+   ],
+   [
+    "Low-discrepancy sampling|quasi-Monte Carlo|QMC sampling",
+    5
+   ],
+   [
+    "Multiple importance sampling|MIS|multi-sample importance sampling",
+    4
+   ],
+   [
+    "Russian roulette|Russian roulette path termination|Russian roulette sampling",
+    4
+   ],
+   [
+    "Next event estimation|NEE|direct light sampling",
+    4
+   ],
+   [
+    "Path guiding|guided path tracing|path guiding techniques",
+    5
+   ],
+   [
+    "Denoising|path tracing denoising|ray tracing denoiser",
+    4
+   ],
+   [
+    "Temporal reprojection|reprojection|temporal reprojection technique",
+    5
+   ],
+   [
+    "Image-space ray tracing|screen-space ray tracing|screen space ray marching",
+    5
+   ],
+   [
+    "Ray-plane intersection|plane intersection test|ray plane intersection",
+    4
+   ],
+   [
+    "Ray-triangle intersection|triangle intersection test|ray triangle test",
+    4
+   ],
+   [
+    "Bounding sphere hierarchy|sphere tree|bounding sphere tree",
+    5
+   ],
+   [
+    "Ray sorting|ray coherence sorting|ray reordering",
+    5
+   ],
+   [
+    "Mesh smoothing|Laplacian smoothing|Taubin smoothing|Laplacian mesh smoothing",
+    4
+   ],
+   [
+    "Mesh parameterization|UV parameterization|surface parameterization|LSCM",
+    4
+   ],
+   [
+    "Shape from shading|shape from shading technique",
+    5
+   ],
+   [
+    "Radiance caching|irradiance caching|irradiance cache",
+    5
+   ],
+   [
+    "Adaptive sampling|adaptive supersampling|adaptive sampling technique",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a mathematical transform",
+  "hint": "FFT, DCT, wavelets...",
+  "person": false,
+  "a": [
+   [
+    "Fourier transform|FT|continuous Fourier transform|Fourier integral|CFT",
+    1
+   ],
+   [
+    "Discrete Fourier transform|DFT|discrete-time Fourier transform on finite sequences",
+    2
+   ],
+   [
+    "Fast Fourier transform|FFT|Cooley-Tukey FFT|Cooley-Tukey|fast Fourier transforms",
+    1
+   ],
+   [
+    "Inverse Fourier transform|IFT|inverse DFT|IDFT|inverse discrete Fourier transform",
+    3
+   ],
+   [
+    "Short-time Fourier transform|STFT|windowed Fourier transform|short time Fourier transform",
+    3
+   ],
+   [
+    "Laplace transform|Laplace|LT|Laplace integral transform",
+    2
+   ],
+   [
+    "Inverse Laplace transform|ILT|inverse Laplace|Bromwich integral",
+    4
+   ],
+   [
+    "Z-transform|z transform|Z transform|z-domain transform",
+    3
+   ],
+   [
+    "Hilbert transform|Hilbert|Hilbert integral transform",
+    3
+   ],
+   [
+    "Discrete cosine transform|DCT|DCT-II|type-II DCT|discrete cosine transforms",
+    2
+   ],
+   [
+    "Modified discrete cosine transform|MDCT|lapped transform|modified DCT",
+    4
+   ],
+   [
+    "Discrete sine transform|DST|discrete sine transforms",
+    4
+   ],
+   [
+    "Discrete wavelet transform|DWT|wavelet transform|wavelets|wavelet decomposition",
+    2
+   ],
+   [
+    "Continuous wavelet transform|CWT|continuous wavelets",
+    4
+   ],
+   [
+    "Haar wavelet transform|Haar transform|Haar wavelet|Haar",
+    3
+   ],
+   [
+    "Walsh-Hadamard transform|Walsh Hadamard|WHT|Hadamard transform|Walsh-Hadamard",
+    4
+   ],
+   [
+    "Walsh transform|Walsh function transform|Walsh functions",
+    5
+   ],
+   [
+    "Karhunen-Loeve transform|KLT|Karhunen Loeve transform|Hotelling transform|Karhunen-Loève transform",
+    4
+   ],
+   [
+    "Principal component analysis|PCA|principal components|principal component transform",
+    2
+   ],
+   [
+    "Singular value decomposition|SVD|singular value transform|singular value decomposition transform",
+    2
+   ],
+   [
+    "Radon transform|Radon|Radon integral transform",
+    4
+   ],
+   [
+    "Abel transform|Abel|Abel integral transform",
+    5
+   ],
+   [
+    "Mellin transform|Mellin|Mellin integral transform",
+    5
+   ],
+   [
+    "Hankel transform|Hankel|Hankel integral transform",
+    5
+   ],
+   [
+    "Gabor transform|Gabor|Gabor wavelet transform",
+    4
+   ],
+   [
+    "Ridgelet transform|ridgelet",
+    5
+   ],
+   [
+    "Curvelet transform|curvelet|curvelets",
+    5
+   ],
+   [
+    "Contourlet transform|contourlet|contourlets",
+    5
+   ],
+   [
+    "Shearlet transform|shearlet|shearlets",
+    5
+   ],
+   [
+    "Hough transform|Hough|Hough line transform|Hough space transform",
+    4
+   ],
+   [
+    "Box-Cox transform|Box-Cox|Box Cox|Box-Cox power transform",
+    4
+   ],
+   [
+    "Fisher transform|Fisher z-transform|Fisher's z transform|Fisher z transform",
+    5
+   ],
+   [
+    "Logit transform|logit|log-odds transform|logit function",
+    3
+   ],
+   [
+    "Probit transform|probit|probit function",
+    4
+   ],
+   [
+    "Log transform|logarithmic transform|log transformation|logarithm transform",
+    1
+   ],
+   [
+    "Legendre transform|Legendre|Legendre transformation",
+    4
+   ],
+   [
+    "Fenchel transform|Fenchel conjugate|convex conjugate|Legendre-Fenchel transform",
+    5
+   ],
+   [
+    "Bilinear transform|Tustin transform|bilinear z-transform|Tustin|Tustin method",
+    4
+   ],
+   [
+    "Gauss transform|Weierstrass transform|Gauss-Weierstrass transform",
+    5
+   ],
+   [
+    "Stieltjes transform|Stieltjes|Stieltjes integral transform",
+    5
+   ],
+   [
+    "Fourier series|Fourier series expansion|Fourier expansion",
+    2
+   ],
+   [
+    "Discrete Hartley transform|DHT|Hartley transform",
+    5
+   ],
+   [
+    "Number theoretic transform|NTT|number-theoretic transform|NTT transform",
+    4
+   ],
+   [
+    "Chebyshev transform|Chebyshev|discrete Chebyshev transform",
+    5
+   ],
+   [
+    "Fourier-Bessel transform|Fourier Bessel transform|Hankel-Fourier transform",
+    5
+   ],
+   [
+    "Lorentz transformation|Lorentz transform|Lorentz boost|Lorentz",
+    2
+   ],
+   [
+    "Galilean transformation|Galilean transform|Galilean boost",
+    3
+   ],
+   [
+    "Mobius transformation|Möbius transformation|Möbius transform|Mobius transform|linear fractional transformation",
+    3
+   ],
+   [
+    "Affine transformation|affine transform|affine map|affine mapping",
+    2
+   ],
+   [
+    "Rotation matrix|rotation transform|rotation|rotation transformation",
+    3
+   ],
+   [
+    "Shear transformation|shear mapping|shear transform|shear",
+    3
+   ],
+   [
+    "Householder transformation|Householder transform|Householder reflection|Householder reflector",
+    3
+   ],
+   [
+    "Givens rotation|Givens transform|Givens transformation",
+    4
+   ],
+   [
+    "Cayley transform|Cayley|Cayley transformation",
+    4
+   ],
+   [
+    "Box-Muller transform|Box-Muller|Box Muller|Box-Muller method",
+    4
+   ],
+   [
+    "Inverse transform sampling|inverse CDF transform|inverse transform method",
+    3
+   ],
+   [
+    "Probability integral transform|PIT|probability integral transformation",
+    4
+   ],
+   [
+    "Winograd Fourier transform|Winograd transform|Winograd FFT|Winograd minimal filtering",
+    5
+   ],
+   [
+    "Fourier transform of distributions|distributional Fourier transform",
+    5
+   ],
+   [
+    "Generalized Fourier transform|generalised Fourier transform",
+    5
+   ],
+   [
+    "Fourier-Mellin transform|Fourier Mellin transform|Fourier-Mellin",
+    5
+   ],
+   [
+    "Laplace-Stieltjes transform|Laplace Stieltjes transform",
+    5
+   ],
+   [
+    "Mittag-Leffler transform|Mittag Leffler transform",
+    5
+   ],
+   [
+    "Hilbert-Huang transform|HHT|Huang transform|empirical mode decomposition",
+    5
+   ],
+   [
+    "Cosine transform|cosine integral transform|cosine transformation",
+    4
+   ],
+   [
+    "Sine transform|sine integral transform|sine transformation",
+    4
+   ],
+   [
+    "Bessel transform|Bessel integral transform|Bessel functions transform",
+    5
+   ],
+   [
+    "Gaussian transform|Gaussian integral transform",
+    4
+   ],
+   [
+    "Frequency domain transform|frequency transform|spectral transform",
+    3
+   ],
+   [
+    "Kernel transform|kernel trick transform|kernel PCA transform",
+    4
+   ],
+   [
+    "Discrete Walsh transform|sequency-ordered Walsh transform",
+    5
+   ],
+   [
+    "Mellin-Barnes transform|Mellin-Barnes integral",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a random number generator",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Linear congruential generator|LCG|linear congruential|linear congruential method|linear congruential RNG",
+    1
+   ],
+   [
+    "Mersenne Twister|MT19937|MT|Mersenne twister|MT19937-64",
+    1
+   ],
+   [
+    "Xorshift|xorshift generator|Marsaglia xorshift|xorshift RNG|xorshift random number generator",
+    2
+   ],
+   [
+    "xoshiro256**|xoshiro|xoshiro256 starstar|xoshiro256StarStar|xoshiro generator",
+    3
+   ],
+   [
+    "Permuted congruential generator|PCG|PCG32|PCG64|PCG random number generator",
+    3
+   ],
+   [
+    "Lagged Fibonacci generator|LFG|additive lagged Fibonacci|lagged Fibonacci|ALFG",
+    4
+   ],
+   [
+    "Wichmann-Hill generator|Wichmann-Hill|Wichmann Hill|Wichmann-Hill RNG",
+    5
+   ],
+   [
+    "Park-Miller generator|Park-Miller|Park Miller|minimal standard generator|MINSTD|Park-Miller minimal standard",
+    4
+   ],
+   [
+    "Lehmer generator|Lehmer RNG|Lehmer random number generator|Lehmer",
+    4
+   ],
+   [
+    "Middle-square method|middle square method|middle square|von Neumann middle-square|von Neumann's middle-square method",
+    3
+   ],
+   [
+    "Blum Blum Shub|BBS|Blum-Blum-Shub|Blum Blum Shub generator",
+    4
+   ],
+   [
+    "Blum-Micali generator|Blum-Micali|Blum Micali generator|Blum-Micali RNG",
+    5
+   ],
+   [
+    "Linear feedback shift register|LFSR|linear feedback shift registers|LFSR generator",
+    3
+   ],
+   [
+    "Tausworthe generator|Tausworthe|Tausworthe LFSR|Tausworthe RNG",
+    5
+   ],
+   [
+    "Multiply-with-carry|MWC|multiply with carry generator|multiply-with-carry generator",
+    4
+   ],
+   [
+    "Complementary multiply-with-carry|CMWC|complementary MWC",
+    5
+   ],
+   [
+    "WELL generator|WELL RNG|Well equidistributed long-period linear|WELL random number generator",
+    5
+   ],
+   [
+    "SplitMix|SplitMix64|splitmix generator|Splitmix PRNG",
+    3
+   ],
+   [
+    "Philox|Philox generator|Philox4x32|Philox RNG",
+    4
+   ],
+   [
+    "Threefry|Threefry generator|Threefry4x64|Threefry RNG",
+    4
+   ],
+   [
+    "Random123|Random123 counter-based RNG|counter-based RNG|Random123 library",
+    4
+   ],
+   [
+    "Squares RNG|squares generator|Squares random number generator",
+    5
+   ],
+   [
+    "Wyrand|wyrand generator|wyrand RNG",
+    5
+   ],
+   [
+    "Hardware random number generator|hardware RNG|TRNG|true random number generator|hardware random generator",
+    3
+   ],
+   [
+    "Cryptographically secure pseudorandom number generator|CSPRNG|cryptographic PRNG|secure PRNG|cryptographically secure PRNG",
+    3
+   ],
+   [
+    "ChaCha20|ChaCha|ChaCha20 generator|ChaCha stream cipher RNG",
+    3
+   ],
+   [
+    "Fortuna|Fortuna PRNG|Fortuna generator",
+    5
+   ],
+   [
+    "Yarrow|Yarrow PRNG|Yarrow generator",
+    5
+   ],
+   [
+    "Dual EC DRBG|Dual_EC_DRBG|Dual EC|Dual Elliptic Curve Deterministic Random Bit Generator",
+    4
+   ],
+   [
+    "HMAC-DRBG|HMAC DRBG|HMAC_DRBG|HMAC deterministic random bit generator",
+    5
+   ],
+   [
+    "Hash-DRBG|Hash DRBG|Hash_DRBG|hash deterministic random bit generator",
+    5
+   ],
+   [
+    "CTR-DRBG|CTR DRBG|CTR_DRBG|counter-mode DRBG",
+    5
+   ],
+   [
+    "Salsa20|Salsa20 stream generator|Salsa20 RNG|Salsa",
+    4
+   ],
+   [
+    "Subtractive generator|Knuth subtractive RNG|Knuth additive generator|subtractive RNG",
+    5
+   ],
+   [
+    "RANDU|RANDU generator|IBM RANDU|RANDU RNG",
+    4
+   ],
+   [
+    "ran2|Numerical Recipes ran2|Numerical Recipes generator",
+    5
+   ],
+   [
+    "Rule 30|Rule 30 RNG|Wolfram Rule 30 generator|Rule 30 random generator",
+    5
+   ],
+   [
+    "Sobol sequence|Sobol|Sobol generator|Sobol quasi-random sequence",
+    4
+   ],
+   [
+    "Halton sequence|Halton|Halton quasi-random sequence",
+    4
+   ],
+   [
+    "Van der Corput sequence|van der Corput|van der Corput sequence generator",
+    5
+   ],
+   [
+    "Niederreiter sequence|Niederreiter|Niederreiter quasi-random sequence",
+    5
+   ],
+   [
+    "Faure sequence|Faure|Faure quasi-random sequence",
+    5
+   ],
+   [
+    "Latin hypercube sampling|LHS|latin hypercube|Latin hypercube design",
+    4
+   ],
+   [
+    "Ziggurat algorithm|Ziggurat|Ziggurat sampler|Ziggurat method",
+    4
+   ],
+   [
+    "C standard library rand|rand|rand()|C rand function|rand function",
+    2
+   ],
+   [
+    "java.util.Random|Java Random|Java random class|java Random",
+    2
+   ],
+   [
+    "/dev/urandom|urandom|dev urandom|/dev/random|urandom device",
+    3
+   ],
+   [
+    "RDRAND|RDRAND instruction|Intel RDRAND|RDRAND hardware RNG",
+    4
+   ],
+   [
+    "Mersenne Twister 19937|MT19937-32|Matsumoto-Nishimura generator",
+    3
+   ],
+   [
+    "Hash-based random number generator|hash-based PRNG|hash-based RNG",
+    4
+   ],
+   [
+    "Wyhash|wyhash|wyhash random generator",
+    5
+   ],
+   [
+    "Entropy pool|entropy pool generator|Linux random number generator|Linux RNG",
+    5
+   ],
+   [
+    "Mulberry32|mulberry 32|Mulberry PRNG",
+    5
+   ],
+   [
+    "Sfc64|SFC64|small fast counting generator",
+    5
+   ],
+   [
+    "Lehmer64|Lehmer 64|Lehmer64 generator|128-bit Lehmer",
+    5
+   ],
+   [
+    "Pseudorandom number generator|PRNG|pseudo random generator|pseudorandom generator",
+    1
+   ],
+   [
+    "Random number generator|RNG|random generator|random number generation",
+    1
+   ],
+   [
+    "Cellular automaton random generator|cellular automata RNG|cellular automaton PRNG",
+    5
+   ],
+   [
+    "Quasirandom generator|quasi-random generator|quasi-Monte Carlo generator",
+    4
+   ],
+   [
+    "Monte Carlo random generator|Monte Carlo RNG",
+    4
+   ],
+   [
+    "Ran generator|Ran|Ranq1|Ranq2|Ranq1 generator",
+    5
+   ],
+   [
+    "Ranlux|RANLUX|Lüscher RANLUX|RANLUX generator",
+    5
+   ],
+   [
+    "Marsaglia's Keep It Simple generator|KISS generator|KISS RNG|Keep It Simple Stupid RNG",
+    5
+   ],
+   [
+    "Mixed congruential generator|mixed LCG|mixed linear congruential generator",
+    5
+   ],
+   [
+    "Multiplicative congruential generator|MCG|multiplicative LCG|multiplicative congruential",
+    4
+   ],
+   [
+    "Additive congruential generator|additive RNG|additive congruential",
+    5
+   ],
+   [
+    "Combined generator|combined RNG|combined random number generator",
+    4
+   ],
+   [
+    "Random number table|random table|random digit table",
+    3
+   ],
+   [
+    "Pseudo-random number generator in Python|Python random|random module|Python's random",
+    3
+   ],
+   [
+    "Random bit generator|random bit|random bit generator",
+    4
+   ],
+   [
+    "Xoroshiro|xoroshiro128+|xoroshiro128**|xoroshiro generator|xoroshiro128plus",
+    4
+   ],
+   [
+    "Pcg-XSH-RR|PCG XSH RR|PCG-RXS-M-XS",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a checksum or error-detecting code",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Parity bit|parity|parity check|even parity|odd parity|parity checking",
+    1
+   ],
+   [
+    "Checksum|simple checksum|sum checksum|checksums",
+    1
+   ],
+   [
+    "Internet checksum|ones' complement checksum|RFC 1071 checksum|IP checksum|ones complement sum",
+    3
+   ],
+   [
+    "Fletcher's checksum|Fletcher checksum|Fletcher|Fletcher-16|Fletcher-32",
+    3
+   ],
+   [
+    "Adler-32|Adler32|Adler checksum|Adler",
+    3
+   ],
+   [
+    "Longitudinal redundancy check|LRC|longitudinal parity|longitudinal parity check",
+    4
+   ],
+   [
+    "Vertical redundancy check|VRC|vertical parity|vertical parity check",
+    4
+   ],
+   [
+    "Cyclic redundancy check|CRC|CRC checksum|cyclic redundancy|CRCs",
+    2
+   ],
+   [
+    "CRC-32|CRC32|CRC-32 IEEE|CRC 32|CRC-32/ISO-HDLC",
+    2
+   ],
+   [
+    "CRC-16|CRC16|CRC 16|CRC-16/ARC",
+    3
+   ],
+   [
+    "CRC-16-CCITT|CRC-CCITT|CRC16 CCITT|CCITT CRC|CCITT CRC-16",
+    3
+   ],
+   [
+    "CRC-8|CRC8|CRC 8|CRC-8-ATM",
+    3
+   ],
+   [
+    "CRC-64|CRC64|CRC-64-ECMA|CRC-64-ISO|CRC 64",
+    4
+   ],
+   [
+    "CRC-32C|CRC32C|Castagnoli CRC|iSCSI CRC|CRC-32 Castagnoli",
+    4
+   ],
+   [
+    "CRC-24|CRC24|OpenPGP CRC-24|CRC 24",
+    5
+   ],
+   [
+    "CRC-5-USB|CRC5 USB|CRC-5|CRC5",
+    5
+   ],
+   [
+    "CRC-4|CRC4|ITU G.704 CRC|G.704 CRC-4",
+    5
+   ],
+   [
+    "Hamming code|Hamming|Hamming(7,4)|Hamming(12,8)|Hamming single error correction|Hamming codes",
+    2
+   ],
+   [
+    "Extended Hamming code|SECDED|Hamming SECDED|single error correcting double error detecting|extended Hamming",
+    3
+   ],
+   [
+    "Reed-Solomon code|Reed Solomon|RS code|RS|Reed-Solomon codes",
+    1
+   ],
+   [
+    "Reed-Muller code|Reed Muller|RM code|Reed-Muller codes",
+    4
+   ],
+   [
+    "BCH code|BCH|Bose-Chaudhuri-Hocquenghem|BCH codes|Bose Chaudhuri Hocquenghem",
+    3
+   ],
+   [
+    "Golay code|Golay|binary Golay code|extended Golay code|Golay(24,12)",
+    4
+   ],
+   [
+    "Ternary Golay code|ternary Golay|Golay ternary code",
+    5
+   ],
+   [
+    "Low-density parity-check code|LDPC|LDPC code|low density parity check|LDPC codes",
+    3
+   ],
+   [
+    "Turbo code|turbo codes|turbo coding|parallel concatenated convolutional code|PCCC",
+    3
+   ],
+   [
+    "Convolutional code|convolutional coding|convolutional encoder|convolutional codes",
+    3
+   ],
+   [
+    "Viterbi decoder|Viterbi algorithm|Viterbi|Viterbi decoding",
+    3
+   ],
+   [
+    "Polar code|polar codes|Arikan polar code|polar coding",
+    4
+   ],
+   [
+    "Repetition code|repetition coding|repetition|majority vote code|repetition codes",
+    2
+   ],
+   [
+    "Hadamard code|Hadamard codes|Walsh-Hadamard code|Hadamard error-correcting code",
+    5
+   ],
+   [
+    "Simplex code|simplex codes|maximum-length sequence code",
+    5
+   ],
+   [
+    "Gray code|reflected binary code|Gray codes|reflected Gray code|binary reflected Gray code",
+    3
+   ],
+   [
+    "Berger code|Berger check code|unidirectional error detection code|Berger codes",
+    5
+   ],
+   [
+    "Constant-weight code|constant weight code|m-of-n code|m-out-of-n code|m-out-of-n codes",
+    4
+   ],
+   [
+    "Two-out-of-five code|2-out-of-5 code|2 of 5 code|two of five code",
+    4
+   ],
+   [
+    "Goppa code|Goppa|binary Goppa code|Goppa codes",
+    5
+   ],
+   [
+    "Concatenated code|concatenated coding|Forney concatenated code|concatenated codes",
+    4
+   ],
+   [
+    "Luby transform code|LT code|LT codes|Luby transform|LT coding",
+    5
+   ],
+   [
+    "Raptor code|Raptor codes|RaptorQ|RaptorQ code",
+    5
+   ],
+   [
+    "Fountain code|fountain codes|digital fountain|rateless code|rateless codes",
+    4
+   ],
+   [
+    "Tornado code|Tornado codes|tornado coding",
+    5
+   ],
+   [
+    "Erasure code|erasure coding|erasure codes|erasure-correcting code",
+    3
+   ],
+   [
+    "Maximum distance separable code|MDS code|MDS codes|maximum distance separable codes",
+    4
+   ],
+   [
+    "Luhn algorithm|Luhn checksum|mod 10 checksum|Luhn formula|Luhn mod 10|Luhn check",
+    2
+   ],
+   [
+    "Verhoeff algorithm|Verhoeff checksum|Verhoeff check digit|Verhoeff",
+    5
+   ],
+   [
+    "Damm algorithm|Damm checksum|Damm check digit|Damm",
+    5
+   ],
+   [
+    "ISBN check digit|ISBN checksum|ISBN-10 check digit|ISBN-13 check digit",
+    3
+   ],
+   [
+    "Check digit|check digit scheme|check digits|check digit algorithm",
+    2
+   ],
+   [
+    "Mod 97 check|mod 97|MOD-97-10|ISO 7064 mod 97-10|modulo 97 check digit",
+    4
+   ],
+   [
+    "ISO 7064|ISO 7064 check digit system|ISO 7064 mod 11,2|ISO 7064 check digits",
+    5
+   ],
+   [
+    "MD5|MD5 checksum|Message Digest 5|MD5 hash",
+    2
+   ],
+   [
+    "SHA-1|SHA1|Secure Hash Algorithm 1|SHA-1 hash",
+    2
+   ],
+   [
+    "SHA-256|SHA256|SHA-2|SHA2|SHA-2 family|SHA-256 hash",
+    2
+   ],
+   [
+    "SHA-512|SHA512|SHA-512 hash|SHA-512/256",
+    3
+   ],
+   [
+    "SHA-3|SHA3|Keccak|SHA-3 hash|Keccak-f",
+    3
+   ],
+   [
+    "BLAKE2|BLAKE2b|BLAKE2s|Blake2|BLAKE2 hash",
+    4
+   ],
+   [
+    "BLAKE3|Blake3|BLAKE3 hash",
+    4
+   ],
+   [
+    "xxHash|xxh64|xxHash64|XXH3|xxh3|XXH32",
+    4
+   ],
+   [
+    "MurmurHash|Murmur|Murmur3|MurmurHash3|MurmurHash2|murmur hash",
+    4
+   ],
+   [
+    "CityHash|CityHash64|CityHash128",
+    5
+   ],
+   [
+    "FNV hash|Fowler-Noll-Vo|FNV-1a|FNV-1|Fowler Noll Vo hash|FNV",
+    4
+   ],
+   [
+    "Jenkins hash|one-at-a-time hash|Bob Jenkins hash|lookup3|Jenkins one-at-a-time",
+    5
+   ],
+   [
+    "Pearson hashing|Pearson hash|Pearson's table|Pearson hash function",
+    5
+   ],
+   [
+    "Interleaving|interleaver|block interleaver|interleaving technique|interleaved code",
+    4
+   ],
+   [
+    "Network coding|linear network coding|random linear network coding|RLNC",
+    4
+   ],
+   [
+    "Alternant code|alternant codes|alternant",
+    5
+   ],
+   [
+    "Quadratic residue code|QR code|quadratic residue codes|quadratic residue",
+    5
+   ],
+   [
+    "Kerdock code|Kerdock|Kerdock codes",
+    5
+   ],
+   [
+    "Preparata code|Preparata|Preparata codes",
+    5
+   ],
+   [
+    "Justesen code|Justesen|Justesen codes",
+    5
+   ],
+   [
+    "Gallager code|Gallager codes|Gallager LDPC|regular Gallager code",
+    5
+   ],
+   [
+    "Zigzag code|zigzag codes|zigzag coding",
+    5
+   ],
+   [
+    "Spatially coupled LDPC|SC-LDPC|spatially coupled codes|spatially coupled LDPC codes",
+    5
+   ],
+   [
+    "Algebraic geometry code|AG code|algebraic geometric code|Goppa geometric code|AG codes",
+    5
+   ],
+   [
+    "Hermitian code|Hermitian codes|Hermitian curve code",
+    5
+   ],
+   [
+    "Locally recoverable code|LRC code|locally recoverable codes|LRC codes",
+    5
+   ],
+   [
+    "Gabidulin code|rank-metric code|Gabidulin codes|Gabidulin",
+    5
+   ],
+   [
+    "Trellis-coded modulation|TCM|trellis code|trellis coded modulation",
+    4
+   ],
+   [
+    "Turbo product code|TPC|product code|block turbo code",
+    5
+   ],
+   [
+    "Hamming product code|product codes|Elias product code",
+    5
+   ],
+   [
+    "Cyclic code|cyclic codes|cyclic error-correcting code",
+    4
+   ],
+   [
+    "Linear block code|linear codes|linear error-correcting code|block code",
+    4
+   ],
+   [
+    "Lee distance code|Lee metric code|Lee codes",
+    5
+   ],
+   [
+    "Hash-based integrity check|integrity checksum|message authentication check",
+    4
+   ],
+   [
+    "HMAC|hash-based message authentication code|keyed hash MAC|HMAC-SHA256",
+    3
+   ],
+   [
+    "Poly1305|Poly1305 MAC|one-time MAC",
+    5
+   ],
+   [
+    "CMAC|AES-CMAC|cipher-based MAC",
+    5
+   ],
+   [
+    "Hash function|hash|cryptographic hash|cryptographic hash function",
+    2
+   ],
+   [
+    "Digest|message digest|digest function",
+    2
+   ]
+  ]
+ }
+]

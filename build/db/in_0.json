@@ -1,0 +1,556 @@
+[
+ {
+  "q": "Name an NP-complete problem",
+  "hint": "Decision versions count.",
+  "t": [
+   [
+    "SAT|satisfiability|boolean satisfiability",
+    "3-SAT|3sat",
+    "Traveling salesman|tsp|travelling salesman|travelling salesperson|traveling salesperson",
+    "Knapsack|0-1 knapsack",
+    "Vertex cover",
+    "Clique|max clique|maximum clique",
+    "Graph coloring|graph colouring|3-coloring|3-colouring|coloring|k-coloring"
+   ],
+   [
+    "Hamiltonian cycle|hamiltonian path|hamiltonicity",
+    "Subset sum",
+    "Independent set|maximum independent set",
+    "Set cover",
+    "Partition|number partitioning",
+    "Integer programming|ilp|integer linear programming"
+   ],
+   [
+    "Exact cover",
+    "3-dimensional matching|3dm|three dimensional matching",
+    "Bin packing",
+    "Max cut|maxcut",
+    "Dominating set",
+    "Feedback vertex set",
+    "Sudoku",
+    "Minesweeper",
+    "Steiner tree",
+    "Circuit SAT|circuit satisfiability|circuitsat"
+   ],
+   [
+    "Not-all-equal SAT|nae-sat|nae3sat|nae 3sat",
+    "1-in-3 SAT|one-in-three sat|1in3sat",
+    "Hitting set",
+    "Set packing",
+    "Longest path",
+    "Bandwidth|graph bandwidth",
+    "Quadratic assignment",
+    "Tetris",
+    "Candy Crush",
+    "Max 2-SAT|max2sat",
+    "Feedback arc set",
+    "Graph homomorphism"
+   ],
+   [
+    "Minimum fill-in|fill in",
+    "Pathwidth",
+    "Treewidth",
+    "Kakuro",
+    "Nonogram|nonograms|picross",
+    "Lemmings",
+    "Planar 3-coloring|planar 3 coloring",
+    "Monochromatic triangle",
+    "Rectilinear Steiner tree",
+    "Grundy number",
+    "Shakashaka",
+    "Flow Free",
+    "Partition into triangles",
+    "Kernel|graph kernel"
+   ]
+  ]
+ },
+ {
+  "q": "Name a data structure",
+  "hint": "",
+  "t": [
+   [
+    "Array",
+    "Linked list",
+    "Stack",
+    "Queue",
+    "Hash table|hash map|hashmap|dictionary|map",
+    "Binary search tree|bst",
+    "Heap|binary heap"
+   ],
+   [
+    "Trie|prefix tree",
+    "Graph",
+    "Red-black tree|red black tree|rb tree",
+    "AVL tree",
+    "B-tree|btree",
+    "Deque|double-ended queue",
+    "Priority queue",
+    "Binary tree",
+    "Set",
+    "Matrix"
+   ],
+   [
+    "Segment tree",
+    "Fenwick tree|fenwick|binary indexed tree|bit",
+    "Union-find|disjoint set|dsu|disjoint set union",
+    "Skip list",
+    "Bloom filter",
+    "Splay tree",
+    "Suffix array",
+    "Suffix tree",
+    "B+ tree|b plus tree",
+    "Circular buffer|ring buffer"
+   ],
+   [
+    "Fibonacci heap",
+    "Treap",
+    "Rope",
+    "k-d tree|kd tree|kdtree",
+    "Quadtree",
+    "Van Emde Boas tree|veb|van emde boas",
+    "Binomial heap",
+    "Interval tree",
+    "Count-min sketch",
+    "Cuckoo hash table|cuckoo hashing",
+    "Pairing heap",
+    "Sparse table",
+    "Octree",
+    "R-tree|rtree",
+    "LSM tree|log-structured merge tree"
+   ],
+   [
+    "Y-fast trie",
+    "X-fast trie",
+    "Fusion tree",
+    "Link-cut tree|link cut tree",
+    "Wavelet tree",
+    "Scapegoat tree",
+    "Finger tree",
+    "Soft heap",
+    "Brodal queue",
+    "HyperLogLog",
+    "Zip tree",
+    "Tango tree",
+    "Euler tour tree",
+    "Rank-pairing heap",
+    "Leftist heap",
+    "Cartesian tree",
+    "Merkle tree|hash tree"
+   ]
+  ]
+ },
+ {
+  "q": "Name an undecidable problem",
+  "hint": "",
+  "t": [
+   [
+    "Halting problem|halting",
+    "Entscheidungsproblem|decision problem",
+    "Post correspondence problem|pcp|post correspondence"
+   ],
+   [
+    "Hilbert's tenth problem|hilbert's 10th|diophantine equations|h10",
+    "Wang tiling|domino problem|tiling problem|tiling",
+    "Word problem for groups|word problem",
+    "Busy beaver|computing busy beaver",
+    "Rice|nontrivial semantic properties"
+   ],
+   [
+    "Matrix mortality|mortal matrix problem",
+    "CFG ambiguity|ambiguity of context-free grammars|context-free grammar ambiguity",
+    "CFG equivalence|context-free language equivalence|cfl equivalence",
+    "Kolmogorov complexity|computing kolmogorov complexity",
+    "Totality|totality problem|program totality",
+    "Spectral gap|spectral gap problem",
+    "Program equivalence"
+   ],
+   [
+    "Game of Life prediction|game of life",
+    "Magic: The Gathering|mtg|magic the gathering",
+    "Group isomorphism|isomorphism of finitely presented groups",
+    "Novikov-Boone",
+    "4-manifold homeomorphism|homeomorphism of 4-manifolds",
+    "System F type inference|system f typability",
+    "Richardson's theorem|richardson|zero equivalence of expressions",
+    "Higher-order unification|second-order unification",
+    "Thue word problem|semi-thue|semi thue word problem"
+   ],
+   [
+    "Triviality of finitely presented groups|group triviality",
+    "Generalized Collatz|conway's generalized collatz",
+    "Emptiness of probabilistic automata|probabilistic automata emptiness",
+    "Boundedness of Datalog",
+    "Language of a Turing machine is regular|regularity of re languages",
+    "Subtyping in F-sub|f sub subtyping|bounded quantification"
+   ]
+  ]
+ },
+ {
+  "q": "Name a famous computer scientist",
+  "hint": "Anyone, living or dead. Surname is enough.",
+  "g": 1,
+  "person": true,
+  "t": [
+   [
+    "Alan Turing",
+    "Ada Lovelace",
+    "Donald Knuth",
+    "John von Neumann|von neumann",
+    "Grace Hopper",
+    "Edsger Dijkstra",
+    "Linus Torvalds"
+   ],
+   [
+    "Claude Shannon",
+    "Alonzo Church",
+    "Kurt Gödel|godel",
+    "Charles Babbage",
+    "Dennis Ritchie",
+    "Ken Thompson",
+    "Tim Berners-Lee",
+    "Stephen Cook",
+    "Richard Karp",
+    "Geoffrey Hinton",
+    "Barbara Liskov",
+    "Margaret Hamilton"
+   ],
+   [
+    "Leslie Lamport",
+    "Avi Wigderson",
+    "Scott Aaronson",
+    "Christos Papadimitriou",
+    "Michael Sipser",
+    "Leslie Valiant",
+    "Peter Shor",
+    "Robert Tarjan",
+    "Leonid Levin",
+    "Shafi Goldwasser",
+    "Silvio Micali",
+    "Noam Chomsky",
+    "Stephen Kleene",
+    "Emil Post",
+    "John McCarthy",
+    "Richard Stallman",
+    "Guido van Rossum"
+   ],
+   [
+    "László Babai|laszlo babai|babai",
+    "Sanjeev Arora",
+    "Madhu Sudan",
+    "Irit Dinur",
+    "Johan Håstad|hastad",
+    "Subhash Khot",
+    "Ryan Williams",
+    "Russell Impagliazzo",
+    "Umesh Vazirani",
+    "Noam Nisan",
+    "Moshe Vardi",
+    "Dexter Kozen",
+    "Michael Rabin",
+    "Dana Scott",
+    "Juris Hartmanis",
+    "Richard Stearns",
+    "Manuel Blum"
+   ],
+   [
+    "Alexander Razborov",
+    "Steven Rudich",
+    "Ran Raz",
+    "Lance Fortnow",
+    "Luca Trevisan",
+    "Omer Reingold",
+    "Salil Vadhan",
+    "Toniann Pitassi",
+    "Valentine Kabanets",
+    "Mihalis Yannakakis",
+    "Endre Szemerédi|szemeredi",
+    "Róbert Szelepcsényi|szelepcsenyi",
+    "Neil Immerman",
+    "Rūsiņš Freivalds|freivalds",
+    "Janos Simon",
+    "Ronald Fagin",
+    "Moni Naor",
+    "Oded Goldreich",
+    "Virginia Vassilevska Williams",
+    "Ola Svensson",
+    "Thomas Vidick",
+    "Anand Natarajan",
+    "Henry Yuen",
+    "Zhengfeng Ji",
+    "John Wright"
+   ]
+  ]
+ },
+ {
+  "q": "Name a number that shows up in CS",
+  "hint": "Constants, magic numbers, approximation ratios. Write 2^32, 1-1/e, 0.878 and so on.",
+  "t": [
+   [
+    "Pi|π",
+    "e|euler's number",
+    "Golden ratio|phi|φ",
+    "1024|kilobyte|2^10",
+    "42",
+    "2^32|4294967296",
+    "0",
+    "1"
+   ],
+   [
+    "ln 2|log 2|natural log of 2",
+    "255|0xff",
+    "65535|2^16 - 1",
+    "2^64",
+    "404",
+    "0xDEADBEEF|deadbeef",
+    "127.0.0.1|localhost",
+    "1337|leet",
+    "2^31 - 1|2147483647|int max|max int"
+   ],
+   [
+    "Chaitin's constant|chaitin|omega|halting probability",
+    "Graham's number|graham",
+    "Euler–Mascheroni|gamma|γ",
+    "Busy beaver|busy beaver number",
+    "0x5f3759df|fast inverse square root",
+    "1/e|37%|secretary problem",
+    "Matrix multiplication exponent|omega|ω|2.371|2.373",
+    "Googol"
+   ],
+   [
+    "0.878|goemans-williamson|goemans williamson|alpha gw",
+    "7/8|hastad max 3sat|max-3sat 7/8",
+    "1 - 1/e|1-1/e|0.632",
+    "1.5|christofides 3/2|3/2",
+    "Inverse Ackermann|α(n)|alpha(n)|inverse ackermann function",
+    "log* n|iterated logarithm|log star"
+   ],
+   [
+    "Grothendieck constant|grothendieck",
+    "BB(5)|47176870|bb5",
+    "4/3|metric tsp integrality gap|four thirds",
+    "1.5 - 10^-36|karlin klein oveis gharan|1.5 minus epsilon",
+    "0.941 max 2sat|lewin-livnat-zwick|llz",
+    "0.585|log2 3 karatsuba|log 3|1.585|karatsuba exponent",
+    "2.807|strassen|log2 7|log 7"
+   ]
+  ]
+ },
+ {
+  "q": "Name a text editor or IDE",
+  "hint": "",
+  "g": 1,
+  "t": [
+   [
+    "VS Code|visual studio code|vscode|code",
+    "Vim|vi",
+    "Emacs",
+    "Notepad",
+    "Sublime Text|sublime",
+    "Nano"
+   ],
+   [
+    "IntelliJ|intellij idea",
+    "Visual Studio",
+    "Eclipse",
+    "Notepad++",
+    "Atom",
+    "Xcode",
+    "PyCharm",
+    "Neovim|nvim",
+    "Cursor",
+    "Jupyter|jupyter notebook"
+   ],
+   [
+    "TextEdit",
+    "gedit",
+    "Kate",
+    "Helix",
+    "Zed",
+    "BBEdit",
+    "TextMate",
+    "Brackets",
+    "NetBeans",
+    "Android Studio",
+    "CLion",
+    "WebStorm",
+    "RStudio",
+    "Overleaf",
+    "Windsurf"
+   ],
+   [
+    "ed",
+    "Acme",
+    "Sam",
+    "Kakoune",
+    "micro",
+    "joe",
+    "pico",
+    "Spacemacs",
+    "Doom Emacs",
+    "Code::Blocks|codeblocks",
+    "Geany",
+    "Lapce",
+    "Light Table",
+    "TeXstudio",
+    "Leafpad"
+   ],
+   [
+    "TECO",
+    "QED",
+    "ex",
+    "WordStar",
+    "Edlin",
+    "Bravo",
+    "Yi",
+    "mg",
+    "JED",
+    "Zile",
+    "Proof General",
+    "jEdit",
+    "Leo",
+    "Lem",
+    "Amp",
+    "Turbo Pascal",
+    "Smalltalk System Browser",
+    "Gosling Emacs|gosmacs"
+   ]
+  ]
+ },
+ {
+  "q": "Name a device driver or driver framework",
+  "hint": "Specific drivers, kinds of driver, or the frameworks they're built on.",
+  "g": 1,
+  "t": [
+   [
+    "Graphics driver|gpu driver|video driver|display driver",
+    "NVIDIA driver|nvidia",
+    "Printer driver",
+    "Audio driver|sound driver",
+    "Network driver|wifi driver|ethernet driver",
+    "USB driver"
+   ],
+   [
+    "Bluetooth driver",
+    "Keyboard driver",
+    "Mouse driver",
+    "Chipset driver",
+    "AMDGPU|amd driver|radeon",
+    "i915|intel graphics driver",
+    "Touchpad driver",
+    "Storage driver|disk driver|sata driver",
+    "Webcam driver|camera driver"
+   ],
+   [
+    "NVMe driver|nvme",
+    "AHCI|ahci driver",
+    "HID driver|hid",
+    "Mesa|mesa3d",
+    "nouveau",
+    "ALSA",
+    "Realtek|realtek driver",
+    "e1000",
+    "virtio",
+    "TPM driver",
+    "ACPI driver|acpi",
+    "FUSE"
+   ],
+   [
+    "WDM|windows driver model",
+    "KMDF|kernel-mode driver framework",
+    "UMDF",
+    "WDDM",
+    "NDIS|ndis miniport",
+    "Loadable kernel module|kernel module|lkm",
+    "Filter driver",
+    "Miniport driver|miniport",
+    "VFIO",
+    "UIO",
+    "DPDK",
+    "ath9k",
+    "iwlwifi",
+    "evdev",
+    "uinput"
+   ],
+   [
+    "Asahi GPU driver|asahi|asahi agx",
+    "Panfrost",
+    "Lima",
+    "Freedreno",
+    "Etnaviv",
+    "VxD",
+    "NDISwrapper",
+    "fbdev|framebuffer driver",
+    "Line discipline|n_tty",
+    "Static Driver Verifier|sdv|slam",
+    "Nova|nova driver",
+    "Xen netfront|netfront|split driver"
+   ]
+  ]
+ },
+ {
+  "q": "Name a CPU architecture or instruction set",
+  "hint": "",
+  "g": 1,
+  "t": [
+   [
+    "x86|x86-64|i386",
+    "ARM|AArch64",
+    "RISC-V",
+    "MIPS",
+    "PowerPC",
+    "SPARC"
+   ],
+   [
+    "Itanium|IA-64",
+    "DEC Alpha|Alpha",
+    "Motorola 68000|68000",
+    "Zilog Z80|Z80",
+    "MOS 6502|6502",
+    "VAX",
+    "PDP-11",
+    "POWER",
+    "SuperH",
+    "Motorola 6809|6809"
+   ],
+   [
+    "Intel 8080|8080",
+    "Xtensa",
+    "LoongArch",
+    "Blackfin",
+    "Transputer",
+    "PA-RISC",
+    "Clipper",
+    "ARC",
+    "Elbrus",
+    "Nios II",
+    "MicroBlaze",
+    "OpenRISC"
+   ],
+   [
+    "Intel i860|i860",
+    "Motorola 88000|88000",
+    "RCA 1802|CDP1802",
+    "Intel 8051|8051",
+    "Intel 4004|4004",
+    "Zilog Z8000",
+    "National Semiconductor NS32000|NS32k",
+    "Motorola 6800|6800",
+    "Intel 8085|8085",
+    "Atmel AVR|AVR",
+    "PIC|PIC16"
+   ],
+   [
+    "PDP-8",
+    "Data General Nova|Nova",
+    "TMS9900",
+    "Intel iAPX 432|iAPX 432",
+    "Signetics 2650",
+    "Intel 8008",
+    "IBM System/360|System/360",
+    "HP Saturn|Saturn (HP)",
+    "Texas Instruments TMS320|TMS320",
+    "Zilog Z8|Z8"
+   ]
+  ]
+ }
+]

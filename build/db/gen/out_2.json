@@ -1,0 +1,3794 @@
+[
+ {
+  "q": "Name a complexity class",
+  "a": [
+   [
+    "P|PTIME|Polynomial Time|Polynomial-time",
+    1
+   ],
+   [
+    "NP|Nondeterministic Polynomial Time|NP-time",
+    1
+   ],
+   [
+    "coNP|co-NP|co NP|Co-NP",
+    1
+   ],
+   [
+    "PSPACE|Polynomial Space",
+    1
+   ],
+   [
+    "EXP|EXPTIME|Exponential Time|Exponential-time",
+    1
+   ],
+   [
+    "NEXP|NEXPTIME|Nondeterministic Exponential Time",
+    2
+   ],
+   [
+    "coNEXP|co-NEXP|co-NEXPTIME",
+    3
+   ],
+   [
+    "NE|NTIME(2^O(n))|Nondeterministic Single Exponential Time",
+    4
+   ],
+   [
+    "coNE|co-NE",
+    4
+   ],
+   [
+    "E|DTIME(2^O(n))|Single Exponential Time",
+    3
+   ],
+   [
+    "EE|DTIME(2^2^O(n))|Double Exponential Time",
+    4
+   ],
+   [
+    "2-EXP|2EXP|2-EXPTIME|Double Exponential Time class",
+    4
+   ],
+   [
+    "3-EXP|3EXP|3-EXPTIME",
+    5
+   ],
+   [
+    "NEEXP|NEEXPTIME|Nondeterministic Double Exponential Time",
+    4
+   ],
+   [
+    "EXPSPACE|Exponential Space",
+    3
+   ],
+   [
+    "NEXPSPACE|NEXPSPACE|Nondeterministic Exponential Space",
+    4
+   ],
+   [
+    "NPSPACE|Nondeterministic Polynomial Space|NPSPACE class",
+    2
+   ],
+   [
+    "L|LOGSPACE|LSPACE|Logarithmic Space|L-complete class",
+    1
+   ],
+   [
+    "NL|NLOGSPACE|Nondeterministic Logspace|NL-time",
+    2
+   ],
+   [
+    "coNL|co-NL|coNLOGSPACE|co-NLOGSPACE",
+    3
+   ],
+   [
+    "SL|Symmetric Logspace|SL class",
+    4
+   ],
+   [
+    "UL|Unambiguous Logspace|UL class",
+    4
+   ],
+   [
+    "RL|Randomized Logspace|RLOGSPACE",
+    4
+   ],
+   [
+    "BPL|Bounded-error Probabilistic Logspace",
+    3
+   ],
+   [
+    "PL|Probabilistic Logspace",
+    4
+   ],
+   [
+    "GapL|Gap L|GapLOGSPACE",
+    4
+   ],
+   [
+    "#L|Sharp L|Counting Logspace|SpaceL",
+    4
+   ],
+   [
+    "C=L|C_=L|C=L class",
+    5
+   ],
+   [
+    "coC=L|co-C=L|co-C_=L",
+    5
+   ],
+   [
+    "⊕L|ParityL|Parity L|Parity Logspace",
+    4
+   ],
+   [
+    "LOGCFL|Logspace context-free languages|LOG(CFL)",
+    3
+   ],
+   [
+    "SC|Steve's Class|SC class",
+    4
+   ],
+   [
+    "DET|Determinant class|DET class",
+    5
+   ],
+   [
+    "POLYLOGSPACE|Polylogarithmic Space|DSPACE(polylog n)",
+    4
+   ],
+   [
+    "LINSPACE|Linear Space|DSPACE(O(n))",
+    3
+   ],
+   [
+    "DSPACE(log^2 n)|SPACE(log^2 n)|Log-squared space",
+    5
+   ],
+   [
+    "DSPACE(f)|DSPACE|Deterministic Space",
+    2
+   ],
+   [
+    "NSPACE(f)|NSPACE|Nondeterministic Space",
+    2
+   ],
+   [
+    "CSL|Context-sensitive languages|NSPACE(n)|Context-Sensitive Language class",
+    4
+   ],
+   [
+    "AC0|AC^0|Constant-depth circuits|Constant-depth unbounded fan-in circuits",
+    2
+   ],
+   [
+    "AC0[2]|AC^0[2]|AC0 mod 2",
+    4
+   ],
+   [
+    "AC0[p]|AC^0[p]|AC0 mod p",
+    4
+   ],
+   [
+    "AC0[6]|AC^0[6]",
+    5
+   ],
+   [
+    "AC|AC^k|Alternating circuit classes",
+    3
+   ],
+   [
+    "AC1|AC^1|AC^1 class",
+    3
+   ],
+   [
+    "NC0|NC^0|Bounded fan-in constant depth",
+    4
+   ],
+   [
+    "NC1|NC^1|Nick's Class level 1",
+    3
+   ],
+   [
+    "NC2|NC^2",
+    3
+   ],
+   [
+    "NC|NC^k|Nick's Class|Nick's class",
+    2
+   ],
+   [
+    "SAC0|SAC^0",
+    5
+   ],
+   [
+    "SAC1|SAC^1|Semi-unbounded fan-in circuits depth log n",
+    4
+   ],
+   [
+    "TC0|TC^0|Threshold circuits|Constant-depth threshold circuits",
+    2
+   ],
+   [
+    "TC1|TC^1",
+    4
+   ],
+   [
+    "TC|TC^k|Threshold circuit classes",
+    3
+   ],
+   [
+    "ACC0|ACC^0|Constant-depth modular counting circuits",
+    3
+   ],
+   [
+    "ACC|ACC^k",
+    3
+   ],
+   [
+    "CC0|CC^0|Counting circuits constant depth",
+    5
+   ],
+   [
+    "QAC0|QAC^0|Quantum AC^0",
+    4
+   ],
+   [
+    "QNC0|QNC^0|Quantum NC^0",
+    4
+   ],
+   [
+    "DLOGTIME|DLOGTIME-uniform",
+    4
+   ],
+   [
+    "LOGTIME|LOGTIME class",
+    5
+   ],
+   [
+    "BQLOG|BQL|Bounded-error Quantum Logspace",
+    4
+   ],
+   [
+    "BQNC|Bounded-error Quantum NC",
+    4
+   ],
+   [
+    "AM|Arthur-Merlin|Arthur Merlin",
+    2
+   ],
+   [
+    "MA|Merlin-Arthur|Merlin Arthur",
+    2
+   ],
+   [
+    "AM[k]|AM_k|Constant-round Arthur-Merlin",
+    4
+   ],
+   [
+    "AM/poly|AM with advice",
+    5
+   ],
+   [
+    "IP|Interactive Polynomial time|Interactive Proofs",
+    2
+   ],
+   [
+    "MIP|Multi-prover Interactive Proofs|MIP class",
+    2
+   ],
+   [
+    "MIP*|MIP star|Multiprover interactive proofs with entanglement",
+    3
+   ],
+   [
+    "QIP|Quantum Interactive Proofs",
+    3
+   ],
+   [
+    "QIP(2)|QIP(2) class",
+    4
+   ],
+   [
+    "QMIP|Quantum Multi-prover Interactive Proofs",
+    5
+   ],
+   [
+    "PP|Probabilistic Polynomial Time|PP class",
+    2
+   ],
+   [
+    "BPP|Bounded-error Probabilistic Polynomial time|BPP class",
+    1
+   ],
+   [
+    "BPP/poly|BPP with advice",
+    5
+   ],
+   [
+    "BPP/log|BPP with logarithmic advice",
+    5
+   ],
+   [
+    "BPP_path|BPP path|BPP-path",
+    5
+   ],
+   [
+    "BPEXP|Bounded-error Probabilistic Exponential Time",
+    4
+   ],
+   [
+    "BPQP|Bounded-error Quasipolynomial Time",
+    5
+   ],
+   [
+    "PromiseBPP|Promise BPP",
+    5
+   ],
+   [
+    "RP|Randomized Polynomial Time|Randomized Polynomial time",
+    2
+   ],
+   [
+    "coRP|co-RP|co-Randomized Polynomial time",
+    2
+   ],
+   [
+    "ZPP|Zero-error Probabilistic Polynomial Time",
+    2
+   ],
+   [
+    "ZPEXP|Zero-error Probabilistic Exponential Time",
+    3
+   ],
+   [
+    "ZPP^NP|ZPP with NP oracle",
+    4
+   ],
+   [
+    "BPP^NP|BPP with NP oracle|BPP^NP class",
+    4
+   ],
+   [
+    "BQP|Bounded-error Quantum Polynomial time|BQP class",
+    1
+   ],
+   [
+    "BQP/poly|BQP with advice",
+    3
+   ],
+   [
+    "BQP/qpoly|BQP with quantum advice",
+    4
+   ],
+   [
+    "BQP^PP|BQP with PP oracle",
+    5
+   ],
+   [
+    "QMA|Quantum Merlin-Arthur|Quantum Merlin Arthur",
+    2
+   ],
+   [
+    "QCMA|Classical-proof QMA|Quantum-Classical Merlin-Arthur",
+    3
+   ],
+   [
+    "QMA(2)|QMA2|Two-prover QMA",
+    3
+   ],
+   [
+    "QMA(k)|QMA(k) class",
+    5
+   ],
+   [
+    "QMAEXP|QMA_EXP|QMA with exponential-size proofs",
+    5
+   ],
+   [
+    "QMA/poly|QMA with advice",
+    4
+   ],
+   [
+    "QMA_log|QMA_log|Logarithmic-size QMA",
+    4
+   ],
+   [
+    "EQP|Exact Quantum Polynomial Time",
+    4
+   ],
+   [
+    "QP|Quasipolynomial Time|QPTIME",
+    3
+   ],
+   [
+    "NQP|Nondeterministic Quasipolynomial Time",
+    4
+   ],
+   [
+    "QNP|Quasi-polynomial NP",
+    4
+   ],
+   [
+    "PostBQP|Postselected BQP|PostBQP class",
+    4
+   ],
+   [
+    "PostBPP|Postselected BPP",
+    4
+   ],
+   [
+    "PostP|Postselected P",
+    5
+   ],
+   [
+    "PH|Polynomial Hierarchy|Polynomial hierarchy",
+    1
+   ],
+   [
+    "Σ2P|Sigma_2^P|Sigma2P|Σ_2^P|Σ_2P|Sigma_2P|Σ2^P",
+    2
+   ],
+   [
+    "Π2P|Pi_2^P|Pi2P|Π_2^P|Π_2P|Pi_2P",
+    2
+   ],
+   [
+    "Δ2P|Delta_2^P|Delta2P|Δ_2^P|Δ_2P|P^NP",
+    3
+   ],
+   [
+    "Σ3P|Sigma_3^P|Σ_3P|Sigma3P|Σ3^P",
+    3
+   ],
+   [
+    "Π3P|Pi_3^P|Π_3P|Pi3P",
+    3
+   ],
+   [
+    "Δ3P|Delta_3^P|Δ_3P",
+    4
+   ],
+   [
+    "Σ4P|Sigma_4^P|Σ_4P",
+    4
+   ],
+   [
+    "Π4P|Pi_4^P|Π_4P",
+    4
+   ],
+   [
+    "Σ5P|Sigma_5^P|Σ_5P",
+    5
+   ],
+   [
+    "Π5P|Pi_5^P|Π_5P",
+    5
+   ],
+   [
+    "Σ_kP|Sigma_k^P|k-th level Sigma class",
+    4
+   ],
+   [
+    "Π_kP|Pi_k^P|k-th level Pi class",
+    4
+   ],
+   [
+    "Δ_kP|Delta_k^P|k-th level Delta class",
+    4
+   ],
+   [
+    "Θ2P|Theta_2^P|Θ_2^P|P^NP[log n]|ParallelNP",
+    5
+   ],
+   [
+    "DP|Difference Polynomial Time|NP∧coNP|Boolean difference class",
+    4
+   ],
+   [
+    "BH|Boolean Hierarchy",
+    4
+   ],
+   [
+    "NP∩coNP|NP intersect coNP|NP ∩ coNP",
+    3
+   ],
+   [
+    "P/poly|Nonuniform P|P/poly class",
+    2
+   ],
+   [
+    "NP/poly|NP with advice",
+    3
+   ],
+   [
+    "coNP/poly|co-NP/poly",
+    4
+   ],
+   [
+    "L/poly|Logspace with advice",
+    3
+   ],
+   [
+    "NL/poly|NL with advice",
+    4
+   ],
+   [
+    "PSPACE/poly|PSPACE with advice",
+    3
+   ],
+   [
+    "EXP/poly|EXP with advice",
+    4
+   ],
+   [
+    "NEXP/poly|NEXP with advice",
+    4
+   ],
+   [
+    "NEXPNP|NEXP^NP|NEXP with NP oracle",
+    5
+   ],
+   [
+    "EXPNP|EXP^NP|EXP with NP oracle",
+    4
+   ],
+   [
+    "PP^PP|PP with PP oracle",
+    5
+   ],
+   [
+    "NP^PP|NP with PP oracle",
+    4
+   ],
+   [
+    "NP^#P|NP with #P oracle",
+    4
+   ],
+   [
+    "P^#P|P with #P oracle|Pdsharp",
+    4
+   ],
+   [
+    "FP^NP|FP with NP oracle|FP^NP function class",
+    4
+   ],
+   [
+    "FP^#P|FP with #P oracle",
+    4
+   ],
+   [
+    "SPP|Stable Polynomial Time",
+    4
+   ],
+   [
+    "UP|Unambiguous Polynomial Time",
+    3
+   ],
+   [
+    "FewP|Few P",
+    4
+   ],
+   [
+    "NP-intermediate|NPI|NP-Intermediate",
+    5
+   ],
+   [
+    "MA-EXP|MA_EXP|Merlin-Arthur exponential",
+    5
+   ],
+   [
+    "SUBEXP|Subexponential Time|DTIME(2^n^epsilon)",
+    3
+   ],
+   [
+    "SZK|Statistical Zero Knowledge|Statistical zero-knowledge",
+    2
+   ],
+   [
+    "NISZK|Non-interactive Statistical Zero Knowledge",
+    4
+   ],
+   [
+    "CZK|Computational Zero Knowledge",
+    4
+   ],
+   [
+    "PZK|Perfect Zero Knowledge",
+    4
+   ],
+   [
+    "QSZK|Quantum Statistical Zero Knowledge",
+    4
+   ],
+   [
+    "SBP|Small Bounded Probabilistic Polynomial time|SBP class",
+    5
+   ],
+   [
+    "CH|Counting Hierarchy",
+    4
+   ],
+   [
+    "PCP(log n, 1)|PCP_log n,1|PCP[log n,1]",
+    3
+   ],
+   [
+    "PCP(poly, 1)|PCP_poly,1",
+    4
+   ],
+   [
+    "PCP(r,q)|PCP[r,q]",
+    4
+   ],
+   [
+    "PPA|Polynomial Parity Argument",
+    3
+   ],
+   [
+    "PPAD|Polynomial Parity Argument Directed",
+    2
+   ],
+   [
+    "PPADS|Polynomial Parity Argument Directed Sink",
+    4
+   ],
+   [
+    "PPP|Polynomial Pigeonhole Principle",
+    3
+   ],
+   [
+    "PLS|Polynomial Local Search",
+    2
+   ],
+   [
+    "CLS|Continuous Local Search",
+    3
+   ],
+   [
+    "EOPL|End of Potential Line",
+    4
+   ],
+   [
+    "UEOPL|Unique End of Potential Line",
+    5
+   ],
+   [
+    "SOPL|Sink of Potential Line",
+    5
+   ],
+   [
+    "TFNP|Total Function NP|Total NP search problems",
+    2
+   ],
+   [
+    "FP|Function P|Functional P|FPTIME",
+    2
+   ],
+   [
+    "FNP|Function NP|Functional NP",
+    3
+   ],
+   [
+    "FBQP|Functional BQP",
+    4
+   ],
+   [
+    "FBPP|Functional BPP",
+    4
+   ],
+   [
+    "#P|Sharp P|Sharp-P|Sharp P-complete class",
+    2
+   ],
+   [
+    "#EXP|Sharp EXP",
+    4
+   ],
+   [
+    "GapP|Gap P|GapP class",
+    3
+   ],
+   [
+    "⊕P|ParityP|Parity P|Parity-P|Parity polynomial time",
+    3
+   ],
+   [
+    "MOD_pP|MOD_p P|Mod_p P",
+    4
+   ],
+   [
+    "MOD_6P|MOD_6P|Mod-6 P",
+    5
+   ],
+   [
+    "C=P|C_=P|coC=P|co-C=P|co C_=P",
+    4
+   ],
+   [
+    "P^NP[log]|P^NP_log",
+    4
+   ],
+   [
+    "ALL|All languages",
+    5
+   ],
+   [
+    "R|Recursive|Decidable languages|REC|Computable languages",
+    1
+   ],
+   [
+    "RE|Recursively Enumerable|r.e.|Semi-decidable",
+    1
+   ],
+   [
+    "coRE|co-RE|co-Recursively Enumerable",
+    1
+   ],
+   [
+    "PR|Primitive Recursive",
+    4
+   ],
+   [
+    "ELEMENTARY|Elementary|Kalmar elementary",
+    4
+   ],
+   [
+    "DTIME(f)|DTIME|Deterministic Time",
+    1
+   ],
+   [
+    "NTIME(f)|NTIME|Nondeterministic Time",
+    2
+   ],
+   [
+    "DTIME(n^k)|DTIME(n^2)",
+    5
+   ],
+   [
+    "TIME(n)|LIN|Linear Time|DTIME(n)",
+    3
+   ],
+   [
+    "NTIME(n)|NLIN|Nondeterministic Linear Time",
+    4
+   ],
+   [
+    "E^NP|E with NP oracle",
+    4
+   ],
+   [
+    "coAM|co-AM|co-Arthur-Merlin",
+    3
+   ],
+   [
+    "coMA|co-MA|co-Merlin-Arthur",
+    3
+   ],
+   [
+    "coQMA|co-QMA",
+    4
+   ],
+   [
+    "coBPP|co-BPP",
+    3
+   ],
+   [
+    "coPP|co-PP",
+    4
+   ],
+   [
+    "coBQP|co-BQP",
+    3
+   ],
+   [
+    "coSZK|co-SZK",
+    4
+   ],
+   [
+    "coUP|co-UP",
+    4
+   ],
+   [
+    "coPH|co-PH|co-Polynomial Hierarchy",
+    3
+   ],
+   [
+    "coZPP|co-ZPP",
+    4
+   ],
+   [
+    "coAM/poly",
+    5
+   ],
+   [
+    "coMA/poly",
+    5
+   ],
+   [
+    "UEXP|Unambiguous Exponential Time",
+    5
+   ],
+   [
+    "UP∩coUP|UP intersect coUP|UP ∩ coUP",
+    5
+   ],
+   [
+    "NEXP∩coNEXP|NEXP intersect coNEXP",
+    4
+   ],
+   [
+    "NSPACE(log^2 n)|Savitch class",
+    5
+   ],
+   [
+    "DTIME(2^(n^ε))|DTIME(2^n^epsilon)",
+    4
+   ],
+   [
+    "NP/log|NP with logarithmic advice",
+    5
+   ],
+   [
+    "QNC|Quantum NC",
+    4
+   ],
+   [
+    "BQP^NP|BQP with NP oracle",
+    4
+   ],
+   [
+    "BPP^PP|BPP with PP oracle",
+    5
+   ],
+   [
+    "P^PP|P with PP oracle",
+    5
+   ],
+   [
+    "PP^NP|PP with NP oracle",
+    5
+   ],
+   [
+    "NP^NP|NP with NP oracle|NP^NP class",
+    3
+   ],
+   [
+    "NP^coNP|NP with coNP oracle",
+    4
+   ],
+   [
+    "coNP^NP|coNP with NP oracle",
+    4
+   ],
+   [
+    "PromiseBQP|Promise BQP",
+    5
+   ],
+   [
+    "PromiseQMA|Promise QMA",
+    5
+   ],
+   [
+    "PromiseMA|Promise MA",
+    5
+   ],
+   [
+    "AM∩coAM|AM intersect coAM",
+    5
+   ],
+   [
+    "IP(k)|IP[k]|Constant-round interactive proofs",
+    4
+   ],
+   [
+    "AMP|Polynomial-round Arthur-Merlin",
+    4
+   ],
+   [
+    "S2P|Symmetric alternation class|Sigma_2 symmetric alternation",
+    4
+   ],
+   [
+    "FZPP|Functional ZPP",
+    5
+   ],
+   [
+    "PWPP|Polynomial Weak Pigeonhole Principle",
+    4
+   ],
+   [
+    "PLC|Polynomial Long Chain",
+    5
+   ],
+   [
+    "FL|Functional L|FLOGSPACE",
+    4
+   ],
+   [
+    "FNL|Functional NL",
+    5
+   ],
+   [
+    "FLOGCFL|Functional LOGCFL",
+    5
+   ],
+   [
+    "GapNC|Gap NC",
+    5
+   ],
+   [
+    "GapAC0|Gap AC^0",
+    5
+   ],
+   [
+    "TC0-uniform|DLOGTIME-uniform TC^0",
+    5
+   ],
+   [
+    "ACC0[6]|ACC^0[6]",
+    5
+   ],
+   [
+    "AC0[m]|AC^0[m]|AC0 mod m",
+    4
+   ],
+   [
+    "ACC0[m]|ACC^0[m]",
+    5
+   ],
+   [
+    "NC/poly|Nonuniform NC",
+    5
+   ],
+   [
+    "LOGDCFL|Logspace deterministic context-free",
+    5
+   ],
+   [
+    "QAM|Quantum Arthur-Merlin",
+    5
+   ],
+   [
+    "UQP|Unambiguous Quantum P",
+    5
+   ],
+   [
+    "EXP^PSPACE|EXP with PSPACE oracle",
+    5
+   ],
+   [
+    "PSPACE^PH|PSPACE with PH oracle",
+    5
+   ],
+   [
+    "DTIME(n^2)|DTIME(n^2) class",
+    5
+   ],
+   [
+    "DTIME(n^3)|DTIME(n^3) class",
+    5
+   ],
+   [
+    "DTIME(n^4)|DTIME(n^4) class",
+    5
+   ],
+   [
+    "DTIME(n^5)|DTIME(n^5) class",
+    5
+   ],
+   [
+    "NTIME(n^2)|NTIME(n^2) class",
+    5
+   ],
+   [
+    "NTIME(n^3)|NTIME(n^3) class",
+    5
+   ],
+   [
+    "DSPACE(log^3 n)|DSPACE(log^3) class",
+    5
+   ],
+   [
+    "DSPACE(n^2)|SPACE(n^2) class",
+    5
+   ],
+   [
+    "NSPACE(n^2)|NSPACE(n^2) class",
+    5
+   ],
+   [
+    "P-uniform NC|P-uniform NC class",
+    5
+   ],
+   [
+    "LOG-uniform NC",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name an open problem in TCS",
+  "a": [
+   [
+    "P versus NP|P vs NP|P = NP?|P ≠ NP|P != NP|P=NP problem",
+    1
+   ],
+   [
+    "P versus PSPACE|P vs PSPACE|P = PSPACE?|PSPACE vs P",
+    2
+   ],
+   [
+    "NP versus coNP|NP vs coNP|NP = coNP?|coNP vs NP",
+    2
+   ],
+   [
+    "L versus P|L vs P|L = P?|Logspace versus polynomial time",
+    2
+   ],
+   [
+    "NL versus P|NL vs P|NL = P?|NL ⊆ P?",
+    3
+   ],
+   [
+    "NL versus L|NL vs L|L = NL?",
+    3
+   ],
+   [
+    "L versus RL|RL vs L|RL = L?|Randomized logspace versus logspace",
+    4
+   ],
+   [
+    "P versus NC|P vs NC|P = NC?|NC versus P",
+    3
+   ],
+   [
+    "BPP versus P|BPP vs P|BPP = P?|Derandomization of BPP|Derandomizing BPP|BPP = P?",
+    2
+   ],
+   [
+    "P versus BPP|P vs BPP",
+    3
+   ],
+   [
+    "NP versus BPP|NP ⊆ BPP?|NP vs BPP",
+    4
+   ],
+   [
+    "NEXP versus BPP|NEXP ⊆ BPP?|NEXP vs BPP",
+    4
+   ],
+   [
+    "NEXP versus P/poly|NEXP ⊆ P/poly?|NEXP in P/poly?",
+    4
+   ],
+   [
+    "NEXP versus TC0|NEXP ⊆ TC^0?|NEXP vs TC0",
+    4
+   ],
+   [
+    "NP versus P/poly|NP ⊆ P/poly?|NP not in P/poly|Superpolynomial circuit lower bounds for NP",
+    3
+   ],
+   [
+    "Superpolynomial circuit lower bounds|superpolynomial lower bounds for explicit functions|Circuit lower bounds",
+    4
+   ],
+   [
+    "BQP versus NP|BQP vs NP|NP ⊆ BQP?",
+    3
+   ],
+   [
+    "BQP versus PH|BQP vs PH|BQP ⊆ PH?",
+    4
+   ],
+   [
+    "BQP versus BPP|BQP vs BPP|quantum vs classical randomized",
+    3
+   ],
+   [
+    "QMA versus QCMA|QMA vs QCMA|QMA = QCMA?",
+    3
+   ],
+   [
+    "QMA(2) versus QMA|QMA(2) vs QMA|QMA(2) = QMA?",
+    4
+   ],
+   [
+    "AM versus NP|AM vs NP|AM ⊆ NP?",
+    4
+   ],
+   [
+    "coNP versus MA|coNP ⊆ MA?|coNP vs MA",
+    4
+   ],
+   [
+    "PPAD versus P|PPAD vs P|PPAD ⊆ P?|PPAD ⊆ P",
+    4
+   ],
+   [
+    "Graph isomorphism in P|GI in P|GI ∈ P|Is graph isomorphism in P?|Graph isomorphism complexity|GI polynomial time",
+    3
+   ],
+   [
+    "Graph isomorphism NP-completeness|GI NP-complete?|GI complete",
+    4
+   ],
+   [
+    "Group isomorphism in polynomial time|Group isomorphism|Group isomorphism problem",
+    5
+   ],
+   [
+    "Matrix multiplication exponent|omega|ω|matrix multiplication exponent ω",
+    2
+   ],
+   [
+    "Is omega equal to two|ω = 2?|optimal matrix multiplication exponent",
+    3
+   ],
+   [
+    "Unique Games Conjecture|UGC|Khot's Unique Games Conjecture|Unique Games",
+    3
+   ],
+   [
+    "Exponential Time Hypothesis|ETH",
+    3
+   ],
+   [
+    "Strong Exponential Time Hypothesis|SETH",
+    3
+   ],
+   [
+    "Orthogonal Vectors hypothesis|OV hypothesis|OVH",
+    4
+   ],
+   [
+    "3SUM hypothesis|3SUM conjecture|3SUM problem hardness",
+    4
+   ],
+   [
+    "All-Pairs Shortest Paths hypothesis|APSP hypothesis|APSP conjecture",
+    4
+   ],
+   [
+    "Planted clique conjecture|planted clique hardness|Planted clique problem",
+    4
+   ],
+   [
+    "Gap Exponential Time Hypothesis|Gap-ETH",
+    4
+   ],
+   [
+    "Log-rank conjecture|Lovász–Saks log-rank conjecture|log rank conjecture",
+    3
+   ],
+   [
+    "Log-approximate-rank conjecture|approximate rank conjecture",
+    4
+   ],
+   [
+    "Sunflower conjecture|Erdős–Rado sunflower conjecture|Erdős–Rado sunflower",
+    3
+   ],
+   [
+    "Aanderaa–Karp–Rosenberg conjecture|AKR conjecture|evasiveness conjecture|Evasiveness conjecture for monotone graph properties",
+    4
+   ],
+   [
+    "Hadwiger conjecture|Hadwiger's conjecture",
+    3
+   ],
+   [
+    "Union-closed sets conjecture|Frankl's union-closed conjecture|Frankl conjecture",
+    3
+   ],
+   [
+    "Erdős–Hajnal conjecture|Erdős–Hajnal",
+    4
+   ],
+   [
+    "Lovász conjecture on Hamiltonian vertex-transitive graphs|Lovász Hamiltonicity conjecture",
+    4
+   ],
+   [
+    "Cycle double cover conjecture|cycle double cover",
+    4
+   ],
+   [
+    "Reconstruction conjecture|Kelly–Ulam reconstruction conjecture|vertex-deleted subgraph reconstruction",
+    3
+   ],
+   [
+    "Lonely runner conjecture|lonely runner",
+    4
+   ],
+   [
+    "Chvátal's conjecture|Chvátal's conjecture on intersecting families",
+    4
+   ],
+   [
+    "Matrix rigidity explicit construction|explicit rigid matrices|rigidity of matrices",
+    4
+   ],
+   [
+    "Explicit rigid matrix construction|rigid matrices",
+    4
+   ],
+   [
+    "Valiant's hypothesis|VP vs VNP|VP versus VNP|Permanent versus determinant|Permanent vs determinant",
+    3
+   ],
+   [
+    "Geometric complexity theory occurrence obstruction|GCT occurrence obstruction",
+    4
+   ],
+   [
+    "Polynomial identity testing derandomization|PIT in P?|Derandomizing polynomial identity testing|PIT derandomization",
+    4
+   ],
+   [
+    "Deterministic bipartite perfect matching in NC|Perfect matching in NC|Is perfect matching in deterministic NC?",
+    4
+   ],
+   [
+    "Minimum circuit size problem NP-hardness|MCSP NP-hard?|MCSP|Minimum Circuit Size Problem",
+    4
+   ],
+   [
+    "Existence of one-way functions|One-way functions existence|OWF existence|Impagliazzo's worlds question",
+    3
+   ],
+   [
+    "Quantum PCP conjecture|qPCP conjecture|quantum PCP",
+    4
+   ],
+   [
+    "Simplex method polynomial pivot rule|polynomial pivot rule for simplex|Hirsch-type pivot rule question",
+    4
+   ],
+   [
+    "Dihedral hidden subgroup quantum algorithm|efficient quantum algorithm for dihedral HSP|dihedral HSP",
+    4
+   ],
+   [
+    "Quantum algorithm for lattice problems|quantum algorithm for shortest vector problem|quantum SVP algorithm",
+    4
+   ],
+   [
+    "Super-polynomial Frege lower bound|Frege proof system lower bounds|Frege lower bound",
+    4
+   ],
+   [
+    "Formula size lower bound beyond cubic|n^3 formula lower bound barrier|formula lower bounds",
+    5
+   ],
+   [
+    "Optimal length of 3-query locally decodable codes|LDC lower bound|locally decodable codes length",
+    5
+   ],
+   [
+    "Optimal Ramsey graph constructions|explicit Ramsey graph construction|Ramsey graphs explicit construction",
+    4
+   ],
+   [
+    "Lower bounds for ACC circuits for NP|NP vs ACC^0|ACC lower bound for NP",
+    4
+   ],
+   [
+    "Permanent superpolynomial lower bound for algebraic branching programs|algebraic branching program lower bound",
+    4
+   ],
+   [
+    "Shortest vector problem NP-hardness under deterministic reductions|SVP NP-hard deterministic",
+    5
+   ],
+   [
+    "Directed Steiner tree approximation|constant-factor approximation for directed Steiner tree",
+    4
+   ],
+   [
+    "Held-Karp 4/3 conjecture|metric TSP 4/3 approximation conjecture|Metric TSP 4/3 conjecture",
+    3
+   ],
+   [
+    "Constant-factor approximation for asymmetric TSP|asymmetric TSP constant approximation",
+    4
+   ],
+   [
+    "Densest k-subgraph approximation|densest k-subgraph",
+    4
+   ],
+   [
+    "Learning DNF in polynomial time|PAC learning DNF|DNF learning",
+    4
+   ],
+   [
+    "Learning intersections of halfspaces|intersections of two halfspaces learning",
+    5
+   ],
+   [
+    "Parity games in polynomial time|parity game algorithm",
+    4
+   ],
+   [
+    "Mean payoff games in strongly polynomial time|mean-payoff games polynomial",
+    4
+   ],
+   [
+    "Simple stochastic games in polynomial time|simple stochastic games strongly polynomial",
+    4
+   ],
+   [
+    "Strongly polynomial algorithm for linear programming|Smale's 9th problem|strongly polynomial LP",
+    3
+   ],
+   [
+    "Dynamic optimality conjecture|splay tree dynamic optimality|dynamic optimality",
+    3
+   ],
+   [
+    "Public-key quantum money from standard assumptions|quantum money from one-way functions",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a quantum algorithm",
+  "a": [
+   [
+    "Shor's algorithm|Shor|Shor's factoring algorithm|Shor's factorization algorithm|Shor's period finding",
+    1
+   ],
+   [
+    "Grover's algorithm|Grover|Grover's search|Grover search|Grover's quantum search",
+    1
+   ],
+   [
+    "Deutsch's algorithm|Deutsch|Deutsch algorithm",
+    1
+   ],
+   [
+    "Deutsch–Jozsa algorithm|Deutsch-Jozsa|Deutsch Jozsa|Deutsch-Jozsa algorithm",
+    1
+   ],
+   [
+    "Bernstein–Vazirani algorithm|Bernstein-Vazirani|BV algorithm",
+    1
+   ],
+   [
+    "Simon's algorithm|Simon|Simon's problem algorithm",
+    2
+   ],
+   [
+    "Quantum phase estimation|QPE|phase estimation",
+    1
+   ],
+   [
+    "Quantum Fourier transform|QFT|quantum Fourier transform algorithm",
+    1
+   ],
+   [
+    "Hidden subgroup problem algorithm|HSP algorithm|hidden subgroup algorithm",
+    2
+   ],
+   [
+    "Quantum counting|quantum counting algorithm|Brassard–Høyer–Tapp counting",
+    2
+   ],
+   [
+    "Amplitude amplification|amplitude amplification algorithm",
+    2
+   ],
+   [
+    "Amplitude estimation|quantum amplitude estimation|Brassard–Høyer–Mosca–Tapp amplitude estimation",
+    2
+   ],
+   [
+    "Quantum walk search|quantum walk-based search",
+    3
+   ],
+   [
+    "Quantum walk|discrete-time quantum walk|quantum random walk",
+    2
+   ],
+   [
+    "Continuous-time quantum walk|CTQW",
+    3
+   ],
+   [
+    "Quantum annealing|quantum adiabatic optimization",
+    2
+   ],
+   [
+    "Adiabatic quantum computation|adiabatic quantum algorithm|AQC",
+    2
+   ],
+   [
+    "Variational quantum eigensolver|VQE",
+    2
+   ],
+   [
+    "Quantum approximate optimization algorithm|QAOA",
+    2
+   ],
+   [
+    "HHL algorithm|HHL|Harrow–Hassidim–Lloyd algorithm|Harrow-Hassidim-Lloyd|quantum linear systems algorithm",
+    2
+   ],
+   [
+    "Quantum linear systems algorithm|QLSA",
+    2
+   ],
+   [
+    "Quantum singular value transformation|QSVT",
+    3
+   ],
+   [
+    "Quantum signal processing|QSP",
+    3
+   ],
+   [
+    "Lloyd's Hamiltonian simulation|Lloyd's quantum simulation|quantum simulation algorithm",
+    2
+   ],
+   [
+    "Trotter–Suzuki decomposition|Trotterization|Trotter product formula|Suzuki product formula",
+    3
+   ],
+   [
+    "Qubitization|quantum qubitization|Hamiltonian simulation by qubitization",
+    3
+   ],
+   [
+    "Dürr–Høyer algorithm|Durr-Hoyer algorithm|quantum minimum finding|Dürr-Høyer minimum finding",
+    3
+   ],
+   [
+    "Szegedy quantum walk|Szegedy walk|Szegedy's quantum walk search",
+    3
+   ],
+   [
+    "Ambainis element distinctness algorithm|quantum element distinctness|element distinctness",
+    3
+   ],
+   [
+    "BHT algorithm|Brassard–Høyer–Tapp algorithm|quantum collision finding|collision finding",
+    3
+   ],
+   [
+    "Quantum discrete logarithm algorithm|Shor discrete logarithm|quantum discrete log",
+    2
+   ],
+   [
+    "Quantum algorithm for elliptic curve discrete logarithm|quantum ECDLP algorithm|ECDLP quantum",
+    3
+   ],
+   [
+    "Kitaev's abelian stabilizer algorithm|Kitaev's algorithm for abelian HSP|Kitaev's phase estimation for stabilizers",
+    4
+   ],
+   [
+    "Jones polynomial quantum algorithm|Aharonov–Jones–Landau algorithm|AJL algorithm|Jones polynomial approximation quantum",
+    4
+   ],
+   [
+    "Hallgren's Pell equation algorithm|quantum algorithm for Pell's equation|Pell's equation quantum",
+    4
+   ],
+   [
+    "Tutte polynomial quantum algorithm|quantum algorithm for Tutte polynomial",
+    4
+   ],
+   [
+    "Boson sampling|boson sampling protocol",
+    2
+   ],
+   [
+    "IQP sampling|instantaneous quantum polynomial circuits|IQP circuits",
+    4
+   ],
+   [
+    "Random circuit sampling|RCS|quantum supremacy circuit sampling",
+    2
+   ],
+   [
+    "Quantum gradient estimation|Jordan's gradient algorithm|Jordan's algorithm",
+    4
+   ],
+   [
+    "Quantum AND-OR tree algorithm|Farhi–Goldstone–Gutmann–Sipser algorithm|FGGS algorithm|Boolean formula evaluation quantum",
+    3
+   ],
+   [
+    "Quantum hidden shift algorithm|hidden shift problem algorithm",
+    4
+   ],
+   [
+    "Buhrman–Špalek triangle finding|quantum triangle finding|Buhrman-Spalek triangle algorithm",
+    4
+   ],
+   [
+    "Quantum k-SUM algorithm|quantum k-sum",
+    4
+   ],
+   [
+    "Quantum ground state estimation|quantum ground state preparation",
+    3
+   ],
+   [
+    "Quantum Max-Cut algorithm|quantum adiabatic Max-Cut",
+    4
+   ],
+   [
+    "Quantum imaginary time evolution|QITE",
+    4
+   ],
+   [
+    "Quantum power method|quantum power iteration",
+    5
+   ],
+   [
+    "Quantum principal component analysis|qPCA|Lloyd–Mohseni–Rebentrost PCA",
+    3
+   ],
+   [
+    "Quantum recommendation system|Kerenidis–Prakash recommendation algorithm|quantum recommender",
+    3
+   ],
+   [
+    "Quantum support vector machine|QSVM",
+    3
+   ],
+   [
+    "Quantum k-means|quantum clustering algorithm",
+    4
+   ],
+   [
+    "Quantum neural network|QNN|variational quantum classifier",
+    3
+   ],
+   [
+    "Quantum kernel method|quantum kernel estimation|quantum kernel",
+    3
+   ],
+   [
+    "Quantum generative adversarial network|QGAN",
+    4
+   ],
+   [
+    "Quantum Boltzmann machine",
+    4
+   ],
+   [
+    "Quantum linear programming solver|quantum LP solver|quantum interior point method",
+    4
+   ],
+   [
+    "Brandão–Svore quantum SDP solver|quantum semidefinite programming solver",
+    4
+   ],
+   [
+    "Quantum gradient descent|quantum convex optimization",
+    4
+   ],
+   [
+    "Quantum partition function estimation|quantum Gibbs sampling",
+    4
+   ],
+   [
+    "Regev's quantum factoring algorithm|Regev's algorithm|Regev factoring",
+    4
+   ],
+   [
+    "Kuperberg's sieve|Kuperberg's algorithm|Kuperberg's dihedral algorithm",
+    4
+   ],
+   [
+    "Quantum Monte Carlo speedup|Montanaro's quantum Monte Carlo|quantum Monte Carlo integration",
+    3
+   ],
+   [
+    "Quantum mean estimation|quantum mean estimator",
+    3
+   ],
+   [
+    "Quantum eigenvalue estimation|quantum eigenvalue estimator",
+    3
+   ],
+   [
+    "Quantum Lanczos algorithm|QLanczos",
+    4
+   ],
+   [
+    "Iterative quantum phase estimation|Kitaev iterative phase estimation|IPE",
+    3
+   ],
+   [
+    "Quantum order finding|order finding|period finding",
+    2
+   ],
+   [
+    "Hadamard test|quantum Hadamard test",
+    3
+   ],
+   [
+    "Swap test|Buhrman–Cleve–Watrous–de Wolf swap test|swap test",
+    3
+   ],
+   [
+    "Shadow tomography|Aaronson's shadow tomography",
+    3
+   ],
+   [
+    "Classical shadows|Huang–Kueng–Preskill classical shadows|shadow estimation",
+    3
+   ],
+   [
+    "Quantum state tomography|quantum tomography",
+    3
+   ],
+   [
+    "Quantum process tomography|quantum channel tomography",
+    3
+   ],
+   [
+    "Quantum Pauli channel learning|Pauli channel learning",
+    4
+   ],
+   [
+    "Learning stabilizer states|Montanaro stabilizer learning|quantum stabilizer learning",
+    4
+   ],
+   [
+    "Bell sampling|Bell sampling algorithm",
+    4
+   ],
+   [
+    "Quantum Fourier sampling|Fourier sampling",
+    4
+   ],
+   [
+    "Boyer–Brassard–Høyer–Tapp algorithm|BBHT algorithm|BBHT search",
+    4
+   ],
+   [
+    "Fixed-point quantum search|Yoder–Low–Chuang search|fixed-point amplitude amplification",
+    4
+   ],
+   [
+    "Kushilevitz–Mansour quantum algorithm|quantum Fourier-sparse learning",
+    4
+   ],
+   [
+    "Quantum algorithm for Ising ground states|quantum Ising solver",
+    5
+   ],
+   [
+    "Dequantized recommendation|Tang's dequantization|Ewin Tang's classical algorithm|quantum-inspired recommendation algorithm",
+    4
+   ],
+   [
+    "Quantum-inspired linear algebra|quantum-inspired sampling|dequantization",
+    4
+   ],
+   [
+    "Quantum walk on hypercube|hypercube quantum walk",
+    4
+   ],
+   [
+    "Quantum walk on graphs|graph quantum walk",
+    3
+   ],
+   [
+    "Grover-based search for NP|Grover's SAT search",
+    3
+   ],
+   [
+    "Quantum eigensolver|quantum phase-based eigensolver",
+    3
+   ],
+   [
+    "Quantum algorithm for string matching|quantum pattern matching",
+    4
+   ],
+   [
+    "Quantum algorithm for lattice reduction|quantum lattice reduction",
+    4
+   ],
+   [
+    "Quantum algorithm for Pauli sampling|quantum Pauli sampling",
+    5
+   ],
+   [
+    "Quantum algorithm for state preparation|quantum state preparation",
+    3
+   ],
+   [
+    "Quantum algorithm for amplitude loading|quantum amplitude loading",
+    4
+   ],
+   [
+    "Quantum algorithm for quantum chemistry|quantum chemistry algorithm",
+    3
+   ],
+   [
+    "Quantum phase estimation for chemistry|quantum chemistry phase estimation",
+    3
+   ],
+   [
+    "Quantum algorithm for molecular ground states|molecular ground state algorithm",
+    3
+   ],
+   [
+    "Quantum algorithm for channel discrimination|quantum channel discrimination",
+    4
+   ],
+   [
+    "Quantum algorithm for random walk hitting time|quantum hitting time algorithm",
+    4
+   ],
+   [
+    "Quantum algorithm for Fourier transform over finite groups|nonabelian quantum Fourier transform",
+    4
+   ],
+   [
+    "Quantum algorithm for group Fourier transform|group QFT",
+    4
+   ],
+   [
+    "Quantum algorithm for solving differential equations|quantum ODE solver|Berry–Childs–Ostrander–Wang ODE algorithm",
+    4
+   ],
+   [
+    "Quantum algorithm for linear differential equations|quantum linear ODE solver",
+    4
+   ],
+   [
+    "Quantum algorithm for Poisson equation|quantum Poisson solver",
+    4
+   ],
+   [
+    "Quantum Hamiltonian simulation for sparse Hamiltonians|Berry–Childs–Kothari simulation|sparse Hamiltonian simulation",
+    3
+   ],
+   [
+    "Linear combination of unitaries|LCU method|LCU",
+    3
+   ],
+   [
+    "Quantum eigenstate filtering",
+    3
+   ],
+   [
+    "Quantum Metropolis sampling|quantum Metropolis algorithm|Temme et al. Metropolis",
+    3
+   ],
+   [
+    "Quantum topological data analysis|quantum persistent homology|quantum TDA",
+    3
+   ],
+   [
+    "Quantum Betti number estimation|Betti number estimation",
+    3
+   ],
+   [
+    "Quantum graph kernels|quantum graph similarity",
+    4
+   ],
+   [
+    "Hidden linear function problem|Bravyi–Gosset–König algorithm|HLF algorithm",
+    4
+   ],
+   [
+    "Forrelation algorithm|Aaronson–Ambainis forrelation|forrelation problem",
+    4
+   ],
+   [
+    "Schur transform|quantum Schur sampling|Schur sampling",
+    4
+   ],
+   [
+    "Buhrman–Špalek matrix product verification|quantum matrix product verification",
+    4
+   ],
+   [
+    "Ettinger–Høyer dihedral algorithm|Ettinger–Høyer hidden subgroup algorithm",
+    4
+   ],
+   [
+    "Magniez–Nayak–Roland–Santha quantum walk|MNRS quantum walk search|MNRS algorithm",
+    4
+   ],
+   [
+    "Quantum ordered search|Childs–Landahl–Parrilo ordered search",
+    4
+   ],
+   [
+    "Welded tree algorithm|glued trees algorithm|Childs et al. glued trees",
+    4
+   ],
+   [
+    "Recursive Fourier sampling|quantum recursive Fourier sampling",
+    4
+   ],
+   [
+    "Deterministic quantum computation with one clean qubit|DQC1|DQC1 algorithm",
+    3
+   ],
+   [
+    "Quantum reinforcement learning|QRL",
+    5
+   ],
+   [
+    "Variational quantum deflation|VQD",
+    4
+   ],
+   [
+    "Variational quantum linear solver|VQLS",
+    4
+   ],
+   [
+    "Quantum circuit Born machine|QCBM",
+    4
+   ],
+   [
+    "Quantum autoencoder",
+    4
+   ],
+   [
+    "Quantum convolutional neural network|QCNN",
+    3
+   ],
+   [
+    "Zero-noise extrapolation|ZNE|quantum error mitigation via ZNE",
+    4
+   ],
+   [
+    "Probabilistic error cancellation|PEC",
+    4
+   ],
+   [
+    "Quantum Krylov subspace diagonalization|QKSD|quantum Krylov method",
+    4
+   ],
+   [
+    "Quantum subspace expansion",
+    4
+   ],
+   [
+    "Quantum eigenvalue transformation of unitary matrices|QETU",
+    4
+   ],
+   [
+    "Robust phase estimation|RPE",
+    4
+   ],
+   [
+    "Heisenberg-limited phase estimation|Heisenberg-limited metrology algorithm",
+    4
+   ],
+   [
+    "Quantum circuit cutting|circuit knitting",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a machine learning model or algorithm",
+  "a": [
+   [
+    "Linear regression|OLS|ordinary least squares|Least squares regression",
+    1
+   ],
+   [
+    "Logistic regression|logit model|logistic classifier",
+    1
+   ],
+   [
+    "Ridge regression|Tikhonov regularization|L2 regression|Tikhonov regression",
+    2
+   ],
+   [
+    "Lasso|Lasso regression|L1 regression|least absolute shrinkage and selection operator",
+    2
+   ],
+   [
+    "Elastic net|elastic net regression",
+    3
+   ],
+   [
+    "LARS|least angle regression",
+    3
+   ],
+   [
+    "Huber regression|Huber loss regression",
+    3
+   ],
+   [
+    "Quantile regression",
+    4
+   ],
+   [
+    "Poisson regression",
+    3
+   ],
+   [
+    "Negative binomial regression",
+    3
+   ],
+   [
+    "Cox proportional hazards model|Cox model|Cox regression",
+    3
+   ],
+   [
+    "Probit regression|probit model",
+    3
+   ],
+   [
+    "Tobit model|Tobit regression",
+    4
+   ],
+   [
+    "Multinomial logistic regression|softmax regression|multinomial logit",
+    2
+   ],
+   [
+    "Ordinal regression|ordered logit|ordered probit",
+    3
+   ],
+   [
+    "Bayesian linear regression",
+    3
+   ],
+   [
+    "Gaussian process regression|GP regression|Kriging",
+    3
+   ],
+   [
+    "Support vector regression|SVR",
+    3
+   ],
+   [
+    "Relevance vector machine|RVM",
+    4
+   ],
+   [
+    "Least squares SVM|LS-SVM",
+    4
+   ],
+   [
+    "Perceptron|perceptron algorithm|Rosenblatt perceptron",
+    1
+   ],
+   [
+    "Winnow algorithm|Winnow",
+    4
+   ],
+   [
+    "Passive-aggressive algorithm|PA algorithm|Passive Aggressive classifier",
+    4
+   ],
+   [
+    "Ridge classifier",
+    3
+   ],
+   [
+    "Stochastic gradient descent|SGD",
+    1
+   ],
+   [
+    "Mini-batch gradient descent|mini-batch SGD",
+    2
+   ],
+   [
+    "Batch gradient descent",
+    2
+   ],
+   [
+    "Coordinate descent",
+    3
+   ],
+   [
+    "Support vector machine|SVM",
+    1
+   ],
+   [
+    "Kernel SVM|kernel support vector machine",
+    2
+   ],
+   [
+    "Soft-margin SVM|C-SVM",
+    3
+   ],
+   [
+    "One-class SVM|one-class support vector machine",
+    3
+   ],
+   [
+    "Naive Bayes|naive Bayes classifier|Naive Bayes",
+    1
+   ],
+   [
+    "Gaussian naive Bayes",
+    3
+   ],
+   [
+    "Multinomial naive Bayes",
+    3
+   ],
+   [
+    "Bernoulli naive Bayes",
+    3
+   ],
+   [
+    "Complement naive Bayes",
+    4
+   ],
+   [
+    "Averaged one-dependence estimators|AODE",
+    4
+   ],
+   [
+    "Tree-augmented naive Bayes|TAN",
+    4
+   ],
+   [
+    "k-nearest neighbors|k-NN|KNN|kNN",
+    1
+   ],
+   [
+    "Decision tree|decision trees",
+    1
+   ],
+   [
+    "CART|classification and regression trees",
+    2
+   ],
+   [
+    "ID3|Iterative Dichotomiser 3",
+    3
+   ],
+   [
+    "C4.5|C4.5 decision tree",
+    3
+   ],
+   [
+    "C5.0|C5.0 decision tree",
+    4
+   ],
+   [
+    "CHAID|chi-squared automatic interaction detection",
+    4
+   ],
+   [
+    "Hoeffding tree|VFDT|very fast decision tree",
+    4
+   ],
+   [
+    "Random forest|RF|random forests",
+    1
+   ],
+   [
+    "Extremely randomized trees|Extra Trees|extra trees",
+    3
+   ],
+   [
+    "Isolation forest",
+    3
+   ],
+   [
+    "Quantile regression forest",
+    4
+   ],
+   [
+    "Mondrian forest",
+    5
+   ],
+   [
+    "Rotation forest",
+    5
+   ],
+   [
+    "Oblique random forest",
+    5
+   ],
+   [
+    "Bagging|bootstrap aggregating",
+    2
+   ],
+   [
+    "AdaBoost|adaptive boosting|Adaptive Boosting",
+    2
+   ],
+   [
+    "Gradient boosting|GBM|gradient boosted trees|GBDT",
+    2
+   ],
+   [
+    "XGBoost|eXtreme Gradient Boosting",
+    2
+   ],
+   [
+    "LightGBM|Light Gradient Boosting Machine",
+    2
+   ],
+   [
+    "CatBoost|Categorical Boosting",
+    2
+   ],
+   [
+    "LogitBoost",
+    3
+   ],
+   [
+    "BrownBoost",
+    4
+   ],
+   [
+    "LPBoost|linear programming boosting",
+    5
+   ],
+   [
+    "MadaBoost",
+    5
+   ],
+   [
+    "SmoothBoost",
+    5
+   ],
+   [
+    "Stacking|stacked generalization|stacked ensemble",
+    3
+   ],
+   [
+    "Blending",
+    3
+   ],
+   [
+    "Voting classifier|majority voting ensemble",
+    3
+   ],
+   [
+    "Random subspace method",
+    3
+   ],
+   [
+    "Hierarchical mixture of experts|mixture of experts|MoE",
+    3
+   ],
+   [
+    "Switch Transformer|sparse mixture of experts",
+    4
+   ],
+   [
+    "k-means|k-means clustering|Lloyd's algorithm",
+    1
+   ],
+   [
+    "k-means++|kmeans++",
+    3
+   ],
+   [
+    "k-medoids|Partitioning Around Medoids|PAM",
+    3
+   ],
+   [
+    "Fuzzy c-means|FCM|fuzzy clustering",
+    4
+   ],
+   [
+    "DBSCAN|density-based spatial clustering of applications with noise",
+    2
+   ],
+   [
+    "OPTICS|Ordering points to identify the clustering structure",
+    3
+   ],
+   [
+    "HDBSCAN|hierarchical DBSCAN",
+    3
+   ],
+   [
+    "Mean shift|mean-shift clustering",
+    3
+   ],
+   [
+    "Spectral clustering",
+    3
+   ],
+   [
+    "Agglomerative clustering|hierarchical agglomerative clustering|hierarchical clustering",
+    2
+   ],
+   [
+    "BIRCH|balanced iterative reducing and clustering using hierarchies",
+    4
+   ],
+   [
+    "CURE|Clustering Using Representatives",
+    5
+   ],
+   [
+    "Affinity propagation",
+    3
+   ],
+   [
+    "Gaussian mixture model|GMM|Gaussian mixtures",
+    2
+   ],
+   [
+    "Expectation–maximization|EM algorithm|expectation maximization",
+    2
+   ],
+   [
+    "Hidden Markov model|HMM",
+    1
+   ],
+   [
+    "Viterbi algorithm|Viterbi",
+    2
+   ],
+   [
+    "Baum–Welch algorithm|Baum-Welch|forward–backward training",
+    3
+   ],
+   [
+    "Forward–backward algorithm|forward-backward algorithm",
+    3
+   ],
+   [
+    "Factorial hidden Markov model",
+    4
+   ],
+   [
+    "Hidden semi-Markov model|HSMM",
+    4
+   ],
+   [
+    "Input–output hidden Markov model",
+    4
+   ],
+   [
+    "Principal component analysis|PCA",
+    1
+   ],
+   [
+    "Kernel PCA|kernel principal component analysis",
+    3
+   ],
+   [
+    "Independent component analysis|ICA",
+    2
+   ],
+   [
+    "FastICA",
+    3
+   ],
+   [
+    "t-SNE|t-distributed stochastic neighbor embedding|t-distributed stochastic neighbour embedding",
+    2
+   ],
+   [
+    "UMAP|Uniform Manifold Approximation and Projection",
+    2
+   ],
+   [
+    "Isomap",
+    3
+   ],
+   [
+    "Locally linear embedding|LLE",
+    3
+   ],
+   [
+    "Multidimensional scaling|MDS|classical scaling",
+    3
+   ],
+   [
+    "Laplacian eigenmaps",
+    3
+   ],
+   [
+    "Diffusion maps",
+    4
+   ],
+   [
+    "Sparse PCA",
+    4
+   ],
+   [
+    "Nonnegative matrix factorization|NMF",
+    3
+   ],
+   [
+    "Latent semantic analysis|LSA|latent semantic indexing|LSI",
+    3
+   ],
+   [
+    "Probabilistic latent semantic analysis|pLSA",
+    4
+   ],
+   [
+    "Latent Dirichlet allocation|LDA|topic model",
+    2
+   ],
+   [
+    "Correlated topic model",
+    4
+   ],
+   [
+    "Dynamic topic model",
+    4
+   ],
+   [
+    "Hierarchical Dirichlet process|HDP",
+    4
+   ],
+   [
+    "Chinese restaurant process|CRP",
+    5
+   ],
+   [
+    "Indian buffet process|IBP",
+    5
+   ],
+   [
+    "Dirichlet process mixture|DPM",
+    4
+   ],
+   [
+    "Pitman–Yor process|Pitman-Yor",
+    5
+   ],
+   [
+    "Autoencoder|autoencoders",
+    2
+   ],
+   [
+    "Variational autoencoder|VAE",
+    2
+   ],
+   [
+    "Denoising autoencoder",
+    3
+   ],
+   [
+    "Sparse autoencoder",
+    3
+   ],
+   [
+    "Contractive autoencoder",
+    4
+   ],
+   [
+    "Stacked autoencoder",
+    4
+   ],
+   [
+    "Masked autoencoder|MAE",
+    3
+   ],
+   [
+    "Generative adversarial network|GAN|GANs",
+    1
+   ],
+   [
+    "Deep convolutional GAN|DCGAN",
+    2
+   ],
+   [
+    "Wasserstein GAN|WGAN",
+    3
+   ],
+   [
+    "Conditional GAN|cGAN",
+    3
+   ],
+   [
+    "CycleGAN",
+    3
+   ],
+   [
+    "StyleGAN",
+    3
+   ],
+   [
+    "BigGAN",
+    4
+   ],
+   [
+    "Pix2pix",
+    3
+   ],
+   [
+    "Diffusion model|diffusion models",
+    2
+   ],
+   [
+    "Denoising diffusion probabilistic model|DDPM",
+    2
+   ],
+   [
+    "Denoising diffusion implicit model|DDIM",
+    3
+   ],
+   [
+    "Score-based generative model|score-based diffusion",
+    3
+   ],
+   [
+    "Latent diffusion model|LDM",
+    3
+   ],
+   [
+    "Stable Diffusion",
+    3
+   ],
+   [
+    "Normalizing flow|normalising flow",
+    3
+   ],
+   [
+    "RealNVP",
+    3
+   ],
+   [
+    "Glow|generative flow",
+    4
+   ],
+   [
+    "Autoregressive model|autoregressive generative model",
+    3
+   ],
+   [
+    "PixelCNN",
+    4
+   ],
+   [
+    "PixelRNN",
+    4
+   ],
+   [
+    "WaveNet",
+    3
+   ],
+   [
+    "Energy-based model|EBM",
+    4
+   ],
+   [
+    "Boltzmann machine",
+    3
+   ],
+   [
+    "Restricted Boltzmann machine|RBM",
+    3
+   ],
+   [
+    "Deep belief network|DBN",
+    3
+   ],
+   [
+    "Hopfield network|Hopfield",
+    3
+   ],
+   [
+    "Modern Hopfield network",
+    4
+   ],
+   [
+    "Self-organizing map|SOM|Kohonen map",
+    3
+   ],
+   [
+    "Learning vector quantization|LVQ",
+    4
+   ],
+   [
+    "Adaptive resonance theory|ART",
+    4
+   ],
+   [
+    "Radial basis function network|RBF network",
+    3
+   ],
+   [
+    "Extreme learning machine|ELM",
+    4
+   ],
+   [
+    "Echo state network|ESN",
+    4
+   ],
+   [
+    "Reservoir computing|liquid state machine",
+    5
+   ],
+   [
+    "Spiking neural network|SNN",
+    4
+   ],
+   [
+    "Multilayer perceptron|MLP|feedforward neural network",
+    1
+   ],
+   [
+    "Convolutional neural network|CNN|ConvNet",
+    1
+   ],
+   [
+    "LeNet|LeNet-5",
+    2
+   ],
+   [
+    "AlexNet",
+    2
+   ],
+   [
+    "VGG|VGGNet|VGG-16",
+    2
+   ],
+   [
+    "GoogLeNet|Inception|Inception network",
+    2
+   ],
+   [
+    "ResNet|residual network|Residual Network",
+    1
+   ],
+   [
+    "DenseNet",
+    3
+   ],
+   [
+    "MobileNet",
+    2
+   ],
+   [
+    "EfficientNet",
+    3
+   ],
+   [
+    "Vision Transformer|ViT",
+    2
+   ],
+   [
+    "Swin Transformer|Swin",
+    3
+   ],
+   [
+    "DETR|DEtection TRansformer",
+    4
+   ],
+   [
+    "YOLO|You Only Look Once",
+    2
+   ],
+   [
+    "Faster R-CNN",
+    3
+   ],
+   [
+    "Mask R-CNN",
+    3
+   ],
+   [
+    "R-CNN|regions with CNN features",
+    3
+   ],
+   [
+    "Fast R-CNN",
+    3
+   ],
+   [
+    "Single Shot MultiBox Detector|SSD",
+    3
+   ],
+   [
+    "U-Net|UNet",
+    2
+   ],
+   [
+    "SegNet",
+    4
+   ],
+   [
+    "Fully convolutional network|FCN",
+    3
+   ],
+   [
+    "DeepLab",
+    4
+   ],
+   [
+    "Recurrent neural network|RNN",
+    1
+   ],
+   [
+    "Long short-term memory|LSTM",
+    1
+   ],
+   [
+    "Gated recurrent unit|GRU",
+    2
+   ],
+   [
+    "Elman network|simple recurrent network",
+    4
+   ],
+   [
+    "Jordan network",
+    4
+   ],
+   [
+    "Bidirectional RNN|BiRNN",
+    3
+   ],
+   [
+    "Sequence-to-sequence model|seq2seq",
+    2
+   ],
+   [
+    "Attention mechanism|attention",
+    2
+   ],
+   [
+    "Transformer|Transformer model",
+    1
+   ],
+   [
+    "BERT|Bidirectional Encoder Representations from Transformers",
+    1
+   ],
+   [
+    "GPT|Generative Pre-trained Transformer",
+    1
+   ],
+   [
+    "T5|Text-to-Text Transfer Transformer",
+    3
+   ],
+   [
+    "RoBERTa",
+    3
+   ],
+   [
+    "ALBERT",
+    3
+   ],
+   [
+    "ELECTRA",
+    3
+   ],
+   [
+    "XLNet",
+    3
+   ],
+   [
+    "BART",
+    3
+   ],
+   [
+    "Mamba|selective state space model",
+    3
+   ],
+   [
+    "Structured state space model|S4",
+    3
+   ],
+   [
+    "RWKV",
+    4
+   ],
+   [
+    "Linear attention",
+    3
+   ],
+   [
+    "Perceiver",
+    4
+   ],
+   [
+    "Word2vec|word2vec",
+    1
+   ],
+   [
+    "Skip-gram|skip-gram model",
+    2
+   ],
+   [
+    "Continuous bag of words|CBOW",
+    2
+   ],
+   [
+    "GloVe|Global Vectors for Word Representation",
+    2
+   ],
+   [
+    "fastText",
+    3
+   ],
+   [
+    "ELMo|Embeddings from Language Models",
+    3
+   ],
+   [
+    "doc2vec|paragraph vector",
+    3
+   ],
+   [
+    "Graph neural network|GNN",
+    2
+   ],
+   [
+    "Graph convolutional network|GCN",
+    2
+   ],
+   [
+    "GraphSAGE",
+    3
+   ],
+   [
+    "Graph attention network|GAT",
+    3
+   ],
+   [
+    "Graph isomorphism network|GIN",
+    4
+   ],
+   [
+    "Message passing neural network|MPNN",
+    4
+   ],
+   [
+    "Node2vec",
+    3
+   ],
+   [
+    "DeepWalk",
+    3
+   ],
+   [
+    "TransE",
+    4
+   ],
+   [
+    "RotatE",
+    4
+   ],
+   [
+    "ComplEx",
+    4
+   ],
+   [
+    "DistMult",
+    4
+   ],
+   [
+    "R-GCN|relational graph convolutional network",
+    4
+   ],
+   [
+    "Neural ODE|neural ordinary differential equation",
+    3
+   ],
+   [
+    "Physics-informed neural network|PINN",
+    3
+   ],
+   [
+    "DeepONet",
+    4
+   ],
+   [
+    "Fourier neural operator|FNO",
+    4
+   ],
+   [
+    "Neural tangent kernel|NTK",
+    4
+   ],
+   [
+    "Capsule network|CapsNet",
+    3
+   ],
+   [
+    "Siamese network",
+    3
+   ],
+   [
+    "Triplet network",
+    4
+   ],
+   [
+    "Mixture density network",
+    4
+   ],
+   [
+    "Deep Q-network|DQN",
+    1
+   ],
+   [
+    "Double DQN",
+    3
+   ],
+   [
+    "Dueling DQN",
+    3
+   ],
+   [
+    "Rainbow DQN|Rainbow",
+    3
+   ],
+   [
+    "Q-learning",
+    1
+   ],
+   [
+    "SARSA|State–action–reward–state–action",
+    2
+   ],
+   [
+    "Temporal difference learning|TD learning|TD(0)",
+    2
+   ],
+   [
+    "TD(lambda)|TD(λ)",
+    4
+   ],
+   [
+    "REINFORCE|policy gradient",
+    2
+   ],
+   [
+    "Actor-critic|actor–critic",
+    2
+   ],
+   [
+    "Advantage actor-critic|A2C",
+    3
+   ],
+   [
+    "Asynchronous advantage actor-critic|A3C",
+    3
+   ],
+   [
+    "Proximal policy optimization|PPO",
+    2
+   ],
+   [
+    "Trust region policy optimization|TRPO",
+    3
+   ],
+   [
+    "Deep deterministic policy gradient|DDPG",
+    3
+   ],
+   [
+    "Twin delayed DDPG|TD3",
+    3
+   ],
+   [
+    "Soft actor-critic|SAC",
+    3
+   ],
+   [
+    "AlphaGo",
+    2
+   ],
+   [
+    "AlphaZero",
+    2
+   ],
+   [
+    "MuZero",
+    3
+   ],
+   [
+    "Monte Carlo tree search|MCTS",
+    2
+   ],
+   [
+    "Upper confidence bound applied to trees|UCT",
+    3
+   ],
+   [
+    "UCB1|upper confidence bound",
+    3
+   ],
+   [
+    "Thompson sampling",
+    3
+   ],
+   [
+    "LinUCB",
+    4
+   ],
+   [
+    "EXP3|exponential-weight algorithm for exploration and exploitation",
+    4
+   ],
+   [
+    "Multi-armed bandit",
+    1
+   ],
+   [
+    "Hedge algorithm|multiplicative weights|Weighted majority algorithm",
+    3
+   ],
+   [
+    "Follow the regularized leader|FTRL",
+    4
+   ],
+   [
+    "Mirror descent",
+    3
+   ],
+   [
+    "Online gradient descent",
+    3
+   ],
+   [
+    "Bayesian optimization",
+    3
+   ],
+   [
+    "Kalman filter|Kalman",
+    2
+   ],
+   [
+    "Extended Kalman filter|EKF",
+    3
+   ],
+   [
+    "Unscented Kalman filter|UKF",
+    3
+   ],
+   [
+    "Ensemble Kalman filter",
+    4
+   ],
+   [
+    "Particle filter|sequential Monte Carlo",
+    3
+   ],
+   [
+    "Sequential Monte Carlo|SMC",
+    4
+   ],
+   [
+    "Bayesian network|Bayes net|belief network",
+    2
+   ],
+   [
+    "Markov random field|MRF",
+    3
+   ],
+   [
+    "Conditional random field|CRF",
+    3
+   ],
+   [
+    "Variational inference",
+    3
+   ],
+   [
+    "Expectation propagation",
+    4
+   ],
+   [
+    "Markov chain Monte Carlo|MCMC",
+    2
+   ],
+   [
+    "Metropolis–Hastings algorithm|Metropolis-Hastings|Metropolis algorithm",
+    2
+   ],
+   [
+    "Gibbs sampling|Gibbs sampler",
+    3
+   ],
+   [
+    "Hamiltonian Monte Carlo|HMC",
+    3
+   ],
+   [
+    "No-U-Turn sampler|NUTS",
+    4
+   ],
+   [
+    "Slice sampling",
+    4
+   ],
+   [
+    "Importance sampling",
+    3
+   ],
+   [
+    "Annealed importance sampling",
+    4
+   ],
+   [
+    "Simulated annealing",
+    2
+   ],
+   [
+    "Genetic algorithm|GA",
+    2
+   ],
+   [
+    "Particle swarm optimization|PSO",
+    3
+   ],
+   [
+    "Ant colony optimization|ACO",
+    3
+   ],
+   [
+    "Differential evolution",
+    3
+   ],
+   [
+    "CMA-ES|covariance matrix adaptation evolution strategy",
+    4
+   ],
+   [
+    "Evolution strategy",
+    3
+   ],
+   [
+    "Genetic programming",
+    3
+   ],
+   [
+    "Neuroevolution|NEAT|NeuroEvolution of Augmenting Topologies",
+    4
+   ],
+   [
+    "Local outlier factor|LOF",
+    3
+   ],
+   [
+    "Minimum covariance determinant|MCD",
+    4
+   ],
+   [
+    "Elliptic envelope",
+    4
+   ],
+   [
+    "Parzen window|kernel density estimation|KDE",
+    3
+   ],
+   [
+    "Radial basis function kernel|RBF kernel",
+    3
+   ],
+   [
+    "Factorization machine",
+    4
+   ],
+   [
+    "Matrix factorization",
+    3
+   ],
+   [
+    "Alternating least squares|ALS",
+    3
+   ],
+   [
+    "Singular value decomposition|SVD|truncated SVD",
+    2
+   ],
+   [
+    "Collaborative filtering",
+    2
+   ],
+   [
+    "Neural collaborative filtering|NCF",
+    4
+   ],
+   [
+    "Wide and Deep",
+    4
+   ],
+   [
+    "DeepFM",
+    4
+   ],
+   [
+    "Two-tower model|dual encoder",
+    4
+   ],
+   [
+    "Backpropagation|back-propagation|BP",
+    2
+   ],
+   [
+    "Gradient descent",
+    1
+   ],
+   [
+    "Adam|Adam optimizer|Adaptive Moment Estimation",
+    1
+   ],
+   [
+    "AdaGrad",
+    3
+   ],
+   [
+    "RMSProp",
+    3
+   ],
+   [
+    "AdaDelta|Adadelta",
+    4
+   ],
+   [
+    "AdamW",
+    3
+   ],
+   [
+    "Nesterov accelerated gradient|NAG",
+    3
+   ],
+   [
+    "Momentum|SGD with momentum",
+    3
+   ],
+   [
+    "LAMB optimizer",
+    4
+   ],
+   [
+    "LARS optimizer",
+    5
+   ],
+   [
+    "Lion optimizer",
+    5
+   ],
+   [
+    "Sophia optimizer",
+    5
+   ],
+   [
+    "Newton's method|Newton method",
+    2
+   ],
+   [
+    "Limited-memory BFGS|L-BFGS",
+    3
+   ],
+   [
+    "ADMM|alternating direction method of multipliers",
+    4
+   ],
+   [
+    "FISTA|fast iterative shrinkage-thresholding algorithm",
+    4
+   ],
+   [
+    "ISTA|iterative shrinkage-thresholding algorithm",
+    4
+   ],
+   [
+    "Orthogonal matching pursuit|OMP",
+    4
+   ],
+   [
+    "Matching pursuit",
+    4
+   ],
+   [
+    "Basis pursuit",
+    4
+   ],
+   [
+    "K-SVD|dictionary learning algorithm",
+    4
+   ],
+   [
+    "Sparse coding",
+    3
+   ],
+   [
+    "Locality-sensitive hashing|LSH",
+    3
+   ],
+   [
+    "MinHash",
+    3
+   ],
+   [
+    "Random Fourier features",
+    4
+   ],
+   [
+    "Nyström method|Nystrom approximation",
+    4
+   ],
+   [
+    "Random projection|Johnson–Lindenstrauss transform",
+    4
+   ],
+   [
+    "Probably approximately correct learning|PAC learning|PAC framework",
+    2
+   ],
+   [
+    "Halving algorithm",
+    5
+   ],
+   [
+    "Version space algorithm|candidate elimination algorithm",
+    4
+   ],
+   [
+    "Find-S algorithm",
+    5
+   ],
+   [
+    "Apriori algorithm|Apriori",
+    3
+   ],
+   [
+    "FP-growth|frequent pattern growth",
+    4
+   ],
+   [
+    "Eclat algorithm|Eclat",
+    4
+   ],
+   [
+    "PrefixSpan",
+    5
+   ],
+   [
+    "Generalized sequential pattern|GSP",
+    5
+   ],
+   [
+    "FOIL|first-order inductive learner",
+    5
+   ],
+   [
+    "Progol",
+    5
+   ],
+   [
+    "CN2 rule induction|CN2",
+    4
+   ],
+   [
+    "RIPPER|Repeated Incremental Pruning to Produce Error Reduction",
+    4
+   ],
+   [
+    "OneR|One Rule",
+    4
+   ],
+   [
+    "ZeroR",
+    5
+   ],
+   [
+    "Multivariate adaptive regression splines|MARS",
+    4
+   ],
+   [
+    "Hoeffding adaptive tree",
+    4
+   ],
+   [
+    "Streaming k-means",
+    4
+   ],
+   [
+    "Online random forest",
+    4
+   ],
+   [
+    "Random forest regression|regression forest",
+    3
+   ],
+   [
+    "Gradient-boosted decision trees|GBDT",
+    2
+   ],
+   [
+    "Bayesian additive regression trees|BART",
+    4
+   ],
+   [
+    "Temporal convolutional network|TCN",
+    3
+   ],
+   [
+    "DeepAR",
+    4
+   ],
+   [
+    "ARIMA|autoregressive integrated moving average",
+    2
+   ],
+   [
+    "SARIMA|seasonal ARIMA",
+    3
+   ],
+   [
+    "Holt–Winters|Holt-Winters exponential smoothing|triple exponential smoothing",
+    3
+   ],
+   [
+    "Exponential smoothing|simple exponential smoothing",
+    3
+   ],
+   [
+    "GARCH|generalized autoregressive conditional heteroskedasticity",
+    3
+   ],
+   [
+    "Vector autoregression|VAR",
+    3
+   ],
+   [
+    "Prophet|Facebook Prophet",
+    4
+   ],
+   [
+    "Linear dynamical system",
+    4
+   ],
+   [
+    "Kernel ridge regression",
+    4
+   ],
+   [
+    "Convolutional LSTM|ConvLSTM",
+    4
+   ],
+   [
+    "Conditional variational autoencoder|CVAE",
+    4
+   ],
+   [
+    "β-VAE|beta-VAE",
+    4
+   ],
+   [
+    "Vector quantized VAE|VQ-VAE",
+    3
+   ],
+   [
+    "VQGAN",
+    3
+   ],
+   [
+    "CLIP|Contrastive Language–Image Pre-training",
+    2
+   ],
+   [
+    "DALL-E",
+    3
+   ],
+   [
+    "Imagen",
+    4
+   ],
+   [
+    "Whisper",
+    3
+   ],
+   [
+    "wav2vec|wav2vec 2.0",
+    3
+   ],
+   [
+    "Tacotron",
+    4
+   ],
+   [
+    "SimCLR",
+    3
+   ],
+   [
+    "MoCo|Momentum Contrast",
+    3
+   ],
+   [
+    "Bootstrap Your Own Latent|BYOL",
+    3
+   ],
+   [
+    "SwAV",
+    4
+   ],
+   [
+    "DINO|self-distillation with no labels",
+    3
+   ],
+   [
+    "Retrieval-augmented generation|RAG",
+    2
+   ],
+   [
+    "LoRA|low-rank adaptation",
+    3
+   ],
+   [
+    "Knowledge distillation",
+    3
+   ],
+   [
+    "Dropout",
+    3
+   ],
+   [
+    "Batch normalization|batch norm",
+    2
+   ],
+   [
+    "Layer normalization|LayerNorm",
+    3
+   ],
+   [
+    "Highway network",
+    4
+   ],
+   [
+    "Neural architecture search|NAS",
+    3
+   ],
+   [
+    "Neural Turing machine|NTM",
+    4
+   ],
+   [
+    "Differentiable neural computer|DNC",
+    4
+   ],
+   [
+    "Memory network",
+    4
+   ],
+   [
+    "Pointer network|Ptr-Net",
+    4
+   ],
+   [
+    "Transformer-XL",
+    4
+   ],
+   [
+    "Longformer",
+    4
+   ],
+   [
+    "Reformer",
+    4
+   ],
+   [
+    "Performer",
+    4
+   ],
+   [
+    "Linformer",
+    4
+   ],
+   [
+    "Sparse transformer",
+    4
+   ],
+   [
+    "Big Bird|BigBird",
+    4
+   ],
+   [
+    "Mixture of depths",
+    5
+   ],
+   [
+    "Gaussian process classification|GPC",
+    4
+   ],
+   [
+    "Multi-task learning",
+    3
+   ],
+   [
+    "Meta-learning|MAML|Model-Agnostic Meta-Learning",
+    3
+   ],
+   [
+    "Prototypical networks",
+    4
+   ],
+   [
+    "Matching networks",
+    4
+   ],
+   [
+    "Few-shot learning",
+    3
+   ],
+   [
+    "Zero-shot learning",
+    3
+   ],
+   [
+    "Transfer learning",
+    2
+   ],
+   [
+    "Domain adaptation",
+    3
+   ],
+   [
+    "Curriculum learning",
+    4
+   ],
+   [
+    "Self-training",
+    3
+   ],
+   [
+    "Co-training",
+    4
+   ],
+   [
+    "Label propagation",
+    4
+   ],
+   [
+    "Semi-supervised learning",
+    3
+   ],
+   [
+    "Active learning",
+    3
+   ],
+   [
+    "Online learning",
+    3
+   ],
+   [
+    "Conformal prediction",
+    4
+   ],
+   [
+    "Causal forest",
+    4
+   ],
+   [
+    "Double machine learning",
+    4
+   ],
+   [
+    "Uplift modeling",
+    5
+   ],
+   [
+    "Isotonic regression",
+    4
+   ],
+   [
+    "Platt scaling",
+    4
+   ],
+   [
+    "Temperature scaling",
+    4
+   ],
+   [
+    "Monte Carlo dropout",
+    4
+   ],
+   [
+    "Deep ensembles",
+    3
+   ],
+   [
+    "Bayesian neural network",
+    3
+   ],
+   [
+    "Dirichlet process",
+    4
+   ],
+   [
+    "Nearest centroid classifier",
+    4
+   ],
+   [
+    "Linear discriminant analysis|LDA|Fisher's linear discriminant",
+    2
+   ],
+   [
+    "Quadratic discriminant analysis|QDA",
+    3
+   ],
+   [
+    "Canonical correlation analysis|CCA",
+    4
+   ],
+   [
+    "Partial least squares|PLS",
+    4
+   ],
+   [
+    "Non-negative least squares|NNLS",
+    5
+   ],
+   [
+    "Support vector clustering",
+    5
+   ],
+   [
+    "Growing neural gas",
+    5
+   ],
+   [
+    "Neural gas",
+    5
+   ],
+   [
+    "Fuzzy inference system|ANFIS",
+    4
+   ],
+   [
+    "Neuro-fuzzy network|ANFIS",
+    4
+   ],
+   [
+    "Case-based reasoning",
+    5
+   ],
+   [
+    "Decision list",
+    5
+   ],
+   [
+    "Inductive logic programming|ILP",
+    4
+   ],
+   [
+    "Relational learning",
+    5
+   ],
+   [
+    "Gaussian copula",
+    5
+   ],
+   [
+    "Bayesian model averaging",
+    5
+   ],
+   [
+    "Kolmogorov–Arnold network|KAN|Kolmogorov-Arnold Network",
+    3
+   ],
+   [
+    "Liquid neural network",
+    5
+   ],
+   [
+    "Hyperdimensional computing|vector symbolic architecture",
+    5
+   ],
+   [
+    "Associative memory",
+    4
+   ],
+   [
+    "Sparse distributed memory|Kanerva memory",
+    5
+   ],
+   [
+    "Cerebellar model articulation controller|CMAC",
+    5
+   ],
+   [
+    "Hierarchical temporal memory|HTM",
+    5
+   ],
+   [
+    "Winner-take-all network",
+    5
+   ],
+   [
+    "Perceptron with margin|Maxover algorithm",
+    5
+   ],
+   [
+    "Kernel perceptron",
+    4
+   ],
+   [
+    "Gaussian discriminant analysis|GDA",
+    4
+   ],
+   [
+    "Hidden Markov support vector machine",
+    5
+   ],
+   [
+    "Structured SVM|structured support vector machine",
+    4
+   ],
+   [
+    "Max-margin Markov network",
+    5
+   ],
+   [
+    "Conditional neural field",
+    5
+   ],
+   [
+    "Deep Boltzmann machine|DBM",
+    4
+   ],
+   [
+    "Sum-product network|SPN",
+    4
+   ],
+   [
+    "Cutset network",
+    5
+   ],
+   [
+    "Chow–Liu tree|Chow-Liu algorithm",
+    4
+   ],
+   [
+    "Tree-structured Parzen estimator|TPE",
+    4
+   ],
+   [
+    "Hyperband",
+    4
+   ],
+   [
+    "Successive halving",
+    4
+   ],
+   [
+    "Population-based training",
+    4
+   ],
+   [
+    "Sigmoid belief network",
+    5
+   ],
+   [
+    "Helmholtz machine",
+    5
+   ],
+   [
+    "Wake-sleep algorithm",
+    5
+   ],
+   [
+    "Deep Kalman filter",
+    5
+   ],
+   [
+    "Gated linear unit|GLU",
+    4
+   ],
+   [
+    "Attention-based LSTM",
+    4
+   ],
+   [
+    "Sparse Gaussian process",
+    4
+   ],
+   [
+    "Inducing point method",
+    5
+   ]
+  ]
+ }
+]

@@ -1,0 +1,490 @@
+[
+ {
+  "q": "Name a graph algorithm",
+  "hint": "Shortest paths, flows, matchings, anything.",
+  "t": [
+   [
+    "Dijkstra|dijkstra's algorithm",
+    "Breadth-first search|bfs",
+    "Depth-first search|dfs",
+    "Kruskal",
+    "Prim|prim-jarnik",
+    "Bellman-Ford|bellman ford",
+    "A*|a star|astar"
+   ],
+   [
+    "Floyd-Warshall|floyd warshall|floyd",
+    "Topological sort|toposort",
+    "Ford-Fulkerson",
+    "Edmonds-Karp",
+    "Tarjan's SCC|tarjan|tarjan scc",
+    "Kosaraju|kosaraju-sharir",
+    "Johnson's|johnson"
+   ],
+   [
+    "Hopcroft-Karp",
+    "Hungarian algorithm|kuhn-munkres|hungarian method",
+    "Borůvka|boruvka",
+    "Push-relabel|goldberg-tarjan|preflow push",
+    "Dinic|dinitz",
+    "Blossom|edmonds blossom|edmonds' blossom",
+    "Karger|karger's min cut|karger min cut",
+    "PageRank"
+   ],
+   [
+    "Stoer-Wagner",
+    "Christofides|christofides-serdyukov",
+    "Kahn's algorithm|kahn",
+    "Fleury",
+    "Hierholzer",
+    "Gale-Shapley|deferred acceptance|stable marriage",
+    "Chu-Liu/Edmonds|chu-liu edmonds|edmonds arborescence",
+    "Bron-Kerbosch",
+    "Yen's k shortest paths|yen",
+    "Brandes|brandes betweenness",
+    "Reverse-delete"
+   ],
+   [
+    "Gomory-Hu",
+    "Thorup",
+    "Karger-Stein",
+    "Spielman-Teng|laplacian solver",
+    "Chazelle|chazelle mst",
+    "Held-Karp",
+    "Suurballe",
+    "Hopcroft-Tarjan planarity|planarity testing",
+    "Lengauer-Tarjan|dominator tree",
+    "Seidel|seidel's apsp",
+    "Almost-linear max flow|chen-kyng-liu|almost linear time max flow"
+   ]
+  ]
+ },
+ {
+  "q": "Name a cryptographic primitive or protocol",
+  "hint": "",
+  "t": [
+   [
+    "RSA",
+    "AES|rijndael",
+    "SHA-256|sha256|sha|sha-2",
+    "Diffie-Hellman|dh|diffie hellman key exchange",
+    "Hash function|cryptographic hash",
+    "Public key encryption|public-key cryptography"
+   ],
+   [
+    "Zero-knowledge proof|zkp|zk|zero knowledge|zk proof",
+    "Digital signature|signature",
+    "One-way function|owf",
+    "Elliptic curve cryptography|ecc|ecdsa",
+    "MD5",
+    "One-time pad|otp",
+    "Pseudorandom generator|prg|prng",
+    "Collision-resistant hash|crhf",
+    "TLS|ssl"
+   ],
+   [
+    "Pseudorandom function|prf",
+    "Oblivious transfer|ot",
+    "Homomorphic encryption|fhe|fully homomorphic encryption",
+    "Commitment scheme|commitment|bit commitment",
+    "Secret sharing|shamir secret sharing",
+    "MAC|message authentication code|hmac",
+    "ElGamal",
+    "Garbled circuits|yao's garbled circuits",
+    "Proof of work",
+    "Multiparty computation|mpc|secure multiparty computation"
+   ],
+   [
+    "Indistinguishability obfuscation|io|iO",
+    "Trapdoor permutation|trapdoor function",
+    "Learning with errors|lwe",
+    "Merkle tree",
+    "Fiat-Shamir|fiat shamir heuristic",
+    "Hardcore predicate|goldreich-levin|hardcore bit",
+    "Private information retrieval|pir",
+    "Blind signature",
+    "Rabin cryptosystem",
+    "SNARK|zk-snark|zksnark",
+    "Ring signature",
+    "Schnorr signature|schnorr"
+   ],
+   [
+    "Witness encryption",
+    "Functional encryption",
+    "Lamport signature",
+    "Goldwasser-Micali",
+    "Paillier",
+    "Blum Blum Shub|bbs",
+    "Kyber|ml-kem|crystals-kyber",
+    "Dilithium|ml-dsa",
+    "Attribute-based encryption|abe",
+    "Identity-based encryption|ibe",
+    "Sigma protocol|Σ-protocol",
+    "Pseudorandom permutation|prp",
+    "Universal composability|uc"
+   ]
+  ]
+ },
+ {
+  "q": "Name a programming language",
+  "hint": "Esoteric and proof-assistant languages sink deepest.",
+  "g": 1,
+  "t": [
+   [
+    "Python",
+    "Java",
+    "C",
+    "C++|cpp",
+    "C#|csharp",
+    "JavaScript|js",
+    "Rust",
+    "Go|golang"
+   ],
+   [
+    "Haskell",
+    "OCaml",
+    "Lisp|common lisp",
+    "Scheme",
+    "Prolog",
+    "Fortran",
+    "COBOL",
+    "Assembly|asm",
+    "Kotlin",
+    "Swift",
+    "TypeScript|ts",
+    "Ruby",
+    "Julia",
+    "R",
+    "MATLAB"
+   ],
+   [
+    "Coq|rocq",
+    "Lean|lean 4",
+    "Agda",
+    "Idris",
+    "Erlang",
+    "Elixir",
+    "Clojure",
+    "F#|fsharp",
+    "Scala",
+    "Smalltalk",
+    "ALGOL|algol 60",
+    "APL",
+    "Racket",
+    "Standard ML|sml|ml",
+    "Forth",
+    "Zig",
+    "Elm"
+   ],
+   [
+    "Brainfuck|bf",
+    "Isabelle|isabelle/hol",
+    "Datalog",
+    "Simula",
+    "Miranda",
+    "Malbolge",
+    "Whitespace",
+    "Befunge",
+    "Unlambda",
+    "Twelf",
+    "Dafny",
+    "TLA+|tla",
+    "Futhark",
+    "Koka",
+    "J",
+    "K"
+   ],
+   [
+    "FRACTRAN|fractran",
+    "INTERCAL",
+    "Epigram",
+    "Cayenne",
+    "Joy",
+    "Lucid",
+    "Plankalkül|plankalkul",
+    "Iota",
+    "Jot",
+    "Cyclic tag",
+    "Arend",
+    "F*|fstar",
+    "Beatrix",
+    "SNOBOL",
+    "Esterel",
+    "Occam",
+    "Charity"
+   ]
+  ]
+ },
+ {
+  "q": "Name a theorem from combinatorics or graph theory",
+  "hint": "Extra credit, spiritually, if it shows up in a TCS proof.",
+  "t": [
+   [
+    "Pigeonhole principle|pigeonhole",
+    "Four color theorem|four colour theorem|4 color",
+    "Ramsey's theorem|ramsey",
+    "Euler's formula|euler",
+    "Handshaking lemma|handshake"
+   ],
+   [
+    "Hall's marriage theorem|hall|hall's theorem|marriage theorem",
+    "König's theorem|konig|koenig",
+    "Menger|menger's theorem",
+    "Dilworth|dilworth's theorem",
+    "Turán's theorem|turan",
+    "Erdős–Ko–Rado|erdos ko rado|ekr",
+    "Inclusion-exclusion|inclusion exclusion principle",
+    "Max-flow min-cut|max flow min cut"
+   ],
+   [
+    "Szemerédi's theorem|szemeredi",
+    "Szemerédi regularity lemma|regularity lemma",
+    "Kruskal-Katona",
+    "Sperner's theorem|sperner|sperner's lemma",
+    "Van der Waerden|van der waerden's theorem",
+    "Hales-Jewett",
+    "Kővári–Sós–Turán|kovari sos turan|kst",
+    "Cayley's formula|cayley",
+    "Matrix tree theorem|kirchhoff",
+    "Kuratowski|kuratowski's theorem",
+    "Vizing|vizing's theorem",
+    "Brooks' theorem|brooks"
+   ],
+   [
+    "Sauer-Shelah|sauer's lemma",
+    "Erdős–Szekeres|erdos szekeres",
+    "Robertson–Seymour|graph minor theorem",
+    "Chvátal|chvatal",
+    "Tutte's theorem|tutte",
+    "Kneser conjecture|lovász kneser|kneser|lovasz kneser",
+    "Cheeger's inequality|cheeger",
+    "Expander mixing lemma",
+    "Lovász theta|lovasz theta|theta function",
+    "Petersen's theorem|petersen",
+    "Baranyai"
+   ],
+   [
+    "Green-Tao",
+    "Sunflower lemma|erdős–rado|erdos rado",
+    "Cap set|ellenberg-gijswijt|cap set problem",
+    "Combinatorial Nullstellensatz|nullstellensatz",
+    "Sensitivity theorem|huang|sensitivity conjecture",
+    "Park-Pham|kahn-kalai|kahn kalai conjecture",
+    "Hypergraph container|container method",
+    "Bollobás set-pairs|bollobas",
+    "Frankl's union-closed|union closed|gilmer",
+    "Kelley-Meka|3ap free|kelley meka",
+    "Ramanujan graphs|marcus-spielman-srivastava|interlacing families",
+    "Kadison-Singer|kadison singer"
+   ]
+  ]
+ },
+ {
+  "q": "Name a database system",
+  "hint": "Products or research systems.",
+  "g": 1,
+  "t": [
+   [
+    "MySQL",
+    "PostgreSQL|postgres|psql",
+    "SQLite",
+    "MongoDB|mongo",
+    "Oracle|oracle database",
+    "SQL Server|mssql|microsoft sql server"
+   ],
+   [
+    "Redis",
+    "Cassandra|apache cassandra",
+    "DynamoDB",
+    "MariaDB",
+    "Firebase|firestore",
+    "Elasticsearch",
+    "Neo4j",
+    "Snowflake",
+    "BigQuery"
+   ],
+   [
+    "CouchDB",
+    "HBase",
+    "ClickHouse",
+    "DuckDB",
+    "CockroachDB",
+    "Couchbase",
+    "InfluxDB",
+    "Memcached",
+    "RocksDB",
+    "LevelDB",
+    "Supabase",
+    "Spanner|google spanner",
+    "Bigtable",
+    "Db2|ibm db2",
+    "Aurora|amazon aurora"
+   ],
+   [
+    "FoundationDB",
+    "TiDB",
+    "Datomic",
+    "VoltDB",
+    "TimescaleDB",
+    "ScyllaDB",
+    "ArangoDB",
+    "RethinkDB",
+    "Riak",
+    "FaunaDB|fauna",
+    "Ingres",
+    "Teradata",
+    "Vertica",
+    "Pinecone",
+    "BerkeleyDB|berkeley db|bdb"
+   ],
+   [
+    "System R",
+    "IMS|ibm ims",
+    "Soufflé|souffle",
+    "LogicBlox",
+    "MonetDB",
+    "H-Store|hstore",
+    "Calvin",
+    "kdb+|kdb|q",
+    "Mnesia",
+    "DataScript",
+    "CODASYL",
+    "NonStop SQL|tandem",
+    "XTDB",
+    "TigerBeetle",
+    "Postgres95",
+    "C-Store|cstore",
+    "Megastore",
+    "Percolator"
+   ]
+  ]
+ },
+ {
+  "q": "Name a computer peripheral",
+  "hint": "Anything you plug in, old or new.",
+  "g": 1,
+  "t": [
+   [
+    "Mouse",
+    "Keyboard",
+    "Monitor|display|screen",
+    "Printer",
+    "Webcam|camera",
+    "Headphones|headset",
+    "Speakers|speaker"
+   ],
+   [
+    "Microphone|mic",
+    "Scanner",
+    "USB drive|flash drive|thumb drive",
+    "External hard drive|hard drive|external drive",
+    "Trackpad|touchpad",
+    "Game controller|gamepad|controller|joystick",
+    "Graphics tablet|drawing tablet|wacom",
+    "Projector",
+    "Docking station|dock"
+   ],
+   [
+    "Trackball",
+    "Stylus",
+    "Barcode scanner",
+    "Card reader|sd card reader",
+    "KVM switch|kvm",
+    "Light pen",
+    "Plotter",
+    "Modem",
+    "Touchscreen",
+    "VR headset",
+    "Fax machine|fax",
+    "Optical drive|cd drive|dvd drive|cd-rom"
+   ],
+   [
+    "Teletype|teletypewriter|tty",
+    "Paper tape reader|paper tape",
+    "Punched card reader|card reader punch|card punch",
+    "Floppy drive|floppy disk drive",
+    "Zip drive",
+    "Tape drive",
+    "Dot matrix printer",
+    "Eye tracker",
+    "Braille display|refreshable braille display",
+    "Foot pedal",
+    "MIDI controller|midi keyboard",
+    "Stream Deck|macro pad",
+    "SpaceMouse|3d mouse|spaceball",
+    "Digitizer"
+   ],
+   [
+    "Light gun|zapper",
+    "Chorded keyboard|keyset|engelbart keyset",
+    "Paddle controller|paddle",
+    "Data glove|power glove",
+    "Line printer",
+    "Daisy wheel printer|daisy wheel",
+    "Datasette|cassette drive",
+    "KoalaPad",
+    "CueCat",
+    "RAND Tablet|rand tablet",
+    "Drum plotter",
+    "Selectric terminal|ibm selectric|selectric"
+   ]
+  ]
+ },
+ {
+  "q": "Name a logic gate or Boolean function",
+  "hint": "",
+  "t": [
+   [
+    "AND",
+    "OR",
+    "NOT",
+    "XOR",
+    "NAND",
+    "NOR",
+    "XNOR"
+   ],
+   [
+    "Majority|MAJ",
+    "Threshold function",
+    "Parity",
+    "Implication|IMPLIES",
+    "Multiplexer|MUX",
+    "Toffoli gate|CCNOT",
+    "Fredkin gate|CSWAP",
+    "CNOT",
+    "Hadamard gate",
+    "Buffer"
+   ],
+   [
+    "Address function",
+    "Inner product mod 2|Inner product",
+    "Tribes function|Tribes",
+    "Dictator function",
+    "Bent function",
+    "Mod-3 function|MOD3",
+    "Equality function",
+    "Disjointness function",
+    "Clique function",
+    "NAND tree",
+    "Index function"
+   ],
+   [
+    "Hidden weighted bit",
+    "Greater-than function",
+    "Iterated majority",
+    "NOR tree",
+    "Storage access function",
+    "Converse nonimplication",
+    "Nonimplication",
+    "Converse implication"
+   ],
+   [
+    "Andreev function",
+    "Pointer chasing function",
+    "Hamming weight function",
+    "Generalized inner product",
+    "Sum-index function"
+   ]
+  ]
+ }
+]

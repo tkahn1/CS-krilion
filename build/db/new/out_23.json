@@ -1,0 +1,1834 @@
+[
+ {
+  "q": "Name an esoteric programming language",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Brainfuck|BF|Brainf*ck",
+    1
+   ],
+   [
+    "Whitespace",
+    2
+   ],
+   [
+    "Malbolge",
+    2
+   ],
+   [
+    "INTERCAL|C-INTERCAL|CLC-INTERCAL",
+    2
+   ],
+   [
+    "Befunge|Befunge-93|Befunge-98",
+    3
+   ],
+   [
+    "Piet",
+    3
+   ],
+   [
+    "Shakespeare Programming Language|Shakespeare|SPL",
+    3
+   ],
+   [
+    "LOLCODE",
+    3
+   ],
+   [
+    "Chef",
+    3
+   ],
+   [
+    "Ook!",
+    3
+   ],
+   [
+    "Deadfish",
+    3
+   ],
+   [
+    "Rockstar",
+    3
+   ],
+   [
+    "Unlambda",
+    4
+   ],
+   [
+    "Cow",
+    4
+   ],
+   [
+    "Hexagony",
+    4
+   ],
+   [
+    "Chicken",
+    4
+   ],
+   [
+    "HQ9+",
+    4
+   ],
+   [
+    "Wenyan",
+    4
+   ],
+   [
+    "Golfscript",
+    4
+   ],
+   [
+    "Jot",
+    5
+   ],
+   [
+    "Thue",
+    5
+   ],
+   [
+    "SNUSP|Modular SNUSP",
+    5
+   ],
+   [
+    "Subleq",
+    5
+   ],
+   [
+    "Lazy K",
+    5
+   ],
+   [
+    "Brainlove",
+    5
+   ],
+   [
+    "Brainflak",
+    5
+   ],
+   [
+    "Aheui",
+    5
+   ],
+   [
+    "Underload",
+    5
+   ],
+   [
+    "Smallfuck",
+    5
+   ],
+   [
+    "Retina",
+    5
+   ],
+   [
+    "Trefunge",
+    5
+   ],
+   [
+    "Vyxal",
+    5
+   ],
+   [
+    "Pyth",
+    5
+   ],
+   [
+    "Jelly",
+    5
+   ],
+   [
+    "Japt",
+    5
+   ],
+   [
+    "05AB1E|Osabie",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a keyboard layout",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "QWERTY|US QWERTY|ANSI QWERTY",
+    1
+   ],
+   [
+    "AZERTY|French AZERTY",
+    1
+   ],
+   [
+    "QWERTZ|German QWERTZ",
+    1
+   ],
+   [
+    "Dvorak|Dvorak Simplified Keyboard|DSK",
+    1
+   ],
+   [
+    "Colemak|Colemak layout",
+    2
+   ],
+   [
+    "Colemak-DH|CDH",
+    3
+   ],
+   [
+    "Workman",
+    3
+   ],
+   [
+    "Neo|NEO layout|Neo 2",
+    3
+   ],
+   [
+    "Bépo",
+    3
+   ],
+   [
+    "Carpalx",
+    4
+   ],
+   [
+    "Halmak",
+    4
+   ],
+   [
+    "Norman",
+    4
+   ],
+   [
+    "Capewell|Capewell-Dvorak",
+    4
+   ],
+   [
+    "Maltron",
+    4
+   ],
+   [
+    "Programmer Dvorak|Dvorak programmer",
+    4
+   ],
+   [
+    "Sholes|Sholes and Glidden",
+    4
+   ],
+   [
+    "Kinesis|Kinesis Advantage",
+    4
+   ],
+   [
+    "Gallium",
+    5
+   ],
+   [
+    "Engram",
+    5
+   ],
+   [
+    "Canary",
+    5
+   ],
+   [
+    "Minimak",
+    5
+   ],
+   [
+    "Asset",
+    5
+   ],
+   [
+    "Arensito",
+    5
+   ],
+   [
+    "Hands Down",
+    5
+   ],
+   [
+    "Recurva",
+    5
+   ],
+   [
+    "Sturdy",
+    5
+   ],
+   [
+    "Miryoku|Miryoku layout",
+    5
+   ],
+   [
+    "Ortholinear",
+    5
+   ],
+   [
+    "ErgoDox|ErgoDox EZ",
+    4
+   ],
+   [
+    "Ergo-L",
+    5
+   ],
+   [
+    "Yazhert",
+    5
+   ],
+   [
+    "JCUKEN|Russian layout",
+    3
+   ],
+   [
+    "Ukrainian",
+    4
+   ],
+   [
+    "Dubeolsik|2-set|Korean 2-set",
+    3
+   ],
+   [
+    "Sebeolsik|3-set",
+    5
+   ],
+   [
+    "Hebrew|Hebrew layout",
+    3
+   ],
+   [
+    "Arabic|Arabic layout|ISO Arabic",
+    3
+   ],
+   [
+    "Persian|Farsi layout",
+    4
+   ],
+   [
+    "Greek|Greek layout",
+    4
+   ],
+   [
+    "German|German layout|DE layout",
+    2
+   ],
+   [
+    "French|French layout",
+    2
+   ],
+   [
+    "UK layout|British|UK",
+    2
+   ],
+   [
+    "ISO|ISO layout|ISO 105",
+    4
+   ],
+   [
+    "ANSI|ANSI layout|US ANSI",
+    3
+   ],
+   [
+    "JIS|Japanese layout|JIS layout",
+    3
+   ],
+   [
+    "Kana|Kana layout",
+    3
+   ],
+   [
+    "Spanish|Spanish layout",
+    3
+   ],
+   [
+    "Italian|Italian layout",
+    3
+   ],
+   [
+    "ABNT2|Portuguese|ABNT",
+    3
+   ],
+   [
+    "Nordic|Nordic layout",
+    3
+   ],
+   [
+    "Swedish|Swedish layout",
+    4
+   ],
+   [
+    "Finnish|Finnish layout",
+    4
+   ],
+   [
+    "Danish|Danish layout",
+    4
+   ],
+   [
+    "Norwegian|Norwegian layout",
+    4
+   ],
+   [
+    "Turkish Q|Turkish F|Turkish layout",
+    4
+   ],
+   [
+    "Polish programmer|Programmer Polish",
+    5
+   ],
+   [
+    "Czech QWERTZ|Czech layout",
+    4
+   ],
+   [
+    "Hungarian",
+    4
+   ],
+   [
+    "Thai Kedmanee|Kedmanee|Thai layout",
+    4
+   ],
+   [
+    "Devanagari Inscript|Inscript|Hindi layout",
+    4
+   ],
+   [
+    "Tamil99",
+    5
+   ],
+   [
+    "Bangla|Bengali layout",
+    5
+   ],
+   [
+    "Vietnamese",
+    5
+   ],
+   [
+    "Hangul|Korean layout",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a programming font",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Fira Code|Fira Mono",
+    1
+   ],
+   [
+    "JetBrains Mono|JetBrains|JB Mono",
+    1
+   ],
+   [
+    "Source Code Pro|SCP|Source Code",
+    1
+   ],
+   [
+    "Hack|Hack font",
+    1
+   ],
+   [
+    "Consolas",
+    1
+   ],
+   [
+    "Menlo",
+    1
+   ],
+   [
+    "Monaco",
+    2
+   ],
+   [
+    "Inconsolata|Inconsolata Mono",
+    2
+   ],
+   [
+    "DejaVu Sans Mono|DejaVu Mono|DejaVu",
+    2
+   ],
+   [
+    "Courier New|Courier",
+    1
+   ],
+   [
+    "Ubuntu Mono|Ubuntu",
+    2
+   ],
+   [
+    "Cascadia Code|Cascadia",
+    2
+   ],
+   [
+    "Cascadia Mono",
+    3
+   ],
+   [
+    "IBM Plex Mono|Plex Mono",
+    2
+   ],
+   [
+    "Iosevka|Iosevka Term",
+    3
+   ],
+   [
+    "Victor Mono",
+    3
+   ],
+   [
+    "Input Mono",
+    3
+   ],
+   [
+    "Monoid",
+    4
+   ],
+   [
+    "Operator Mono|Operator",
+    3
+   ],
+   [
+    "Dank Mono|Dank",
+    4
+   ],
+   [
+    "Roboto Mono",
+    2
+   ],
+   [
+    "Anonymous Pro",
+    3
+   ],
+   [
+    "Droid Sans Mono",
+    3
+   ],
+   [
+    "Liberation Mono",
+    4
+   ],
+   [
+    "Lucida Console",
+    3
+   ],
+   [
+    "Overpass Mono",
+    4
+   ],
+   [
+    "Space Mono",
+    3
+   ],
+   [
+    "PT Mono",
+    4
+   ],
+   [
+    "Cousine",
+    4
+   ],
+   [
+    "Noto Sans Mono",
+    4
+   ],
+   [
+    "Fantasque Sans Mono|Fantasque",
+    4
+   ],
+   [
+    "Hasklig|Hasklig Mono",
+    4
+   ],
+   [
+    "Recursive Mono|Recursive",
+    4
+   ],
+   [
+    "Commit Mono",
+    5
+   ],
+   [
+    "Berkeley Mono",
+    4
+   ],
+   [
+    "Lilex",
+    5
+   ],
+   [
+    "Geist Mono",
+    4
+   ],
+   [
+    "Martian Mono",
+    5
+   ],
+   [
+    "Mononoki",
+    5
+   ],
+   [
+    "Terminus|Terminus TTF",
+    4
+   ],
+   [
+    "Envy Code R|Envy Code",
+    5
+   ],
+   [
+    "Proggy Clean|Proggy",
+    4
+   ],
+   [
+    "Tamzen",
+    5
+   ],
+   [
+    "Cozette",
+    5
+   ],
+   [
+    "GohuFont|Gohu",
+    5
+   ],
+   [
+    "Andale Mono",
+    4
+   ],
+   [
+    "Lucida Sans Typewriter|Lucida Typewriter",
+    5
+   ],
+   [
+    "Bitstream Vera Sans Mono|Bitstream Vera|Vera Sans Mono",
+    4
+   ],
+   [
+    "Monofur",
+    5
+   ],
+   [
+    "Go Mono",
+    5
+   ],
+   [
+    "Oxygen Mono",
+    5
+   ],
+   [
+    "SF Mono|San Francisco Mono",
+    3
+   ],
+   [
+    "PragmataPro",
+    4
+   ],
+   [
+    "Hermit",
+    5
+   ],
+   [
+    "Mplus|M PLUS 1 Code",
+    5
+   ],
+   [
+    "Ricty",
+    5
+   ],
+   [
+    "Migu 1M|Migu",
+    5
+   ],
+   [
+    "Meslo|Meslo LG",
+    4
+   ],
+   [
+    "Sometype Mono",
+    5
+   ],
+   [
+    "Spline Sans Mono",
+    5
+   ],
+   [
+    "Red Hat Mono",
+    5
+   ],
+   [
+    "Azeret Mono",
+    5
+   ],
+   [
+    "Chivo Mono",
+    5
+   ],
+   [
+    "Lekton",
+    5
+   ],
+   [
+    "Comic Mono|Comic Code",
+    5
+   ],
+   [
+    "Intel One Mono|Intel Mono",
+    5
+   ],
+   [
+    "Atkinson Hyperlegible Mono|Atkinson Mono",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a Linux distribution",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Ubuntu",
+    1
+   ],
+   [
+    "Debian",
+    1
+   ],
+   [
+    "Fedora",
+    1
+   ],
+   [
+    "Arch Linux|Arch",
+    1
+   ],
+   [
+    "Linux Mint|Mint",
+    1
+   ],
+   [
+    "Red Hat Enterprise Linux|RHEL|Red Hat",
+    1
+   ],
+   [
+    "Raspberry Pi OS|Raspbian",
+    2
+   ],
+   [
+    "CentOS|Community Enterprise Operating System",
+    2
+   ],
+   [
+    "Gentoo",
+    2
+   ],
+   [
+    "openSUSE|SUSE",
+    2
+   ],
+   [
+    "Slackware",
+    2
+   ],
+   [
+    "Manjaro",
+    2
+   ],
+   [
+    "Pop!_OS|Pop",
+    2
+   ],
+   [
+    "elementary OS|Elementary",
+    2
+   ],
+   [
+    "Kali Linux|Kali",
+    2
+   ],
+   [
+    "Kubuntu",
+    3
+   ],
+   [
+    "Xubuntu",
+    3
+   ],
+   [
+    "Lubuntu",
+    3
+   ],
+   [
+    "MX Linux|MX",
+    3
+   ],
+   [
+    "Zorin OS|Zorin",
+    3
+   ],
+   [
+    "Parrot OS|Parrot",
+    3
+   ],
+   [
+    "Tails|The Amnesic Incognito Live System",
+    3
+   ],
+   [
+    "Qubes OS|Qubes",
+    3
+   ],
+   [
+    "NixOS|Nix",
+    3
+   ],
+   [
+    "Void Linux|Void",
+    3
+   ],
+   [
+    "Alpine Linux|Alpine",
+    3
+   ],
+   [
+    "Rocky Linux|Rocky",
+    3
+   ],
+   [
+    "AlmaLinux|Alma",
+    3
+   ],
+   [
+    "Puppy Linux|Puppy",
+    4
+   ],
+   [
+    "Knoppix",
+    4
+   ],
+   [
+    "Damn Small Linux|DSL",
+    4
+   ],
+   [
+    "Tiny Core Linux|TinyCore|TCL",
+    4
+   ],
+   [
+    "Slax",
+    4
+   ],
+   [
+    "Linux From Scratch|LFS",
+    4
+   ],
+   [
+    "Mageia",
+    4
+   ],
+   [
+    "PCLinuxOS|PCLOS",
+    4
+   ],
+   [
+    "Mandriva|Mandrake",
+    4
+   ],
+   [
+    "Linux Lite",
+    4
+   ],
+   [
+    "antiX",
+    4
+   ],
+   [
+    "Devuan",
+    4
+   ],
+   [
+    "Solus",
+    4
+   ],
+   [
+    "Clear Linux|Clear",
+    4
+   ],
+   [
+    "Oracle Linux|OL",
+    4
+   ],
+   [
+    "Amazon Linux|AL2",
+    4
+   ],
+   [
+    "BlackArch",
+    4
+   ],
+   [
+    "Deepin|Deepin Linux",
+    4
+   ],
+   [
+    "EndeavourOS|Endeavour",
+    4
+   ],
+   [
+    "Garuda Linux|Garuda",
+    4
+   ],
+   [
+    "OpenWrt",
+    4
+   ],
+   [
+    "Tizen",
+    4
+   ],
+   [
+    "Ubuntu MATE",
+    5
+   ],
+   [
+    "Edubuntu",
+    5
+   ],
+   [
+    "Trisquel",
+    5
+   ],
+   [
+    "OpenMandriva",
+    5
+   ],
+   [
+    "Hyperbola|Hyperbola GNU/Linux-libre",
+    5
+   ],
+   [
+    "GNU Guix System|Guix",
+    5
+   ],
+   [
+    "Bodhi Linux|Bodhi",
+    5
+   ],
+   [
+    "Sabayon",
+    5
+   ],
+   [
+    "Ark Linux|Ark",
+    5
+   ],
+   [
+    "Kanotix",
+    5
+   ],
+   [
+    "Sparky Linux|Sparky",
+    5
+   ],
+   [
+    "Q4OS",
+    5
+   ],
+   [
+    "Peppermint OS|Peppermint",
+    5
+   ],
+   [
+    "Artix Linux|Artix",
+    5
+   ],
+   [
+    "Salix",
+    5
+   ],
+   [
+    "Vector Linux|Vector",
+    5
+   ],
+   [
+    "CrunchBang Linux|CrunchBang",
+    5
+   ],
+   [
+    "BunsenLabs|Bunsen",
+    5
+   ],
+   [
+    "Whonix",
+    5
+   ],
+   [
+    "Subgraph OS|Subgraph",
+    5
+   ],
+   [
+    "Linux Mint Debian Edition|LMDE",
+    5
+   ],
+   [
+    "Ubuntu Budgie",
+    5
+   ],
+   [
+    "Fedora Silverblue|Silverblue",
+    5
+   ],
+   [
+    "Bazzite",
+    5
+   ],
+   [
+    "Universal Blue|uBlue",
+    5
+   ],
+   [
+    "Fedora CoreOS|CoreOS",
+    5
+   ],
+   [
+    "Flatcar Container Linux|Flatcar",
+    5
+   ],
+   [
+    "Talos Linux|Talos",
+    5
+   ],
+   [
+    "Photon OS|Photon",
+    5
+   ],
+   [
+    "Calculate Linux|Calculate",
+    5
+   ],
+   [
+    "Funtoo",
+    5
+   ],
+   [
+    "Exherbo",
+    5
+   ],
+   [
+    "Source Mage|Source Mage GNU/Linux",
+    5
+   ],
+   [
+    "KaOS",
+    5
+   ],
+   [
+    "ALT Linux|ALT",
+    5
+   ],
+   [
+    "ROSA Linux|ROSA",
+    5
+   ],
+   [
+    "Astra Linux|Astra",
+    5
+   ],
+   [
+    "openEuler",
+    5
+   ],
+   [
+    "Anolis OS|Anolis",
+    5
+   ],
+   [
+    "Ubuntu Kylin|Kylin",
+    5
+   ],
+   [
+    "Pardus",
+    5
+   ],
+   [
+    "Wind River Linux|Wind River",
+    5
+   ],
+   [
+    "Sailfish OS|Sailfish",
+    5
+   ],
+   [
+    "postmarketOS|pmOS",
+    5
+   ],
+   [
+    "Mobian",
+    5
+   ],
+   [
+    "Ubuntu Touch|UT",
+    5
+   ],
+   [
+    "webOS|OpenWebOS",
+    5
+   ],
+   [
+    "PureOS",
+    5
+   ],
+   [
+    "Dragora",
+    5
+   ],
+   [
+    "Parabola GNU/Linux-libre|Parabola",
+    5
+   ],
+   [
+    "GoboLinux|Gobo",
+    5
+   ],
+   [
+    "Zenwalk",
+    5
+   ],
+   [
+    "Lunar Linux|Lunar",
+    5
+   ],
+   [
+    "Porteus",
+    5
+   ],
+   [
+    "Nobara|Nobara Project",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a terminal emulator",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "GNOME Terminal",
+    1
+   ],
+   [
+    "Terminal.app|Terminal|Apple Terminal",
+    1
+   ],
+   [
+    "iTerm2|iTerm",
+    1
+   ],
+   [
+    "Konsole",
+    1
+   ],
+   [
+    "xterm",
+    1
+   ],
+   [
+    "Windows Terminal|wt",
+    2
+   ],
+   [
+    "kitty",
+    2
+   ],
+   [
+    "Alacritty",
+    2
+   ],
+   [
+    "WezTerm",
+    2
+   ],
+   [
+    "PuTTY",
+    2
+   ],
+   [
+    "Command Prompt|cmd|cmd.exe",
+    2
+   ],
+   [
+    "Hyper|Hyper.js",
+    3
+   ],
+   [
+    "Tilix",
+    3
+   ],
+   [
+    "Terminator",
+    3
+   ],
+   [
+    "Guake",
+    3
+   ],
+   [
+    "Yakuake",
+    3
+   ],
+   [
+    "ConEmu",
+    3
+   ],
+   [
+    "Cmder",
+    3
+   ],
+   [
+    "mintty",
+    3
+   ],
+   [
+    "Xfce Terminal|xfce4-terminal",
+    3
+   ],
+   [
+    "Ghostty",
+    3
+   ],
+   [
+    "Warp",
+    3
+   ],
+   [
+    "Foot|foot terminal",
+    4
+   ],
+   [
+    "st|simple terminal|suckless terminal",
+    4
+   ],
+   [
+    "LXTerminal",
+    4
+   ],
+   [
+    "MATE Terminal",
+    4
+   ],
+   [
+    "GNOME Console|kgx",
+    4
+   ],
+   [
+    "rxvt-unicode|urxvt",
+    4
+   ],
+   [
+    "rxvt",
+    4
+   ],
+   [
+    "Termius",
+    4
+   ],
+   [
+    "SecureCRT",
+    4
+   ],
+   [
+    "MobaXterm|Moba",
+    4
+   ],
+   [
+    "xterm.js",
+    4
+   ],
+   [
+    "Eterm",
+    5
+   ],
+   [
+    "aterm",
+    5
+   ],
+   [
+    "Black Box",
+    5
+   ],
+   [
+    "Contour",
+    5
+   ],
+   [
+    "Extraterm",
+    5
+   ],
+   [
+    "Terminology",
+    5
+   ],
+   [
+    "Sakura",
+    5
+   ],
+   [
+    "ROXTerm",
+    5
+   ],
+   [
+    "QTerminal",
+    5
+   ],
+   [
+    "Cool Retro Term",
+    5
+   ],
+   [
+    "Zutty",
+    5
+   ],
+   [
+    "Tilda",
+    5
+   ],
+   [
+    "Fluent Terminal",
+    5
+   ],
+   [
+    "Wave Terminal|Wave",
+    5
+   ],
+   [
+    "Royal TSX",
+    5
+   ],
+   [
+    "Cygwin Terminal",
+    5
+   ],
+   [
+    "Tabby",
+    5
+   ],
+   [
+    "Rio|Rio Terminal",
+    5
+   ],
+   [
+    "LilyTerm",
+    5
+   ],
+   [
+    "electerm",
+    5
+   ],
+   [
+    "Terminus",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a window manager or desktop environment",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "GNOME|GNOME Shell",
+    1
+   ],
+   [
+    "KDE Plasma|Plasma|KDE",
+    1
+   ],
+   [
+    "Xfce|Xfce4",
+    2
+   ],
+   [
+    "Cinnamon",
+    2
+   ],
+   [
+    "MATE",
+    2
+   ],
+   [
+    "Budgie|Budgie Desktop",
+    2
+   ],
+   [
+    "Unity|Unity Desktop",
+    2
+   ],
+   [
+    "Sway|SwayWM",
+    2
+   ],
+   [
+    "i3|i3wm|i3-gaps",
+    2
+   ],
+   [
+    "Windows Explorer|Explorer|Windows shell",
+    3
+   ],
+   [
+    "LXQt",
+    3
+   ],
+   [
+    "LXDE",
+    3
+   ],
+   [
+    "Pantheon",
+    3
+   ],
+   [
+    "Enlightenment|E17|E16",
+    3
+   ],
+   [
+    "awesome|AwesomeWM",
+    3
+   ],
+   [
+    "bspwm",
+    3
+   ],
+   [
+    "dwm|Dynamic Window Manager",
+    3
+   ],
+   [
+    "xmonad",
+    3
+   ],
+   [
+    "Openbox",
+    3
+   ],
+   [
+    "KWin|KDE window manager",
+    3
+   ],
+   [
+    "Hyprland",
+    3
+   ],
+   [
+    "Fluxbox",
+    4
+   ],
+   [
+    "Blackbox",
+    4
+   ],
+   [
+    "Window Maker|wmaker",
+    4
+   ],
+   [
+    "FVWM|FVWM2",
+    4
+   ],
+   [
+    "Qtile",
+    4
+   ],
+   [
+    "Niri",
+    4
+   ],
+   [
+    "COSMIC|System76 Cosmic",
+    4
+   ],
+   [
+    "Motif|Motif Window Manager|mwm",
+    4
+   ],
+   [
+    "CDE|Common Desktop Environment",
+    4
+   ],
+   [
+    "IceWM",
+    4
+   ],
+   [
+    "Metacity",
+    4
+   ],
+   [
+    "Mutter",
+    4
+   ],
+   [
+    "Compiz",
+    4
+   ],
+   [
+    "Deepin|Deepin Desktop Environment|DDE",
+    4
+   ],
+   [
+    "GNOME Flashback|Flashback",
+    4
+   ],
+   [
+    "Amiga Workbench|Workbench",
+    4
+   ],
+   [
+    "macOS Aqua|Aqua|Quartz",
+    4
+   ],
+   [
+    "NeXTSTEP|NeXT",
+    4
+   ],
+   [
+    "Razor-qt|razor",
+    5
+   ],
+   [
+    "Trinity|Trinity Desktop Environment|TDE",
+    5
+   ],
+   [
+    "Moksha",
+    5
+   ],
+   [
+    "Lumina",
+    5
+   ],
+   [
+    "Liri",
+    5
+   ],
+   [
+    "Maui|Maui Shell",
+    5
+   ],
+   [
+    "Sugar|Sugar Learning Platform",
+    5
+   ],
+   [
+    "Phosh|Phone Shell",
+    5
+   ],
+   [
+    "Plan 9 rio|rio",
+    5
+   ],
+   [
+    "twm|Tab Window Manager",
+    5
+   ],
+   [
+    "Ratpoison",
+    5
+   ],
+   [
+    "herbstluftwm|herbstluft",
+    5
+   ],
+   [
+    "River",
+    5
+   ],
+   [
+    "Wayfire",
+    5
+   ],
+   [
+    "labwc",
+    5
+   ],
+   [
+    "Hikari",
+    5
+   ],
+   [
+    "AfterStep",
+    5
+   ],
+   [
+    "JWM|Joe's Window Manager",
+    5
+   ],
+   [
+    "Pekwm",
+    5
+   ],
+   [
+    "spectrwm",
+    5
+   ],
+   [
+    "StumpWM|Stump",
+    5
+   ],
+   [
+    "Notion WM|Ion|ion3",
+    5
+   ],
+   [
+    "wmii",
+    5
+   ],
+   [
+    "subtle",
+    5
+   ],
+   [
+    "EXWM|Emacs X Window Manager",
+    5
+   ],
+   [
+    "Sawfish",
+    5
+   ],
+   [
+    "Marco",
+    5
+   ],
+   [
+    "Muffin",
+    5
+   ],
+   [
+    "dwl",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a mobile app framework",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "React Native|RN",
+    1
+   ],
+   [
+    "Flutter",
+    1
+   ],
+   [
+    "Xamarin",
+    2
+   ],
+   [
+    ".NET MAUI|MAUI",
+    2
+   ],
+   [
+    "Ionic|Ionic Framework",
+    2
+   ],
+   [
+    "Apache Cordova|Cordova",
+    2
+   ],
+   [
+    "PhoneGap",
+    2
+   ],
+   [
+    "Jetpack Compose|Compose",
+    2
+   ],
+   [
+    "Expo",
+    2
+   ],
+   [
+    "Titanium|Appcelerator Titanium|Appcelerator",
+    3
+   ],
+   [
+    "NativeScript|NS",
+    3
+   ],
+   [
+    "Kotlin Multiplatform|KMP|KMM",
+    3
+   ],
+   [
+    "Compose Multiplatform|CMP",
+    3
+   ],
+   [
+    "Qt|Qt Quick",
+    3
+   ],
+   [
+    "Capacitor|Ionic Capacitor",
+    3
+   ],
+   [
+    "SwiftUI",
+    3
+   ],
+   [
+    "UIKit",
+    3
+   ],
+   [
+    "Android SDK",
+    3
+   ],
+   [
+    "Xamarin.Forms",
+    3
+   ],
+   [
+    "Unity",
+    3
+   ],
+   [
+    "Framework7",
+    4
+   ],
+   [
+    "Kivy",
+    4
+   ],
+   [
+    "BeeWare|Toga",
+    4
+   ],
+   [
+    "Solar2D|Corona SDK|Corona",
+    4
+   ],
+   [
+    "Quasar",
+    4
+   ],
+   [
+    "Tauri",
+    4
+   ],
+   [
+    "Cocos2d-x|Cocos2d",
+    4
+   ],
+   [
+    "Uno Platform|Uno",
+    4
+   ],
+   [
+    "Avalonia",
+    4
+   ],
+   [
+    "Delphi FireMonkey|FireMonkey|FMX",
+    4
+   ],
+   [
+    "Flet",
+    4
+   ],
+   [
+    "OutSystems",
+    4
+   ],
+   [
+    "Mendix",
+    4
+   ],
+   [
+    "Thunkable",
+    4
+   ],
+   [
+    "Adalo",
+    4
+   ],
+   [
+    "Cocoa Touch|Cocoa",
+    4
+   ],
+   [
+    "Onsen UI|Onsen",
+    5
+   ],
+   [
+    "Sencha Touch",
+    5
+   ],
+   [
+    "Lynx",
+    5
+   ],
+   [
+    "Marmalade SDK|Marmalade",
+    5
+   ],
+   [
+    "Gideros",
+    5
+   ],
+   [
+    "Monaca",
+    5
+   ],
+   [
+    "Intel XDK|XDK",
+    5
+   ],
+   [
+    "Weex|Apache Weex",
+    5
+   ],
+   [
+    "Gluon|Gluon Mobile",
+    5
+   ],
+   [
+    "Codename One",
+    5
+   ],
+   [
+    "Basic4android|B4A",
+    5
+   ],
+   [
+    "Chaquopy",
+    5
+   ],
+   [
+    "Kony|Kony Platform",
+    5
+   ],
+   [
+    "AppGyver|Siemens AppGyver",
+    5
+   ]
+  ]
+ }
+]

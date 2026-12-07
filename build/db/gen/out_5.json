@@ -1,0 +1,2878 @@
+[
+ {
+  "q": "Name an operating system",
+  "a": [
+   [
+    "Windows|Microsoft Windows|Win",
+    1
+   ],
+   [
+    "macOS|Mac OS X|OS X|Mac",
+    1
+   ],
+   [
+    "Linux|GNU/Linux|Linux kernel",
+    1
+   ],
+   [
+    "Android|Google Android",
+    1
+   ],
+   [
+    "iOS|iPhone OS",
+    1
+   ],
+   [
+    "iPadOS|iPad OS",
+    2
+   ],
+   [
+    "Ubuntu|Ubuntu Linux",
+    1
+   ],
+   [
+    "Debian|Debian GNU/Linux|Debian Linux",
+    2
+   ],
+   [
+    "Fedora|Fedora Linux",
+    2
+   ],
+   [
+    "Red Hat Enterprise Linux|RHEL|Red Hat Linux",
+    2
+   ],
+   [
+    "Red Hat Linux|Red Hat",
+    3
+   ],
+   [
+    "CentOS|CentOS Linux",
+    2
+   ],
+   [
+    "Arch Linux|Arch|ArchLinux",
+    2
+   ],
+   [
+    "Gentoo|Gentoo Linux",
+    3
+   ],
+   [
+    "Slackware|Slackware Linux",
+    3
+   ],
+   [
+    "openSUSE|OpenSUSE|SUSE Linux",
+    2
+   ],
+   [
+    "SUSE Linux Enterprise|SLES|SUSE Linux Enterprise Server",
+    3
+   ],
+   [
+    "SuSE Linux|SuSE",
+    3
+   ],
+   [
+    "Linux Mint|Mint",
+    2
+   ],
+   [
+    "Kali Linux|Kali",
+    2
+   ],
+   [
+    "Pop!_OS|Pop OS|PopOS",
+    3
+   ],
+   [
+    "elementary OS|Elementary OS|Elementary",
+    3
+   ],
+   [
+    "Manjaro|Manjaro Linux",
+    3
+   ],
+   [
+    "NixOS|Nix OS|Nix",
+    3
+   ],
+   [
+    "Void Linux|Void",
+    4
+   ],
+   [
+    "Alpine Linux|Alpine",
+    3
+   ],
+   [
+    "Rocky Linux|Rocky",
+    3
+   ],
+   [
+    "AlmaLinux|Alma Linux",
+    3
+   ],
+   [
+    "Oracle Linux|OL",
+    4
+   ],
+   [
+    "Amazon Linux|Amazon Linux 2023|AL2023",
+    3
+   ],
+   [
+    "Chrome OS|ChromeOS|Chromium OS",
+    2
+   ],
+   [
+    "Chrome OS Flex|ChromeOS Flex",
+    4
+   ],
+   [
+    "MS-DOS|MS DOS|DOS|PC-DOS",
+    2
+   ],
+   [
+    "PC DOS|IBM PC DOS",
+    4
+   ],
+   [
+    "FreeDOS|FreeDOS OS",
+    4
+   ],
+   [
+    "DR-DOS|DR DOS|Novell DOS",
+    5
+   ],
+   [
+    "OS/2|OS2|IBM OS/2",
+    3
+   ],
+   [
+    "OS/2 Warp|Warp|IBM OS/2 Warp",
+    4
+   ],
+   [
+    "Solaris|Oracle Solaris|SunOS|Sun Solaris",
+    2
+   ],
+   [
+    "illumos|Illumos",
+    4
+   ],
+   [
+    "OpenIndiana|Open Indiana",
+    5
+   ],
+   [
+    "FreeBSD|Free BSD",
+    2
+   ],
+   [
+    "OpenBSD|Open BSD",
+    3
+   ],
+   [
+    "NetBSD|Net BSD",
+    3
+   ],
+   [
+    "DragonFly BSD|DragonFlyBSD|DragonFly",
+    4
+   ],
+   [
+    "MINIX|Minix|MINIX 3",
+    3
+   ],
+   [
+    "Plan 9|Plan 9 from Bell Labs|Plan Nine",
+    3
+   ],
+   [
+    "Inferno|Inferno OS|Inferno from Bell Labs",
+    5
+   ],
+   [
+    "Unix|UNIX|Unix System",
+    2
+   ],
+   [
+    "Multics|MULTICS|Multiplexed Information and Computing Service",
+    4
+   ],
+   [
+    "Xenix|XENIX|Microsoft Xenix",
+    5
+   ],
+   [
+    "BSD|Berkeley Software Distribution|Berkeley Unix",
+    3
+   ],
+   [
+    "Haiku|Haiku OS|BeOS successor",
+    3
+   ],
+   [
+    "ReactOS|React OS",
+    4
+   ],
+   [
+    "AmigaOS|Amiga OS|AmigaDOS",
+    3
+   ],
+   [
+    "AROS|Amiga Research Operating System|AROS Research Operating System",
+    5
+   ],
+   [
+    "TempleOS|Temple OS|Holy OS",
+    4
+   ],
+   [
+    "RISC OS|RISCOS|Risc OS",
+    4
+   ],
+   [
+    "BeOS|Be OS|Be Operating System",
+    3
+   ],
+   [
+    "QNX|QNX Neutrino|QNX Software Systems",
+    3
+   ],
+   [
+    "VxWorks|Wind River VxWorks",
+    3
+   ],
+   [
+    "FreeRTOS|Free RTOS",
+    3
+   ],
+   [
+    "Zephyr|Zephyr RTOS|Zephyr Project",
+    3
+   ],
+   [
+    "RTEMS|Real-Time Executive for Multiprocessor Systems",
+    5
+   ],
+   [
+    "Contiki|Contiki OS|Contiki-NG",
+    4
+   ],
+   [
+    "RIOT|RIOT OS|RIOT-OS",
+    4
+   ],
+   [
+    "Symbian|Symbian OS|Symbian OS",
+    3
+   ],
+   [
+    "Windows Phone|Windows Phone OS|Windows Mobile",
+    3
+   ],
+   [
+    "Windows 95|Win95|Windows '95",
+    2
+   ],
+   [
+    "Windows 98|Win98|Windows '98",
+    2
+   ],
+   [
+    "Windows Me|Windows ME|Windows Millennium Edition",
+    3
+   ],
+   [
+    "Windows 2000|Win2000|Windows 2000 Professional",
+    3
+   ],
+   [
+    "Windows 3.1|Windows 3.11|Win 3.1",
+    3
+   ],
+   [
+    "Windows NT|NT",
+    3
+   ],
+   [
+    "Windows XP|XP|Windows eXPerience",
+    2
+   ],
+   [
+    "Windows Vista|Vista",
+    2
+   ],
+   [
+    "Windows 7|Win7",
+    2
+   ],
+   [
+    "Windows 8|Windows 8.1|Win8",
+    2
+   ],
+   [
+    "Windows 10|Win10",
+    2
+   ],
+   [
+    "Windows 11|Win11",
+    2
+   ],
+   [
+    "Windows Server|Windows Server 2022|Windows Server 2025",
+    2
+   ],
+   [
+    "Windows RT|Windows RT OS",
+    4
+   ],
+   [
+    "Windows CE|WinCE|Windows Embedded CE",
+    4
+   ],
+   [
+    "Palm OS|PalmOS|Palm Operating System",
+    3
+   ],
+   [
+    "webOS|HP webOS|Palm webOS|LuneOS",
+    3
+   ],
+   [
+    "Tizen|Samsung Tizen",
+    3
+   ],
+   [
+    "KaiOS|Kai OS",
+    4
+   ],
+   [
+    "Sailfish OS|Sailfish|SailfishOS",
+    4
+   ],
+   [
+    "Firefox OS|Boot to Gecko|B2G",
+    4
+   ],
+   [
+    "Ubuntu Touch|UBports Ubuntu Touch",
+    4
+   ],
+   [
+    "HarmonyOS|Harmony OS|Huawei HarmonyOS",
+    3
+   ],
+   [
+    "OpenHarmony|Open Harmony",
+    4
+   ],
+   [
+    "Fuchsia|Google Fuchsia",
+    3
+   ],
+   [
+    "Redox|Redox OS",
+    4
+   ],
+   [
+    "SerenityOS|Serenity OS",
+    4
+   ],
+   [
+    "GNU Hurd|Hurd|GNU/Hurd",
+    4
+   ],
+   [
+    "GNU|GNU Operating System",
+    3
+   ],
+   [
+    "Genode|Genode OS Framework",
+    5
+   ],
+   [
+    "seL4|seL4 microkernel",
+    4
+   ],
+   [
+    "L4|L4 microkernel|L4 family",
+    5
+   ],
+   [
+    "Mach|Mach kernel|CMU Mach",
+    4
+   ],
+   [
+    "Lisp Machine|LISP Machine|Lisp Machine OS",
+    5
+   ],
+   [
+    "Oberon|Oberon System|Oberon OS",
+    5
+   ],
+   [
+    "Pick|Pick operating system|Pick OS|Pick System",
+    5
+   ],
+   [
+    "OpenVMS|VMS|VAX/VMS|OpenVMS on VAX",
+    3
+   ],
+   [
+    "RSTS/E|RSTS",
+    5
+   ],
+   [
+    "TOPS-10|TOPS 10",
+    5
+   ],
+   [
+    "TOPS-20|TOPS 20",
+    5
+   ],
+   [
+    "RT-11|RT11",
+    5
+   ],
+   [
+    "RSX-11M|RSX-11|RSX",
+    5
+   ],
+   [
+    "CP/M|CPM|CP/M-80|CP/M 2.2",
+    3
+   ],
+   [
+    "MP/M|MPM",
+    5
+   ],
+   [
+    "Concurrent CP/M|Concurrent CP/M-86",
+    5
+   ],
+   [
+    "CP/M-86|CPM-86",
+    5
+   ],
+   [
+    "OS/360|OS 360|IBM OS/360",
+    4
+   ],
+   [
+    "DOS/360|DOS 360",
+    5
+   ],
+   [
+    "MVS|OS/390|Multiple Virtual Storage",
+    3
+   ],
+   [
+    "z/OS|zOS|IBM z/OS",
+    3
+   ],
+   [
+    "z/VM|zVM|VM/370",
+    4
+   ],
+   [
+    "VM/CMS|CMS|Conversational Monitor System",
+    4
+   ],
+   [
+    "TENEX|TENEX OS",
+    5
+   ],
+   [
+    "UNIVAC EXEC 8|EXEC 8|UNIVAC Exec 8",
+    5
+   ],
+   [
+    "Atlas Supervisor|Atlas Supervisor OS",
+    5
+   ],
+   [
+    "THE multiprogramming system|THE system|T.H.E. system",
+    5
+   ],
+   [
+    "RC 4000|RC4000",
+    5
+   ],
+   [
+    "Hydra|Hydra OS|C.mmp Hydra",
+    5
+   ],
+   [
+    "Unix System V|System V|SysV|UNIX System V",
+    3
+   ],
+   [
+    "System III|Unix System III",
+    5
+   ],
+   [
+    "Version 7 Unix|V7 Unix|Unix Version 7",
+    4
+   ],
+   [
+    "Research Unix|Bell Labs Unix",
+    4
+   ],
+   [
+    "SunOS|Sun OS",
+    3
+   ],
+   [
+    "Ultrix|DEC Ultrix",
+    4
+   ],
+   [
+    "IRIX|SGI IRIX|Silicon Graphics IRIX",
+    3
+   ],
+   [
+    "HP-UX|HPUX|HP UX",
+    3
+   ],
+   [
+    "AIX|IBM AIX|Advanced Interactive eXecutive",
+    3
+   ],
+   [
+    "Tru64 UNIX|Tru64|Digital UNIX|OSF/1",
+    4
+   ],
+   [
+    "NeXTSTEP|NeXTStep|NEXTSTEP",
+    3
+   ],
+   [
+    "OPENSTEP|OpenStep",
+    4
+   ],
+   [
+    "Mac OS 9|Mac OS IX|Mac OS 9.2",
+    3
+   ],
+   [
+    "Mac OS 8|Mac OS VIII",
+    4
+   ],
+   [
+    "System 7|Mac System 7",
+    4
+   ],
+   [
+    "System 6|Mac System 6",
+    5
+   ],
+   [
+    "Classic Mac OS|Mac OS Classic|Mac OS 7",
+    3
+   ],
+   [
+    "Cheetah|Mac OS X 10.0|Mac OS X Cheetah",
+    4
+   ],
+   [
+    "Puma|Mac OS X 10.1|Mac OS X Puma",
+    4
+   ],
+   [
+    "Jaguar|Mac OS X 10.2|Mac OS X Jaguar",
+    3
+   ],
+   [
+    "Panther|Mac OS X 10.3|Mac OS X Panther",
+    3
+   ],
+   [
+    "Tiger|Mac OS X 10.4|Mac OS X Tiger",
+    2
+   ],
+   [
+    "Leopard|Mac OS X 10.5|Mac OS X Leopard",
+    2
+   ],
+   [
+    "Snow Leopard|Mac OS X 10.6|Mac OS X Snow Leopard",
+    2
+   ],
+   [
+    "Lion|Mac OS X 10.7|OS X Lion",
+    2
+   ],
+   [
+    "Mountain Lion|OS X Mountain Lion|OS X 10.8",
+    3
+   ],
+   [
+    "Mavericks|OS X Mavericks|OS X 10.9",
+    2
+   ],
+   [
+    "Yosemite|OS X Yosemite|OS X 10.10",
+    3
+   ],
+   [
+    "El Capitan|OS X El Capitan|OS X 10.11",
+    3
+   ],
+   [
+    "Sierra|macOS Sierra|MacOS 10.12",
+    3
+   ],
+   [
+    "High Sierra|macOS High Sierra",
+    3
+   ],
+   [
+    "Mojave|macOS Mojave",
+    2
+   ],
+   [
+    "Catalina|macOS Catalina",
+    2
+   ],
+   [
+    "Big Sur|macOS Big Sur",
+    2
+   ],
+   [
+    "Monterey|macOS Monterey",
+    2
+   ],
+   [
+    "Ventura|macOS Ventura",
+    2
+   ],
+   [
+    "Sonoma|macOS Sonoma",
+    2
+   ],
+   [
+    "Sequoia|macOS Sequoia",
+    2
+   ],
+   [
+    "Tahoe|macOS Tahoe",
+    2
+   ],
+   [
+    "Android Cupcake|Cupcake|Android 1.5",
+    3
+   ],
+   [
+    "Android Donut|Donut|Android 1.6",
+    3
+   ],
+   [
+    "Android Eclair|Eclair|Android 2.0",
+    3
+   ],
+   [
+    "Android Froyo|Froyo|Android 2.2",
+    3
+   ],
+   [
+    "Android Gingerbread|Gingerbread|Android 2.3",
+    2
+   ],
+   [
+    "Android Honeycomb|Honeycomb|Android 3.0",
+    3
+   ],
+   [
+    "Android Ice Cream Sandwich|Ice Cream Sandwich|Android 4.0",
+    2
+   ],
+   [
+    "Android Jelly Bean|Jelly Bean|Android 4.1",
+    2
+   ],
+   [
+    "Android KitKat|KitKat|Android 4.4",
+    2
+   ],
+   [
+    "Android Lollipop|Lollipop|Android 5.0",
+    2
+   ],
+   [
+    "Android Marshmallow|Marshmallow|Android 6.0",
+    2
+   ],
+   [
+    "Android Nougat|Nougat|Android 7.0",
+    2
+   ],
+   [
+    "Android Oreo|Oreo|Android 8.0",
+    2
+   ],
+   [
+    "Android Pie|Pie|Android 9",
+    2
+   ],
+   [
+    "Android 10|Android Q",
+    2
+   ],
+   [
+    "Wear OS|Android Wear|Google Wear OS",
+    3
+   ],
+   [
+    "Android TV|Google TV|AndroidTV",
+    3
+   ],
+   [
+    "Android Things|Google Android Things",
+    4
+   ],
+   [
+    "Fire OS|FireOS|Amazon Fire OS",
+    3
+   ],
+   [
+    "BlackBerry OS|BlackBerry|BB OS",
+    3
+   ],
+   [
+    "BlackBerry 10|BB10|BlackBerry OS 10",
+    3
+   ],
+   [
+    "MeeGo|Meego|Moblin MeeGo",
+    4
+   ],
+   [
+    "Maemo|Nokia Maemo",
+    4
+   ],
+   [
+    "Moblin|Moblin Linux",
+    5
+   ],
+   [
+    "LiteOS|Huawei LiteOS",
+    5
+   ],
+   [
+    "Ubuntu Phone|Ubuntu Mobile",
+    4
+   ],
+   [
+    "Bada|Samsung Bada",
+    4
+   ],
+   [
+    "Newton OS|Newton|Apple Newton OS",
+    4
+   ],
+   [
+    "GEOS|GEOS OS|Geoworks GEOS",
+    5
+   ],
+   [
+    "GEM|GEM Desktop|Graphics Environment Manager",
+    4
+   ],
+   [
+    "iPhone OS 1|iPhone OS 2",
+    4
+   ],
+   [
+    "watchOS|Apple watchOS",
+    3
+   ],
+   [
+    "tvOS|Apple tvOS",
+    3
+   ],
+   [
+    "visionOS|Apple visionOS",
+    3
+   ],
+   [
+    "HomePod OS|audioOS",
+    5
+   ],
+   [
+    "Ubuntu Server|Ubuntu Server Edition",
+    3
+   ],
+   [
+    "Ubuntu Core|Snappy Ubuntu Core",
+    4
+   ],
+   [
+    "Lubuntu|Lightweight Ubuntu",
+    3
+   ],
+   [
+    "Xubuntu|Xfce Ubuntu",
+    3
+   ],
+   [
+    "Kubuntu|KDE Ubuntu",
+    3
+   ],
+   [
+    "Ubuntu MATE|MATE Ubuntu",
+    3
+   ],
+   [
+    "Zorin OS|Zorin",
+    3
+   ],
+   [
+    "Deepin|Deepin Linux|Deepin OS",
+    3
+   ],
+   [
+    "Linux Lite|LinuxLite",
+    4
+   ],
+   [
+    "MX Linux|MX",
+    3
+   ],
+   [
+    "Solus|Solus OS|Solus Linux",
+    4
+   ],
+   [
+    "Clear Linux|Intel Clear Linux",
+    4
+   ],
+   [
+    "Qubes OS|Qubes|QubesOS",
+    3
+   ],
+   [
+    "Tails|The Amnesic Incognito Live System|TAILS",
+    3
+   ],
+   [
+    "Whonix|Whonix OS",
+    4
+   ],
+   [
+    "Parrot OS|Parrot Security OS|Parrot",
+    3
+   ],
+   [
+    "BlackArch|BlackArch Linux",
+    4
+   ],
+   [
+    "Raspberry Pi OS|Raspbian|Raspberry Pi OS Lite",
+    3
+   ],
+   [
+    "CoreOS|Container Linux",
+    3
+   ],
+   [
+    "Flatcar Linux|Flatcar|Flatcar Container Linux",
+    4
+   ],
+   [
+    "Talos Linux|Talos",
+    4
+   ],
+   [
+    "Bottlerocket|Bottlerocket OS",
+    4
+   ],
+   [
+    "Photon OS|VMware Photon OS|Photon",
+    4
+   ],
+   [
+    "Mageia|Mandriva Mageia",
+    4
+   ],
+   [
+    "Mandriva Linux|Mandriva|Mandrake Linux|Mandrake",
+    3
+   ],
+   [
+    "PCLinuxOS|PCLOS",
+    4
+   ],
+   [
+    "Sabayon Linux|Sabayon",
+    5
+   ],
+   [
+    "GoboLinux|Gobo Linux",
+    5
+   ],
+   [
+    "Linux From Scratch|LFS",
+    4
+   ],
+   [
+    "OpenWrt|Open Wrt",
+    3
+   ],
+   [
+    "DD-WRT|DDWRT",
+    4
+   ],
+   [
+    "pfSense|pfSense CE",
+    3
+   ],
+   [
+    "OPNsense|OPNSense",
+    3
+   ],
+   [
+    "VyOS|Vyatta",
+    4
+   ],
+   [
+    "EndeavourOS|Endeavour OS|Endeavour",
+    4
+   ],
+   [
+    "Garuda Linux|Garuda",
+    4
+   ],
+   [
+    "Bodhi Linux|Bodhi",
+    5
+   ],
+   [
+    "CrunchBang Linux|CrunchBang|CrunchBang++",
+    4
+   ],
+   [
+    "Peppermint OS|Peppermint",
+    5
+   ],
+   [
+    "Puppy Linux|Puppy",
+    4
+   ],
+   [
+    "Tiny Core Linux|TinyCore Linux|Tiny Core",
+    4
+   ],
+   [
+    "Damn Small Linux|DSL|Damn Small",
+    4
+   ],
+   [
+    "Knoppix|KNOPPIX",
+    3
+   ],
+   [
+    "Turbolinux|Turbo Linux",
+    5
+   ],
+   [
+    "Yellow Dog Linux|YDL",
+    5
+   ],
+   [
+    "Corel Linux|Corel LINUX",
+    5
+   ],
+   [
+    "Caldera OpenLinux|OpenLinux|Caldera",
+    5
+   ],
+   [
+    "Lakka|Lakka OS",
+    5
+   ],
+   [
+    "RetroPie|Retro Pie",
+    4
+   ],
+   [
+    "Batocera|Batocera Linux",
+    5
+   ],
+   [
+    "SteamOS|Steam OS|Valve SteamOS",
+    3
+   ],
+   [
+    "Devuan|Devuan GNU/Linux",
+    4
+   ],
+   [
+    "Trisquel|Trisquel GNU/Linux",
+    4
+   ],
+   [
+    "Parabola|Parabola GNU/Linux-libre",
+    5
+   ],
+   [
+    "Hyperbola|Hyperbola GNU/Linux-libre",
+    5
+   ],
+   [
+    "GNU Guix|Guix|Guix System",
+    4
+   ],
+   [
+    "Mer|Mer Project",
+    5
+   ],
+   [
+    "OpenMandriva|OpenMandriva Lx",
+    5
+   ],
+   [
+    "Devuan Linux|Devuan Project",
+    5
+   ],
+   [
+    "Singularity|Singularity OS|Microsoft Singularity",
+    4
+   ],
+   [
+    "Barrelfish|Barrelfish OS",
+    5
+   ],
+   [
+    "Helios|Helios OS",
+    5
+   ],
+   [
+    "Xv6|xv6|MIT xv6",
+    3
+   ],
+   [
+    "Pintos|Pintos OS",
+    4
+   ],
+   [
+    "OS/161|OS161",
+    5
+   ],
+   [
+    "Nachos|NACHOS",
+    5
+   ],
+   [
+    "Akaros|Akaros OS",
+    5
+   ],
+   [
+    "Lites|Lites OS",
+    5
+   ],
+   [
+    "Cosmos|Cosmos OS|CosmOS",
+    5
+   ],
+   [
+    "Theseus|Theseus OS",
+    5
+   ],
+   [
+    "Tock|Tock OS|TockOS",
+    4
+   ],
+   [
+    "Hubris|Hubris OS",
+    5
+   ],
+   [
+    "Asterinas|Asterinas OS",
+    5
+   ],
+   [
+    "Hermit|HermitOS|RustyHermit",
+    5
+   ],
+   [
+    "Unikraft|Unikraft OS",
+    4
+   ],
+   [
+    "OSv|OSv unikernel",
+    4
+   ],
+   [
+    "MirageOS|Mirage OS|Mirage",
+    4
+   ],
+   [
+    "Nanos|Nanos unikernel",
+    5
+   ],
+   [
+    "IncludeOS|Include OS",
+    5
+   ],
+   [
+    "Phantom OS|PhantomOS",
+    5
+   ],
+   [
+    "Lilith|Lilith OS",
+    5
+   ],
+   [
+    "Pilot|Xerox Pilot|Pilot OS",
+    5
+   ],
+   [
+    "TinyOS|Tiny OS|TinyOS",
+    4
+   ],
+   [
+    "Nano-RK|NanoRK",
+    5
+   ],
+   [
+    "Azure RTOS|ThreadX|Microsoft ThreadX|Eclipse ThreadX",
+    4
+   ],
+   [
+    "Mbed OS|Arm Mbed OS|Mbed",
+    4
+   ],
+   [
+    "Nucleus RTOS|Nucleus PLUS|Nucleus",
+    4
+   ],
+   [
+    "embOS|Segger embOS",
+    5
+   ],
+   [
+    "uC/OS|MicroC/OS|µC/OS|uC/OS-II|Micrium OS",
+    4
+   ],
+   [
+    "eCos|eCos RTOS",
+    4
+   ],
+   [
+    "Apache NuttX|NuttX|Nuttx",
+    4
+   ],
+   [
+    "Ariel OS|ArielOS",
+    5
+   ],
+   [
+    "Apache Mynewt|Mynewt|MyNewt",
+    5
+   ],
+   [
+    "MS-DOS 6|MS-DOS 6.22|MS DOS 6.22",
+    4
+   ],
+   [
+    "Windows 3.0|Windows 3",
+    3
+   ],
+   [
+    "Windows for Workgroups|Windows 3.11 for Workgroups|WfW",
+    4
+   ],
+   [
+    "Windows Embedded|Windows Embedded Standard|Windows XP Embedded",
+    4
+   ],
+   [
+    "Windows 1.0|Windows 1|Windows One",
+    4
+   ],
+   [
+    "Windows 2.0|Windows 2",
+    5
+   ],
+   [
+    "Windows NT 3.1|Windows NT 3.5|NT 3.1",
+    5
+   ],
+   [
+    "Windows Home Server|WHS",
+    4
+   ],
+   [
+    "Windows Mobile 6|Windows Mobile 6.5",
+    4
+   ],
+   [
+    "Windows Phone 7|WP7",
+    4
+   ],
+   [
+    "Windows Phone 8|WP8",
+    4
+   ],
+   [
+    "Windows Phone 8.1|WP8.1",
+    4
+   ],
+   [
+    "Windows Mobile 5|Windows Mobile Pocket PC",
+    5
+   ],
+   [
+    "Windows 2.1|Windows 2.11",
+    5
+   ],
+   [
+    "Windows 9x|Win9x|Windows 9X",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Name a CI/CD tool or pipeline",
+  "a": [
+   [
+    "Jenkins|Jenkins CI|Hudson successor",
+    1
+   ],
+   [
+    "GitHub Actions|GH Actions|GHA",
+    1
+   ],
+   [
+    "GitLab CI|GitLab CI/CD|GitLab Pipelines",
+    1
+   ],
+   [
+    "CircleCI|Circle CI|CircleCI Cloud",
+    1
+   ],
+   [
+    "Travis CI|Travis|Travis-CI",
+    1
+   ],
+   [
+    "Bamboo|Atlassian Bamboo|Bamboo CI",
+    2
+   ],
+   [
+    "TeamCity|JetBrains TeamCity|Team City",
+    2
+   ],
+   [
+    "Azure Pipelines|Azure DevOps Pipelines|ADO Pipelines|Azure DevOps",
+    2
+   ],
+   [
+    "AWS CodePipeline|CodePipeline|AWS Code Pipeline",
+    2
+   ],
+   [
+    "AWS CodeBuild|CodeBuild|AWS Code Build",
+    2
+   ],
+   [
+    "AWS CodeDeploy|CodeDeploy|AWS Code Deploy",
+    2
+   ],
+   [
+    "Google Cloud Build|Cloud Build|GCP Cloud Build",
+    2
+   ],
+   [
+    "Buildkite|Build Kite",
+    2
+   ],
+   [
+    "Drone|Drone CI|Drone.io|Harness Drone",
+    3
+   ],
+   [
+    "Concourse|Concourse CI|Concourse CI/CD",
+    3
+   ],
+   [
+    "Spinnaker|Netflix Spinnaker",
+    3
+   ],
+   [
+    "Argo CD|ArgoCD|Argo-CD",
+    3
+   ],
+   [
+    "Argo Workflows|Argo|Argo Workflow",
+    3
+   ],
+   [
+    "Tekton|Tekton Pipelines|Tekton CD",
+    3
+   ],
+   [
+    "Flux|FluxCD|Flux CD|Flux v2",
+    3
+   ],
+   [
+    "Harness|Harness CI|Harness.io",
+    2
+   ],
+   [
+    "Octopus Deploy|Octopus|Octopus Deploy Server",
+    3
+   ],
+   [
+    "Codefresh|Codefresh CI",
+    3
+   ],
+   [
+    "Semaphore|Semaphore CI|Semaphore CI/CD",
+    3
+   ],
+   [
+    "Woodpecker CI|Woodpecker|Woodpecker Pipelines",
+    4
+   ],
+   [
+    "Cirrus CI|Cirrus",
+    4
+   ],
+   [
+    "AppVeyor|Appveyor|AppVeyor CI",
+    3
+   ],
+   [
+    "Shippable|Shippable CI",
+    4
+   ],
+   [
+    "Wercker|Wercker CI",
+    4
+   ],
+   [
+    "Codeship|Codeship CI",
+    4
+   ],
+   [
+    "GoCD|Go CD|GO CD|ThoughtWorks Go",
+    3
+   ],
+   [
+    "Buddy|Buddy.Works|Buddy CI",
+    4
+   ],
+   [
+    "Bitbucket Pipelines|Bitbucket CI|Bitbucket Pipeline",
+    2
+   ],
+   [
+    "Bitrise|Bitrise CI",
+    3
+   ],
+   [
+    "Fastlane|fastlane|Fastlane CI",
+    3
+   ],
+   [
+    "Codemagic|Codemagic CI",
+    3
+   ],
+   [
+    "Screwdriver|Screwdriver CD",
+    5
+   ],
+   [
+    "Gitea Actions|Gitea CI",
+    4
+   ],
+   [
+    "Forgejo Actions|Forgejo CI",
+    4
+   ],
+   [
+    "Earthly|Earthly CI|Earthfile",
+    4
+   ],
+   [
+    "Dagger|Dagger CI|Dagger.io",
+    4
+   ],
+   [
+    "Kestra|Kestra Orchestrator",
+    4
+   ],
+   [
+    "Hudson|Hudson CI|Eclipse Hudson",
+    3
+   ],
+   [
+    "CruiseControl|CruiseControl.NET|Cruise Control",
+    4
+   ],
+   [
+    "Buildbot|Buildbot CI",
+    3
+   ],
+   [
+    "Zuul|Zuul CI|OpenStack Zuul",
+    3
+   ],
+   [
+    "Taskcluster|Task Cluster|Mozilla Taskcluster",
+    4
+   ],
+   [
+    "Anthill|AntHill Pro|Anthill Pro",
+    5
+   ],
+   [
+    "Apache Continuum|Continuum|Continuum CI",
+    5
+   ],
+   [
+    "Apache Gump|Gump|Gump build tool",
+    5
+   ],
+   [
+    "Pulse|Zutubi Pulse",
+    5
+   ],
+   [
+    "Strider|Strider CI|Strider CD",
+    5
+   ],
+   [
+    "Hydra|Nix Hydra|Hydra CI",
+    4
+   ],
+   [
+    "Laminar|Laminar CI",
+    5
+   ],
+   [
+    "CloudBees CI|CloudBees|CloudBees Jenkins",
+    3
+   ],
+   [
+    "Gitness|Harness Gitness",
+    5
+   ],
+   [
+    "Depot|Depot CI|Depot.dev",
+    5
+   ],
+   [
+    "Namespace|Namespace CI|Namespace.so",
+    5
+   ],
+   [
+    "BuildJet|Buildjet",
+    5
+   ],
+   [
+    "SourceHut Builds|SourceHut|builds.sr.ht|SourceHut CI",
+    4
+   ],
+   [
+    "Heroku CI|Heroku Pipelines",
+    3
+   ],
+   [
+    "Upsun|Platform.sh|Upsun CI",
+    4
+   ],
+   [
+    "Atlantis|Runatlantis|Atlantis Terraform",
+    4
+   ],
+   [
+    "Spacelift|Spacelift IaC",
+    4
+   ],
+   [
+    "env0|env0 IaC",
+    5
+   ],
+   [
+    "Scalr|Scalr IaC",
+    5
+   ],
+   [
+    "Terragrunt|Terragrunt CLI",
+    4
+   ],
+   [
+    "Terramate|Terramate CLI",
+    5
+   ],
+   [
+    "Crossplane|Crossplane CNCF",
+    4
+   ],
+   [
+    "Argo Rollouts|Argo Rollouts Controller",
+    4
+   ],
+   [
+    "OpenShift Pipelines|OpenShift Tekton|OpenShift Pipelines Operator",
+    4
+   ],
+   [
+    "GitLab Runner|gitlab-runner",
+    3
+   ],
+   [
+    "Actions Runner Controller|ARC|GitHub ARC",
+    5
+   ],
+   [
+    "Nomad|HashiCorp Nomad|Nomad Scheduler",
+    3
+   ],
+   [
+    "Mergify|Mergify CI",
+    4
+   ],
+   [
+    "Aviator|Aviator Merge Queue",
+    5
+   ],
+   [
+    "Trunk|Trunk Merge Queue",
+    5
+   ],
+   [
+    "Terraform|HashiCorp Terraform|Terraform CLI|Terraform OSS",
+    2
+   ],
+   [
+    "OpenTofu|Tofu",
+    4
+   ],
+   [
+    "Pulumi|Pulumi IaC",
+    3
+   ],
+   [
+    "AWS CloudFormation|CloudFormation|CFN",
+    2
+   ],
+   [
+    "Chef|Chef Infra|Chef Software",
+    3
+   ],
+   [
+    "Puppet|Puppet Enterprise|Puppet Labs",
+    3
+   ],
+   [
+    "SaltStack|Salt|Salt Project",
+    3
+   ],
+   [
+    "Ansible|Ansible Tower|AWX|Red Hat Ansible",
+    2
+   ],
+   [
+    "Capistrano|Capistrano Deploy|Cap",
+    3
+   ],
+   [
+    "Heroku|Heroku Git Deploy|Heroku PaaS",
+    1
+   ],
+   [
+    "Vercel|Vercel Deploy|Zeit Now",
+    2
+   ],
+   [
+    "Netlify|Netlify Deploy|Netlify CI",
+    2
+   ],
+   [
+    "GitHub Pages|Github Pages|GH Pages",
+    2
+   ],
+   [
+    "Render|Render.com|Render Deploy",
+    3
+   ],
+   [
+    "Railway|Railway.app|Railway Deploy",
+    3
+   ],
+   [
+    "Fly.io|Fly|Fly Deploy|flyctl",
+    3
+   ],
+   [
+    "Helm|Helm Charts|Kubernetes Helm",
+    3
+   ],
+   [
+    "Kustomize|Kubectl Kustomize",
+    4
+   ],
+   [
+    "Skaffold|Google Skaffold",
+    4
+   ],
+   [
+    "Jib|Google Jib|Jib Container Builder",
+    4
+   ],
+   [
+    "Packer|HashiCorp Packer",
+    3
+   ],
+   [
+    "Vagrant|HashiCorp Vagrant",
+    3
+   ],
+   [
+    "AWS Elastic Beanstalk|Elastic Beanstalk|Beanstalk",
+    3
+   ],
+   [
+    "AWS Amplify|Amplify|Amplify Hosting",
+    3
+   ],
+   [
+    "Firebase Hosting|Firebase Deploy|Firebase",
+    3
+   ],
+   [
+    "Cloudflare Pages|CF Pages",
+    3
+   ],
+   [
+    "Surge|Surge.sh|Surge Deploy",
+    4
+   ],
+   [
+    "Dokku|Dokku PaaS",
+    4
+   ],
+   [
+    "CapRover|Caprover",
+    5
+   ],
+   [
+    "Coolify|Coolify PaaS",
+    5
+   ],
+   [
+    "Kamal|Kamal Deploy|Kamal Rails",
+    4
+   ],
+   [
+    "Mina|Mina Deploy",
+    5
+   ],
+   [
+    "Fabric|Fabric Python|Fabric Deploy",
+    4
+   ],
+   [
+    "Deployer|PHP Deployer|Deployer PHP",
+    5
+   ],
+   [
+    "Rancher Fleet|Fleet|Fleet GitOps",
+    4
+   ],
+   [
+    "Flagger|Weaveworks Flagger|Flagger Progressive Delivery",
+    4
+   ],
+   [
+    "Keel|Keel Helm Operator",
+    5
+   ],
+   [
+    "Jenkins X|JX|Jenkins X Pipelines",
+    4
+   ],
+   [
+    "DigitalOcean App Platform|DO App Platform",
+    3
+   ],
+   [
+    "Google Cloud Deploy|GCP Cloud Deploy",
+    3
+   ],
+   [
+    "Microsoft Azure Pipelines|Azure Pipeline",
+    3
+   ],
+   [
+    "Ansible Automation Platform|Ansible AAP",
+    4
+   ],
+   [
+    "Tilt|Tilt.dev|Tilt Dev",
+    4
+   ],
+   [
+    "Garden|Garden.io|Garden Deploy",
+    5
+   ],
+   [
+    "Okteto|Okteto CLI",
+    5
+   ],
+   [
+    "Devtron|Devtron CD",
+    5
+   ],
+   [
+    "Kargo|Akuity Kargo",
+    5
+   ],
+   [
+    "Dagster|Dagster Pipelines",
+    4
+   ],
+   [
+    "Metaflow|Netflix Metaflow",
+    5
+   ],
+   [
+    "Prefect|Prefect Orion",
+    4
+   ],
+   [
+    "Airflow|Apache Airflow|Airflow DAG",
+    3
+   ],
+   [
+    "Luigi|Spotify Luigi|Luigi Pipelines",
+    4
+   ],
+   [
+    "Oozie|Apache Oozie",
+    5
+   ],
+   [
+    "Azkaban|LinkedIn Azkaban",
+    5
+   ],
+   [
+    "Digdag|Treasure Data Digdag",
+    5
+   ],
+   [
+    "GitHub Deployments|GH Deployments",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a compression algorithm or format",
+  "a": [
+   [
+    "gzip|GZIP|GNU zip|gz",
+    1
+   ],
+   [
+    "ZIP|PKZIP|.zip|ZIP archive",
+    1
+   ],
+   [
+    "bzip2|bz2|BZ2|Burrows-Wheeler bzip2",
+    2
+   ],
+   [
+    "xz|xz format|XZ Utils|LZMA2 container",
+    2
+   ],
+   [
+    "LZMA|Lempel-Ziv-Markov chain algorithm|7z LZMA",
+    3
+   ],
+   [
+    "7z|7-Zip|7zip|7zip archive",
+    2
+   ],
+   [
+    "Zstandard|zstd|ZStd|Zstd",
+    2
+   ],
+   [
+    "LZ4|LZ4 frame|lz4",
+    2
+   ],
+   [
+    "Snappy|Snappy compression|Google Snappy",
+    2
+   ],
+   [
+    "Brotli|brotli|RFC 7932 Brotli",
+    2
+   ],
+   [
+    "DEFLATE|Deflate|RFC 1951",
+    2
+   ],
+   [
+    "zlib|zlib format|RFC 1950|zlib compression",
+    3
+   ],
+   [
+    "LZW|Lempel-Ziv-Welch|LZW compression",
+    2
+   ],
+   [
+    "LZ77|Lempel-Ziv 1977|LZ-77",
+    2
+   ],
+   [
+    "LZ78|Lempel-Ziv 1978|LZ-78",
+    3
+   ],
+   [
+    "LZSS|Lempel-Ziv-Storer-Szymanski|LZSS compression",
+    3
+   ],
+   [
+    "LZO|Lempel-Ziv-Oberhumer|LZO compression",
+    3
+   ],
+   [
+    "LZF|LZF compression|liblzf",
+    4
+   ],
+   [
+    "LZMA2|LZMA 2|LZMA2 format",
+    3
+   ],
+   [
+    "PPMd|PPM|Prediction by Partial Matching|PPMd compression",
+    3
+   ],
+   [
+    "Huffman coding|Huffman|Huffman encoding|Huffman code",
+    2
+   ],
+   [
+    "Arithmetic coding|Arithmetic encoding|Range arithmetic coding",
+    3
+   ],
+   [
+    "Range coding|Range encoder|Range encoding",
+    4
+   ],
+   [
+    "Shannon-Fano coding|Shannon-Fano|Shannon Fano code",
+    4
+   ],
+   [
+    "Run-length encoding|RLE|run length encoding|Run length coding",
+    2
+   ],
+   [
+    "Burrows-Wheeler transform|BWT|Burrows Wheeler transform",
+    3
+   ],
+   [
+    "Move-to-front transform|MTF|Move to front encoding",
+    4
+   ],
+   [
+    "Delta encoding|Delta coding|Delta compression",
+    4
+   ],
+   [
+    "Golomb coding|Golomb code|Golomb encoding",
+    4
+   ],
+   [
+    "Rice coding|Golomb-Rice coding|Rice code",
+    4
+   ],
+   [
+    "Elias gamma coding|Elias gamma code|Elias gamma",
+    5
+   ],
+   [
+    "Elias delta coding|Elias delta code|Elias delta",
+    5
+   ],
+   [
+    "Elias omega coding|Elias omega code",
+    5
+   ],
+   [
+    "Fibonacci coding|Zeckendorf coding",
+    5
+   ],
+   [
+    "Unary coding|Unary code|Unary encoding",
+    5
+   ],
+   [
+    "Variable-length quantity|VLQ|varint|Variable byte encoding",
+    4
+   ],
+   [
+    "JPEG|JPG|JPEG compression|JFIF",
+    1
+   ],
+   [
+    "JPEG 2000|JPEG2000|JP2|J2K",
+    3
+   ],
+   [
+    "JPEG XL|JXL|JPEG-XL",
+    3
+   ],
+   [
+    "JPEG XS|JPEG-XS",
+    4
+   ],
+   [
+    "JPEG XT|JPEG-XT",
+    5
+   ],
+   [
+    "JPEG-LS|JPEG LS|Lossless JPEG|JPEG Lossless",
+    4
+   ],
+   [
+    "JBIG|JBIG1|Joint Bi-level Image Experts Group",
+    4
+   ],
+   [
+    "JBIG2|JBIG 2",
+    4
+   ],
+   [
+    "WebP|WebP lossy|WebP lossless|WEBP",
+    2
+   ],
+   [
+    "AVIF|AV1 Image File Format|AVIF image",
+    2
+   ],
+   [
+    "HEIF|HEIC|High Efficiency Image Format",
+    2
+   ],
+   [
+    "PNG|Portable Network Graphics|PNG image",
+    1
+   ],
+   [
+    "GIF|Graphics Interchange Format|GIF image",
+    1
+   ],
+   [
+    "TIFF|TIF|Tagged Image File Format",
+    2
+   ],
+   [
+    "BMP|Bitmap|Windows Bitmap|DIB",
+    2
+   ],
+   [
+    "PCX|PCX image format|ZSoft PCX",
+    4
+   ],
+   [
+    "TGA|Targa|Truevision TGA",
+    4
+   ],
+   [
+    "PSD|Photoshop PSD|Adobe Photoshop Document",
+    3
+   ],
+   [
+    "DNG|Digital Negative|Adobe DNG",
+    4
+   ],
+   [
+    "OpenEXR|EXR|Industrial Light and Magic EXR",
+    4
+   ],
+   [
+    "Radiance HDR|RGBE|HDR Radiance|Radiance RGBE",
+    5
+   ],
+   [
+    "KTX|KTX2|Khronos Texture",
+    4
+   ],
+   [
+    "DDS|DirectDraw Surface|DXT|S3TC",
+    3
+   ],
+   [
+    "BC7|BPTC|Block compression 7",
+    4
+   ],
+   [
+    "ASTC|Adaptive Scalable Texture Compression",
+    4
+   ],
+   [
+    "ETC1|ETC|Ericsson Texture Compression|ETC2",
+    4
+   ],
+   [
+    "PVRTC|PowerVR Texture Compression|PowerVR",
+    5
+   ],
+   [
+    "Basis Universal|Basis|Basis Texture",
+    5
+   ],
+   [
+    "Draco|Google Draco|Draco mesh compression",
+    4
+   ],
+   [
+    "Meshopt|meshoptimizer|Meshopt compression",
+    5
+   ],
+   [
+    "MP3|MPEG-1 Audio Layer III|MPEG Layer 3|MP3 audio",
+    1
+   ],
+   [
+    "AAC|Advanced Audio Coding|MPEG-4 AAC|AAC-LC",
+    2
+   ],
+   [
+    "Opus|Opus audio codec|Xiph Opus",
+    2
+   ],
+   [
+    "Vorbis|Ogg Vorbis|Vorbis audio",
+    2
+   ],
+   [
+    "FLAC|Free Lossless Audio Codec|FLAC audio",
+    2
+   ],
+   [
+    "ALAC|Apple Lossless|Apple Lossless Audio Codec",
+    3
+   ],
+   [
+    "Monkey's Audio|APE|Monkey's Audio Codec",
+    4
+   ],
+   [
+    "WavPack|WV|Wavpack",
+    4
+   ],
+   [
+    "TTA|True Audio|TTA lossless",
+    5
+   ],
+   [
+    "Musepack|MPC|MPEG+|Musepack audio",
+    5
+   ],
+   [
+    "AC-3|Dolby Digital|AC3",
+    3
+   ],
+   [
+    "E-AC-3|Dolby Digital Plus|EAC3",
+    3
+   ],
+   [
+    "DTS|Digital Theater Systems|DTS audio",
+    3
+   ],
+   [
+    "ATRAC|Adaptive Transform Acoustic Coding|Sony ATRAC",
+    4
+   ],
+   [
+    "AMR|Adaptive Multi-Rate|AMR-NB",
+    4
+   ],
+   [
+    "GSM 06.10|GSM codec|GSM",
+    4
+   ],
+   [
+    "Speex|Speex codec",
+    4
+   ],
+   [
+    "iLBC|Internet Low Bitrate Codec",
+    5
+   ],
+   [
+    "G.711|G711|mu-law|A-law",
+    3
+   ],
+   [
+    "ADPCM|Adaptive Differential PCM|IMA ADPCM",
+    4
+   ],
+   [
+    "PCM|Pulse-code modulation|Linear PCM",
+    3
+   ],
+   [
+    "DPCM|Differential PCM|Differential pulse-code modulation",
+    4
+   ],
+   [
+    "Dolby AC-4|AC-4|Dolby AC4",
+    5
+   ],
+   [
+    "Lossless Audio Codec|LAC|LAC audio",
+    5
+   ],
+   [
+    "OptimFROG|OFR",
+    5
+   ],
+   [
+    "Ogg|Ogg container|Ogg Stream",
+    3
+   ],
+   [
+    "H.264|AVC|Advanced Video Coding|MPEG-4 AVC|x264",
+    1
+   ],
+   [
+    "H.265|HEVC|High Efficiency Video Coding|x265",
+    2
+   ],
+   [
+    "H.266|VVC|Versatile Video Coding",
+    3
+   ],
+   [
+    "H.263|H263|H.263 video",
+    3
+   ],
+   [
+    "H.262|MPEG-2|MPEG-2 Video|H.262",
+    2
+   ],
+   [
+    "MPEG-1|MPEG 1|MPEG-1 Video",
+    3
+   ],
+   [
+    "MPEG-4 Part 2|MPEG-4 Visual|DivX|Xvid",
+    3
+   ],
+   [
+    "VP8|WebM VP8",
+    3
+   ],
+   [
+    "VP9|WebM VP9",
+    3
+   ],
+   [
+    "AV1|AOMedia Video 1|AV1 video",
+    2
+   ],
+   [
+    "Theora|Ogg Theora",
+    3
+   ],
+   [
+    "Dirac|BBC Dirac|Dirac video",
+    5
+   ],
+   [
+    "VC-1|SMPTE 421M|WMV9",
+    4
+   ],
+   [
+    "ProRes|Apple ProRes|ProRes 422",
+    3
+   ],
+   [
+    "DNxHD|DNxHR|Avid DNxHD",
+    4
+   ],
+   [
+    "Cinepak|Cinepak codec",
+    4
+   ],
+   [
+    "Indeo|Intel Indeo|Indeo Video",
+    5
+   ],
+   [
+    "RealVideo|Real Video|RealMedia Video",
+    5
+   ],
+   [
+    "Sorenson Video|Sorenson|Sorenson Video 3",
+    4
+   ],
+   [
+    "MJPEG|Motion JPEG|M-JPEG",
+    3
+   ],
+   [
+    "Huffyuv|HuffYUV",
+    5
+   ],
+   [
+    "Lagarith|Lagarith lossless",
+    5
+   ],
+   [
+    "FFV1|FFmpeg Video 1",
+    4
+   ],
+   [
+    "Bink Video|Bink|RAD Bink",
+    5
+   ],
+   [
+    "Smacker|Smacker video",
+    5
+   ],
+   [
+    "Daala|Daala video",
+    5
+   ],
+   [
+    "Snow|Snow video codec",
+    5
+   ],
+   [
+    "MPEG-H|MPEG-H HEVC",
+    4
+   ],
+   [
+    "EVC|MPEG-5 EVC|Essential Video Coding",
+    5
+   ],
+   [
+    "LCEVC|MPEG-5 LCEVC",
+    5
+   ],
+   [
+    "PAQ|paq8|PAQ8|Paq",
+    4
+   ],
+   [
+    "cmix|cmix compressor",
+    5
+   ],
+   [
+    "ZPAQ|zpaq|ZPAQ archiver",
+    5
+   ],
+   [
+    "lzip|LZIP|lzip format",
+    4
+   ],
+   [
+    "lzop|LZOP|lzop compression",
+    5
+   ],
+   [
+    "compress|Unix compress|.Z|LZW compress",
+    3
+   ],
+   [
+    "pack|Unix pack|Huffman pack",
+    5
+   ],
+   [
+    "ARC|SEA ARC|ARC archiver",
+    4
+   ],
+   [
+    "ARJ|ARJ archiver",
+    4
+   ],
+   [
+    "LHA|LZH|LHarc|LHA archive",
+    4
+   ],
+   [
+    "RAR|Roshal Archive|WinRAR format|RAR archive",
+    2
+   ],
+   [
+    "RAR5|RAR 5|RAR version 5",
+    4
+   ],
+   [
+    "CAB|Microsoft Cabinet|Cabinet|MS Cabinet",
+    3
+   ],
+   [
+    "ACE|ACE archive|WinAce",
+    5
+   ],
+   [
+    "ZOO|ZOO archiver",
+    5
+   ],
+   [
+    "StuffIt|SIT|StuffIt archive",
+    4
+   ],
+   [
+    "Tar|TAR|tarball|tar archive",
+    2
+   ],
+   [
+    "Sequitur|Nevill-Manning Sequitur",
+    5
+   ],
+   [
+    "Re-Pair|RePair grammar compression",
+    5
+   ],
+   [
+    "Context-tree weighting|CTW|Context Tree Weighting",
+    5
+   ],
+   [
+    "Dictionary coding|Dictionary compression",
+    3
+   ],
+   [
+    "Entropy coding|Entropy encoding",
+    3
+   ],
+   [
+    "Tunstall coding|Tunstall code",
+    5
+   ],
+   [
+    "Adaptive Huffman coding|FGK|Vitter algorithm|Adaptive Huffman",
+    4
+   ],
+   [
+    "Predictive coding|Predictive compression",
+    4
+   ],
+   [
+    "Transform coding|Transform compression",
+    4
+   ],
+   [
+    "Discrete cosine transform|DCT|DCT compression",
+    3
+   ],
+   [
+    "Discrete wavelet transform|DWT|Wavelet compression|Wavelet coding",
+    4
+   ],
+   [
+    "Fractal compression|Fractal image compression|IFS compression",
+    5
+   ],
+   [
+    "Vector quantization|VQ|Vector quantisation",
+    4
+   ],
+   [
+    "Asymmetric numeral systems|ANS|tANS|rANS",
+    4
+   ],
+   [
+    "Finite state entropy|FSE|FSE coding",
+    5
+   ],
+   [
+    "LZFSE|Apple LZFSE|Lempel-Ziv Finite State Entropy",
+    4
+   ],
+   [
+    "Lepton|Dropbox Lepton|Lepton JPEG recompressor",
+    5
+   ],
+   [
+    "Gorilla|Facebook Gorilla|Gorilla compression",
+    4
+   ],
+   [
+    "Simple-8b|Simple8b|Simple 8b",
+    5
+   ],
+   [
+    "Roaring bitmap|Roaring bitmaps|RoaringBitmap",
+    4
+   ],
+   [
+    "Elias-Fano coding|Elias-Fano|Elias Fano",
+    5
+   ],
+   [
+    "Byte-pair encoding|BPE|Byte Pair Encoding",
+    3
+   ],
+   [
+    "Zopfli|Zopfli deflate|Zopfli compressor",
+    4
+   ],
+   [
+    "Oodle|Oodle compression|RAD Oodle",
+    5
+   ],
+   [
+    "MNG|Multiple-image Network Graphics",
+    5
+   ],
+   [
+    "APNG|Animated PNG|Animated Portable Network Graphics",
+    4
+   ],
+   [
+    "SVGZ|Compressed SVG",
+    5
+   ],
+   [
+    "Matroska|MKV|Matroska container",
+    3
+   ],
+   [
+    "MP4|MPEG-4 Part 14|MPEG-4 container|MPEG-4",
+    2
+   ],
+   [
+    "WebM|WebM container",
+    2
+   ],
+   [
+    "AVI|Audio Video Interleave|AVI container",
+    2
+   ],
+   [
+    "QuickTime|MOV|QuickTime Movie",
+    3
+   ],
+   [
+    "FLV|Flash Video|Flash Video container",
+    3
+   ],
+   [
+    "RealMedia|RM|RealMedia container",
+    5
+   ],
+   [
+    "ASF|Advanced Systems Format|Advanced Streaming Format",
+    3
+   ],
+   [
+    "WMV|Windows Media Video|WMV9",
+    3
+   ],
+   [
+    "WMA|Windows Media Audio|WMA audio",
+    3
+   ],
+   [
+    "WAV|RIFF WAVE|WAVE audio|Wave",
+    3
+   ],
+   [
+    "AIFF|AIFF audio|Audio Interchange File Format",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a sorting algorithm",
+  "a": [
+   [
+    "Bubble sort|Bubble|Sinking sort|Exchange sort",
+    1
+   ],
+   [
+    "Insertion sort|Insertion|Straight insertion sort",
+    1
+   ],
+   [
+    "Selection sort|Selection|Straight selection sort",
+    1
+   ],
+   [
+    "Merge sort|Mergesort|Merge-sort",
+    1
+   ],
+   [
+    "Quicksort|Quick sort|QuickSort|Partition-exchange sort",
+    1
+   ],
+   [
+    "Heapsort|Heap sort|Heap-sort",
+    1
+   ],
+   [
+    "Shellsort|Shell sort|Shell's method|Shell-sort",
+    2
+   ],
+   [
+    "Counting sort|Counting-sort|Key-indexed counting sort",
+    2
+   ],
+   [
+    "Radix sort|LSD radix sort|MSD radix sort|Radixsort",
+    2
+   ],
+   [
+    "Bucket sort|Bucketsort|Bin sort",
+    2
+   ],
+   [
+    "Timsort|Tim sort|TimSort",
+    2
+   ],
+   [
+    "Introsort|Introspective sort|Introspective Sort",
+    2
+   ],
+   [
+    "Cocktail shaker sort|Cocktail sort|Bidirectional bubble sort|Shaker sort",
+    3
+   ],
+   [
+    "Comb sort|Combsort|Comb-sort",
+    3
+   ],
+   [
+    "Gnome sort|Stupid sort|Gnome Sort",
+    3
+   ],
+   [
+    "Odd-even sort|Odd-even transposition sort|Brick sort",
+    3
+   ],
+   [
+    "Odd-even transposition sort|Odd–even transposition sort|Brick sort",
+    4
+   ],
+   [
+    "Pancake sort|Pancake Sorting|Pancake flipping sort",
+    3
+   ],
+   [
+    "Bogosort|Bogo sort|Permutation sort|Stupid sort|Shotgun sort",
+    2
+   ],
+   [
+    "Stooge sort|Stooge Sort",
+    4
+   ],
+   [
+    "Slowsort|Slow sort|Slow Sort",
+    4
+   ],
+   [
+    "Bitonic sort|Bitonic merge sort|Bitonic Sorter",
+    3
+   ],
+   [
+    "Batcher's odd-even mergesort|Batcher odd-even merge sort|Odd-even merge sort",
+    4
+   ],
+   [
+    "Sleep sort|Sleepsort|Sleep Sort",
+    2
+   ],
+   [
+    "Strand sort|Strand Sort",
+    4
+   ],
+   [
+    "Cycle sort|Cyclesort|Cycle Sort",
+    4
+   ],
+   [
+    "Patience sorting|Patience sort|Patience Sort",
+    4
+   ],
+   [
+    "Smoothsort|Smooth sort|Dijkstra smoothsort",
+    4
+   ],
+   [
+    "Tree sort|Binary tree sort|Treesort",
+    3
+   ],
+   [
+    "Spaghetti sort|Spaghetti Sort|Spaghetti",
+    3
+   ],
+   [
+    "Library sort|Gapped insertion sort|Library Sort",
+    4
+   ],
+   [
+    "Flashsort|Flash sort|Flashsort algorithm",
+    5
+   ],
+   [
+    "Pigeonhole sort|Pigeonhole Sort|Pigeon-hole sort",
+    4
+   ],
+   [
+    "Postman sort|Postman's sort",
+    5
+   ],
+   [
+    "Shuffle sort|Shuffle Sort",
+    5
+   ],
+   [
+    "Quantum bogosort|Quantum bogo sort",
+    3
+   ],
+   [
+    "Miracle sort|Miracle Sort",
+    4
+   ],
+   [
+    "Stalin sort|Stalinsort|Stalin Sort",
+    2
+   ],
+   [
+    "Intelligent design sort|Intelligent Design Sort|Intelligent Design sort",
+    3
+   ],
+   [
+    "Bozo sort|Bozosort|Bozo Sort",
+    3
+   ],
+   [
+    "Bogobogosort|Bogobogo sort",
+    4
+   ],
+   [
+    "Samplesort|Sample sort|Sample Sort",
+    4
+   ],
+   [
+    "Multikey quicksort|Three-way radix quicksort|Multikey Quicksort",
+    4
+   ],
+   [
+    "Dual-pivot quicksort|Dual pivot quicksort|Yaroslavskiy quicksort",
+    4
+   ],
+   [
+    "Weak-heap sort|Weak heap sort|Weakheap sort",
+    5
+   ],
+   [
+    "Tournament sort|Tournament selection sort|Tournament Sort",
+    4
+   ],
+   [
+    "Sorting network|Sorting networks|Comparator network",
+    4
+   ],
+   [
+    "Odd-even merge sort|Odd-even mergesort|Batcher merge sort",
+    4
+   ],
+   [
+    "American flag sort|American flag sorting|In-place MSD radix sort",
+    4
+   ],
+   [
+    "Bead sort|Bead sorting|Gravity sort|Abacus sort",
+    4
+   ],
+   [
+    "Topological sort|Topological sorting|Kahn's algorithm",
+    3
+   ],
+   [
+    "Binary insertion sort|Binary insertion|Binary Insertion Sort",
+    3
+   ],
+   [
+    "Franceschini's method|Franceschini sort",
+    5
+   ],
+   [
+    "In-place merge sort|Symmerge|Symmerge sort",
+    5
+   ],
+   [
+    "Natural merge sort|Natural Merge Sort",
+    4
+   ],
+   [
+    "Polyphase merge sort|Polyphase merge|Polyphase Merge Sort",
+    4
+   ],
+   [
+    "External sorting|External merge sort|External sort",
+    3
+   ],
+   [
+    "Multiway merge sort|K-way merge sort|Multiway Merge Sort",
+    4
+   ],
+   [
+    "Cascade merge sort|Cascade Merge Sort",
+    5
+   ],
+   [
+    "Ford-Johnson algorithm|Merge-insertion sort|Ford–Johnson algorithm|Ford-Johnson sort",
+    4
+   ],
+   [
+    "Block sort|Grailsort|Wikisort|Holesort|Holesort algorithm",
+    4
+   ],
+   [
+    "Pattern-defeating quicksort|pdqsort|PDQ sort",
+    4
+   ],
+   [
+    "Ska sort|Skasort|Ska Sort",
+    5
+   ],
+   [
+    "Spreadsort|Spread sort|Spreadsort algorithm",
+    5
+   ],
+   [
+    "Parallel sorting by regular sampling|PSRS|Regular sampling sort",
+    5
+   ],
+   [
+    "Glidesort|Driftsort|Glide Sort",
+    5
+   ],
+   [
+    "Crumsort|crumsort|Crum sort",
+    5
+   ],
+   [
+    "Fluxsort|flux sort|Fluxsort algorithm",
+    5
+   ],
+   [
+    "Splaysort|Splay sort|Splay Sort",
+    5
+   ],
+   [
+    "AVL tree sort|AVL sort|AVL Treesort",
+    4
+   ],
+   [
+    "Red-black tree sort|RB tree sort|Red-Black Tree Sort",
+    4
+   ],
+   [
+    "Dutch national flag problem|Dutch national flag sort|Dutch flag sort",
+    4
+   ],
+   [
+    "Three-way quicksort|3-way partition quicksort|Dijkstra three-way partition|Three-way partitioning",
+    4
+   ],
+   [
+    "Exchange sort|Interchange sort|Exchange Sort",
+    4
+   ],
+   [
+    "Bingo sort|Bingo|Bingo Sort",
+    4
+   ],
+   [
+    "Circle sort|Circle Sort|Circle-sort",
+    5
+   ],
+   [
+    "Binary merge sort|Binary Merge Sort|Binary merge",
+    5
+   ],
+   [
+    "Burstsort|Burst sort|Burst Sort",
+    5
+   ],
+   [
+    "Leonardo heap sort|Leonardo heap|Leonardo sort",
+    5
+   ],
+   [
+    "Quadsort|quadsort|Quad sort",
+    5
+   ],
+   [
+    "Tapesort|Tape sort|Tape merge sort",
+    5
+   ],
+   [
+    "Wiggle sort|Wiggle Sort",
+    5
+   ],
+   [
+    "Radix exchange sort|Radix Exchange Sort|Binary quicksort",
+    4
+   ],
+   [
+    "Multi-pivot quicksort|Multipivot quicksort|Multi-pivot Quicksort",
+    4
+   ],
+   [
+    "Interpolation sort|Interpolation Sort|Interpolation-based sort",
+    4
+   ],
+   [
+    "Proxmap sort|Proxmap Sort|Proxmap",
+    5
+   ],
+   [
+    "Hoare partition quicksort|Hoare's quicksort|Hoare quicksort",
+    3
+   ],
+   [
+    "Lomuto partition quicksort|Lomuto quicksort|Lomuto partition scheme",
+    3
+   ],
+   [
+    "Median-of-three quicksort|Median of three quicksort",
+    4
+   ],
+   [
+    "Stable quicksort|Stable Quicksort",
+    5
+   ],
+   [
+    "Parallel merge sort|Parallel Mergesort|Bitonic parallel merge sort",
+    4
+   ],
+   [
+    "Bitonic mergesort|Bitonic Merge Sort",
+    4
+   ],
+   [
+    "Cocktail sort variant|Shaker sort variant",
+    5
+   ],
+   [
+    "Hybrid radix sort|Hybrid MSD radix sort",
+    5
+   ],
+   [
+    "Dijkstra's three-way sort|Dijkstra sort",
+    5
+   ]
+  ]
+ }
+]

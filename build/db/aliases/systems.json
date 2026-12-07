@@ -1,0 +1,5454 @@
+[
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "x86",
+    "aliases": [
+      "IA-32",
+      "x86-64 family"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "ARM",
+    "aliases": [
+      "Arm architecture",
+      "AArch32/AArch64 family"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "RISC-V",
+    "aliases": [
+      "RISC-V ISA",
+      "RV32/RV64"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "MIPS",
+    "aliases": [
+      "MIPS architecture"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "PowerPC",
+    "aliases": [
+      "PowerPC ISA",
+      "PPC"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "SPARC",
+    "aliases": [
+      "SPARC architecture"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "Apple M1",
+    "aliases": [
+      "M1 chip"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "Itanium",
+    "aliases": [
+      "IA-64"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "DEC Alpha",
+    "aliases": [
+      "Alpha AXP"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "Motorola 68000",
+    "aliases": [
+      "m68k",
+      "68k"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "Zilog Z80",
+    "aliases": [
+      "Z80 CPU"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "MOS 6502",
+    "aliases": [
+      "6502"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "VAX",
+    "aliases": [
+      "VAX architecture"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "PDP-11",
+    "aliases": [
+      "PDP 11"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "POWER",
+    "aliases": [
+      "IBM POWER architecture"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "SuperH",
+    "aliases": [
+      "SH architecture"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "WebAssembly",
+    "aliases": [
+      "Wasm"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "LoongArch",
+    "aliases": [
+      "Loongson Architecture"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "PA-RISC",
+    "aliases": [
+      "HP PA-RISC"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "UltraSPARC",
+    "aliases": [
+      "UltraSPARC architecture"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "AVX-512",
+    "aliases": [
+      "AVX512"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "AES-NI",
+    "aliases": [
+      "AES instructions",
+      "AES New Instructions"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "VT-x",
+    "aliases": [
+      "Intel VT-x",
+      "VMX"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "AMD-V",
+    "aliases": [
+      "SVM",
+      "AMD Secure Virtual Machine"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "x87",
+    "aliases": [
+      "x87 FPU instruction set"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "z/Architecture",
+    "aliases": [
+      "IBM z Architecture"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "JVM bytecode",
+    "aliases": [
+      "Java bytecode"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "CIL",
+    "aliases": [
+      "Common Intermediate Language",
+      "MSIL"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "PTX",
+    "aliases": [
+      "Parallel Thread Execution"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "eBPF",
+    "aliases": [
+      "extended Berkeley Packet Filter"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "Atmel AVR",
+    "aliases": [
+      "AVR microcontroller architecture"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "Intel 4004",
+    "aliases": [
+      "4004 microprocessor"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "Intel 8080",
+    "aliases": [
+      "8080"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "Intel 8051",
+    "aliases": [
+      "MCS-51"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "RISC-V V extension",
+    "aliases": [
+      "RVV",
+      "RISC-V vector extension"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "Zen",
+    "aliases": [
+      "AMD Zen"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "Zen 2",
+    "aliases": [
+      "AMD Zen 2"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "Zen 3",
+    "aliases": [
+      "AMD Zen 3"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "Zen 4",
+    "aliases": [
+      "AMD Zen 4"
+    ]
+  },
+  {
+    "q": "Name a CPU architecture or instruction set",
+    "name": "Zen 5",
+    "aliases": [
+      "AMD Zen 5"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Windows",
+    "aliases": [
+      "Microsoft Windows"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "macOS",
+    "aliases": [
+      "Mac OS",
+      "Macintosh operating system"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Linux",
+    "aliases": [
+      "GNU/Linux"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "iOS",
+    "aliases": [
+      "Apple iOS",
+      "iPhone OS"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Android",
+    "aliases": [
+      "Google Android"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Ubuntu",
+    "aliases": [
+      "Ubuntu Linux"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Chrome OS",
+    "aliases": [
+      "ChromeOS"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "MS-DOS",
+    "aliases": [
+      "Microsoft DOS"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Debian",
+    "aliases": [
+      "Debian Linux"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Fedora",
+    "aliases": [
+      "Fedora Linux"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "FreeBSD",
+    "aliases": [
+      "Free BSD"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Red Hat",
+    "aliases": [
+      "Red Hat Linux"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "iPadOS",
+    "aliases": [
+      "iPad OS"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "watchOS",
+    "aliases": [
+      "Watch OS"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "tvOS",
+    "aliases": [
+      "TV OS"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Windows 10",
+    "aliases": [
+      "Microsoft Windows 10"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Windows 11",
+    "aliases": [
+      "Microsoft Windows 11"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Windows XP",
+    "aliases": [
+      "Microsoft Windows XP"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Windows 7",
+    "aliases": [
+      "Microsoft Windows 7"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Windows 95",
+    "aliases": [
+      "Microsoft Windows 95"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Windows 98",
+    "aliases": [
+      "Microsoft Windows 98"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Windows Vista",
+    "aliases": [
+      "Microsoft Windows Vista"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Windows NT",
+    "aliases": [
+      "Windows NT family"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Steam OS",
+    "aliases": [
+      "SteamOS"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Classic Mac OS",
+    "aliases": [
+      "Mac OS Classic"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Mac OS X Snow Leopard",
+    "aliases": [
+      "Mac OS X 10.6"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "macOS Big Sur",
+    "aliases": [
+      "macOS 11"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "macOS Monterey",
+    "aliases": [
+      "macOS 12"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "macOS Ventura",
+    "aliases": [
+      "macOS 13"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "macOS Sonoma",
+    "aliases": [
+      "macOS 14"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "macOS Sequoia",
+    "aliases": [
+      "macOS 15"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "macOS Catalina",
+    "aliases": [
+      "macOS 10.15"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "macOS Mojave",
+    "aliases": [
+      "macOS 10.14"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "macOS High Sierra",
+    "aliases": [
+      "macOS 10.13"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "macOS Sierra",
+    "aliases": [
+      "macOS 10.12"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "OS X El Capitan",
+    "aliases": [
+      "OS X 10.11"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "OS X Yosemite",
+    "aliases": [
+      "OS X 10.10"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "OS X Mavericks",
+    "aliases": [
+      "OS X 10.9"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "OS X Mountain Lion",
+    "aliases": [
+      "OS X 10.8"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "OS X Lion",
+    "aliases": [
+      "OS X 10.7"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "visionOS",
+    "aliases": [
+      "Apple visionOS"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Ubuntu Linux",
+    "aliases": [
+      "Ubuntu"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Debian GNU/Linux",
+    "aliases": [
+      "Debian"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "OpenBSD",
+    "aliases": [
+      "Open BSD"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "NetBSD",
+    "aliases": [
+      "Net BSD"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Plan 9",
+    "aliases": [
+      "Plan 9 from Bell Labs"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "FreeRTOS",
+    "aliases": [
+      "Free RTOS"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "NixOS",
+    "aliases": [
+      "Nix OS"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Alpine Linux",
+    "aliases": [
+      "Alpine"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Raspberry Pi OS",
+    "aliases": [
+      "Raspbian"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "CentOS",
+    "aliases": [
+      "Community Enterprise Linux"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Solaris",
+    "aliases": [
+      "Oracle Solaris"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "QNX",
+    "aliases": [
+      "QNX Neutrino"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "VxWorks",
+    "aliases": [
+      "VxWorks RTOS"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "z/OS",
+    "aliases": [
+      "IBM z/OS"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "CP/M",
+    "aliases": [
+      "Control Program for Microcomputers"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "AmigaOS",
+    "aliases": [
+      "Amiga OS"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "RISC OS",
+    "aliases": [
+      "RISCOS"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Cisco IOS",
+    "aliases": [
+      "IOS"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Junos",
+    "aliases": [
+      "Juniper Junos"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Darwin",
+    "aliases": [
+      "Apple Darwin"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "NeXTSTEP",
+    "aliases": [
+      "NeXT Step"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "GNU Hurd",
+    "aliases": [
+      "Hurd"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "DragonFly BSD",
+    "aliases": [
+      "DragonFlyBSD"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "TrueNAS",
+    "aliases": [
+      "True NAS"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "pfSense",
+    "aliases": [
+      "pfSense CE"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "OPNsense",
+    "aliases": [
+      "OPNsense firewall"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Qubes OS",
+    "aliases": [
+      "Qubes"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Haiku",
+    "aliases": [
+      "Haiku OS"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "ReactOS",
+    "aliases": [
+      "React OS"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Fuchsia",
+    "aliases": [
+      "Google Fuchsia"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "Zephyr",
+    "aliases": [
+      "Zephyr RTOS"
+    ]
+  },
+  {
+    "q": "Name an operating system",
+    "name": "seL4",
+    "aliases": [
+      "seL4 microkernel"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "HTTP",
+    "aliases": [
+      "Hypertext Transfer Protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "HTTPS",
+    "aliases": [
+      "HTTP over TLS"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "TCP",
+    "aliases": [
+      "Transmission Control Protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "UDP",
+    "aliases": [
+      "User Datagram Protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "DNS",
+    "aliases": [
+      "Domain Name System"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "Wi-Fi",
+    "aliases": [
+      "WiFi"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "SSH",
+    "aliases": [
+      "Secure Shell"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "TLS",
+    "aliases": [
+      "Transport Layer Security"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "SMTP",
+    "aliases": [
+      "Simple Mail Transfer Protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "FTP",
+    "aliases": [
+      "File Transfer Protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "DHCP",
+    "aliases": [
+      "Dynamic Host Configuration Protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "ARP",
+    "aliases": [
+      "Address Resolution Protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "ICMP",
+    "aliases": [
+      "Internet Control Message Protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "IPv4",
+    "aliases": [
+      "Internet Protocol version 4"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "IPv6",
+    "aliases": [
+      "Internet Protocol version 6"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "BGP",
+    "aliases": [
+      "Border Gateway Protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "OSPF",
+    "aliases": [
+      "Open Shortest Path First"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "RIP",
+    "aliases": [
+      "Routing Information Protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "SNMP",
+    "aliases": [
+      "Simple Network Management Protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "NTP",
+    "aliases": [
+      "Network Time Protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "LDAP",
+    "aliases": [
+      "Lightweight Directory Access Protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "SIP",
+    "aliases": [
+      "Session Initiation Protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "RTCP",
+    "aliases": [
+      "Real-time Transport Control Protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "RTSP",
+    "aliases": [
+      "Real Time Streaming Protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "WebRTC",
+    "aliases": [
+      "Web Real-Time Communication"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "AMQP",
+    "aliases": [
+      "Advanced Message Queuing Protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "XMPP",
+    "aliases": [
+      "Extensible Messaging and Presence Protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "IRC",
+    "aliases": [
+      "Internet Relay Chat"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "MQTT",
+    "aliases": [
+      "Message Queuing Telemetry Transport"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "QUIC",
+    "aliases": [
+      "IETF QUIC"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "HTTP/2",
+    "aliases": [
+      "HTTP version 2"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "HTTP/3",
+    "aliases": [
+      "HTTP version 3"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "HTTP/1.1",
+    "aliases": [
+      "HTTP version 1.1"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "SFTP",
+    "aliases": [
+      "SSH File Transfer Protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "TFTP",
+    "aliases": [
+      "Trivial File Transfer Protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "NFS",
+    "aliases": [
+      "Network File System protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "SMB",
+    "aliases": [
+      "Server Message Block protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "WebSocket",
+    "aliases": [
+      "WebSocket protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "Ethernet",
+    "aliases": [
+      "IEEE 802.3"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "Bluetooth",
+    "aliases": [
+      "Bluetooth protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "MPLS",
+    "aliases": [
+      "Multiprotocol Label Switching"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "VXLAN",
+    "aliases": [
+      "Virtual Extensible LAN"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "LACP",
+    "aliases": [
+      "Link Aggregation Control Protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "LLDP",
+    "aliases": [
+      "Link Layer Discovery Protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "VRRP",
+    "aliases": [
+      "Virtual Router Redundancy Protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "HSRP",
+    "aliases": [
+      "Hot Standby Router Protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "DNSSEC",
+    "aliases": [
+      "DNS Security Extensions"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "DNS over HTTPS",
+    "aliases": [
+      "DoH"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "DNS over TLS",
+    "aliases": [
+      "DoT"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "IGMP",
+    "aliases": [
+      "Internet Group Management Protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "CoAP",
+    "aliases": [
+      "Constrained Application Protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "LoRaWAN",
+    "aliases": [
+      "Long Range Wide Area Network"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "Zigbee",
+    "aliases": [
+      "IEEE 802.15.4 Zigbee"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "Z-Wave",
+    "aliases": [
+      "Z-Wave protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "5G NR",
+    "aliases": [
+      "5G New Radio"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "LTE",
+    "aliases": [
+      "Long-Term Evolution"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "GSM",
+    "aliases": [
+      "Global System for Mobile Communications"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "CDMA",
+    "aliases": [
+      "Code Division Multiple Access"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "TCP/IP",
+    "aliases": [
+      "Internet protocol suite"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "Paxos",
+    "aliases": [
+      "Paxos consensus protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "Raft",
+    "aliases": [
+      "Raft consensus protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "Two-phase commit protocol",
+    "aliases": [
+      "2PC"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "Three-phase commit protocol",
+    "aliases": [
+      "3PC"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "Chandy-Lamport snapshot algorithm",
+    "aliases": [
+      "distributed snapshot algorithm"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "Precision Time Protocol",
+    "aliases": [
+      "PTP"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "CSMA/CD",
+    "aliases": [
+      "Carrier Sense Multiple Access with Collision Detection"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "CSMA/CA",
+    "aliases": [
+      "Carrier Sense Multiple Access with Collision Avoidance"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "Spanning Tree Protocol",
+    "aliases": [
+      "STP"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "Gossip",
+    "aliases": [
+      "gossip protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "PBFT",
+    "aliases": [
+      "Practical Byzantine Fault Tolerance"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "Chord",
+    "aliases": [
+      "Chord DHT"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "Kademlia",
+    "aliases": [
+      "Kademlia DHT"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "BitTorrent protocol",
+    "aliases": [
+      "BitTorrent"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "WireGuard",
+    "aliases": [
+      "WireGuard VPN"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "SCTP",
+    "aliases": [
+      "Stream Control Transmission Protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "IPsec",
+    "aliases": [
+      "Internet Protocol Security"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "Zab",
+    "aliases": [
+      "ZooKeeper Atomic Broadcast"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "Raft protocol",
+    "aliases": [
+      "Raft consensus"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "Kafka protocol",
+    "aliases": [
+      "Kafka wire protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "OpenVPN",
+    "aliases": [
+      "OpenVPN protocol"
+    ]
+  },
+  {
+    "q": "Name a network or distributed protocol",
+    "name": "WireGuard VPN",
+    "aliases": [
+      "WireGuard protocol"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "CPU",
+    "aliases": [
+      "central processing unit",
+      "processor"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "GPU",
+    "aliases": [
+      "graphics processing unit",
+      "graphics card"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "RAM",
+    "aliases": [
+      "random access memory",
+      "system memory"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "ROM",
+    "aliases": [
+      "read-only memory"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "Motherboard",
+    "aliases": [
+      "mainboard",
+      "system board"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "Power supply",
+    "aliases": [
+      "PSU",
+      "power supply unit"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "Sound card",
+    "aliases": [
+      "audio card"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "CPU cooler",
+    "aliases": [
+      "processor cooler"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "L1 cache",
+    "aliases": [
+      "level 1 cache"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "L2 cache",
+    "aliases": [
+      "level 2 cache"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "L3 cache",
+    "aliases": [
+      "level 3 cache"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "DRAM",
+    "aliases": [
+      "dynamic random-access memory"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "SRAM",
+    "aliases": [
+      "static random-access memory"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "EEPROM",
+    "aliases": [
+      "electrically erasable programmable ROM"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "Flash memory",
+    "aliases": [
+      "flash storage"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "GDDR6",
+    "aliases": [
+      "graphics double data rate 6"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "HBM",
+    "aliases": [
+      "high bandwidth memory"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "DIMM",
+    "aliases": [
+      "dual in-line memory module"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "SO-DIMM",
+    "aliases": [
+      "small outline DIMM"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "NVMe SSD",
+    "aliases": [
+      "NVMe solid-state drive"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "M.2 SSD",
+    "aliases": [
+      "M.2 solid-state drive"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "Optical drive",
+    "aliases": [
+      "CD/DVD drive"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "CMOS battery",
+    "aliases": [
+      "RTC battery"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "Microcontroller",
+    "aliases": [
+      "MCU"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "PCI Express",
+    "aliases": [
+      "PCIe"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "RAID controller",
+    "aliases": [
+      "RAID card"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "Host bus adapter",
+    "aliases": [
+      "HBA"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "USB controller",
+    "aliases": [
+      "Universal Serial Bus controller"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "DAC",
+    "aliases": [
+      "digital-to-analog converter"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "Voltage regulator",
+    "aliases": [
+      "VRM"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "BIOS chip",
+    "aliases": [
+      "firmware ROM"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "UEFI firmware",
+    "aliases": [
+      "Unified Extensible Firmware Interface"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "CPU socket",
+    "aliases": [
+      "processor socket"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "Expansion slot",
+    "aliases": [
+      "card slot"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "Backplane",
+    "aliases": [
+      "backplane board"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "Battery",
+    "aliases": [
+      "computer battery"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "Keyboard",
+    "aliases": [
+      "computer keyboard"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "Mouse",
+    "aliases": [
+      "computer mouse"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "Webcam",
+    "aliases": [
+      "web camera"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "Microphone",
+    "aliases": [
+      "computer mic"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "Touchscreen",
+    "aliases": [
+      "touch screen"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "Modem",
+    "aliases": [
+      "modulator-demodulator"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "SD card",
+    "aliases": [
+      "Secure Digital card"
+    ]
+  },
+  {
+    "q": "Name a computer hardware component",
+    "name": "microSD card",
+    "aliases": [
+      "microSD memory card"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Router",
+    "aliases": [
+      "IP router"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Repeater",
+    "aliases": [
+      "network repeater"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Modem",
+    "aliases": [
+      "modulator-demodulator"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Wireless access point",
+    "aliases": [
+      "Wi-Fi access point",
+      "WAP"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Load balancer",
+    "aliases": [
+      "network load balancer"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Gateway",
+    "aliases": [
+      "network gateway"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Network interface card",
+    "aliases": [
+      "NIC"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Layer 3 switch",
+    "aliases": [
+      "L3 switch"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Managed switch",
+    "aliases": [
+      "managed Ethernet switch"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Unmanaged switch",
+    "aliases": [
+      "unmanaged Ethernet switch"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "PoE switch",
+    "aliases": [
+      "power over Ethernet switch"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Core switch",
+    "aliases": [
+      "core network switch"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Distribution switch",
+    "aliases": [
+      "aggregation switch"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Cable modem",
+    "aliases": [
+      "DOCSIS modem"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "DSL modem",
+    "aliases": [
+      "digital subscriber line modem"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Optical network terminal",
+    "aliases": [
+      "ONT"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Optical line terminal",
+    "aliases": [
+      "OLT"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "SFP transceiver",
+    "aliases": [
+      "SFP optic"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Media converter",
+    "aliases": [
+      "Ethernet media converter"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Wireless controller",
+    "aliases": [
+      "WLC"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "VPN concentrator",
+    "aliases": [
+      "VPN gateway"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "IDS appliance",
+    "aliases": [
+      "intrusion detection system appliance"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "IPS appliance",
+    "aliases": [
+      "intrusion prevention system appliance"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Packet broker",
+    "aliases": [
+      "network packet broker"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Network tap",
+    "aliases": [
+      "Ethernet tap"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Patch panel",
+    "aliases": [
+      "Ethernet patch panel"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "PoE injector",
+    "aliases": [
+      "power over Ethernet injector"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "PoE splitter",
+    "aliases": [
+      "power over Ethernet splitter"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "USB Ethernet adapter",
+    "aliases": [
+      "USB NIC"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "SFP+ transceiver",
+    "aliases": [
+      "10GbE SFP+ optic"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "QSFP28 transceiver",
+    "aliases": [
+      "100GbE QSFP28 optic"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "InfiniBand switch",
+    "aliases": [
+      "IB switch"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "InfiniBand host channel adapter",
+    "aliases": [
+      "HCA"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Fibre Channel switch",
+    "aliases": [
+      "FC switch"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Fibre Channel host bus adapter",
+    "aliases": [
+      "FC HBA"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Session border controller",
+    "aliases": [
+      "SBC"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "VoIP gateway",
+    "aliases": [
+      "voice over IP gateway"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "IP PBX",
+    "aliases": [
+      "Internet Protocol private branch exchange"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Time server",
+    "aliases": [
+      "network time server"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "PTP grandmaster",
+    "aliases": [
+      "Precision Time Protocol grandmaster clock"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Hardware security module",
+    "aliases": [
+      "HSM"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Hardware network encryptor",
+    "aliases": [
+      "network encryption appliance"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Wireless mesh gateway",
+    "aliases": [
+      "mesh gateway"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "LoRaWAN gateway",
+    "aliases": [
+      "LoRa gateway"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Thread border router",
+    "aliases": [
+      "Thread network border router"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Zigbee coordinator",
+    "aliases": [
+      "Zigbee gateway"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Firewall appliance",
+    "aliases": [
+      "hardware firewall"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Satellite modem",
+    "aliases": [
+      "satellite internet modem"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Optical add-drop multiplexer",
+    "aliases": [
+      "OADM"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "Optical splitter",
+    "aliases": [
+      "fiber splitter"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "CSU/DSU",
+    "aliases": [
+      "channel service unit/data service unit"
+    ]
+  },
+  {
+    "q": "Name a networking hardware device",
+    "name": "T1 multiplexer",
+    "aliases": [
+      "T1 mux"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Virtual memory",
+    "aliases": [
+      "virtual address space abstraction"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "System call",
+    "aliases": [
+      "syscall"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Deadlock",
+    "aliases": [
+      "deadlock state"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Paging",
+    "aliases": [
+      "memory paging"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Context switch",
+    "aliases": [
+      "task switch"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Memory management",
+    "aliases": [
+      "memory manager"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Semaphore",
+    "aliases": [
+      "semaphore synchronization primitive"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Mutex",
+    "aliases": [
+      "mutual exclusion lock"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Spinlock",
+    "aliases": [
+      "spin lock"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Page fault",
+    "aliases": [
+      "page-fault exception"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Address space",
+    "aliases": [
+      "process address space"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Process control block",
+    "aliases": [
+      "PCB"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Zombie process",
+    "aliases": [
+      "defunct process"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Orphan process",
+    "aliases": [
+      "orphaned process"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Fork",
+    "aliases": [
+      "fork system call"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Exec",
+    "aliases": [
+      "exec system call"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "User mode",
+    "aliases": [
+      "user space mode"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Kernel mode",
+    "aliases": [
+      "supervisor mode"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Interprocess communication",
+    "aliases": [
+      "IPC"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Named pipe",
+    "aliases": [
+      "FIFO special file"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Shared memory",
+    "aliases": [
+      "shared-memory IPC"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Demand paging",
+    "aliases": [
+      "demand paging scheme"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Swapping",
+    "aliases": [
+      "memory swapping"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Page table",
+    "aliases": [
+      "paging table"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Segmentation",
+    "aliases": [
+      "memory segmentation"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Memory mapped file",
+    "aliases": [
+      "mmap file"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Access control list",
+    "aliases": [
+      "ACL"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Device driver",
+    "aliases": [
+      "driver"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Round-robin scheduling",
+    "aliases": [
+      "RR scheduling"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "First-come first-served scheduling",
+    "aliases": [
+      "FCFS"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Shortest job first scheduling",
+    "aliases": [
+      "SJF"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Shortest remaining time first",
+    "aliases": [
+      "SRTF"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Priority scheduling",
+    "aliases": [
+      "priority-based scheduling"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Multilevel feedback queue",
+    "aliases": [
+      "MLFQ"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Priority inversion",
+    "aliases": [
+      "priority inversion problem"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Priority inheritance",
+    "aliases": [
+      "priority inheritance protocol"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Priority ceiling",
+    "aliases": [
+      "priority ceiling protocol"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Rate-monotonic scheduling",
+    "aliases": [
+      "RMS"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Earliest deadline first",
+    "aliases": [
+      "EDF"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Completely Fair Scheduler",
+    "aliases": [
+      "CFS"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Copy-on-write",
+    "aliases": [
+      "COW"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Executable and Linkable Format",
+    "aliases": [
+      "ELF"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Dynamic linking",
+    "aliases": [
+      "dynamic library linking"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Static linking",
+    "aliases": [
+      "static library linking"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Shared library",
+    "aliases": [
+      "dynamic shared object"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Page cache",
+    "aliases": [
+      "file page cache"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Buffer cache",
+    "aliases": [
+      "block cache"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "VFS",
+    "aliases": [
+      "Virtual File System"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Inode",
+    "aliases": [
+      "index node"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Directory entry",
+    "aliases": [
+      "dentry"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Hard link",
+    "aliases": [
+      "hardlink"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Symbolic link",
+    "aliases": [
+      "symlink"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Journaling",
+    "aliases": [
+      "journaled filesystem"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Block device",
+    "aliases": [
+      "block special device"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Character device",
+    "aliases": [
+      "char device"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Page replacement",
+    "aliases": [
+      "page replacement policy"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "LRU page replacement",
+    "aliases": [
+      "least recently used page replacement"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Clock page replacement",
+    "aliases": [
+      "clock algorithm"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Belady's anomaly",
+    "aliases": [
+      "FIFO anomaly"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Working set",
+    "aliases": [
+      "working set model"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Thrashing",
+    "aliases": [
+      "paging thrash"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Huge page",
+    "aliases": [
+      "large page"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Transparent huge page",
+    "aliases": [
+      "THP"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Buddy allocator",
+    "aliases": [
+      "buddy memory allocator"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Slab allocator",
+    "aliases": [
+      "slab memory allocator"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "SLUB allocator",
+    "aliases": [
+      "SLUB"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Kernel module",
+    "aliases": [
+      "loadable kernel module"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Microkernel",
+    "aliases": [
+      "micro-kernel"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Monolithic kernel",
+    "aliases": [
+      "monolithic OS kernel"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "User-space filesystem",
+    "aliases": [
+      "userspace filesystem"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Overlay filesystem",
+    "aliases": [
+      "overlayfs"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Log-structured filesystem",
+    "aliases": [
+      "log-structured file system"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Extent",
+    "aliases": [
+      "file extent"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Sparse file",
+    "aliases": [
+      "sparse file allocation"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "File descriptor",
+    "aliases": [
+      "fd"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Mount point",
+    "aliases": [
+      "mountpoint"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Direct memory access",
+    "aliases": [
+      "DMA"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Interrupt handler",
+    "aliases": [
+      "interrupt service routine"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Polling",
+    "aliases": [
+      "busy polling"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Deferred procedure call",
+    "aliases": [
+      "DPC"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Workqueue",
+    "aliases": [
+      "kernel work queue"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Control group",
+    "aliases": [
+      "cgroup"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Namespace",
+    "aliases": [
+      "Linux namespace"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "PID namespace",
+    "aliases": [
+      "process ID namespace"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Network namespace",
+    "aliases": [
+      "net namespace"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Chroot",
+    "aliases": [
+      "change root"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Read-copy-update",
+    "aliases": [
+      "RCU"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Futex",
+    "aliases": [
+      "fast userspace locking"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "NUMA node",
+    "aliases": [
+      "NUMA locality domain"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "io_uring",
+    "aliases": [
+      "Linux io_uring interface"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Epoll",
+    "aliases": [
+      "epoll event notification"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Kqueue",
+    "aliases": [
+      "kqueue event notification"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Kernel bypass",
+    "aliases": [
+      "userspace networking"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Page writeback",
+    "aliases": [
+      "dirty page writeback"
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "name": "Elevator algorithm",
+    "aliases": [
+      "disk scheduling algorithm"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Ceph",
+    "aliases": [
+      "Ceph Storage"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Hadoop Distributed File System",
+    "aliases": [
+      "HDFS"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Google File System",
+    "aliases": [
+      "GFS"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Amazon S3",
+    "aliases": [
+      "AWS S3",
+      "Simple Storage Service"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "GlusterFS",
+    "aliases": [
+      "Gluster file system"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "MinIO",
+    "aliases": [
+      "MinIO object storage"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "OpenStack Swift",
+    "aliases": [
+      "Swift object storage"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Lustre",
+    "aliases": [
+      "Lustre file system"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Azure Blob Storage",
+    "aliases": [
+      "Microsoft Azure Blob Storage"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Google Cloud Storage",
+    "aliases": [
+      "GCS"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "SeaweedFS",
+    "aliases": [
+      "Seaweed file system"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "BeeGFS",
+    "aliases": [
+      "BeeGFS parallel file system"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "IBM Storage Scale",
+    "aliases": [
+      "GPFS",
+      "General Parallel File System"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "OrangeFS",
+    "aliases": [
+      "Orange File System"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "JuiceFS",
+    "aliases": [
+      "Juice File System"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Alluxio",
+    "aliases": [
+      "Alluxio data orchestration"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Amazon EFS",
+    "aliases": [
+      "Elastic File System"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Amazon FSx for Lustre",
+    "aliases": [
+      "FSx for Lustre"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Amazon EBS",
+    "aliases": [
+      "Elastic Block Store"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Azure Files",
+    "aliases": [
+      "Microsoft Azure Files"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Azure NetApp Files",
+    "aliases": [
+      "ANF"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Backblaze B2",
+    "aliases": [
+      "B2 Cloud Storage"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Apache Ozone",
+    "aliases": [
+      "Ozone object store"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Storj",
+    "aliases": [
+      "Storj DCS"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "IPFS",
+    "aliases": [
+      "InterPlanetary File System"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Filecoin",
+    "aliases": [
+      "Filecoin network"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Tahoe-LAFS",
+    "aliases": [
+      "Tahoe Least-Authority File System"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "NetApp ONTAP",
+    "aliases": [
+      "ONTAP"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Dell PowerScale",
+    "aliases": [
+      "Isilon"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Pure Storage FlashBlade",
+    "aliases": [
+      "FlashBlade"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Colossus",
+    "aliases": [
+      "Google Colossus"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "OpenStack Cinder",
+    "aliases": [
+      "Cinder block storage"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "CephFS",
+    "aliases": [
+      "Ceph File System"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Ceph RADOS",
+    "aliases": [
+      "Reliable Autonomic Distributed Object Store"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Ceph RBD",
+    "aliases": [
+      "Ceph RADOS Block Device"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "LINSTOR",
+    "aliases": [
+      "LINSTOR SDS"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Longhorn",
+    "aliases": [
+      "Longhorn distributed block storage"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "OpenEBS",
+    "aliases": [
+      "OpenEBS storage"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "VMware vSAN",
+    "aliases": [
+      "vSAN"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "XtreemFS",
+    "aliases": [
+      "Xtreem File System"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "dCache",
+    "aliases": [
+      "dCache storage"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "EOS",
+    "aliases": [
+      "EOS disk storage"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "XRootD",
+    "aliases": [
+      "XRootD storage"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "CernVM-FS",
+    "aliases": [
+      "CVMFS"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "AFS",
+    "aliases": [
+      "Andrew File System"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "OpenAFS",
+    "aliases": [
+      "Open Andrew File System"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "DCE DFS",
+    "aliases": [
+      "DCE Distributed File System"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Gfarm",
+    "aliases": [
+      "Gfarm file system"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "LizardFS",
+    "aliases": [
+      "Lizard File System"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "LeoFS",
+    "aliases": [
+      "Leo File System"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Riak CS",
+    "aliases": [
+      "Riak Cloud Storage"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Panasas PanFS",
+    "aliases": [
+      "PanFS"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "NetApp StorageGRID",
+    "aliases": [
+      "StorageGRID"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Caringo Swarm",
+    "aliases": [
+      "Swarm object storage"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Cloudian HyperStore",
+    "aliases": [
+      "HyperStore"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Garage object storage",
+    "aliases": [
+      "Garage"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "OceanStore",
+    "aliases": [
+      "OceanStore project"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "MogileFS",
+    "aliases": [
+      "Mogile File System"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Manta object storage",
+    "aliases": [
+      "Manta"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "Haystack",
+    "aliases": [
+      "Facebook Haystack storage"
+    ]
+  },
+  {
+    "q": "Name a distributed storage system",
+    "name": "f4 warm BLOB storage",
+    "aliases": [
+      "Facebook f4 storage"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Copy-on-write",
+    "aliases": [
+      "COW"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "RAID",
+    "aliases": [
+      "redundant array of independent disks"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "TRIM",
+    "aliases": [
+      "ATA TRIM"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Read ahead",
+    "aliases": [
+      "read-ahead"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Writeback cache",
+    "aliases": [
+      "write-back cache"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Write-through cache",
+    "aliases": [
+      "write through caching"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Log-structured file system",
+    "aliases": [
+      "LFS"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Write-ahead logging",
+    "aliases": [
+      "WAL"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Flash translation layer",
+    "aliases": [
+      "FTL"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Copy-on-write tree",
+    "aliases": [
+      "COW tree"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Redirect-on-write snapshot",
+    "aliases": [
+      "ROW snapshot"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "End-to-end checksum",
+    "aliases": [
+      "end to end data integrity checksum"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Persistent memory mapping",
+    "aliases": [
+      "PMEM mapping"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Logical block addressing",
+    "aliases": [
+      "LBA"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Shingled magnetic recording",
+    "aliases": [
+      "SMR"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Zoned namespace",
+    "aliases": [
+      "ZNS"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Host-managed SMR",
+    "aliases": [
+      "host managed shingled magnetic recording"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "SCSI UNMAP",
+    "aliases": [
+      "UNMAP command"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Force unit access",
+    "aliases": [
+      "FUA"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Adaptive replacement cache",
+    "aliases": [
+      "ARC"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Level 2 adaptive replacement cache",
+    "aliases": [
+      "L2ARC"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "RAID write hole",
+    "aliases": [
+      "write hole"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Full-stripe write",
+    "aliases": [
+      "full stripe write"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Erasure coding",
+    "aliases": [
+      "erasure-coded storage"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Wear leveling",
+    "aliases": [
+      "wear levelling"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Deduplication",
+    "aliases": [
+      "data deduplication"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Checksumming",
+    "aliases": [
+      "checksum protection"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Snapshot",
+    "aliases": [
+      "volume snapshot"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Thin provisioning",
+    "aliases": [
+      "thin provision"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Overprovisioning",
+    "aliases": [
+      "over-provisioning"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Data scrubbing",
+    "aliases": [
+      "storage scrubbing"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Crash consistency",
+    "aliases": [
+      "crash-consistent storage"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Atomic rename",
+    "aliases": [
+      "atomic file rename"
+    ]
+  },
+  {
+    "q": "Name a file system or storage design concept",
+    "name": "Reflink",
+    "aliases": [
+      "file clone"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Latency",
+    "aliases": [
+      "network delay"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Round-trip time",
+    "aliases": [
+      "RTT"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Bandwidth",
+    "aliases": [
+      "link capacity"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Throughput",
+    "aliases": [
+      "network throughput"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Packet loss",
+    "aliases": [
+      "packet drop rate"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Jitter",
+    "aliases": [
+      "packet delay variation"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Bit error rate",
+    "aliases": [
+      "BER"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Goodput",
+    "aliases": [
+      "useful throughput"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "One-way delay",
+    "aliases": [
+      "OWD"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Packet reordering",
+    "aliases": [
+      "packet reordering rate"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "MTU mismatch",
+    "aliases": [
+      "path MTU mismatch"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Bufferbloat",
+    "aliases": [
+      "buffer bloat"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Head-of-line blocking",
+    "aliases": [
+      "HOL blocking"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Tail latency",
+    "aliases": [
+      "high-percentile latency"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Black hole routing",
+    "aliases": [
+      "blackhole route"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Route flapping",
+    "aliases": [
+      "route instability"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Link flap",
+    "aliases": [
+      "link up/down flapping"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Broadcast storm",
+    "aliases": [
+      "broadcast traffic storm"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Network partition",
+    "aliases": [
+      "network split"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Bandwidth-delay product",
+    "aliases": [
+      "BDP"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Congestion collapse",
+    "aliases": [
+      "network congestion collapse"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Microburst",
+    "aliases": [
+      "traffic microburst"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Incast",
+    "aliases": [
+      "TCP incast"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Outcast",
+    "aliases": [
+      "outcast congestion"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Flow completion time",
+    "aliases": [
+      "FCT"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Jain's fairness index",
+    "aliases": [
+      "Jain fairness measure"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Packet delay variation",
+    "aliases": [
+      "IPDV"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Time to first byte",
+    "aliases": [
+      "TTFB"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "BGP convergence time",
+    "aliases": [
+      "BGP reconvergence time"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Route churn",
+    "aliases": [
+      "routing churn"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Duplex mismatch",
+    "aliases": [
+      "Ethernet duplex mismatch"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Hidden node problem",
+    "aliases": [
+      "hidden terminal problem"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Exposed node problem",
+    "aliases": [
+      "exposed terminal problem"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "SYN backlog saturation",
+    "aliases": [
+      "SYN queue exhaustion"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "ACK compression",
+    "aliases": [
+      "TCP ACK compression"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "ECN bleaching",
+    "aliases": [
+      "ECN marking loss"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Queue starvation",
+    "aliases": [
+      "traffic queue starvation"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "DNS NXDOMAIN",
+    "aliases": [
+      "NXDOMAIN response"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "DNS SERVFAIL",
+    "aliases": [
+      "SERVFAIL response"
+    ]
+  },
+  {
+    "q": "Name a networking measurement, statistic, or failure mode",
+    "name": "Packet corruption",
+    "aliases": [
+      "corrupted packet"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Consensus",
+    "aliases": [
+      "distributed consensus"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Replication",
+    "aliases": [
+      "data replication"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Sharding",
+    "aliases": [
+      "horizontal partitioning"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Failover",
+    "aliases": [
+      "automatic failover"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Leader election",
+    "aliases": [
+      "primary election"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Heartbeat",
+    "aliases": [
+      "heartbeat signal"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Eventual consistency",
+    "aliases": [
+      "eventually consistent replication"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Strong consistency",
+    "aliases": [
+      "strongly consistent replication"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Quorum",
+    "aliases": [
+      "quorum voting"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Retry",
+    "aliases": [
+      "request retry"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Linearizability",
+    "aliases": [
+      "atomic consistency"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Serializability",
+    "aliases": [
+      "serializable execution"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Causal consistency",
+    "aliases": [
+      "causal ordering consistency"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Sequential consistency",
+    "aliases": [
+      "sequentially consistent memory"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Read-your-writes consistency",
+    "aliases": [
+      "read-your-own-writes"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "At-least-once delivery",
+    "aliases": [
+      "at least once semantics"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "At-most-once delivery",
+    "aliases": [
+      "at most once semantics"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Exactly-once delivery",
+    "aliases": [
+      "exactly once semantics"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Idempotency",
+    "aliases": [
+      "idempotent operation"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Two-phase commit",
+    "aliases": [
+      "2PC"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Paxos",
+    "aliases": [
+      "Paxos consensus"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Raft",
+    "aliases": [
+      "Raft consensus algorithm"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Gossip",
+    "aliases": [
+      "gossip protocol"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Leaderless replication",
+    "aliases": [
+      "leaderless replication protocol"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Primary-backup replication",
+    "aliases": [
+      "primary/standby replication"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "State machine replication",
+    "aliases": [
+      "SMR"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Log replication",
+    "aliases": [
+      "replicated log"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Vector clock",
+    "aliases": [
+      "vector timestamp"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Lamport timestamp",
+    "aliases": [
+      "Lamport clock"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Consistent hashing",
+    "aliases": [
+      "consistent hash ring"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Distributed lock",
+    "aliases": [
+      "distributed mutex"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Lease",
+    "aliases": [
+      "distributed lease"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Circuit breaker",
+    "aliases": [
+      "circuit breaker pattern"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Exponential backoff",
+    "aliases": [
+      "exponential retry backoff"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Rate limiting",
+    "aliases": [
+      "request rate limiting"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Service discovery",
+    "aliases": [
+      "service registration and discovery"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Asynchronous replication",
+    "aliases": [
+      "async replication"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Synchronous replication",
+    "aliases": [
+      "sync replication"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Chain replication",
+    "aliases": [
+      "chain-based replication"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Quorum replication",
+    "aliases": [
+      "quorum-based replication"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Read quorum",
+    "aliases": [
+      "R quorum"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Write quorum",
+    "aliases": [
+      "W quorum"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Sloppy quorum",
+    "aliases": [
+      "sloppy quorum replication"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Hinted handoff",
+    "aliases": [
+      "hinted handoff replication"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Read repair",
+    "aliases": [
+      "read-repair"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Anti-entropy",
+    "aliases": [
+      "anti entropy repair"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Merkle tree reconciliation",
+    "aliases": [
+      "Merkle tree anti-entropy"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Version vector",
+    "aliases": [
+      "version vectors"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Hybrid logical clock",
+    "aliases": [
+      "HLC"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "TrueTime",
+    "aliases": [
+      "Google TrueTime"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Clock skew",
+    "aliases": [
+      "clock drift"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Total order broadcast",
+    "aliases": [
+      "atomic broadcast"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Reliable broadcast",
+    "aliases": [
+      "reliable message broadcast"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Causal broadcast",
+    "aliases": [
+      "causally ordered broadcast"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Failure detector",
+    "aliases": [
+      "failure detection"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Membership protocol",
+    "aliases": [
+      "group membership"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Viewstamped replication",
+    "aliases": [
+      "VR protocol"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Multi-Paxos",
+    "aliases": [
+      "Multi Paxos"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Fast Paxos",
+    "aliases": [
+      "Fast Paxos protocol"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Flexible Paxos",
+    "aliases": [
+      "Flexible Paxos protocol"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Generalized Paxos",
+    "aliases": [
+      "Generalized Paxos protocol"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "EPaxos",
+    "aliases": [
+      "Egalitarian Paxos"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Byzantine fault tolerance",
+    "aliases": [
+      "BFT"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Practical Byzantine fault tolerance",
+    "aliases": [
+      "PBFT"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "HotStuff",
+    "aliases": [
+      "HotStuff BFT"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Zab",
+    "aliases": [
+      "ZooKeeper Atomic Broadcast"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Virtual synchrony",
+    "aliases": [
+      "virtual synchronous group communication"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Fencing token",
+    "aliases": [
+      "fencing tokens"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Split brain",
+    "aliases": [
+      "split-brain condition"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Joint consensus",
+    "aliases": [
+      "joint consensus protocol"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Checkpointing",
+    "aliases": [
+      "distributed checkpointing"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Log compaction",
+    "aliases": [
+      "replicated log compaction"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Write-ahead log",
+    "aliases": [
+      "WAL"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Backpressure",
+    "aliases": [
+      "back pressure"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Admission control",
+    "aliases": [
+      "request admission control"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Load shedding",
+    "aliases": [
+      "overload shedding"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Request coalescing",
+    "aliases": [
+      "request deduplication"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Singleflight",
+    "aliases": [
+      "single-flight request suppression"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Outbox pattern",
+    "aliases": [
+      "transactional outbox"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Saga pattern",
+    "aliases": [
+      "saga orchestration"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Compensating transaction",
+    "aliases": [
+      "compensation transaction"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Three-phase commit",
+    "aliases": [
+      "3PC"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Timestamp ordering",
+    "aliases": [
+      "timestamp-ordering concurrency control"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "CRDT",
+    "aliases": [
+      "conflict-free replicated data type"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Grow-only counter",
+    "aliases": [
+      "G-counter"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Positive-negative counter",
+    "aliases": [
+      "PN-counter"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Grow-only set",
+    "aliases": [
+      "G-set"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Observed-remove set",
+    "aliases": [
+      "OR-set"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Last-writer-wins register",
+    "aliases": [
+      "LWW register"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Multi-value register",
+    "aliases": [
+      "MV-register"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Replicated growable array",
+    "aliases": [
+      "RGA"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Operational transformation",
+    "aliases": [
+      "OT"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Causal stability",
+    "aliases": [
+      "causal stability detection"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Consistent cut",
+    "aliases": [
+      "global consistent cut"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Chandy–Lamport snapshot",
+    "aliases": [
+      "Chandy-Lamport global snapshot"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Lai–Yang snapshot",
+    "aliases": [
+      "Lai-Yang snapshot algorithm"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Dijkstra–Scholten termination detection",
+    "aliases": [
+      "Dijkstra-Scholten algorithm"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Bully algorithm",
+    "aliases": [
+      "Bully leader election"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Chang–Roberts algorithm",
+    "aliases": [
+      "Chang-Roberts election"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "SWIM membership",
+    "aliases": [
+      "SWIM protocol"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Scuttlebutt gossip",
+    "aliases": [
+      "Scuttlebutt protocol"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Epidemic dissemination",
+    "aliases": [
+      "epidemic gossip"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "State-based CRDT",
+    "aliases": [
+      "state-based replicated data type"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Operation-based CRDT",
+    "aliases": [
+      "operation-based replicated data type"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Escrow transaction",
+    "aliases": [
+      "escrow locking"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Invariant confluence",
+    "aliases": [
+      "invariant confluence (I-confluence)"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Prefix consistency",
+    "aliases": [
+      "prefix-consistent reads"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "PRAM consistency",
+    "aliases": [
+      "PRAM memory consistency"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Processor consistency",
+    "aliases": [
+      "processor consistency model"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Release consistency",
+    "aliases": [
+      "release consistency model"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Strict serializability",
+    "aliases": [
+      "strict serializable consistency"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "External consistency",
+    "aliases": [
+      "external consistency model"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "Session guarantees",
+    "aliases": [
+      "session consistency guarantees"
+    ]
+  },
+  {
+    "q": "Name a distributed systems mechanism or guarantee",
+    "name": "STONITH",
+    "aliases": [
+      "Shoot The Other Node In The Head"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "FIFO",
+    "aliases": [
+      "first-in first-out"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "Round robin",
+    "aliases": [
+      "round-robin scheduling"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "TCP Reno",
+    "aliases": [
+      "Reno congestion control"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "TCP Cubic",
+    "aliases": [
+      "CUBIC TCP"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "BBR",
+    "aliases": [
+      "Bottleneck Bandwidth and RTT"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "Strict priority",
+    "aliases": [
+      "strict priority queueing"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "Weighted fair queueing",
+    "aliases": [
+      "WFQ"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "Fair queueing",
+    "aliases": [
+      "FQ"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "Weighted round robin",
+    "aliases": [
+      "WRR"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "Deficit round robin",
+    "aliases": [
+      "DRR"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "Class-based queueing",
+    "aliases": [
+      "CBQ"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "Hierarchical token bucket",
+    "aliases": [
+      "HTB"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "CoDel",
+    "aliases": [
+      "Controlled Delay"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "FQ-CoDel",
+    "aliases": [
+      "Fair Queue CoDel"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "RED",
+    "aliases": [
+      "Random Early Detection"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "Tail drop",
+    "aliases": [
+      "tail-drop queue management"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "TCP Tahoe",
+    "aliases": [
+      "Tahoe congestion control"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "TCP NewReno",
+    "aliases": [
+      "New Reno"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "TCP Vegas",
+    "aliases": [
+      "Vegas congestion control"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "DCTCP",
+    "aliases": [
+      "Data Center TCP"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "AIMD",
+    "aliases": [
+      "additive increase multiplicative decrease"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "Leaky bucket",
+    "aliases": [
+      "leaky-bucket traffic shaper"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "CAKE",
+    "aliases": [
+      "Common Applications Kept Enhanced"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "PIE",
+    "aliases": [
+      "Proportional Integral controller Enhanced"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "BLUE queue management",
+    "aliases": [
+      "BLUE AQM"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "Generalized processor sharing",
+    "aliases": [
+      "GPS"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "Virtual clock scheduling",
+    "aliases": [
+      "virtual clock scheduler"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "WF2Q+",
+    "aliases": [
+      "Worst-case Fair Weighted Fair Queueing Plus"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "Start-time fair queueing",
+    "aliases": [
+      "SFQ"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "Earliest deadline first queueing",
+    "aliases": [
+      "EDF queueing"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "Credit-based shaper",
+    "aliases": [
+      "CBS"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "Time-aware shaper",
+    "aliases": [
+      "TAS"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "Cyclic queuing and forwarding",
+    "aliases": [
+      "CQF"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "TCP Westwood+",
+    "aliases": [
+      "Westwood Plus"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "LEDBAT",
+    "aliases": [
+      "Low Extra Delay Background Transport"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "DCQCN",
+    "aliases": [
+      "Data Center Quantized Congestion Notification"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "TIMELY",
+    "aliases": [
+      "RTT-based congestion control"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "HPCC",
+    "aliases": [
+      "High-Precision Congestion Control"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "Homa receiver-driven scheduling",
+    "aliases": [
+      "Homa"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "pFabric",
+    "aliases": [
+      "pFabric scheduling"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "PIAS",
+    "aliases": [
+      "Priority-based Incast-Aware Scheduling"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "PDQ",
+    "aliases": [
+      "Preemptive Distributed Quick"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "XCP",
+    "aliases": [
+      "eXplicit Control Protocol"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "RCP",
+    "aliases": [
+      "Rate Control Protocol"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "TFRC",
+    "aliases": [
+      "TCP-Friendly Rate Control"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "Copa",
+    "aliases": [
+      "Copa congestion control"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "PCC Vivace",
+    "aliases": [
+      "Performance-oriented Congestion Control Vivace"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "Remy",
+    "aliases": [
+      "Remy congestion control"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "DualPI2",
+    "aliases": [
+      "Dual PI Squared"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "L4S",
+    "aliases": [
+      "Low Latency, Low Loss, Scalable Throughput"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "PIFO",
+    "aliases": [
+      "Push-In First-Out"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "SP-PIFO",
+    "aliases": [
+      "Strict Priority Push-In First-Out"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "Shortest remaining processing time",
+    "aliases": [
+      "SRPT"
+    ]
+  },
+  {
+    "q": "Name a packet scheduler, queueing discipline, or congestion control algorithm",
+    "name": "QJump",
+    "aliases": [
+      "QJump network scheduling"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "Compare-and-swap",
+    "aliases": [
+      "CAS operation"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "Load-linked/store-conditional",
+    "aliases": [
+      "LL/SC"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "Read-copy-update",
+    "aliases": [
+      "RCU"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "Read-write lock",
+    "aliases": [
+      "reader-writer lock"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "Condition variable",
+    "aliases": [
+      "condvar"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "Atomic operation",
+    "aliases": [
+      "atomic read-modify-write"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "Transactional memory",
+    "aliases": [
+      "TM"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "Software transactional memory",
+    "aliases": [
+      "STM"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "Hardware transactional memory",
+    "aliases": [
+      "HTM"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "Memory barrier",
+    "aliases": [
+      "memory fence"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "Test-and-set",
+    "aliases": [
+      "TAS"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "Fetch-and-add",
+    "aliases": [
+      "FAA"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "Fetch-and-increment",
+    "aliases": [
+      "fetch-and-increment atomic"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "Ticket lock",
+    "aliases": [
+      "ticket spinlock"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "Futex",
+    "aliases": [
+      "fast userspace mutex"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "MCS lock",
+    "aliases": [
+      "Mellor-Crummey-Scott lock"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "CLH lock",
+    "aliases": [
+      "Craig-Landin-Hagersten lock"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "Lamport's bakery algorithm",
+    "aliases": [
+      "Lamport bakery lock"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "Dekker's algorithm",
+    "aliases": [
+      "Dekker mutual exclusion"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "Peterson's algorithm",
+    "aliases": [
+      "Peterson mutual exclusion"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "Lock-free queue",
+    "aliases": [
+      "nonblocking queue"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "Hazard pointers",
+    "aliases": [
+      "hazard pointer memory reclamation"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "Epoch-based reclamation",
+    "aliases": [
+      "EBR"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "Seqlock",
+    "aliases": [
+      "sequence lock"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "Read-modify-write",
+    "aliases": [
+      "RMW"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "Acquire-release",
+    "aliases": [
+      "acquire-release memory ordering"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "Busy waiting",
+    "aliases": [
+      "spin waiting"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "Bounded buffer",
+    "aliases": [
+      "producer-consumer buffer"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "POSIX mutex",
+    "aliases": [
+      "pthread mutex"
+    ]
+  },
+  {
+    "q": "Name a concurrency primitive",
+    "name": "Async/await",
+    "aliases": [
+      "async await"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "FAT32",
+    "aliases": [
+      "File Allocation Table 32"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "NTFS",
+    "aliases": [
+      "New Technology File System"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "exFAT",
+    "aliases": [
+      "Extended FAT"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "APFS",
+    "aliases": [
+      "Apple File System"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "HFS+",
+    "aliases": [
+      "Mac OS Extended"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "Btrfs",
+    "aliases": [
+      "B-tree file system"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "ext4",
+    "aliases": [
+      "Fourth Extended Filesystem"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "ext3",
+    "aliases": [
+      "Third Extended Filesystem"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "ext2",
+    "aliases": [
+      "Second Extended Filesystem"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "XFS",
+    "aliases": [
+      "XFS filesystem"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "ZFS",
+    "aliases": [
+      "Zettabyte File System"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "UFS",
+    "aliases": [
+      "Unix File System"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "FFS",
+    "aliases": [
+      "Fast File System"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "ISO 9660",
+    "aliases": [
+      "ISO 9660 filesystem"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "UDF",
+    "aliases": [
+      "Universal Disk Format"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "NFS",
+    "aliases": [
+      "NFS filesystem"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "SMB",
+    "aliases": [
+      "Server Message Block filesystem"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "HDFS",
+    "aliases": [
+      "Hadoop Distributed File System"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "FUSE",
+    "aliases": [
+      "Filesystem in Userspace"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "OverlayFS",
+    "aliases": [
+      "Overlay filesystem"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "SquashFS",
+    "aliases": [
+      "Squash filesystem"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "F2FS",
+    "aliases": [
+      "Flash-Friendly File System"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "tmpfs",
+    "aliases": [
+      "temporary filesystem"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "procfs",
+    "aliases": [
+      "proc filesystem"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "sysfs",
+    "aliases": [
+      "sys filesystem"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "VFAT",
+    "aliases": [
+      "Virtual FAT"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "JFFS2",
+    "aliases": [
+      "Journaling Flash File System 2"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "YAFFS",
+    "aliases": [
+      "Yet Another Flash File System"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "LittleFS",
+    "aliases": [
+      "little file system"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "cramfs",
+    "aliases": [
+      "Compressed ROM filesystem"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "NILFS",
+    "aliases": [
+      "NILFS2"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "bcachefs",
+    "aliases": [
+      "bcache filesystem"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "AUFS",
+    "aliases": [
+      "Another Union filesystem"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "UnionFS",
+    "aliases": [
+      "Union File System"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "9P",
+    "aliases": [
+      "Plan 9 filesystem protocol"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "virtiofs",
+    "aliases": [
+      "Virtio filesystem"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "GlusterFS",
+    "aliases": [
+      "Gluster filesystem"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "Lustre",
+    "aliases": [
+      "Lustre parallel file system"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "BeeGFS",
+    "aliases": [
+      "BeeGFS parallel file system"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "OrangeFS",
+    "aliases": [
+      "Orange parallel file system"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "MooseFS",
+    "aliases": [
+      "Moose File System"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "LizardFS",
+    "aliases": [
+      "Lizard File System"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "ReiserFS",
+    "aliases": [
+      "Reiser filesystem"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "Reiser4",
+    "aliases": [
+      "Reiser filesystem 4"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "JFS",
+    "aliases": [
+      "IBM Journaled File System"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "Joliet",
+    "aliases": [
+      "Joliet extension"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "Rock Ridge",
+    "aliases": [
+      "Rock Ridge extension"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "HAMMER",
+    "aliases": [
+      "HAMMER filesystem"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "Fossil",
+    "aliases": [
+      "Plan 9 Fossil filesystem"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "Coda",
+    "aliases": [
+      "Coda filesystem"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "AFS",
+    "aliases": [
+      "Andrew File System"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "SSHFS",
+    "aliases": [
+      "SSH filesystem"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "GFS2",
+    "aliases": [
+      "Global File System 2"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "OneFS",
+    "aliases": [
+      "Dell EMC OneFS"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "WAFL",
+    "aliases": [
+      "Write Anywhere File Layout"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "OCFS2",
+    "aliases": [
+      "Oracle Cluster File System 2"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "VxFS",
+    "aliases": [
+      "Veritas File System"
+    ]
+  },
+  {
+    "q": "Name a file system",
+    "name": "UBIFS",
+    "aliases": [
+      "Unsorted Block Image File System"
+    ]
+  }
+]

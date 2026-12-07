@@ -1,0 +1,2397 @@
+[
+ {
+  "q": "Name a computer science award or prize",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Turing Award|ACM Turing Award|A.M. Turing Award|Turing Prize|Turing",
+    1
+   ],
+   [
+    "Gödel Prize|Goedel Prize|Godel",
+    2
+   ],
+   [
+    "Knuth Prize|Donald E. Knuth Prize|Donald Knuth Prize|Knuth",
+    2
+   ],
+   [
+    "ACM Prize in Computing|ACM Prize|ACM-Infosys Foundation Award",
+    2
+   ],
+   [
+    "Grace Murray Hopper Award|Grace Hopper Award|Hopper Award|Hopper",
+    3
+   ],
+   [
+    "Kanellakis Award|ACM Paris Kanellakis Theory and Practice Award|Paris Kanellakis Award|Kanellakis",
+    3
+   ],
+   [
+    "ACM Software System Award|Software System Award",
+    2
+   ],
+   [
+    "ACM Doctoral Dissertation Award|Doctoral Dissertation Award|ACM Dissertation Award",
+    3
+   ],
+   [
+    "Dijkstra Prize|Edsger W. Dijkstra Prize|Edsger Dijkstra Prize|PODC Influential Paper Award|Dijkstra",
+    3
+   ],
+   [
+    "IMU Abacus Medal|Nevanlinna Prize|Rolf Nevanlinna Prize|Abacus Medal|Nevanlinna",
+    3
+   ],
+   [
+    "Church Award|Alonzo Church Award|Church Award for Logic and Computation|Alonzo Church",
+    3
+   ],
+   [
+    "IEEE John von Neumann Medal|John von Neumann Medal|von Neumann Medal",
+    3
+   ],
+   [
+    "IEEE Computer Pioneer Award|Computer Pioneer Award",
+    3
+   ],
+   [
+    "IEEE Richard W. Hamming Medal|Hamming Medal|Richard Hamming Medal|Hamming",
+    3
+   ],
+   [
+    "IEEE Charles Babbage Award|Charles Babbage Award|Babbage Award|Babbage",
+    4
+   ],
+   [
+    "IEEE Emanuel R. Piore Award|Piore Award|Emanuel Piore Award|Piore",
+    5
+   ],
+   [
+    "IEEE Harry H. Goode Memorial Award|Harry H. Goode Memorial Award|Goode Award|Goode",
+    5
+   ],
+   [
+    "IEEE Computer Society Technical Achievement Award|Technical Achievement Award",
+    5
+   ],
+   [
+    "IEEE Ken Kennedy Award|ACM/IEEE Ken Kennedy Award|Ken Kennedy Award|Kennedy Award",
+    4
+   ],
+   [
+    "Eckert-Mauchly Award|Eckert",
+    4
+   ],
+   [
+    "Seymour Cray Computer Engineering Award|Seymour Cray Award|Cray Award",
+    4
+   ],
+   [
+    "Sidney Fernbach Award|Fernbach Award|Fernbach",
+    4
+   ],
+   [
+    "Gordon Bell Prize|ACM Gordon Bell Prize|Gordon Bell Award|Gordon Bell",
+    3
+   ],
+   [
+    "Presburger Award|EATCS Presburger Award|Presburger",
+    4
+   ],
+   [
+    "EATCS Award|European Association for Theoretical Computer Science Award",
+    4
+   ],
+   [
+    "Nerode Prize|Anil Nerode Prize|IPEC Nerode Prize|Nerode",
+    5
+   ],
+   [
+    "Ackermann Award|EACSL Ackermann Award|Ackermann",
+    5
+   ],
+   [
+    "Herbrand Award|Herbrand Award for Distinguished Contributions to Automated Reasoning|Herbrand",
+    4
+   ],
+   [
+    "CAV Award|Computer Aided Verification Award",
+    4
+   ],
+   [
+    "Machtey Award|FOCS Machtey Award|Machtey",
+    5
+   ],
+   [
+    "Danny Lewin Best Student Paper Award|Danny Lewin Award|Danny Lewin Best Student Paper|Lewin Award",
+    5
+   ],
+   [
+    "Best Student Paper Award|Best Student Paper",
+    4
+   ],
+   [
+    "Best Paper Award|Best Paper",
+    3
+   ],
+   [
+    "Allen Newell Award|ACM Allen Newell Award|Newell Award|Newell",
+    4
+   ],
+   [
+    "ACM Athena Lecturer Award|Athena Lecturer Award|Athena Award|Athena",
+    4
+   ],
+   [
+    "ACM Distinguished Service Award|ACM Distinguished Service",
+    4
+   ],
+   [
+    "ACM Outstanding Contribution Award|Outstanding Contribution Award",
+    5
+   ],
+   [
+    "ACM SIGPLAN Programming Languages Software Award|Programming Languages Software Award|PLSA",
+    4
+   ],
+   [
+    "ACM SIGPLAN Robin Milner Young Researcher Award|Robin Milner Young Researcher Award|Milner Award|Milner",
+    4
+   ],
+   [
+    "ACM SIGMOD Edgar F. Codd Innovations Award|Edgar F. Codd Innovations Award|Codd Innovations Award|Codd Award|Codd",
+    4
+   ],
+   [
+    "ACM SIGMOD Test of Time Award|SIGMOD Test of Time Award",
+    4
+   ],
+   [
+    "ACM SIGKDD Innovation Award|SIGKDD Innovation Award",
+    5
+   ],
+   [
+    "ACM SIGKDD Test of Time Award|SIGKDD Test of Time Award",
+    5
+   ],
+   [
+    "ACM SIGCOMM Award|SIGCOMM Award",
+    4
+   ],
+   [
+    "ACM SIGOPS Hall of Fame Award|SIGOPS Hall of Fame",
+    4
+   ],
+   [
+    "ACM SIGACT Distinguished Service Award|SIGACT Distinguished Service Award",
+    4
+   ],
+   [
+    "ACM SIGSOFT Outstanding Research Award|SIGSOFT Outstanding Research Award",
+    5
+   ],
+   [
+    "ACM SIGGRAPH Steven Anson Coons Award|Steven Anson Coons Award|Coons Award",
+    5
+   ],
+   [
+    "ACM SIGGRAPH Computer Graphics Achievement Award|Computer Graphics Achievement Award|CG Achievement Award",
+    5
+   ],
+   [
+    "ACM SIGART Autonomous Agents Research Award|Autonomous Agents Research Award",
+    5
+   ],
+   [
+    "STOC Test of Time Award|STOC Test of Time",
+    4
+   ],
+   [
+    "FOCS Test of Time Award|FOCS Test of Time",
+    5
+   ],
+   [
+    "PODS Alberto O. Mendelzon Test of Time Award|Mendelzon Test of Time Award|Mendelzon Award",
+    5
+   ],
+   [
+    "VLDB Test of Time Award|VLDB 10-Year Best Paper Award",
+    5
+   ],
+   [
+    "ICML Test of Time Award|ICML Test of Time",
+    4
+   ],
+   [
+    "NeurIPS Test of Time Award|NeurIPS Test of Time",
+    5
+   ],
+   [
+    "ISCA Influential Paper Award|ISCA Influential Paper",
+    5
+   ],
+   [
+    "MICRO Test of Time Award|MICRO Test of Time",
+    5
+   ],
+   [
+    "LICS Test-of-Time Award",
+    5
+   ],
+   [
+    "SIAM John von Neumann Prize|SIAM von Neumann Prize|von Neumann Prize",
+    4
+   ],
+   [
+    "Benjamin Franklin Medal in Computer and Cognitive Science|Benjamin Franklin Medal|Franklin Medal",
+    4
+   ],
+   [
+    "Charles Stark Draper Prize|Draper Prize|NAE Draper Prize|Draper",
+    3
+   ],
+   [
+    "Shannon Award|Claude E. Shannon Award|IEEE Information Theory Society Claude E. Shannon Award|Claude Shannon Award|Shannon",
+    4
+   ],
+   [
+    "Marconi Prize|Marconi Society Paul Baran Award|Marconi",
+    4
+   ],
+   [
+    "Paul Baran Award|Baran Award|Baran",
+    4
+   ],
+   [
+    "Lovelace Medal|BCS Lovelace Medal|Ada Lovelace Medal|Ada Lovelace Award|Lovelace",
+    4
+   ],
+   [
+    "Dahl-Nygaard Prize|Ole-Johan Dahl Prize|Dahl",
+    5
+   ],
+   [
+    "Heinz Nixdorf Prize|Heinz Nixdorf MuseumsForum Prize|Nixdorf Prize",
+    5
+   ],
+   [
+    "Fulkerson Prize|Delbert Ray Fulkerson Prize|Fulkerson",
+    4
+   ],
+   [
+    "Dantzig Prize|George B. Dantzig Prize|George Dantzig Prize|Dantzig",
+    4
+   ],
+   [
+    "BBVA Foundation Frontiers of Knowledge Award in ICT|BBVA Frontiers of Knowledge Award|BBVA Award",
+    5
+   ],
+   [
+    "Infosys Prize in Engineering and Computer Science|Infosys Prize",
+    4
+   ],
+   [
+    "Presidential Early Career Award for Scientists and Engineers|PECASE|Presidential Early Career Award",
+    4
+   ],
+   [
+    "NSF CAREER Award|CAREER Award",
+    4
+   ],
+   [
+    "IJCAI Computers and Thought Award|Computers and Thought Award|IJCAI Award",
+    4
+   ],
+   [
+    "IJCAI Research Excellence Award|IJCAI Research Excellence",
+    5
+   ],
+   [
+    "AAAI Distinguished Service Award|AAAI Award for Distinguished Service to the AI Community",
+    5
+   ],
+   [
+    "Jolt Award|Jolt Productivity Award|Jolt Award for Productivity",
+    5
+   ],
+   [
+    "David Marr Prize|Marr Prize",
+    5
+   ],
+   [
+    "Longuet-Higgins Prize",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a computer science textbook",
+  "hint": "Title, author or nickname (CLRS, the Dragon Book...).",
+  "person": false,
+  "a": [
+   [
+    "Introduction to Algorithms|CLRS|Cormen Leiserson Rivest Stein|Cormen|Introduction to Algorithms Cormen",
+    1
+   ],
+   [
+    "Compilers: Principles, Techniques, and Tools|Dragon Book|Aho Sethi Ullman|ASU|Principles of Compiler Design",
+    1
+   ],
+   [
+    "Structure and Interpretation of Computer Programs|SICP|Wizard book|Abelson and Sussman|Abelson Sussman",
+    1
+   ],
+   [
+    "The C Programming Language|K&R|Kernighan and Ritchie|Kernighan Ritchie|C book",
+    1
+   ],
+   [
+    "The Art of Computer Programming|TAOCP|Knuth TAOCP|Knuth",
+    1
+   ],
+   [
+    "Introduction to the Theory of Computation|Sipser|Sipser book",
+    1
+   ],
+   [
+    "Design Patterns: Elements of Reusable Object-Oriented Software|Gang of Four|GoF|Design Patterns",
+    1
+   ],
+   [
+    "The Pragmatic Programmer|Pragmatic Programmer|Hunt and Thomas",
+    1
+   ],
+   [
+    "Clean Code|Clean Code: A Handbook of Agile Software Craftsmanship|Robert Martin|Uncle Bob",
+    1
+   ],
+   [
+    "The Mythical Man-Month|Mythical Man-Month|Brooks",
+    1
+   ],
+   [
+    "Artificial Intelligence: A Modern Approach|AIMA|Russell and Norvig|Russell Norvig",
+    1
+   ],
+   [
+    "Deep Learning|Goodfellow Deep Learning|Goodfellow Bengio Courville",
+    1
+   ],
+   [
+    "Operating System Concepts|Dinosaur book|Silberschatz|Silberschatz Galvin Gagne|OS Concepts",
+    1
+   ],
+   [
+    "Modern Operating Systems|Tanenbaum OS|Tanenbaum",
+    2
+   ],
+   [
+    "Computer Networking: A Top-Down Approach|Kurose and Ross|Kurose Ross|Top-Down Approach",
+    2
+   ],
+   [
+    "Computer Networks|Tanenbaum networks",
+    3
+   ],
+   [
+    "Computer Organization and Design|Patterson and Hennessy|Patterson Hennessy|COD",
+    2
+   ],
+   [
+    "Computer Architecture: A Quantitative Approach|Hennessy and Patterson|Quantitative Approach|H&P",
+    2
+   ],
+   [
+    "Computer Systems: A Programmer's Perspective|CS:APP|Bryant and O'Hallaron|Bryant O'Hallaron",
+    2
+   ],
+   [
+    "Algorithms|Sedgewick and Wayne|Sedgewick|Sedgewick Algorithms",
+    3
+   ],
+   [
+    "The Algorithm Design Manual|Skiena|Skiena Algorithm Design Manual|Algorithm Design Manual",
+    3
+   ],
+   [
+    "Algorithm Design|Kleinberg and Tardos|Kleinberg Tardos|K&T",
+    2
+   ],
+   [
+    "Algorithms (Dasgupta, Papadimitriou, Vazirani)|Dasgupta Papadimitriou Vazirani|DPV|Dasgupta",
+    3
+   ],
+   [
+    "Algorithms Illuminated|Roughgarden",
+    4
+   ],
+   [
+    "Introduction to Automata Theory, Languages, and Computation|Hopcroft Motwani Ullman|HMU|Cinderella book|Hopcroft and Ullman|Hopcroft Ullman",
+    2
+   ],
+   [
+    "Introduction to Formal Languages and Automata|Linz",
+    3
+   ],
+   [
+    "Automata and Computability|Kozen|Kozen automata",
+    4
+   ],
+   [
+    "Computability, Complexity, and Languages|Davis Sigal Weyuker|Davis",
+    4
+   ],
+   [
+    "Computational Complexity|Papadimitriou|Papadimitriou complexity",
+    3
+   ],
+   [
+    "Computers and Intractability: A Guide to the Theory of NP-Completeness|Garey and Johnson|Garey Johnson|G&J|Computers and Intractability",
+    2
+   ],
+   [
+    "Computational Complexity: A Modern Approach|Arora and Barak|Arora Barak",
+    3
+   ],
+   [
+    "Randomized Algorithms|Motwani and Raghavan|Motwani Raghavan",
+    3
+   ],
+   [
+    "Probability and Computing|Mitzenmacher and Upfal|Mitzenmacher Upfal",
+    3
+   ],
+   [
+    "The Probabilistic Method|Alon and Spencer|Alon Spencer",
+    5
+   ],
+   [
+    "Approximation Algorithms|Vazirani|Vazirani approximation",
+    4
+   ],
+   [
+    "The Design of Approximation Algorithms|Williamson and Shmoys|Williamson Shmoys",
+    4
+   ],
+   [
+    "Combinatorial Optimization|Schrijver",
+    4
+   ],
+   [
+    "Convex Optimization|Boyd and Vandenberghe|Boyd Vandenberghe",
+    3
+   ],
+   [
+    "Numerical Linear Algebra|Trefethen and Bau|Trefethen Bau",
+    4
+   ],
+   [
+    "Matrix Computations|Golub and Van Loan|Golub Van Loan",
+    4
+   ],
+   [
+    "Numerical Recipes|Press et al|Numerical Recipes in C",
+    3
+   ],
+   [
+    "Concrete Mathematics|Graham Knuth Patashnik|GKP|Concrete Math",
+    3
+   ],
+   [
+    "Analytic Combinatorics|Flajolet and Sedgewick|Flajolet Sedgewick",
+    4
+   ],
+   [
+    "Enumerative Combinatorics|Stanley",
+    4
+   ],
+   [
+    "Graph Theory|Diestel|Diestel Graph Theory",
+    4
+   ],
+   [
+    "Introduction to Graph Theory|West|Douglas West",
+    4
+   ],
+   [
+    "Random Graphs|Bollobás",
+    5
+   ],
+   [
+    "Network Flows: Theory, Algorithms, and Applications|Ahuja Magnanti Orlin|Ahuja",
+    5
+   ],
+   [
+    "Combinatorial Optimization: Algorithms and Complexity|Papadimitriou and Steiglitz|Papadimitriou Steiglitz",
+    5
+   ],
+   [
+    "The Elements of Statistical Learning|ESL|Hastie Tibshirani Friedman|Hastie",
+    3
+   ],
+   [
+    "An Introduction to Statistical Learning|ISLR|James Witten Hastie Tibshirani",
+    3
+   ],
+   [
+    "Pattern Recognition and Machine Learning|PRML|Bishop",
+    3
+   ],
+   [
+    "Machine Learning: A Probabilistic Perspective|Murphy|Kevin Murphy",
+    3
+   ],
+   [
+    "Pattern Classification|Duda Hart Stork|Duda and Hart|Duda",
+    4
+   ],
+   [
+    "Information Theory, Inference, and Learning Algorithms|MacKay|David MacKay",
+    4
+   ],
+   [
+    "Elements of Information Theory|Cover and Thomas|Cover Thomas",
+    3
+   ],
+   [
+    "Understanding Machine Learning: From Theory to Algorithms|Shalev-Shwartz and Ben-David|Shalev-Shwartz",
+    4
+   ],
+   [
+    "Foundations of Machine Learning|Mohri Rostamizadeh Talwalkar|Mohri",
+    4
+   ],
+   [
+    "Reinforcement Learning: An Introduction|Sutton and Barto|Sutton Barto",
+    2
+   ],
+   [
+    "Probabilistic Graphical Models|Koller and Friedman|Koller Friedman",
+    4
+   ],
+   [
+    "Causality|Pearl Causality|Judea Pearl",
+    4
+   ],
+   [
+    "Bayesian Data Analysis|Gelman et al|Gelman",
+    5
+   ],
+   [
+    "Speech and Language Processing|Jurafsky and Martin|Jurafsky Martin",
+    3
+   ],
+   [
+    "Foundations of Statistical Natural Language Processing|Manning and Schütze|Manning Schutze|Manning and Schuetze",
+    4
+   ],
+   [
+    "Computer Vision: Algorithms and Applications|Szeliski",
+    4
+   ],
+   [
+    "Computer Vision: A Modern Approach|Forsyth and Ponce|Forsyth Ponce",
+    4
+   ],
+   [
+    "Multiple View Geometry in Computer Vision|Hartley and Zisserman|Hartley Zisserman|Hartley",
+    4
+   ],
+   [
+    "Digital Image Processing|Gonzalez and Woods|Gonzalez Woods",
+    3
+   ],
+   [
+    "Algorithms + Data Structures = Programs|Wirth|Pascal Wirth",
+    4
+   ],
+   [
+    "The Little Schemer|Friedman and Felleisen",
+    4
+   ],
+   [
+    "How to Design Programs|HtDP|Felleisen et al",
+    4
+   ],
+   [
+    "Types and Programming Languages|TAPL|Pierce|Benjamin Pierce",
+    3
+   ],
+   [
+    "Practical Foundations for Programming Languages|PFPL|Harper|Robert Harper",
+    4
+   ],
+   [
+    "The Formal Semantics of Programming Languages|Winskel",
+    5
+   ],
+   [
+    "Principles of Program Analysis|Nielson Nielson Hankin|Nielson",
+    5
+   ],
+   [
+    "Principles of Model Checking|Baier and Katoen|Baier Katoen",
+    4
+   ],
+   [
+    "Model Checking|Clarke Grumberg Peled|Clarke",
+    4
+   ],
+   [
+    "Logic in Computer Science|Huth and Ryan|Huth Ryan",
+    4
+   ],
+   [
+    "Software Foundations|Pierce et al",
+    4
+   ],
+   [
+    "Concepts in Programming Languages|Mitchell|John Mitchell",
+    4
+   ],
+   [
+    "Programming Language Pragmatics|Scott|Michael Scott",
+    4
+   ],
+   [
+    "Concepts of Programming Languages|Sebesta",
+    4
+   ],
+   [
+    "Engineering a Compiler|Cooper and Torczon|Cooper Torczon",
+    4
+   ],
+   [
+    "Advanced Compiler Design and Implementation|Muchnick",
+    4
+   ],
+   [
+    "Modern Compiler Implementation in ML|Appel|Tiger book",
+    4
+   ],
+   [
+    "Crafting Interpreters|Nystrom|Bob Nystrom",
+    3
+   ],
+   [
+    "Learn You a Haskell for Great Good|LYAH|Lipovaca",
+    5
+   ],
+   [
+    "Programming in Haskell|Hutton|Graham Hutton",
+    4
+   ],
+   [
+    "Purely Functional Data Structures|Okasaki|Chris Okasaki",
+    4
+   ],
+   [
+    "Pearls of Functional Algorithm Design|Bird|Richard Bird",
+    5
+   ],
+   [
+    "Introduction to Functional Programming|Bird and Wadler|Bird Wadler",
+    4
+   ],
+   [
+    "Effective Java|Bloch|Joshua Bloch",
+    3
+   ],
+   [
+    "The Java Language Specification|JLS|Gosling et al|Gosling",
+    4
+   ],
+   [
+    "Effective C++|Meyers|Scott Meyers",
+    4
+   ],
+   [
+    "Object-Oriented Software Construction|Meyer|Bertrand Meyer",
+    4
+   ],
+   [
+    "Design Patterns Explained|Shalloway",
+    4
+   ],
+   [
+    "Refactoring: Improving the Design of Existing Code|Refactoring|Fowler|Martin Fowler",
+    3
+   ],
+   [
+    "UML Distilled",
+    5
+   ],
+   [
+    "Software Architecture in Practice|SEI book|Bass Clements Kazman|Bass",
+    4
+   ],
+   [
+    "Peopleware|DeMarco and Lister|DeMarco",
+    4
+   ],
+   [
+    "Software Engineering|Sommerville|Ian Sommerville",
+    4
+   ],
+   [
+    "Software Engineering: A Practitioner's Approach|Pressman|Roger Pressman",
+    4
+   ],
+   [
+    "Test-Driven Development: By Example|TDD by Example|Kent Beck|Beck",
+    3
+   ],
+   [
+    "Domain-Driven Design|Evans|Blue book|Eric Evans",
+    4
+   ],
+   [
+    "Clean Architecture|Martin",
+    5
+   ],
+   [
+    "Working Effectively with Legacy Code|Feathers|Michael Feathers",
+    4
+   ],
+   [
+    "The Phoenix Project|Phoenix Project|Kim",
+    5
+   ],
+   [
+    "Accelerate|Forsgren",
+    4
+   ],
+   [
+    "Transaction Processing: Concepts and Techniques|Gray and Reuter|Gray Reuter",
+    4
+   ],
+   [
+    "Database System Concepts|Silberschatz Korth Sudarshan",
+    4
+   ],
+   [
+    "Database Management Systems|Ramakrishnan and Gehrke|Cow book|Ramakrishnan Gehrke",
+    3
+   ],
+   [
+    "Database Systems: The Complete Book|Garcia-Molina Ullman Widom|Garcia-Molina",
+    4
+   ],
+   [
+    "Fundamentals of Database Systems|Elmasri and Navathe|Elmasri Navathe",
+    4
+   ],
+   [
+    "An Introduction to Database Systems|Date|C. J. Date",
+    4
+   ],
+   [
+    "Foundations of Databases|Abiteboul Hull Vianu|Abiteboul",
+    5
+   ],
+   [
+    "Principles of Database and Knowledge-Base Systems|Ullman",
+    5
+   ],
+   [
+    "Computer Networks: A Systems Approach|Peterson and Davie|Peterson Davie",
+    4
+   ],
+   [
+    "TCP/IP Illustrated|Stevens|W. Richard Stevens",
+    4
+   ],
+   [
+    "Internetworking with TCP/IP|Comer|Douglas Comer",
+    4
+   ],
+   [
+    "Principles of Computer System Design|Saltzer and Kaashoek|Saltzer Kaashoek",
+    5
+   ],
+   [
+    "Digital Design and Computer Architecture|Harris and Harris|Harris Harris",
+    4
+   ],
+   [
+    "Structured Computer Organization|Tanenbaum SCO|Tanenbaum architecture",
+    4
+   ],
+   [
+    "Parallel Computer Architecture|Culler and Singh|Culler Singh",
+    5
+   ],
+   [
+    "Principles and Practices of Interconnection Networks|Dally and Towles|Dally Towles",
+    5
+   ],
+   [
+    "Operating Systems: Three Easy Pieces|OSTEP|Remzi Arpaci-Dusseau",
+    4
+   ],
+   [
+    "Operating Systems: Internals and Design Principles|Stallings",
+    4
+   ],
+   [
+    "The Design and Implementation of the 4.4BSD Operating System|McKusick",
+    5
+   ],
+   [
+    "Principles of Concurrent and Distributed Programming|Ben-Ari",
+    4
+   ],
+   [
+    "The Art of Multiprocessor Programming|Herlihy and Shavit|Herlihy Shavit",
+    3
+   ],
+   [
+    "Distributed Algorithms|Lynch|Nancy Lynch",
+    4
+   ],
+   [
+    "Distributed Systems|Tanenbaum and van Steen|Van Steen",
+    4
+   ],
+   [
+    "Distributed Systems: Concepts and Design|Coulouris",
+    4
+   ],
+   [
+    "Specifying Systems|Lamport|Leslie Lamport",
+    4
+   ],
+   [
+    "Distributed Computing: Fundamentals, Simulations, and Advanced Topics|Attiya and Welch|Attiya Welch",
+    5
+   ],
+   [
+    "Handbook of Applied Cryptography|Menezes van Oorschot Vanstone|Menezes",
+    4
+   ],
+   [
+    "Introduction to Modern Cryptography|Katz and Lindell|Katz Lindell",
+    4
+   ],
+   [
+    "Foundations of Cryptography|Goldreich|Oded Goldreich",
+    5
+   ],
+   [
+    "Cryptography: Theory and Practice|Stinson",
+    5
+   ],
+   [
+    "Cryptography Engineering|Ferguson Schneier Kohno|Ferguson Schneier",
+    4
+   ],
+   [
+    "Introduction to Cryptography|Buchmann",
+    5
+   ],
+   [
+    "Elements of Computing Systems|Nisan and Schocken|From NAND to Tetris|Nisan Schocken",
+    4
+   ],
+   [
+    "The Practice of Programming|Kernighan and Pike|Kernighan Pike",
+    3
+   ],
+   [
+    "Programming Pearls|Bentley|Jon Bentley",
+    4
+   ],
+   [
+    "Code Complete|McConnell|Steve McConnell",
+    4
+   ],
+   [
+    "The Art of Software Testing|Myers",
+    4
+   ],
+   [
+    "Theory of Recursive Functions and Effective Computability|Rogers|Hartley Rogers",
+    5
+   ],
+   [
+    "Recursively Enumerable Sets and Degrees|Soare",
+    5
+   ],
+   [
+    "A Mathematical Introduction to Logic|Enderton",
+    5
+   ],
+   [
+    "Computability and Logic|Boolos Burgess Jeffrey|Boolos",
+    5
+   ],
+   [
+    "Introduction to Metamathematics|Kleene",
+    5
+   ],
+   [
+    "Handbook of Theoretical Computer Science|van Leeuwen",
+    5
+   ],
+   [
+    "The Nature of Computation|Moore and Mertens|Moore Mertens",
+    5
+   ],
+   [
+    "Introduction to the Design and Analysis of Algorithms|Levitin|Anany Levitin",
+    4
+   ],
+   [
+    "Fundamentals of Algorithmics|Brassard and Bratley|Brassard Bratley",
+    5
+   ],
+   [
+    "Data Structures and Algorithm Analysis in Java|Weiss|Mark Allen Weiss",
+    4
+   ],
+   [
+    "Algorithms and Data Structures in Java|Goodrich and Tamassia|Goodrich Tamassia",
+    4
+   ],
+   [
+    "Mathematics for Computer Science|Lehman Leighton Meyer",
+    5
+   ],
+   [
+    "Discrete Mathematics and Its Applications|Rosen|Kenneth Rosen",
+    4
+   ],
+   [
+    "Introduction to Linear Optimization|Bertsimas and Tsitsiklis",
+    5
+   ],
+   [
+    "Linear Programming|Chvátal",
+    5
+   ],
+   [
+    "Code: The Hidden Language of Computer Hardware and Software|Petzold",
+    4
+   ],
+   [
+    "Hacker's Delight|Warren|Henry Warren",
+    4
+   ],
+   [
+    "Programming Perl|Camel book|Wall",
+    4
+   ],
+   [
+    "Head First Design Patterns|Head First",
+    4
+   ],
+   [
+    "The Linux Programming Interface|Kerrisk",
+    4
+   ],
+   [
+    "Advanced Programming in the UNIX Environment|APUE|Stevens UNIX",
+    4
+   ],
+   [
+    "Unix Network Programming|Stevens UNIX network",
+    4
+   ],
+   [
+    "The Rust Programming Language|The Book|Rust Book",
+    4
+   ],
+   [
+    "Programming Rust|Blandy",
+    4
+   ],
+   [
+    "Elements of Programming|Stepanov|Alexander Stepanov",
+    5
+   ],
+   [
+    "A Discipline of Programming|Dijkstra|Edsger Dijkstra",
+    4
+   ],
+   [
+    "The Science of Programming|Gries|David Gries",
+    5
+   ],
+   [
+    "Communicating Sequential Processes|CSP|Hoare|C. A. R. Hoare",
+    5
+   ],
+   [
+    "Communication and Concurrency|Milner|Robin Milner",
+    5
+   ],
+   [
+    "Concurrency: State Models and Java Programs|Magee and Kramer",
+    5
+   ],
+   [
+    "Parallel Programming in C with MPI and OpenMP|Quinn",
+    5
+   ],
+   [
+    "Introduction to Parallel Computing|Grama|Grama Gupta Karypis Kumar",
+    5
+   ],
+   [
+    "Foundations of Multithreaded, Parallel, and Distributed Programming|Andrews|Gregory Andrews",
+    5
+   ],
+   [
+    "Concurrent Programming in Java|Lea|Doug Lea",
+    5
+   ],
+   [
+    "Java Concurrency in Practice|JCiP|Goetz|Brian Goetz",
+    4
+   ],
+   [
+    "Modern Information Retrieval|Baeza-Yates and Ribeiro-Neto|Baeza-Yates",
+    4
+   ],
+   [
+    "Introduction to Information Retrieval|IR book|Manning Raghavan Schütze|Manning Raghavan",
+    4
+   ],
+   [
+    "Mining of Massive Datasets|MMDS|Leskovec",
+    4
+   ],
+   [
+    "Data Mining: Concepts and Techniques|Han and Kamber|Han Kamber",
+    4
+   ],
+   [
+    "Pattern Recognition|Theodoridis",
+    5
+   ],
+   [
+    "Neural Networks and Deep Learning|Nielsen|Michael Nielsen",
+    4
+   ],
+   [
+    "Dive into Deep Learning|D2L|Zhang",
+    4
+   ],
+   [
+    "Hands-On Machine Learning|Géron|Aurelien Geron",
+    4
+   ],
+   [
+    "Data Science from Scratch|Grus|Joel Grus",
+    5
+   ],
+   [
+    "Algorithm Design and Applications|Goodrich",
+    5
+   ],
+   [
+    "Introduction to Probability|Blitzstein and Hwang|Blitzstein",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a concept from computability theory",
+  "hint": "Degrees, hierarchies, reductions.",
+  "person": false,
+  "a": [
+   [
+    "Turing reduction|Cook reduction|Oracle reduction|Turing degrees",
+    1
+   ],
+   [
+    "Many-one reduction|m-reduction|Mapping reduction",
+    2
+   ],
+   [
+    "One-one reduction|one-to-one reduction|1-reduction",
+    4
+   ],
+   [
+    "Truth-table reduction|tt-reduction",
+    4
+   ],
+   [
+    "Weak truth-table reduction|wtt-reduction",
+    5
+   ],
+   [
+    "Bounded truth-table reduction|btt-reduction",
+    5
+   ],
+   [
+    "Reducibility|reduction|Degree of reducibility",
+    3
+   ],
+   [
+    "Halting problem|halting|K|Halting set|Turing's halting problem",
+    1
+   ],
+   [
+    "Turing jump|jump|Jump operator|Halting jump",
+    4
+   ],
+   [
+    "Post's problem|Post problem",
+    4
+   ],
+   [
+    "Post's theorem|Post theorem",
+    4
+   ],
+   [
+    "Rice's theorem|Rice theorem|Rice",
+    2
+   ],
+   [
+    "Kleene's recursion theorem|Recursion theorem|Kleene recursion theorem|second recursion theorem",
+    3
+   ],
+   [
+    "Arithmetical hierarchy|arithmetic hierarchy|Kleene arithmetical hierarchy",
+    2
+   ],
+   [
+    "Analytical hierarchy|analytic hierarchy",
+    3
+   ],
+   [
+    "Hyperarithmetic hierarchy|hyperarithmetical hierarchy",
+    5
+   ],
+   [
+    "Grzegorczyk hierarchy",
+    5
+   ],
+   [
+    "Ackermann function|Ackermann",
+    2
+   ],
+   [
+    "Busy beaver function|Busy Beaver|BB",
+    2
+   ],
+   [
+    "Rado's busy beaver|Rado function|BB(n)",
+    4
+   ],
+   [
+    "Kolmogorov complexity|Kolmogorov|Chaitin complexity|algorithmic information|Solomonoff complexity",
+    3
+   ],
+   [
+    "Chaitin's constant|Chaitin Omega|Omega|Halting probability",
+    4
+   ],
+   [
+    "Decidable set|decidable|recursive set|computable set",
+    1
+   ],
+   [
+    "Recursively enumerable set|r.e. set|recursively enumerable|semi-decidable",
+    1
+   ],
+   [
+    "Co-recursively enumerable set|co-r.e.|corecursively enumerable",
+    3
+   ],
+   [
+    "Turing degree|degree of unsolvability",
+    3
+   ],
+   [
+    "Enumeration degree|e-degree|enumeration reducibility",
+    4
+   ],
+   [
+    "Myhill-Nerode theorem|Myhill Nerode",
+    3
+   ],
+   [
+    "Friedberg-Muchnik theorem|Friedberg Muchnik",
+    4
+   ],
+   [
+    "Sacks density theorem|Sacks density|Sacks",
+    4
+   ],
+   [
+    "Sacks splitting theorem|Sacks splitting",
+    5
+   ],
+   [
+    "Kleene's T predicate|T predicate|Kleene T predicate",
+    5
+   ],
+   [
+    "Church-Turing thesis|Church's thesis|Turing's thesis|Church-Turing",
+    1
+   ],
+   [
+    "Church's theorem|Church undecidability theorem|Church's undecidability",
+    3
+   ],
+   [
+    "Kleene normal form theorem|normal form theorem|Kleene normal form",
+    4
+   ],
+   [
+    "Universal Turing machine|universal machine|UTM",
+    2
+   ],
+   [
+    "Universal function|universal program",
+    3
+   ],
+   [
+    "Oracle Turing machine|oracle machine|Oracle",
+    2
+   ],
+   [
+    "Relativization|relativized computation|relativised computation",
+    3
+   ],
+   [
+    "Diagonalization|diagonal argument|Cantor diagonal argument|Cantor's diagonal argument",
+    2
+   ],
+   [
+    "Diagonal lemma|Gödel diagonal lemma|Carnap's lemma",
+    4
+   ],
+   [
+    "Gödel's incompleteness theorem|Gödel incompleteness|Incompleteness theorem",
+    2
+   ],
+   [
+    "Gödel's second incompleteness theorem|second incompleteness theorem|Gödel second incompleteness",
+    4
+   ],
+   [
+    "Gödel numbering|Gödel number|Gödel coding",
+    3
+   ],
+   [
+    "Löb's theorem|Löb theorem",
+    4
+   ],
+   [
+    "Tarski's undefinability theorem|Tarski's theorem|Tarski undefinability",
+    3
+   ],
+   [
+    "Lambda calculus|λ-calculus|lambda calc",
+    1
+   ],
+   [
+    "Combinatory logic|SKI calculus|SK combinator calculus|combinator calculus",
+    3
+   ],
+   [
+    "Post canonical system|Post's canonical system|Post system|Post production system",
+    4
+   ],
+   [
+    "Markov algorithm|Markov normal algorithm|Markov's algorithm",
+    4
+   ],
+   [
+    "Register machine|counter machine|Minsky machine",
+    3
+   ],
+   [
+    "Random access machine|RAM model|RAM",
+    2
+   ],
+   [
+    "Partial recursive function|partial recursive|mu-recursive function|Kleene mu-recursive",
+    3
+   ],
+   [
+    "Primitive recursive function|primitive recursion|PR function",
+    3
+   ],
+   [
+    "General recursive function|general recursion|mu-recursion|μ-recursion",
+    3
+   ],
+   [
+    "Recursive function|Computable function|recursive functions",
+    2
+   ],
+   [
+    "Partial computable function|partial function",
+    4
+   ],
+   [
+    "Post correspondence problem|PCP|Post correspondence",
+    3
+   ],
+   [
+    "Hilbert's tenth problem|Matiyasevich theorem|Diophantine problem|Matiyasevich's theorem",
+    4
+   ],
+   [
+    "Word problem for groups|Novikov-Boone theorem|word problem",
+    4
+   ],
+   [
+    "Entscheidungsproblem|decision problem|Hilbert's Entscheidungsproblem",
+    2
+   ],
+   [
+    "Minimal Turing degree|minimal degree",
+    4
+   ],
+   [
+    "Low basis theorem|low basis|low degree",
+    4
+   ],
+   [
+    "Cohen generic set|Cohen genericity|Cohen 1-generic|generic set|genericity",
+    3
+   ],
+   [
+    "Martin-Löf randomness|ML randomness|algorithmic randomness|Martin-Löf random",
+    3
+   ],
+   [
+    "Simple set|Post simple set",
+    4
+   ],
+   [
+    "Creative set|creative",
+    4
+   ],
+   [
+    "Productive set|productive",
+    4
+   ],
+   [
+    "Immune set|immunity|immune",
+    3
+   ],
+   [
+    "Hyperimmune set|hyperimmune|hyperimmune degree",
+    4
+   ],
+   [
+    "Maximal set|Post maximal set",
+    5
+   ],
+   [
+    "Dense simple set",
+    5
+   ],
+   [
+    "r.e. degrees|recursively enumerable degrees|lattice of r.e. degrees",
+    3
+   ],
+   [
+    "Jump hierarchy|jump operator hierarchy",
+    5
+   ],
+   [
+    "Shoenfield limit lemma|limit lemma|Shoenfield's limit lemma",
+    4
+   ],
+   [
+    "Arslanov completeness criterion|Arslanov criterion",
+    5
+   ],
+   [
+    "Jump inversion theorem|jump inversion",
+    5
+   ],
+   [
+    "Kleene-Post theorem|Kleene–Post",
+    4
+   ],
+   [
+    "Rogers' isomorphism theorem|Rogers isomorphism",
+    4
+   ],
+   [
+    "Myhill isomorphism theorem|Myhill isomorphism|Myhill's theorem",
+    4
+   ],
+   [
+    "Solovay reducibility|Solovay reduction",
+    5
+   ],
+   [
+    "Kleene's O|Kleene O",
+    5
+   ],
+   [
+    "Ordinal notation|ordinal notations",
+    4
+   ],
+   [
+    "Proof-theoretic ordinal|ordinal analysis",
+    4
+   ],
+   [
+    "Gödel's system T|System T",
+    4
+   ],
+   [
+    "Church-Rosser theorem|Church Rosser|Church-Rosser property|confluence",
+    4
+   ],
+   [
+    "Turing machine|Turing machines|TM|Turing machine model",
+    1
+   ],
+   [
+    "Turing completeness|Turing complete|Turing equivalence",
+    2
+   ],
+   [
+    "Type-two computability|Type 2 computability",
+    5
+   ],
+   [
+    "Computable analysis|computable real numbers|computable reals|computable real",
+    3
+   ],
+   [
+    "Computable number|computable numbers|Turing computable number",
+    3
+   ],
+   [
+    "Rice-Shapiro theorem|Rice–Shapiro",
+    5
+   ],
+   [
+    "Kleene fixed-point theorem|fixed point theorem",
+    4
+   ],
+   [
+    "Fixed-point combinator|Y combinator",
+    3
+   ],
+   [
+    "Sigma-1 complete set|Σ1-complete|Sigma one complete",
+    4
+   ],
+   [
+    "Pi-1 complete set|Pi one complete",
+    5
+   ],
+   [
+    "Sigma-2 complete set|Σ2-complete",
+    5
+   ],
+   [
+    "Lowness|low for random",
+    5
+   ],
+   [
+    "Non-computable set|non-recursive set",
+    3
+   ],
+   [
+    "Exact pair theorem",
+    5
+   ],
+   [
+    "Undecidable problem|undecidability|undecidable",
+    1
+   ],
+   [
+    "Decidability|decidable problem",
+    2
+   ],
+   [
+    "Semi-decidable problem",
+    3
+   ],
+   [
+    "Computable function over the naturals|total recursive function",
+    3
+   ],
+   [
+    "Total computable function|total function",
+    4
+   ],
+   [
+    "Computably enumerable set|c.e. set|computably enumerable",
+    3
+   ],
+   [
+    "Computable isomorphism|recursive isomorphism|Computable isomorphism theorem",
+    5
+   ],
+   [
+    "Turing reducibility|Turing reducible",
+    4
+   ],
+   [
+    "Hyperdegree",
+    5
+   ],
+   [
+    "Infinite injury priority method|priority method|Friedberg-Muchnik priority method|finite injury",
+    4
+   ],
+   [
+    "Finite injury priority method|finite injury method",
+    4
+   ],
+   [
+    "Priority argument",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a scheduling algorithm or scheduling problem",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "First-come, first-served|FCFS|FCFS scheduling|FIFO scheduling|First-in first-out|FIFO",
+    1
+   ],
+   [
+    "Shortest job first|Shortest job next|SJF|SJN",
+    1
+   ],
+   [
+    "Round robin|RR|Round robin scheduling",
+    1
+   ],
+   [
+    "Priority scheduling|Priority-based scheduling|Priority",
+    2
+   ],
+   [
+    "Shortest remaining time first|Shortest remaining time|SRTF|SRT|Preemptive SJF",
+    2
+   ],
+   [
+    "Multilevel feedback queue|MLFQ",
+    3
+   ],
+   [
+    "Multilevel queue scheduling|Multi-level queue|MLQ",
+    3
+   ],
+   [
+    "Earliest deadline first|Earliest deadline|EDF",
+    2
+   ],
+   [
+    "Rate monotonic scheduling|Rate monotonic|RMS|RM scheduling",
+    3
+   ],
+   [
+    "Deadline monotonic scheduling|Deadline monotonic|DMS",
+    4
+   ],
+   [
+    "Least laxity first|Least slack time first|LLF",
+    4
+   ],
+   [
+    "Completely Fair Scheduler|Completely fair scheduling|CFS|Linux CFS",
+    3
+   ],
+   [
+    "O(1) scheduler|O(1) scheduling",
+    4
+   ],
+   [
+    "Lottery scheduling|Lottery",
+    3
+   ],
+   [
+    "Stride scheduling",
+    4
+   ],
+   [
+    "Proportional share scheduling|Fair share scheduling|Fair share",
+    3
+   ],
+   [
+    "Gang scheduling|Gang",
+    3
+   ],
+   [
+    "Coscheduling",
+    4
+   ],
+   [
+    "Hierarchical scheduling",
+    5
+   ],
+   [
+    "Work stealing",
+    3
+   ],
+   [
+    "Work sharing",
+    4
+   ],
+   [
+    "Job shop scheduling|JSSP|Job shop",
+    3
+   ],
+   [
+    "Flow shop scheduling|Permutation flow shop|PFSP|Permutation flow shop scheduling",
+    3
+   ],
+   [
+    "Open shop scheduling|Open shop",
+    4
+   ],
+   [
+    "Identical parallel machine scheduling|Parallel machine scheduling|Parallel machines|Identical machines",
+    3
+   ],
+   [
+    "Uniform machine scheduling|Uniform parallel machine scheduling|Q-machine scheduling",
+    4
+   ],
+   [
+    "Unrelated machine scheduling|Unrelated parallel machines|R-machine scheduling",
+    5
+   ],
+   [
+    "Makespan minimization|Makespan|Cmax|Minimum makespan|Makespan scheduling",
+    2
+   ],
+   [
+    "Weighted completion time minimization|Sum of weighted completion times|Weighted completion time",
+    4
+   ],
+   [
+    "Total tardiness minimization|Total tardiness|Tardiness minimization",
+    4
+   ],
+   [
+    "Single machine scheduling",
+    4
+   ],
+   [
+    "Interval scheduling|Interval scheduling problem|Activity selection|Activity selection problem",
+    3
+   ],
+   [
+    "Weighted interval scheduling",
+    4
+   ],
+   [
+    "Job sequencing with deadlines|Job sequencing|Job sequencing problem",
+    4
+   ],
+   [
+    "Precedence-constrained scheduling|Scheduling with precedence constraints",
+    4
+   ],
+   [
+    "Scan algorithm|SCAN|Elevator algorithm|Elevator|Disk scan",
+    2
+   ],
+   [
+    "C-SCAN|Circular SCAN",
+    4
+   ],
+   [
+    "LOOK|LOOK scheduling",
+    4
+   ],
+   [
+    "C-LOOK|Circular LOOK",
+    5
+   ],
+   [
+    "Shortest seek time first|Shortest seek first|SSTF",
+    2
+   ],
+   [
+    "FSCAN",
+    5
+   ],
+   [
+    "Earliest due date|EDD|Earliest due date first",
+    3
+   ],
+   [
+    "Moore-Hodgson algorithm|Moore Hodgson",
+    5
+   ],
+   [
+    "Highest response ratio next|HRRN|Highest response ratio",
+    4
+   ],
+   [
+    "Longest job first|LJF",
+    4
+   ],
+   [
+    "Longest remaining time first|LRTF",
+    5
+   ],
+   [
+    "Shortest processing time first|SPT|Shortest processing time",
+    2
+   ],
+   [
+    "Longest processing time first|LPT|LPT rule|Longest processing time",
+    3
+   ],
+   [
+    "List scheduling|Graham list scheduling|Graham's list scheduling",
+    3
+   ],
+   [
+    "Coffman-Graham algorithm|Coffman Graham",
+    5
+   ],
+   [
+    "Hu's algorithm|Hu's level algorithm",
+    5
+   ],
+   [
+    "Critical path method|CPM|Critical path scheduling",
+    3
+   ],
+   [
+    "PERT|Program evaluation and review technique|Program evaluation review technique",
+    3
+   ],
+   [
+    "Resource-constrained project scheduling|Resource constrained project scheduling problem|RCPSP",
+    4
+   ],
+   [
+    "Project scheduling|Project scheduling problem",
+    3
+   ],
+   [
+    "Timetabling|Timetable scheduling|Course timetabling|Course scheduling",
+    3
+   ],
+   [
+    "Examination timetabling|Exam timetabling|Exam scheduling",
+    4
+   ],
+   [
+    "Nurse rostering|Nurse scheduling problem|Rostering",
+    4
+   ],
+   [
+    "Crew scheduling|Crew pairing",
+    4
+   ],
+   [
+    "Dynamic scheduling",
+    4
+   ],
+   [
+    "Static scheduling",
+    4
+   ],
+   [
+    "Online scheduling",
+    4
+   ],
+   [
+    "Preemptive scheduling|Preemption|Preemptive",
+    2
+   ],
+   [
+    "Non-preemptive scheduling",
+    3
+   ],
+   [
+    "Cyclic scheduling|Periodic scheduling",
+    4
+   ],
+   [
+    "Pinwheel scheduling|Pinwheel problem",
+    5
+   ],
+   [
+    "Release-time scheduling|Scheduling with release times|Release times",
+    4
+   ],
+   [
+    "Gittins index|Gittins index policy|Bandit index",
+    5
+   ],
+   [
+    "Whittle index|Restless bandit index",
+    5
+   ],
+   [
+    "Weighted shortest processing time|WSPT|Smith's rule|Smith rule|Cmu rule|Cµ rule",
+    4
+   ],
+   [
+    "Setup-time scheduling|Scheduling with setup times|Setup times",
+    4
+   ],
+   [
+    "Batch scheduling",
+    4
+   ],
+   [
+    "Machine availability scheduling|Scheduling with machine availability",
+    5
+   ],
+   [
+    "Kubernetes scheduler|kube-scheduler|Kubernetes scheduling",
+    4
+   ],
+   [
+    "Borg scheduler|Borg",
+    5
+   ],
+   [
+    "Slurm|SLURM scheduler",
+    4
+   ],
+   [
+    "Hadoop Fair Scheduler|HFS",
+    5
+   ],
+   [
+    "Dominant resource fairness|DRF",
+    4
+   ],
+   [
+    "Max-min fairness|Max-min fair share",
+    4
+   ],
+   [
+    "Real-time scheduling",
+    4
+   ],
+   [
+    "Deadline scheduling",
+    3
+   ],
+   [
+    "Constant bandwidth server|CBS",
+    5
+   ],
+   [
+    "Sporadic server",
+    5
+   ],
+   [
+    "Mixed-criticality scheduling",
+    4
+   ],
+   [
+    "Fixed-priority scheduling|Static priority scheduling",
+    3
+   ],
+   [
+    "Multiprocessor scheduling|Multiprocessor",
+    3
+   ],
+   [
+    "Partitioned EDF|P-EDF",
+    5
+   ],
+   [
+    "Global EDF|G-EDF",
+    5
+   ],
+   [
+    "Pfair scheduling|Proportionate fair scheduling|Pfair",
+    5
+   ],
+   [
+    "PD2 scheduling|PD^2",
+    5
+   ],
+   [
+    "Min-min heuristic|Min-Min",
+    4
+   ],
+   [
+    "Max-min heuristic|Max-Min",
+    4
+   ],
+   [
+    "Opportunistic load balancing|OLB",
+    5
+   ],
+   [
+    "Heterogeneous earliest finish time|HEFT",
+    4
+   ],
+   [
+    "Backfilling|EASY backfilling|Conservative backfilling|Backfill scheduling",
+    4
+   ],
+   [
+    "Virtual Time Round Robin|VTRR",
+    5
+   ],
+   [
+    "Weighted fair queueing|Weighted fair queuing|WFQ|Generalized processor sharing|GPS",
+    3
+   ],
+   [
+    "Deficit round robin|DRR",
+    4
+   ],
+   [
+    "Weighted round robin|WRR",
+    3
+   ],
+   [
+    "Class-based queueing|CBQ",
+    5
+   ],
+   [
+    "Preemptive priority scheduling|Preemptive priority",
+    3
+   ],
+   [
+    "Non-preemptive priority scheduling|Non-preemptive priority",
+    3
+   ],
+   [
+    "Dynamic priority scheduling|Dynamic priority",
+    4
+   ],
+   [
+    "Batch scheduling policy|Batch processing scheduling",
+    4
+   ],
+   [
+    "Time-sharing scheduling|Time sharing",
+    2
+   ],
+   [
+    "Scheduling|Process scheduling|CPU scheduling|CPU scheduler",
+    1
+   ],
+   [
+    "Job scheduling|Job scheduler",
+    3
+   ],
+   [
+    "Priority inheritance|Priority inheritance protocol|PIP",
+    4
+   ],
+   [
+    "Priority ceiling protocol|Priority ceiling|PCP",
+    4
+   ],
+   [
+    "Aging|Priority aging",
+    4
+   ],
+   [
+    "Starvation-free scheduling|Starvation avoidance",
+    4
+   ],
+   [
+    "Thread scheduling|Thread scheduler",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Name a concurrency primitive",
+  "hint": "Locks, semaphores, barriers...",
+  "person": false,
+  "a": [
+   [
+    "Lock|Locks|Mutex lock|Locking",
+    1
+   ],
+   [
+    "Semaphore|Counting semaphore|Binary semaphore|Semaphores",
+    1
+   ],
+   [
+    "Mutex|Mutual exclusion|Mutexes|Mutual exclusion primitive",
+    1
+   ],
+   [
+    "Monitor|Monitors|Hoare monitor|Mesa monitor",
+    2
+   ],
+   [
+    "Condition variable|Cond var|Condition|CV",
+    2
+   ],
+   [
+    "Barrier|Synchronization barrier|Cyclic barrier|Thread barrier|Barriers",
+    2
+   ],
+   [
+    "Memory barrier|Memory fence|Fence|Full fence",
+    3
+   ],
+   [
+    "Spinlock|Busy-wait lock",
+    2
+   ],
+   [
+    "Read-write lock|Reader-writer lock|RWLock|Shared-exclusive lock|Readers-writers lock",
+    2
+   ],
+   [
+    "Recursive lock|Reentrant lock|Recursive mutex",
+    3
+   ],
+   [
+    "Atomic operation|Atomic|Atomics",
+    2
+   ],
+   [
+    "Compare-and-swap|CAS|Compare and set|CMPXCHG",
+    2
+   ],
+   [
+    "Test-and-set|TAS",
+    3
+   ],
+   [
+    "Fetch-and-add|FAA",
+    3
+   ],
+   [
+    "Fetch-and-increment|FAI",
+    4
+   ],
+   [
+    "Fetch-and-store",
+    5
+   ],
+   [
+    "Exchange|Atomic exchange|Atomic swap|Swap|XCHG",
+    3
+   ],
+   [
+    "Load-linked/store-conditional|LL/SC|Load-link store-conditional",
+    4
+   ],
+   [
+    "Double compare-and-swap|DCAS|Double-word compare-and-swap",
+    4
+   ],
+   [
+    "Critical section|Critical region|Critical sections",
+    2
+   ],
+   [
+    "Critical regions|Conditional critical region",
+    5
+   ],
+   [
+    "Event|Event object|Event variable|Event flag|Event flags",
+    3
+   ],
+   [
+    "Eventcount|Eventcounts",
+    5
+   ],
+   [
+    "Sequencer",
+    5
+   ],
+   [
+    "Futex|Fast userspace mutex",
+    4
+   ],
+   [
+    "Channel|Go channel|Channels|CSP channel",
+    3
+   ],
+   [
+    "Rendezvous|Synchronous channel|Rendezvous point|Rendezvous synchronization",
+    4
+   ],
+   [
+    "Future|Futures",
+    3
+   ],
+   [
+    "Promise|Promises|Deferred|Thenable",
+    3
+   ],
+   [
+    "Actor|Actor model|Actors",
+    3
+   ],
+   [
+    "Mailbox|Message queue|Mailboxes|Message box",
+    3
+   ],
+   [
+    "Message passing|Message-passing primitive|IPC|Inter-process communication",
+    3
+   ],
+   [
+    "Pipe|Unix pipe|Pipes|Anonymous pipe",
+    3
+   ],
+   [
+    "Thread|Threads|OS thread|Kernel thread|Lightweight process",
+    2
+   ],
+   [
+    "Fiber|Fibers|Green thread|Green threads",
+    3
+   ],
+   [
+    "Coroutine|Coroutines",
+    3
+   ],
+   [
+    "Goroutine|Goroutines",
+    3
+   ],
+   [
+    "Virtual thread|Virtual threads|Lightweight thread",
+    3
+   ],
+   [
+    "Transactional memory|Transactions|TM",
+    3
+   ],
+   [
+    "Software transactional memory|Software TM|STM",
+    4
+   ],
+   [
+    "Hardware transactional memory|Hardware TM|HTM",
+    4
+   ],
+   [
+    "Read-copy-update|RCU",
+    4
+   ],
+   [
+    "Hazard pointers|Hazard pointer",
+    5
+   ],
+   [
+    "Epoch-based reclamation|Epoch-based memory reclamation|EBR",
+    5
+   ],
+   [
+    "Seqlock|Sequence lock|Sequential lock",
+    5
+   ],
+   [
+    "Ticket lock|Ticket spinlock",
+    4
+   ],
+   [
+    "MCS lock|MCS|Mellor-Crummey Scott lock|Mellor-Crummey and Scott lock",
+    5
+   ],
+   [
+    "CLH lock|CLH|Craig Landin Hagersten lock|Craig Landin Hagersten",
+    5
+   ],
+   [
+    "Anderson's lock|Array-based queue lock|Anderson lock",
+    5
+   ],
+   [
+    "Peterson's algorithm|Peterson's lock|Peterson lock|Peterson",
+    3
+   ],
+   [
+    "Dekker's algorithm|Dekker|Dekker's mutual exclusion",
+    4
+   ],
+   [
+    "Lamport's bakery algorithm|Bakery algorithm|Bakery lock|Lamport bakery",
+    4
+   ],
+   [
+    "Filter lock|Peterson filter lock|Filter mutual exclusion",
+    5
+   ],
+   [
+    "Tournament lock|Tournament mutual exclusion",
+    5
+   ],
+   [
+    "P and V operations|P and V|P/V|P operation|V operation|Wait and signal|Dijkstra semaphore operations",
+    3
+   ],
+   [
+    "Latch|Countdown latch",
+    3
+   ],
+   [
+    "Phaser|Java Phaser",
+    5
+   ],
+   [
+    "Interrupt disabling|Disabling interrupts|Interrupt masking",
+    4
+   ],
+   [
+    "Turnstile|Turnstiles",
+    5
+   ],
+   [
+    "Wait queue",
+    4
+   ],
+   [
+    "Select statement|Select (Go)|select",
+    4
+   ],
+   [
+    "Bounded buffer|Producer-consumer buffer|Producer-consumer queue|Producer consumer",
+    3
+   ],
+   [
+    "Blocking queue|Blocking queues",
+    3
+   ],
+   [
+    "Lock-free queue|Concurrent queue|Non-blocking queue",
+    4
+   ],
+   [
+    "Atomic register|Read/write register|Register|Atomic read/write register",
+    4
+   ],
+   [
+    "Test-and-test-and-set|TTAS",
+    5
+   ],
+   [
+    "Exponential backoff|Backoff",
+    4
+   ],
+   [
+    "Acquire-release|Release-acquire|Memory ordering|Memory order",
+    4
+   ],
+   [
+    "Volatile|volatile keyword|volatile variable",
+    4
+   ],
+   [
+    "Synchronized|synchronized block|Synchronized keyword|synchronized method",
+    3
+   ],
+   [
+    "POSIX mutex|pthread_mutex|pthread_mutex_t",
+    4
+   ],
+   [
+    "Win32 critical section|Critical section object",
+    5
+   ],
+   [
+    "Interlocked operation|Interlocked|Interlocked increment",
+    5
+   ],
+   [
+    "Busy waiting|Spin wait|Spin waiting",
+    3
+   ],
+   [
+    "Speculative lock elision|Lock elision|SLE",
+    5
+   ],
+   [
+    "Lock coupling|Hand-over-hand locking|Crabbing",
+    5
+   ],
+   [
+    "Two-phase locking|2PL",
+    4
+   ],
+   [
+    "Optimistic concurrency control|OCC",
+    4
+   ],
+   [
+    "Multi-version concurrency control|MVCC",
+    4
+   ],
+   [
+    "Path expression|Path expressions",
+    5
+   ],
+   [
+    "Guarded command|Guarded commands|Dijkstra guarded command",
+    5
+   ],
+   [
+    "Async/await|Promise-based concurrency",
+    4
+   ],
+   [
+    "Flag|Binary flag|Flags",
+    4
+   ],
+   [
+    "Mutual exclusion lock|Lock object",
+    4
+   ],
+   [
+    "Timed lock|Try-lock|Timed mutex",
+    4
+   ],
+   [
+    "Asynchronous channel|Buffered channel|Bounded channel",
+    4
+   ],
+   [
+    "Semaphore slim",
+    5
+   ],
+   [
+    "Barrier synchronization|Barrier sync",
+    4
+   ],
+   [
+    "Monitor lock|Intrinsic lock|Java intrinsic lock",
+    4
+   ],
+   [
+    "Atomic reference|Atomic pointer",
+    5
+   ],
+   [
+    "Read-modify-write|RMW",
+    4
+   ],
+   [
+    "Combining tree|Software combining tree",
+    5
+   ],
+   [
+    "Counting network|Bitonic counting network",
+    5
+   ],
+   [
+    "Mailslot",
+    5
+   ],
+   [
+    "Signal|Signals|Unix signal|Posix signal",
+    3
+   ]
+  ]
+ }
+]

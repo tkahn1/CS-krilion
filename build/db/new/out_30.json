@@ -1,0 +1,3240 @@
+[
+  {
+    "q": "Name a concept or result from property testing",
+    "hint": "Think sublinear queries and distance to a property.",
+    "person": false,
+    "a": [
+      [
+        "Property testing",
+        1
+      ],
+      [
+        "Linearity testing|BLR test",
+        1
+      ],
+      [
+        "Triangle-freeness testing",
+        1
+      ],
+      [
+        "Bipartiteness testing",
+        1
+      ],
+      [
+        "Monotonicity testing",
+        1
+      ],
+      [
+        "Uniformity testing",
+        1
+      ],
+      [
+        "Identity testing",
+        1
+      ],
+      [
+        "Closeness testing",
+        1
+      ],
+      [
+        "Distribution testing",
+        1
+      ],
+      [
+        "Tolerant testing",
+        1
+      ],
+      [
+        "One-sided tester",
+        2
+      ],
+      [
+        "Two-sided tester",
+        2
+      ],
+      [
+        "Nonadaptive tester",
+        2
+      ],
+      [
+        "Adaptive tester",
+        2
+      ],
+      [
+        "Oracle access",
+        2
+      ],
+      [
+        "Query complexity",
+        2
+      ],
+      [
+        "Sample complexity",
+        2
+      ],
+      [
+        "Hamming distance",
+        2
+      ],
+      [
+        "Distance to monotonicity",
+        2
+      ],
+      [
+        "Distance to uniformity",
+        2
+      ],
+      [
+        "Property reconstruction",
+        2
+      ],
+      [
+        "Property correction",
+        2
+      ],
+      [
+        "Local reconstruction",
+        2
+      ],
+      [
+        "Local filter",
+        2
+      ],
+      [
+        "Dense graph model",
+        2
+      ],
+      [
+        "Bounded-degree graph model",
+        2
+      ],
+      [
+        "General graph query model",
+        2
+      ],
+      [
+        "Adjacency-query model",
+        2
+      ],
+      [
+        "Degree-query model",
+        2
+      ],
+      [
+        "Distribution-free property testing",
+        2
+      ],
+      [
+        "Active property testing",
+        3
+      ],
+      [
+        "Passive property testing",
+        3
+      ],
+      [
+        "Conditional sampling",
+        3
+      ],
+      [
+        "Pair conditional sampling",
+        3
+      ],
+      [
+        "Dual access model",
+        3
+      ],
+      [
+        "Instance-optimal distribution testing",
+        3
+      ],
+      [
+        "Collision statistic",
+        3
+      ],
+      [
+        "Chi-squared identity test",
+        3
+      ],
+      [
+        "Paninski's uniformity tester",
+        3
+      ],
+      [
+        "Paninski's lower bound",
+        3
+      ],
+      [
+        "Poissonization",
+        3
+      ],
+      [
+        "Testing by learning",
+        3
+      ],
+      [
+        "Yao's minimax principle",
+        3
+      ],
+      [
+        "Birthday paradox lower bound",
+        3
+      ],
+      [
+        "Goldreich–Goldwasser–Ron framework",
+        3
+      ],
+      [
+        "Goldreich–Ron bipartiteness tester",
+        3
+      ],
+      [
+        "Dense graph regularity testing",
+        3
+      ],
+      [
+        "Hereditary graph property testing",
+        3
+      ],
+      [
+        "Alon–Shapira theorem",
+        3
+      ],
+      [
+        "Graph removal lemma",
+        3
+      ],
+      [
+        "Triangle removal lemma",
+        3
+      ],
+      [
+        "Directed removal lemma",
+        3
+      ],
+      [
+        "Hypergraph removal lemma",
+        3
+      ],
+      [
+        "Induced removal lemma",
+        3
+      ],
+      [
+        "Testing sum-freeness",
+        3
+      ],
+      [
+        "Testing junta size",
+        3
+      ],
+      [
+        "Junta testing",
+        3
+      ],
+      [
+        "Fourier concentration testing",
+        3
+      ],
+      [
+        "Testing linear juntas",
+        3
+      ],
+      [
+        "Testing linear functions",
+        3
+      ],
+      [
+        "Testing low-degree polynomials",
+        3
+      ],
+      [
+        "Reed–Muller testing",
+        3
+      ],
+      [
+        "Plane versus plane test",
+        3
+      ],
+      [
+        "Point versus line test",
+        3
+      ],
+      [
+        "Line versus line test",
+        3
+      ],
+      [
+        "Low-degree test",
+        3
+      ],
+      [
+        "Axis-parallel line test",
+        3
+      ],
+      [
+        "Rubinfeld–Sudan low-degree test",
+        3
+      ],
+      [
+        "AKKLR low-degree test",
+        3
+      ],
+      [
+        "Local testability",
+        3
+      ],
+      [
+        "Locally testable code|LTC",
+        3
+      ],
+      [
+        "Robust local testability",
+        3
+      ],
+      [
+        "Tensor-product testing",
+        3
+      ],
+      [
+        "Agreement testing",
+        3
+      ],
+      [
+        "Direct-product test",
+        3
+      ],
+      [
+        "High-dimensional agreement testing",
+        3
+      ],
+      [
+        "Dictatorship test",
+        3
+      ],
+      [
+        "Long-code test",
+        4
+      ],
+      [
+        "Noise sensitivity tester",
+        4
+      ],
+      [
+        "Testing submodularity",
+        4
+      ],
+      [
+        "Testing convexity",
+        4
+      ],
+      [
+        "Testing unateness",
+        4
+      ],
+      [
+        "Testing k-monotonicity",
+        4
+      ],
+      [
+        "Hypergrid monotonicity",
+        4
+      ],
+      [
+        "Khot–Minzer–Safra tester",
+        4
+      ],
+      [
+        "Directed isoperimetry",
+        4
+      ],
+      [
+        "Testing connectivity",
+        4
+      ],
+      [
+        "Testing acyclicity",
+        4
+      ],
+      [
+        "Testing minor-freeness",
+        4
+      ],
+      [
+        "Testing planarity",
+        4
+      ],
+      [
+        "Testing graph expansion",
+        4
+      ],
+      [
+        "Testing k-colorability",
+        4
+      ],
+      [
+        "Estimating graph matching size",
+        4
+      ],
+      [
+        "Testing bounded degeneracy",
+        4
+      ],
+      [
+        "Testing bounded arboricity",
+        4
+      ],
+      [
+        "Canonical graph tester",
+        4
+      ],
+      [
+        "Regular reducibility",
+        4
+      ],
+      [
+        "Graphon testability",
+        4
+      ],
+      [
+        "Benjamini–Schramm convergence",
+        4
+      ],
+      [
+        "Constant-query testability",
+        4
+      ],
+      [
+        "Testing entropy",
+        4
+      ],
+      [
+        "Support-size estimation",
+        4
+      ],
+      [
+        "Moment matching lower bound",
+        4
+      ],
+      [
+        "Approximation by polynomials for estimation",
+        4
+      ],
+      [
+        "Testing independence of distributions",
+        4
+      ],
+      [
+        "Testing k-wise independence",
+        4
+      ],
+      [
+        "Testing symmetry of a distribution",
+        4
+      ],
+      [
+        "Testing monotone distributions",
+        4
+      ],
+      [
+        "Testing log-concavity",
+        4
+      ],
+      [
+        "Testing multidimensional histograms",
+        4
+      ],
+      [
+        "Optimal identity testing",
+        5
+      ],
+      [
+        "Valiant–Valiant identity tester",
+        5
+      ],
+      [
+        "Flattening histograms",
+        5
+      ],
+      [
+        "Birgé decomposition",
+        5
+      ],
+      [
+        "Hellinger distance testing",
+        5
+      ],
+      [
+        "Total variation identity testing",
+        5
+      ],
+      [
+        "Likelihood ratio testing",
+        5
+      ],
+      [
+        "Locally private distribution testing",
+        5
+      ],
+      [
+        "Testing with sample amplification",
+        5
+      ],
+      [
+        "Testing regular languages",
+        5
+      ],
+      [
+        "Testing membership in a linear code",
+        5
+      ],
+      [
+        "Testing affine-invariant properties",
+        5
+      ],
+      [
+        "Constant-dimensional affine constraints",
+        5
+      ],
+      [
+        "Single-orbit characterization",
+        5
+      ],
+      [
+        "Affine invariance",
+        5
+      ],
+      [
+        "Linear invariance",
+        5
+      ],
+      [
+        "List-decoding and testing",
+        5
+      ],
+      [
+        "Testing equality of two strings",
+        5
+      ],
+      [
+        "Periodicity testing",
+        5
+      ],
+      [
+        "Testing sortedness",
+        5
+      ],
+      [
+        "Testing Lipschitz continuity",
+        5
+      ],
+      [
+        "Distance approximation",
+        5
+      ],
+      [
+        "Hypercontractive inequalities",
+        5
+      ],
+      [
+        "Adaptive versus nonadaptive testing hierarchy",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a concept, problem, or result from fine-grained complexity",
+    "hint": "Think SETH, conditional lower bounds, and faster exact algorithms.",
+    "person": false,
+    "a": [
+      [
+        "Strong exponential time hypothesis|SETH",
+        1
+      ],
+      [
+        "Exponential time hypothesis|ETH",
+        1
+      ],
+      [
+        "Orthogonal vectors conjecture|OV conjecture|OVH",
+        1
+      ],
+      [
+        "3SUM conjecture",
+        1
+      ],
+      [
+        "APSP conjecture|All-pairs shortest paths conjecture",
+        1
+      ],
+      [
+        "Fine-grained reduction",
+        1
+      ],
+      [
+        "Fine-grained equivalence",
+        1
+      ],
+      [
+        "Subquadratic algorithm",
+        1
+      ],
+      [
+        "Subcubic algorithm",
+        1
+      ],
+      [
+        "Conditional lower bound",
+        1
+      ],
+      [
+        "Strongly subquadratic time",
+        2
+      ],
+      [
+        "Truly subquadratic time",
+        2
+      ],
+      [
+        "Truly subcubic time",
+        2
+      ],
+      [
+        "Combinatorial Boolean matrix multiplication conjecture|Combinatorial BMM conjecture",
+        2
+      ],
+      [
+        "Online matrix-vector multiplication conjecture|OMv conjecture",
+        2
+      ],
+      [
+        "Online vector-matrix-vector multiplication|OuMv",
+        2
+      ],
+      [
+        "Boolean matrix multiplication|BMM",
+        2
+      ],
+      [
+        "Negative triangle detection",
+        2
+      ],
+      [
+        "Max weight triangle",
+        2
+      ],
+      [
+        "Weighted triangle detection",
+        2
+      ],
+      [
+        "Unweighted triangle detection",
+        2
+      ],
+      [
+        "Triangle listing",
+        2
+      ],
+      [
+        "Triangle enumeration",
+        2
+      ],
+      [
+        "Sparse triangle detection",
+        2
+      ],
+      [
+        "3SUM",
+        2
+      ],
+      [
+        "Integer 3SUM",
+        2
+      ],
+      [
+        "3SUM indexing",
+        2
+      ],
+      [
+        "Convolution 3SUM",
+        2
+      ],
+      [
+        "k-SUM",
+        2
+      ],
+      [
+        "4SUM",
+        3
+      ],
+      [
+        "Orthogonal vectors|OV",
+        3
+      ],
+      [
+        "Bichromatic orthogonal vectors",
+        3
+      ],
+      [
+        "Moderate-dimensional orthogonal vectors",
+        3
+      ],
+      [
+        "All-pairs shortest paths|APSP",
+        3
+      ],
+      [
+        "Min-plus product",
+        3
+      ],
+      [
+        "Min-plus convolution",
+        3
+      ],
+      [
+        "Min-plus convolution conjecture",
+        3
+      ],
+      [
+        "Max-plus convolution",
+        3
+      ],
+      [
+        "Min-plus matrix-vector multiplication",
+        3
+      ],
+      [
+        "Treewidth-based SETH lower bounds",
+        3
+      ],
+      [
+        "Edit distance",
+        3
+      ],
+      [
+        "Longest common subsequence|LCS",
+        3
+      ],
+      [
+        "Longest increasing subsequence|LIS",
+        3
+      ],
+      [
+        "Dynamic time warping|DTW",
+        3
+      ],
+      [
+        "Fréchet distance",
+        3
+      ],
+      [
+        "Discrete Fréchet distance",
+        3
+      ],
+      [
+        "Approximate nearest neighbor",
+        3
+      ],
+      [
+        "Closest pair",
+        3
+      ],
+      [
+        "Bichromatic closest pair",
+        3
+      ],
+      [
+        "Furthest pair",
+        3
+      ],
+      [
+        "Hamming closest pair",
+        3
+      ],
+      [
+        "Inner product similarity search",
+        3
+      ],
+      [
+        "Maximum inner product|MaxIP",
+        3
+      ],
+      [
+        "Williams's split-and-list method",
+        3
+      ],
+      [
+        "Meet-in-the-middle",
+        3
+      ],
+      [
+        "Horowitz–Sahni subset sum",
+        3
+      ],
+      [
+        "Schroeppel–Shamir subset sum",
+        3
+      ],
+      [
+        "SETH lower bound for edit distance",
+        3
+      ],
+      [
+        "Backurs–Indyk edit distance lower bound",
+        3
+      ],
+      [
+        "Abboud–Backurs–Vassilevska Williams LCS lower bound",
+        3
+      ],
+      [
+        "Bringmann's Fréchet distance lower bound",
+        3
+      ],
+      [
+        "Bringmann's subset sum algorithm",
+        3
+      ],
+      [
+        "Bringmann's subset sum lower bound",
+        3
+      ],
+      [
+        "Truly subcubic equivalence between APSP and negative triangle",
+        3
+      ],
+      [
+        "Williams–Williams subcubic equivalences",
+        3
+      ],
+      [
+        "Pătraşcu's 3SUM lower bounds",
+        3
+      ],
+      [
+        "Kopelowitz–Pettie–Porat 3SUM lower bounds",
+        3
+      ],
+      [
+        "Henzinger–Krinninger–Nanongkai–Saranurak OMv framework",
+        3
+      ],
+      [
+        "Carmosino–Gao–Impagliazzo–Mihajlin–Paturi–Schneider NSETH framework",
+        3
+      ],
+      [
+        "Nondeterministic strong exponential time hypothesis|NSETH",
+        3
+      ],
+      [
+        "Counting SETH",
+        3
+      ],
+      [
+        "Randomized SETH|rSETH",
+        3
+      ],
+      [
+        "Set cover conjecture",
+        3
+      ],
+      [
+        "Hitting set conjecture",
+        3
+      ],
+      [
+        "Hitting set problem",
+        3
+      ],
+      [
+        "Sparse orthogonal vectors",
+        3
+      ],
+      [
+        "k-Orthogonal vectors|k-OV",
+        3
+      ],
+      [
+        "k-clique conjecture",
+        3
+      ],
+      [
+        "Clique hypothesis",
+        3
+      ],
+      [
+        "Sparse k-clique",
+        3
+      ],
+      [
+        "Hyperclique conjecture",
+        3
+      ],
+      [
+        "Hyperclique problem",
+        3
+      ],
+      [
+        "Negative k-clique hypothesis",
+        3
+      ],
+      [
+        "Exact triangle hypothesis",
+        3
+      ],
+      [
+        "Exact triangle detection",
+        3
+      ],
+      [
+        "Exact weighted clique",
+        4
+      ],
+      [
+        "Set disjointness indexing",
+        4
+      ],
+      [
+        "Strong set disjointness conjecture",
+        4
+      ],
+      [
+        "Strong set intersection conjecture",
+        4
+      ],
+      [
+        "Set intersection reporting",
+        4
+      ],
+      [
+        "Subset sum",
+        4
+      ],
+      [
+        "Partition problem",
+        4
+      ],
+      [
+        "0–1 knapsack",
+        4
+      ],
+      [
+        "Unbounded knapsack",
+        4
+      ],
+      [
+        "Subset sum in pseudopolynomial time",
+        4
+      ],
+      [
+        "Weak NP-hardness",
+        4
+      ],
+      [
+        "Pseudopolynomial time",
+        4
+      ],
+      [
+        "Sparsification lemma",
+        4
+      ],
+      [
+        "Isolation lemma",
+        4
+      ],
+      [
+        "Sparse SAT",
+        4
+      ],
+      [
+        "SAT-to-OV reduction",
+        4
+      ],
+      [
+        "SETH-hardness of hitting set",
+        4
+      ],
+      [
+        "Fine-grained approximation",
+        4
+      ],
+      [
+        "Fine-grained complexity of approximate MaxIP",
+        4
+      ],
+      [
+        "Approximate orthogonal vectors",
+        4
+      ],
+      [
+        "Tropical semiring algorithm",
+        4
+      ],
+      [
+        "Distance product witness",
+        4
+      ],
+      [
+        "Rectangular matrix multiplication exponents",
+        4
+      ],
+      [
+        "Boolean matrix multiplication via fast algebra",
+        4
+      ],
+      [
+        "Combinatorial triangle detection",
+        4
+      ],
+      [
+        "Combinatorial BMM via triangle detection",
+        4
+      ],
+      [
+        "Four Russians method",
+        4
+      ],
+      [
+        "Word-RAM bit packing",
+        5
+      ],
+      [
+        "Conditional time-space lower bound",
+        5
+      ],
+      [
+        "Dynamic complexity under OMv",
+        5
+      ],
+      [
+        "Dynamic reachability",
+        5
+      ],
+      [
+        "Dynamic graph diameter",
+        5
+      ],
+      [
+        "Dynamic transitive closure",
+        5
+      ],
+      [
+        "Fully dynamic matrix inverse",
+        5
+      ],
+      [
+        "Dynamic bipartite matching",
+        5
+      ],
+      [
+        "Dynamic maximum matching",
+        5
+      ],
+      [
+        "Incremental topological ordering",
+        5
+      ],
+      [
+        "Decremental SSSP",
+        5
+      ],
+      [
+        "Partially dynamic shortest paths",
+        5
+      ],
+      [
+        "Sensitivity oracle",
+        5
+      ],
+      [
+        "Replacement paths",
+        5
+      ],
+      [
+        "Second-shortest path",
+        5
+      ],
+      [
+        "All-nodes shortest cycle",
+        5
+      ],
+      [
+        "Graph diameter",
+        5
+      ],
+      [
+        "Radius",
+        5
+      ],
+      [
+        "Eccentricity approximation",
+        5
+      ],
+      [
+        "Sparse graph diameter",
+        5
+      ],
+      [
+        "Roditty–Vassilevska Williams diameter lower bound",
+        5
+      ],
+      [
+        "Cycle detection in sparse graphs",
+        5
+      ],
+      [
+        "Finding 4-cycles",
+        5
+      ],
+      [
+        "Sparse triangle enumeration",
+        5
+      ],
+      [
+        "Detection versus counting reductions",
+        5
+      ],
+      [
+        "Witness recovery",
+        5
+      ],
+      [
+        "Negative cycle detection",
+        5
+      ],
+      [
+        "Zero-weight triangle",
+        5
+      ],
+      [
+        "Min-plus convolution hardness for knapsack",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a concept or result from algebraic complexity",
+    "hint": "Think arithmetic circuits, polynomial identity testing, and Valiant's classes.",
+    "person": false,
+    "a": [
+      [
+        "Arithmetic circuit",
+        1
+      ],
+      [
+        "Polynomial identity testing|PIT",
+        1
+      ],
+      [
+        "Valiant's class VP|VP",
+        1
+      ],
+      [
+        "Valiant's class VNP|VNP",
+        1
+      ],
+      [
+        "Determinant",
+        1
+      ],
+      [
+        "Permanent",
+        1
+      ],
+      [
+        "Matrix multiplication exponent|Omega",
+        1
+      ],
+      [
+        "Arithmetic formula",
+        1
+      ],
+      [
+        "Algebraic branching program|ABP",
+        1
+      ],
+      [
+        "Schwartz–Zippel lemma",
+        1
+      ],
+      [
+        "Arithmetic circuit size",
+        2
+      ],
+      [
+        "Formal degree",
+        2
+      ],
+      [
+        "Syntactic degree",
+        2
+      ],
+      [
+        "Multiplicative depth",
+        2
+      ],
+      [
+        "Circuit depth reduction",
+        2
+      ],
+      [
+        "Homogeneous arithmetic circuit",
+        2
+      ],
+      [
+        "Syntactic multilinearity",
+        2
+      ],
+      [
+        "Multilinear formula",
+        2
+      ],
+      [
+        "Multilinear circuit",
+        2
+      ],
+      [
+        "Syntactically multilinear formula|SML formula",
+        2
+      ],
+      [
+        "Skew circuit",
+        2
+      ],
+      [
+        "Weakly skew circuit",
+        2
+      ],
+      [
+        "Read-once oblivious algebraic branching program|ROABP",
+        2
+      ],
+      [
+        "Read-k oblivious branching program",
+        2
+      ],
+      [
+        "Ordered algebraic branching program",
+        2
+      ],
+      [
+        "Noncommutative arithmetic circuit",
+        2
+      ],
+      [
+        "Noncommutative formula",
+        2
+      ],
+      [
+        "Noncommutative algebraic branching program",
+        2
+      ],
+      [
+        "Commutative arithmetic circuit",
+        2
+      ],
+      [
+        "Monotone arithmetic circuit",
+        2
+      ],
+      [
+        "Monotone arithmetic formula",
+        3
+      ],
+      [
+        "Division gate elimination",
+        3
+      ],
+      [
+        "Field extension",
+        3
+      ],
+      [
+        "Algebraic closure",
+        3
+      ],
+      [
+        "Polynomial projection|p-projection",
+        3
+      ],
+      [
+        "Valiant reduction",
+        3
+      ],
+      [
+        "Valiant completeness",
+        3
+      ],
+      [
+        "Algebraic simulation",
+        3
+      ],
+      [
+        "Black-box identity testing",
+        3
+      ],
+      [
+        "White-box identity testing",
+        3
+      ],
+      [
+        "Hitting set",
+        3
+      ],
+      [
+        "Polynomial generator",
+        3
+      ],
+      [
+        "Random evaluation PIT",
+        3
+      ],
+      [
+        "Sparse polynomial identity testing",
+        3
+      ],
+      [
+        "Sparse polynomial interpolation",
+        3
+      ],
+      [
+        "Kronecker substitution",
+        3
+      ],
+      [
+        "Hardness versus randomness",
+        3
+      ],
+      [
+        "Explicit polynomial family",
+        3
+      ],
+      [
+        "Algebraic natural proofs",
+        3
+      ],
+      [
+        "Arithmetic circuit lower bound",
+        3
+      ],
+      [
+        "Baur–Strassen theorem",
+        3
+      ],
+      [
+        "Strassen's division elimination",
+        3
+      ],
+      [
+        "Strassen's degree lower bound",
+        3
+      ],
+      [
+        "Valiant–Skyum–Berkowitz–Rackoff depth reduction|VSBR",
+        3
+      ],
+      [
+        "Agrawal–Vinay depth reduction",
+        3
+      ],
+      [
+        "Koiran depth reduction",
+        3
+      ],
+      [
+        "Tavenas depth reduction",
+        3
+      ],
+      [
+        "Gupta–Kamath–Kayal–Saptharishi depth reduction|GKKS",
+        3
+      ],
+      [
+        "Depth-four lower bound",
+        3
+      ],
+      [
+        "Depth-three lower bound",
+        3
+      ],
+      [
+        "Depth-five lower bound",
+        3
+      ],
+      [
+        "Sum-product-sum circuit|Sigma Pi Sigma circuit",
+        3
+      ],
+      [
+        "Sigma Pi Sigma Pi circuit",
+        3
+      ],
+      [
+        "Diagonal depth-three circuit",
+        3
+      ],
+      [
+        "Set-multilinear circuit",
+        3
+      ],
+      [
+        "Set-multilinear formula",
+        3
+      ],
+      [
+        "Multilinear depth-four circuit",
+        3
+      ],
+      [
+        "Homogeneous depth-four circuit",
+        3
+      ],
+      [
+        "Bounded top fan-in",
+        3
+      ],
+      [
+        "Rank concentration",
+        3
+      ],
+      [
+        "Support concentration",
+        3
+      ],
+      [
+        "Basis-isolating weight assignment|BIWA",
+        3
+      ],
+      [
+        "Forbes–Shpilka hitting set",
+        3
+      ],
+      [
+        "Agrawal–Saha–Saxena hitting set",
+        3
+      ],
+      [
+        "Kabanets–Impagliazzo PIT theorem",
+        3
+      ],
+      [
+        "Dvir–Shpilka–Yehudayoff hardness-randomness result",
+        3
+      ],
+      [
+        "Nisan's noncommutative lower bound",
+        3
+      ],
+      [
+        "Nisan's rank measure",
+        3
+      ],
+      [
+        "Raz multilinear formula lower bound",
+        3
+      ],
+      [
+        "Partial derivatives method",
+        3
+      ],
+      [
+        "Shifted partial derivatives",
+        3
+      ],
+      [
+        "Projected shifted partial derivatives|PSPD",
+        4
+      ],
+      [
+        "Evaluation dimension|EvalDim",
+        4
+      ],
+      [
+        "Coefficient matrix rank",
+        4
+      ],
+      [
+        "Rank of partial derivative matrix",
+        4
+      ],
+      [
+        "Separation of ordered ABPs",
+        4
+      ],
+      [
+        "Border complexity",
+        4
+      ],
+      [
+        "Approximate computation",
+        4
+      ],
+      [
+        "Border rank",
+        4
+      ],
+      [
+        "Tensor rank",
+        4
+      ],
+      [
+        "Slice rank",
+        4
+      ],
+      [
+        "Partition rank",
+        4
+      ],
+      [
+        "Subrank",
+        4
+      ],
+      [
+        "Asymptotic rank",
+        4
+      ],
+      [
+        "Asymptotic subrank",
+        4
+      ],
+      [
+        "Tensor degeneration",
+        4
+      ],
+      [
+        "Monomial degeneration",
+        4
+      ],
+      [
+        "Laser method",
+        4
+      ],
+      [
+        "Laser method with merging",
+        4
+      ],
+      [
+        "Asymptotic sum inequality",
+        4
+      ],
+      [
+        "Coppersmith–Winograd tensor|CW tensor",
+        4
+      ],
+      [
+        "Group-theoretic matrix multiplication",
+        4
+      ],
+      [
+        "Simultaneous triple product property|STPP",
+        4
+      ],
+      [
+        "Triple product property|TPP",
+        4
+      ],
+      [
+        "Universal method",
+        4
+      ],
+      [
+        "Geometric complexity theory|GCT",
+        4
+      ],
+      [
+        "Orbit closure",
+        4
+      ],
+      [
+        "Occurrence obstruction",
+        4
+      ],
+      [
+        "Multiplicity obstruction",
+        4
+      ],
+      [
+        "Valiant class VBP|VBP",
+        4
+      ],
+      [
+        "Valiant class VF|VF",
+        4
+      ],
+      [
+        "Valiant class VQP|VQP",
+        4
+      ],
+      [
+        "Permanent versus determinant problem",
+        4
+      ],
+      [
+        "VP versus VNP",
+        4
+      ],
+      [
+        "Determinantal complexity",
+        4
+      ],
+      [
+        "Border determinantal complexity",
+        4
+      ],
+      [
+        "Permanental complexity",
+        4
+      ],
+      [
+        "Iterated matrix multiplication polynomial|IMM polynomial",
+        4
+      ],
+      [
+        "Elementary symmetric polynomial",
+        4
+      ],
+      [
+        "Nisan–Wigderson polynomial|NW polynomial",
+        5
+      ],
+      [
+        "Hamiltonian cycle polynomial",
+        5
+      ],
+      [
+        "Clique polynomial",
+        5
+      ],
+      [
+        "Spanning tree polynomial",
+        5
+      ],
+      [
+        "Perfect matching polynomial",
+        5
+      ],
+      [
+        "Pfaffian",
+        5
+      ],
+      [
+        "Hadamard product of noncommutative polynomials",
+        5
+      ],
+      [
+        "Noncommutative determinant",
+        5
+      ],
+      [
+        "Noncommutative rank|nc-rank",
+        5
+      ],
+      [
+        "Edmonds' problem",
+        5
+      ],
+      [
+        "Edmonds matrix space problem",
+        5
+      ],
+      [
+        "Commutative rank",
+        5
+      ],
+      [
+        "Operator scaling",
+        5
+      ],
+      [
+        "Matrix semi-invariants",
+        5
+      ],
+      [
+        "Singular matrix space",
+        5
+      ],
+      [
+        "Shrunk subspace",
+        5
+      ],
+      [
+        "Wong sequence",
+        5
+      ],
+      [
+        "Polynomial factorization in algebraic complexity",
+        5
+      ],
+      [
+        "Kaltofen factoring theorem",
+        5
+      ],
+      [
+        "Closure of VP under factors",
+        5
+      ],
+      [
+        "Shpilka–Volkovich generator|SV generator",
+        5
+      ],
+      [
+        "Sylvester–Gallai configuration",
+        5
+      ],
+      [
+        "Quantitative Sylvester–Gallai theorem",
+        5
+      ],
+      [
+        "Support functional",
+        5
+      ],
+      [
+        "Strassen asymptotic spectrum",
+        5
+      ],
+      [
+        "Complexity of polynomial system solving",
+        5
+      ],
+      [
+        "Straight-line program",
+        5
+      ],
+      [
+        "Schnorr's lower bound",
+        5
+      ],
+      [
+        "Morgenstern's FFT lower bound",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a derandomization technique or result",
+    "hint": "Think limited independence, pseudorandomness, and eliminating randomness.",
+    "person": false,
+    "a": [
+      [
+        "Method of conditional expectations",
+        1
+      ],
+      [
+        "Pairwise independence",
+        1
+      ],
+      [
+        "Limited independence",
+        1
+      ],
+      [
+        "Pseudorandom generator|PRG",
+        1
+      ],
+      [
+        "Randomness extractor",
+        1
+      ],
+      [
+        "Expander walk",
+        1
+      ],
+      [
+        "Small-bias sample space",
+        1
+      ],
+      [
+        "Hitting set",
+        1
+      ],
+      [
+        "Hardness versus randomness",
+        1
+      ],
+      [
+        "Nisan generator",
+        1
+      ],
+      [
+        "k-wise independence",
+        2
+      ],
+      [
+        "Almost k-wise independence",
+        2
+      ],
+      [
+        "Seed enumeration",
+        2
+      ],
+      [
+        "Conditional probabilities",
+        2
+      ],
+      [
+        "Pessimistic estimator",
+        2
+      ],
+      [
+        "Probabilistic method derandomization",
+        2
+      ],
+      [
+        "Deterministic rounding",
+        2
+      ],
+      [
+        "Pessimistic matrix Chernoff estimator",
+        2
+      ],
+      [
+        "Matrix concentration derandomization",
+        2
+      ],
+      [
+        "Expander Chernoff bound",
+        2
+      ],
+      [
+        "Randomness recycling",
+        2
+      ],
+      [
+        "Randomness-efficient sampling",
+        2
+      ],
+      [
+        "Averaging sampler",
+        2
+      ],
+      [
+        "Median of means",
+        2
+      ],
+      [
+        "Universal hashing",
+        2
+      ],
+      [
+        "Pairwise independent hashing",
+        2
+      ],
+      [
+        "Polynomial-based limited independence",
+        2
+      ],
+      [
+        "Seeded extraction",
+        2
+      ],
+      [
+        "Leftover hash lemma",
+        2
+      ],
+      [
+        "Randomness amplification",
+        3
+      ],
+      [
+        "Error reduction",
+        3
+      ],
+      [
+        "Zig-zag product",
+        3
+      ],
+      [
+        "Replacement product",
+        3
+      ],
+      [
+        "Graph powering",
+        3
+      ],
+      [
+        "Expander squaring",
+        3
+      ],
+      [
+        "Derandomized squaring",
+        3
+      ],
+      [
+        "Wigderson–Xiao matrix concentration method",
+        3
+      ],
+      [
+        "Deterministic isolation",
+        3
+      ],
+      [
+        "Color coding",
+        3
+      ],
+      [
+        "Derandomized color coding",
+        3
+      ],
+      [
+        "Perfect hash family",
+        3
+      ],
+      [
+        "Splitter",
+        3
+      ],
+      [
+        "Universal set",
+        3
+      ],
+      [
+        "Naor–Schulman–Srinivasan splitters",
+        3
+      ],
+      [
+        "Alon–Yuster–Zwick color coding",
+        3
+      ],
+      [
+        "Epsilon-net derandomization",
+        3
+      ],
+      [
+        "Discrepancy-based rounding",
+        3
+      ],
+      [
+        "Lovász local lemma derandomization",
+        3
+      ],
+      [
+        "Conditional independence in resampling",
+        3
+      ],
+      [
+        "Nisan–Wigderson generator",
+        3
+      ],
+      [
+        "Impagliazzo–Wigderson theorem",
+        3
+      ],
+      [
+        "Impagliazzo–Nisan–Wigderson generator",
+        3
+      ],
+      [
+        "Nisan–Zuckerman generator",
+        3
+      ],
+      [
+        "Saks–Zhou theorem",
+        3
+      ],
+      [
+        "Reingold's log-space USTCON algorithm",
+        3
+      ],
+      [
+        "Ajtai–Komlós–Szemerédi expander walks",
+        3
+      ],
+      [
+        "Alon–Roichman theorem",
+        3
+      ],
+      [
+        "Goldreich–Wigderson derandomization",
+        3
+      ],
+      [
+        "Goldreich–Levin theorem",
+        3
+      ],
+      [
+        "Yao's XOR lemma",
+        3
+      ],
+      [
+        "Impagliazzo hardcore lemma",
+        3
+      ],
+      [
+        "Trevisan extractor",
+        3
+      ],
+      [
+        "Shaltiel–Umans generator",
+        3
+      ],
+      [
+        "Kabanets–Impagliazzo theorem",
+        3
+      ],
+      [
+        "Polynomial identity testing",
+        3
+      ],
+      [
+        "Isolation lemma",
+        3
+      ],
+      [
+        "Mulmuley–Vazirani–Vazirani isolation lemma",
+        3
+      ],
+      [
+        "Fenner–Gurjar–Thierauf quasi-NC bipartite matching",
+        3
+      ],
+      [
+        "Svensson–Tarnawski quasi-NC perfect matching",
+        3
+      ],
+      [
+        "Isolation in planar graphs",
+        3
+      ],
+      [
+        "Nonzero circulation",
+        3
+      ],
+      [
+        "Reinhardt–Allender isolation of logspace",
+        3
+      ],
+      [
+        "Harnik–Raz generator",
+        3
+      ],
+      [
+        "Braverman's polylogarithmic independence theorem",
+        3
+      ],
+      [
+        "Bazzi theorem",
+        3
+      ],
+      [
+        "Razborov proof of Bazzi theorem",
+        3
+      ],
+      [
+        "Linial–Mansour–Nisan theorem",
+        3
+      ],
+      [
+        "Tal's Fourier tail bound",
+        3
+      ],
+      [
+        "Håstad switching lemma",
+        3
+      ],
+      [
+        "Pseudorandom restriction",
+        3
+      ],
+      [
+        "Ajtai–Wigderson generator",
+        4
+      ],
+      [
+        "Gopalan–Meka–Reingold generator",
+        4
+      ],
+      [
+        "Forbes–Shpilka hitting set",
+        4
+      ],
+      [
+        "Agrawal–Saha–Saxena hitting set",
+        4
+      ],
+      [
+        "Reingold–Trevisan–Vadhan pseudorandom walks",
+        4
+      ],
+      [
+        "Braverman–Rao–Raz–Yehudayoff recycling",
+        4
+      ],
+      [
+        "Rozenman–Vadhan derandomized squaring",
+        4
+      ],
+      [
+        "Universal exploration sequence",
+        4
+      ],
+      [
+        "Pseudorandomness for permutation branching programs",
+        4
+      ],
+      [
+        "Pseudorandomness for regular branching programs",
+        4
+      ],
+      [
+        "Weighted pseudorandom generator|WPRG",
+        4
+      ],
+      [
+        "Pseudorandom restriction generator",
+        4
+      ],
+      [
+        "Correlation bounds for circuits",
+        5
+      ],
+      [
+        "Hardness amplification via XOR",
+        5
+      ],
+      [
+        "Hardness amplification via direct product",
+        5
+      ],
+      [
+        "Meka–Zuckerman generator",
+        5
+      ],
+      [
+        "Kane–Meka–Nelson dimension reduction generator",
+        5
+      ],
+      [
+        "Deterministic approximate counting",
+        5
+      ],
+      [
+        "Barvinok interpolation",
+        5
+      ],
+      [
+        "Correlation decay method",
+        5
+      ],
+      [
+        "Weitz self-avoiding-walk tree",
+        5
+      ],
+      [
+        "Sampler-to-extractor connection",
+        5
+      ],
+      [
+        "Bounded independence fools CNFs",
+        5
+      ],
+      [
+        "Deterministic polynomial factoring over finite fields under GRH",
+        5
+      ],
+      [
+        "AKS primality test",
+        5
+      ],
+      [
+        "Lenstra–Pomerance primality test",
+        5
+      ],
+      [
+        "Adleman BPP/poly theorem",
+        5
+      ],
+      [
+        "Sipser–Gács–Lautemann theorem",
+        5
+      ],
+      [
+        "PRG for width-three read-once branching programs",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a concept or theorem about combinatorial optimization",
+    "hint": "Think polyhedra, matroids, duality, and discrete optimization.",
+    "person": false,
+    "a": [
+      [
+        "Linear programming duality",
+        1
+      ],
+      [
+        "Complementary slackness",
+        1
+      ],
+      [
+        "Matroid",
+        1
+      ],
+      [
+        "Submodularity",
+        1
+      ],
+      [
+        "Total unimodularity|TU",
+        1
+      ],
+      [
+        "Integrality gap",
+        1
+      ],
+      [
+        "Cut polytope",
+        1
+      ],
+      [
+        "Matching polytope",
+        1
+      ],
+      [
+        "Max-flow min-cut theorem",
+        1
+      ],
+      [
+        "Ellipsoid method",
+        1
+      ],
+      [
+        "Extreme point",
+        2
+      ],
+      [
+        "Basic feasible solution",
+        2
+      ],
+      [
+        "Feasible polyhedron",
+        2
+      ],
+      [
+        "Separation oracle",
+        2
+      ],
+      [
+        "Optimization oracle",
+        2
+      ],
+      [
+        "Dual certificate",
+        2
+      ],
+      [
+        "Weak duality",
+        2
+      ],
+      [
+        "Strong duality",
+        2
+      ],
+      [
+        "Farkas lemma",
+        2
+      ],
+      [
+        "LP relaxation",
+        2
+      ],
+      [
+        "Integer linear programming|ILP",
+        2
+      ],
+      [
+        "Mixed integer linear programming|MILP",
+        2
+      ],
+      [
+        "Convex hull formulation",
+        2
+      ],
+      [
+        "Extended formulation",
+        2
+      ],
+      [
+        "Extension complexity",
+        2
+      ],
+      [
+        "Slack matrix",
+        2
+      ],
+      [
+        "Nonnegative rank",
+        2
+      ],
+      [
+        "Yannakakis factorization theorem",
+        2
+      ],
+      [
+        "Chvátal–Gomory cuts|CG cuts",
+        2
+      ],
+      [
+        "Cutting-plane method",
+        2
+      ],
+      [
+        "Branch and bound",
+        3
+      ],
+      [
+        "Branch and cut",
+        3
+      ],
+      [
+        "Column generation",
+        3
+      ],
+      [
+        "Dantzig–Wolfe decomposition",
+        3
+      ],
+      [
+        "Benders decomposition",
+        3
+      ],
+      [
+        "Lagrangian relaxation",
+        3
+      ],
+      [
+        "Primal-dual method",
+        3
+      ],
+      [
+        "Primal-dual schema",
+        3
+      ],
+      [
+        "Dual fitting",
+        3
+      ],
+      [
+        "Iterative rounding",
+        3
+      ],
+      [
+        "Iterative relaxation",
+        3
+      ],
+      [
+        "Rounding by convex combinations",
+        3
+      ],
+      [
+        "Randomized rounding",
+        3
+      ],
+      [
+        "Dependent rounding",
+        3
+      ],
+      [
+        "Swap rounding",
+        3
+      ],
+      [
+        "Pipage rounding",
+        3
+      ],
+      [
+        "Continuous greedy",
+        3
+      ],
+      [
+        "Multilinear extension",
+        3
+      ],
+      [
+        "Lovász extension",
+        3
+      ],
+      [
+        "Concave closure",
+        3
+      ],
+      [
+        "Submodular minimization|SFM",
+        3
+      ],
+      [
+        "Monotone submodular maximization",
+        3
+      ],
+      [
+        "Unconstrained submodular maximization",
+        3
+      ],
+      [
+        "Submodular flow",
+        3
+      ],
+      [
+        "Matroid polytope",
+        3
+      ],
+      [
+        "Matroid base polytope",
+        3
+      ],
+      [
+        "Independence polytope",
+        3
+      ],
+      [
+        "Matroid intersection",
+        3
+      ],
+      [
+        "Matroid union",
+        3
+      ],
+      [
+        "Weighted matroid intersection",
+        3
+      ],
+      [
+        "Partition matroid",
+        3
+      ],
+      [
+        "Graphic matroid",
+        3
+      ],
+      [
+        "Cographic matroid",
+        3
+      ],
+      [
+        "Transversal matroid",
+        3
+      ],
+      [
+        "Gammoid",
+        3
+      ],
+      [
+        "Linear matroid",
+        3
+      ],
+      [
+        "Regular matroid",
+        3
+      ],
+      [
+        "Uniform matroid",
+        3
+      ],
+      [
+        "Laminar matroid",
+        3
+      ],
+      [
+        "Paving matroid",
+        3
+      ],
+      [
+        "Matroid parity",
+        3
+      ],
+      [
+        "Matroid matching",
+        3
+      ],
+      [
+        "Polymatroid",
+        3
+      ],
+      [
+        "Integral polymatroid",
+        3
+      ],
+      [
+        "Generalized polymatroid",
+        3
+      ],
+      [
+        "Exchange axiom",
+        3
+      ],
+      [
+        "Basis exchange",
+        3
+      ],
+      [
+        "Strong basis exchange",
+        3
+      ],
+      [
+        "Greedy characterization of matroids",
+        3
+      ],
+      [
+        "Edmonds matroid intersection theorem",
+        3
+      ],
+      [
+        "Edmonds matroid partition theorem",
+        3
+      ],
+      [
+        "Edmonds polymatroid intersection theorem",
+        3
+      ],
+      [
+        "Rado theorem",
+        3
+      ],
+      [
+        "Seymour decomposition theorem",
+        3
+      ],
+      [
+        "Tutte characterization of regular matroids",
+        3
+      ],
+      [
+        "Greedy polymatroid optimization",
+        3
+      ],
+      [
+        "Submodular base polyhedron",
+        3
+      ],
+      [
+        "Dilworth truncation",
+        4
+      ],
+      [
+        "Lovász matroid parity algorithm",
+        4
+      ],
+      [
+        "Discrete convex analysis",
+        4
+      ],
+      [
+        "M-convexity",
+        4
+      ],
+      [
+        "L-convexity",
+        4
+      ],
+      [
+        "M-natural convexity",
+        4
+      ],
+      [
+        "Gross substitutes",
+        4
+      ],
+      [
+        "Valuated matroid",
+        4
+      ],
+      [
+        "Tropical Plücker relations",
+        4
+      ],
+      [
+        "Exchange graph",
+        4
+      ],
+      [
+        "Edmonds matching polytope theorem",
+        4
+      ],
+      [
+        "Blossom inequalities",
+        4
+      ],
+      [
+        "Odd set constraints",
+        4
+      ],
+      [
+        "Birkhoff–von Neumann theorem",
+        4
+      ],
+      [
+        "Birkhoff polytope",
+        4
+      ],
+      [
+        "Spanning-tree polytope",
+        4
+      ],
+      [
+        "Subtour elimination polytope",
+        4
+      ],
+      [
+        "Held–Karp bound",
+        4
+      ],
+      [
+        "Held–Karp relaxation",
+        4
+      ],
+      [
+        "TSP polytope",
+        4
+      ],
+      [
+        "Stable set polytope",
+        4
+      ],
+      [
+        "Vertex cover polytope",
+        5
+      ],
+      [
+        "Perfect matching polytope",
+        5
+      ],
+      [
+        "Stable matching polytope",
+        5
+      ],
+      [
+        "Maximum closure problem",
+        5
+      ],
+      [
+        "Minimum cut lattice",
+        5
+      ],
+      [
+        "S-t cut polytope",
+        5
+      ],
+      [
+        "Multicut polytope",
+        5
+      ],
+      [
+        "Flow decomposition theorem",
+        5
+      ],
+      [
+        "Flow conservation",
+        5
+      ],
+      [
+        "Integrality theorem for max flow",
+        5
+      ],
+      [
+        "Hoffman circulation theorem",
+        5
+      ],
+      [
+        "Menger theorem",
+        5
+      ],
+      [
+        "Tutte 1-factor theorem",
+        5
+      ],
+      [
+        "Tutte–Berge formula",
+        5
+      ],
+      [
+        "Hall marriage theorem",
+        5
+      ],
+      [
+        "Kőnig theorem",
+        5
+      ],
+      [
+        "Network matrix",
+        5
+      ],
+      [
+        "Hoffman–Kruskal theorem",
+        5
+      ],
+      [
+        "Ghouila-Houri characterization",
+        5
+      ],
+      [
+        "Total dual integrality|TDI",
+        5
+      ],
+      [
+        "Box total dual integrality|Box TDI",
+        5
+      ],
+      [
+        "Totally balanced matrix",
+        5
+      ],
+      [
+        "Balanced matrix",
+        5
+      ],
+      [
+        "Uncrossing",
+        5
+      ],
+      [
+        "Laminar dual solution",
+        5
+      ],
+      [
+        "Metric closure",
+        5
+      ],
+      [
+        "Weakly polynomial-time algorithm",
+        5
+      ],
+      [
+        "Strongly polynomial-time algorithm",
+        5
+      ],
+      [
+        "Tardos strongly polynomial algorithm",
+        5
+      ],
+      [
+        "Schrijver submodular minimization",
+        5
+      ],
+      [
+        "Iwata–Fleischer–Fujishige submodular minimization|IFF algorithm",
+        5
+      ],
+      [
+        "Queyranne algorithm",
+        5
+      ],
+      [
+        "Value oracle",
+        5
+      ],
+      [
+        "Demand oracle",
+        5
+      ],
+      [
+        "Membership oracle",
+        5
+      ],
+      [
+        "Grötschel–Lovász–Schrijver theorem|GLS theorem",
+        5
+      ],
+      [
+        "Lasserre hierarchy",
+        5
+      ],
+      [
+        "Sherali–Adams hierarchy",
+        5
+      ],
+      [
+        "Lovász–Schrijver hierarchy",
+        5
+      ],
+      [
+        "Sum-of-squares relaxation|SoS relaxation",
+        5
+      ],
+      [
+        "Semidefinite relaxation",
+        5
+      ],
+      [
+        "McCormick inequalities",
+        5
+      ],
+      [
+        "Cover inequalities",
+        5
+      ],
+      [
+        "Knapsack polytope",
+        5
+      ],
+      [
+        "Fractional packing",
+        5
+      ],
+      [
+        "Fractional covering",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a technique or result in exact exponential-time algorithms",
+    "hint": "Think branching, subset DP, and faster exact algorithms for hard problems.",
+    "person": false,
+    "a": [
+      [
+        "Kernelization",
+        1
+      ],
+      [
+        "Treewidth",
+        1
+      ],
+      [
+        "Branch and bound",
+        1
+      ],
+      [
+        "Meet-in-the-middle",
+        1
+      ],
+      [
+        "Color coding",
+        1
+      ],
+      [
+        "Bounded search tree",
+        1
+      ],
+      [
+        "Dynamic programming on tree decompositions",
+        1
+      ],
+      [
+        "Tree decomposition",
+        2
+      ],
+      [
+        "Balanced separator",
+        2
+      ],
+      [
+        "Minimal triangulation",
+        3
+      ],
+      [
+        "Iterative compression",
+        3
+      ],
+      [
+        "Measure and conquer",
+        3
+      ],
+      [
+        "Branching vector",
+        3
+      ],
+      [
+        "Branching number",
+        3
+      ],
+      [
+        "Half-integral relaxation",
+        3
+      ],
+      [
+        "Nemhauser–Trotter theorem",
+        3
+      ],
+      [
+        "Gap-ETH",
+        3
+      ],
+      [
+        "Win-win argument",
+        3
+      ],
+      [
+        "Disjoint compression problem",
+        3
+      ],
+      [
+        "Directed feedback vertex set",
+        3
+      ],
+      [
+        "Undirected feedback vertex set",
+        3
+      ],
+      [
+        "Odd cycle transversal",
+        3
+      ],
+      [
+        "Almost 2-SAT",
+        3
+      ],
+      [
+        "Long path",
+        4
+      ],
+      [
+        "k-path",
+        4
+      ],
+      [
+        "k-cycle",
+        4
+      ],
+      [
+        "k-tree subgraph isomorphism",
+        4
+      ],
+      [
+        "Dreyfus–Wagner algorithm",
+        4
+      ],
+      [
+        "Schroeppel–Shamir algorithm",
+        4
+      ],
+      [
+        "Horowitz–Sahni algorithm",
+        4
+      ],
+      [
+        "Held–Karp algorithm",
+        4
+      ],
+      [
+        "Inclusion-exclusion Hamiltonian cycle",
+        4
+      ],
+      [
+        "Björklund determinant sums",
+        4
+      ],
+      [
+        "Koutis–Williams algebraic sieving",
+        4
+      ],
+      [
+        "Multilinear monomial detection",
+        4
+      ],
+      [
+        "Group algebra algorithm",
+        4
+      ],
+      [
+        "Exterior algebra coding",
+        4
+      ],
+      [
+        "Representative families",
+        4
+      ],
+      [
+        "Representative set computation",
+        4
+      ],
+      [
+        "Rank-based approach",
+        4
+      ],
+      [
+        "Parity-based algorithms",
+        4
+      ],
+      [
+        "Isolation lemma",
+        4
+      ],
+      [
+        "Fast subset convolution",
+        4
+      ],
+      [
+        "Fast zeta transform",
+        4
+      ],
+      [
+        "Fast Möbius transform",
+        4
+      ],
+      [
+        "Subset DP",
+        4
+      ],
+      [
+        "Splitter",
+        4
+      ],
+      [
+        "Perfect hash family",
+        4
+      ],
+      [
+        "Subset sum by FFT",
+        4
+      ],
+      [
+        "Sparsification lemma",
+        4
+      ],
+      [
+        "Branching recurrence",
+        4
+      ],
+      [
+        "Search-tree lower bound",
+        4
+      ],
+      [
+        "Exhaustive search|Brute-force search",
+        1
+      ],
+      [
+        "Inclusion–exclusion",
+        1
+      ],
+      [
+        "Polynomial-space exact algorithm",
+        2
+      ],
+      [
+        "Simple branching",
+        2
+      ],
+      [
+        "Memoized branching",
+        2
+      ],
+      [
+        "Exponential time hypothesis|ETH",
+        2
+      ],
+      [
+        "Strong exponential time hypothesis|SETH",
+        2
+      ],
+      [
+        "Subset enumeration",
+        2
+      ],
+      [
+        "Pseudopolynomial exact algorithm",
+        3
+      ],
+      [
+        "Split-and-list method",
+        3
+      ],
+      [
+        "Williams's faster MAX SAT algorithm",
+        4
+      ],
+      [
+        "Williams's algorithm for finding a satisfying assignment to a circuit",
+        5
+      ],
+      [
+        "Schöning's SAT algorithm|Schöning walk",
+        3
+      ],
+      [
+        "PPZ algorithm|Paturi–Pudlák–Zane algorithm",
+        4
+      ],
+      [
+        "PPSZ algorithm|Paturi–Pudlák–Saks–Zane algorithm",
+        4
+      ],
+      [
+        "Hertli's 3-SAT analysis of PPSZ",
+        5
+      ],
+      [
+        "Deterministic local search for k-SAT",
+        4
+      ],
+      [
+        "Dantsin et al. deterministic k-SAT algorithm",
+        5
+      ],
+      [
+        "Hirsch's k-SAT random walk",
+        5
+      ],
+      [
+        "Monien–Speckenmeyer 3-SAT algorithm",
+        5
+      ],
+      [
+        "Yamamoto's exact MAX SAT algorithm",
+        5
+      ],
+      [
+        "Wahlström's weighted satisfiability algorithms",
+        5
+      ],
+      [
+        "DPLL exponential-time analysis",
+        3
+      ],
+      [
+        "Resolution tree size bound",
+        4
+      ],
+      [
+        "Björklund–Husfeldt–Koivisto set partition inclusion–exclusion",
+        5
+      ],
+      [
+        "Lawler's exact coloring algorithm",
+        4
+      ],
+      [
+        "Eppstein's exact coloring algorithm",
+        5
+      ],
+      [
+        "Zykov branching",
+        4
+      ],
+      [
+        "Exact dominating set by inclusion–exclusion",
+        4
+      ],
+      [
+        "Fomin–Grandoni–Kratsch measure and conquer for dominating set",
+        5
+      ],
+      [
+        "Robson's maximum independent set algorithm",
+        4
+      ],
+      [
+        "Xiao–Nagamochi maximum independent set algorithm",
+        5
+      ],
+      [
+        "Tarjan–Trojanowski maximum independent set algorithm",
+        5
+      ],
+      [
+        "Moon–Moser maximal clique enumeration",
+        4
+      ],
+      [
+        "Bron–Kerbosch algorithm",
+        3
+      ],
+      [
+        "Ryser's permanent algorithm",
+        3
+      ],
+      [
+        "Glynn's permanent formula",
+        4
+      ],
+      [
+        "Gray-code permanent computation",
+        4
+      ],
+      [
+        "Valiant–Vazirani isolation",
+        4
+      ],
+      [
+        "Inclusion–exclusion shortest Hamiltonian path",
+        4
+      ],
+      [
+        "Determinant summation for TSP in cubic graphs",
+        5
+      ],
+      [
+        "Eppstein TSP algorithm for cubic graphs",
+        5
+      ],
+      [
+        "Iwama–Nakashima cubic TSP algorithm",
+        5
+      ],
+      [
+        "Fomin–Lokshtanov–Saurabh half-integral feedback vertex set algorithm",
+        5
+      ],
+      [
+        "Howgrave-Graham–Joux subset sum",
+        5
+      ],
+      [
+        "Becker–Coron–Joux subset sum",
+        5
+      ],
+      [
+        "Representation technique for subset sum",
+        4
+      ],
+      [
+        "Dissection for subset sum",
+        5
+      ],
+      [
+        "Koiliaris–Xu subset sum algorithm",
+        4
+      ],
+      [
+        "Bringmann's near-linear pseudopolynomial subset sum algorithm",
+        4
+      ],
+      [
+        "Bellman's subset sum dynamic programming",
+        3
+      ],
+      [
+        "Pisinger bounded-weight subset sum algorithm",
+        5
+      ],
+      [
+        "Bitset dynamic programming for subset sum",
+        3
+      ],
+      [
+        "Karp's dynamic programming for sequencing",
+        5
+      ],
+      [
+        "Koivisto's partitioning by subset convolution",
+        5
+      ],
+      [
+        "Min-plus subset convolution",
+        4
+      ],
+      [
+        "Ranked zeta transform",
+        4
+      ],
+      [
+        "Branch-and-reduce",
+        3
+      ],
+      [
+        "Fold reduction for independent set",
+        4
+      ],
+      [
+        "Crown reduction for vertex cover",
+        4
+      ],
+      [
+        "Branch-and-bound maximum clique",
+        3
+      ]
+    ]
+  }
+]

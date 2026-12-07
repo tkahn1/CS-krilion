@@ -1,0 +1,44 @@
+[
+ {
+  "q": "Name a CSS property",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name an HTML tag",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a Python built-in function or keyword",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a C standard library function",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name an x86 instruction",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a well-known port number",
+  "hint": "Number or service.",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a spreadsheet function",
+  "hint": "",
+  "g": 1,
+  "person": false
+ }
+]

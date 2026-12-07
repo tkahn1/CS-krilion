@@ -1,0 +1,214 @@
+[
+  {
+    "q": "Name a theorem from complexity or computability",
+    "a": [
+      [
+        "Baker–Gill–Solovay theorem",
+        4
+      ],
+      [
+        "Baur–Strassen theorem",
+        4
+      ],
+      [
+        "Church–Rosser theorem",
+        4
+      ],
+      [
+        "Gács–Kučera theorem",
+        4
+      ],
+      [
+        "Depth hierarchy theorem",
+        4
+      ],
+      [
+        "Distributional lifting theorem",
+        4
+      ],
+      [
+        "Karchmer–Wigderson theorem",
+        4
+      ],
+      [
+        "Sipser–Lautemann theorem",
+        4
+      ],
+      [
+        "Razborov–Smolensky lower bound",
+        4
+      ],
+      [
+        "Toda's theorem",
+        4
+      ],
+      [
+        "Valiant–Vazirani theorem",
+        4
+      ],
+      [
+        "Kabanets–Impagliazzo theorem",
+        4
+      ]
+    ]
+  },
+  {
+    "q": "Name a theorem from combinatorics or graph theory",
+    "a": [
+      [
+        "Borsuk–Ulam theorem",
+        4
+      ],
+      [
+        "Chevalley–Warning theorem",
+        4
+      ],
+      [
+        "Croot–Lev–Pach lemma",
+        4
+      ],
+      [
+        "Edelstein–Kelly theorem",
+        4
+      ],
+      [
+        "Erdős–Ginzburg–Ziv theorem|EGZ theorem",
+        4
+      ],
+      [
+        "Hales–Jewett theorem",
+        4
+      ],
+      [
+        "Johnson–Lindenstrauss lemma|JL lemma",
+        4
+      ],
+      [
+        "Lovász local lemma",
+        4
+      ],
+      [
+        "Frankl–Wilson theorem",
+        4
+      ],
+      [
+        "Balog–Szemerédi–Gowers theorem",
+        4
+      ],
+      [
+        "Sauer–Shelah lemma",
+        4
+      ],
+      [
+        "Kővári–Sós–Turán theorem|KST theorem",
+        4
+      ],
+      [
+        "Keevash design theorem",
+        4
+      ]
+    ]
+  },
+  {
+    "q": "Name an open problem in TCS",
+    "a": [
+      [
+        "Aaronson–Ambainis conjecture",
+        4
+      ],
+      [
+        "Beck–Fiala conjecture",
+        4
+      ],
+      [
+        "Fourier entropy–influence conjecture|Entropy–Influence Conjecture",
+        4
+      ],
+      [
+        "Gotsman–Linial conjecture",
+        4
+      ],
+      [
+        "Unique games conjecture",
+        4
+      ],
+      [
+        "Sliding scale conjecture",
+        4
+      ],
+      [
+        "Strong exponential time hypothesis|SETH",
+        4
+      ]
+    ]
+  },
+  {
+    "q": "Name an algorithm (any)",
+    "a": [
+      [
+        "ADER-DG algorithm",
+        4
+      ],
+      [
+        "Boykov–Kolmogorov algorithm",
+        4
+      ],
+      [
+        "Bron–Kerbosch algorithm",
+        4
+      ],
+      [
+        "Goldreich–Levin algorithm",
+        4
+      ],
+      [
+        "Gauss–Seidel algorithm",
+        4
+      ],
+      [
+        "Kannan–Bachem algorithm",
+        4
+      ],
+      [
+        "Keyl–Werner algorithm",
+        4
+      ],
+      [
+        "Lagarias–Odlyzko algorithm",
+        4
+      ],
+      [
+        "Bottom-left-fill algorithm",
+        4
+      ],
+      [
+        "Goemans–Williamson algorithm",
+        4
+      ],
+      [
+        "Bernstein–Vazirani algorithm",
+        4
+      ],
+      [
+        "Individualization–refinement",
+        4
+      ],
+      [
+        "Half GCD algorithm",
+        4
+      ],
+      [
+        "Knuth–Morris–Pratt algorithm|KMP",
+        4
+      ],
+      [
+        "Branch and cut",
+        4
+      ],
+      [
+        "Branch and bound",
+        4
+      ]
+    ]
+  }
+]

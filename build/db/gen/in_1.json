@@ -1,0 +1,22 @@
+[
+ {
+  "q": "Name a number that shows up in CS",
+  "hint": "Constants, magic numbers, approximation ratios. Write 2^32, 1-1/e, 0.878 and so on.",
+  "person": false
+ },
+ {
+  "q": "Name a text editor or IDE",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a device driver or driver framework",
+  "hint": "Specific drivers, kinds of driver, or the frameworks they're built on.",
+  "person": false
+ },
+ {
+  "q": "Name a CPU architecture or instruction set",
+  "hint": "",
+  "person": false
+ }
+]

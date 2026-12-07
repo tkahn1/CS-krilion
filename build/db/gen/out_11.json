@@ -1,0 +1,4434 @@
+[
+ {
+  "q": "Name a concept from formal languages and automata",
+  "a": [
+   [
+    "Deterministic finite automaton|DFA|deterministic finite state machine",
+    1
+   ],
+   [
+    "Nondeterministic finite automaton|NFA|nondeterministic finite state machine",
+    1
+   ],
+   [
+    "Regular expression|regex|regexp|RE",
+    1
+   ],
+   [
+    "Pushdown automaton|PDA|pushdown machine",
+    2
+   ],
+   [
+    "Nondeterministic pushdown automaton|NPDA",
+    3
+   ],
+   [
+    "Deterministic pushdown automaton|DPDA",
+    3
+   ],
+   [
+    "Turing machine|TM|Turing automaton",
+    1
+   ],
+   [
+    "Linear bounded automaton|LBA|linear-bounded automaton",
+    3
+   ],
+   [
+    "Context-free grammar|CFG|phrase structure grammar",
+    1
+   ],
+   [
+    "Context-sensitive grammar|CSG",
+    3
+   ],
+   [
+    "Unrestricted grammar|Type-0 grammar|phrase-structure grammar",
+    4
+   ],
+   [
+    "Regular grammar|right-linear grammar|right linear grammar",
+    3
+   ],
+   [
+    "Left-linear grammar|left linear grammar",
+    4
+   ],
+   [
+    "Linear grammar|linear context-free grammar",
+    3
+   ],
+   [
+    "Chomsky hierarchy|Chomsky hierarchy of languages",
+    2
+   ],
+   [
+    "Chomsky normal form|CNF",
+    2
+   ],
+   [
+    "Greibach normal form|GNF",
+    3
+   ],
+   [
+    "Kleene star|Kleene closure|Kleene plus",
+    2
+   ],
+   [
+    "Kleene's theorem|Kleene theorem",
+    3
+   ],
+   [
+    "Pumping lemma for regular languages|pumping lemma|regular pumping lemma",
+    2
+   ],
+   [
+    "Pumping lemma for context-free languages|Bar-Hillel lemma|pumping lemma for CFLs",
+    4
+   ],
+   [
+    "Ogden's lemma|Ogden lemma",
+    4
+   ],
+   [
+    "Myhill–Nerode theorem|Myhill-Nerode theorem|Myhill-Nerode",
+    4
+   ],
+   [
+    "Myhill–Nerode equivalence relation|Nerode equivalence",
+    5
+   ],
+   [
+    "Right congruence|Nerode right congruence",
+    5
+   ],
+   [
+    "Thompson's construction|Thompson NFA construction",
+    3
+   ],
+   [
+    "Subset construction|powerset construction|NFA to DFA conversion",
+    3
+   ],
+   [
+    "Rabin–Scott automaton|Rabin-Scott automaton",
+    4
+   ],
+   [
+    "Two-way finite automaton|2DFA|two-way deterministic finite automaton",
+    4
+   ],
+   [
+    "Mealy machine|Mealy automaton",
+    3
+   ],
+   [
+    "Moore machine|Moore automaton",
+    3
+   ],
+   [
+    "Büchi automaton|Buchi automaton",
+    4
+   ],
+   [
+    "Muller automaton|Muller acceptance",
+    5
+   ],
+   [
+    "Rabin automaton|Rabin acceptance",
+    5
+   ],
+   [
+    "Parity automaton|parity acceptance",
+    5
+   ],
+   [
+    "Pushdown system|pushdown automata system",
+    4
+   ],
+   [
+    "Alternating Turing machine|alternating TM",
+    4
+   ],
+   [
+    "Nondeterministic Turing machine|NTM",
+    2
+   ],
+   [
+    "Universal Turing machine|universal machine",
+    2
+   ],
+   [
+    "Oracle Turing machine|oracle machine|Turing machine with oracle",
+    3
+   ],
+   [
+    "Counter automaton|counter machine",
+    3
+   ],
+   [
+    "Minsky machine|register machine|Minsky register machine",
+    3
+   ],
+   [
+    "Queue automaton|queue machine",
+    5
+   ],
+   [
+    "Cellular automaton|cellular automata|CA",
+    2
+   ],
+   [
+    "Tree automaton|tree automata|finite tree automaton",
+    4
+   ],
+   [
+    "Weighted automaton|weighted finite automaton|WFA",
+    5
+   ],
+   [
+    "Probabilistic finite automaton|PFA|probabilistic automaton",
+    4
+   ],
+   [
+    "Finite-state transducer|FST|finite transducer",
+    3
+   ],
+   [
+    "Pushdown transducer|pushdown transducer",
+    5
+   ],
+   [
+    "Visibly pushdown automaton|VPA|visibly pushdown",
+    5
+   ],
+   [
+    "Input-driven pushdown automaton|input-driven automaton",
+    5
+   ],
+   [
+    "Timed automaton|timed automata|timed automaton",
+    4
+   ],
+   [
+    "Hybrid automaton|hybrid automata",
+    5
+   ],
+   [
+    "Quantum finite automaton|QFA|measure-once quantum automaton",
+    5
+   ],
+   [
+    "Stack automaton|stack automata",
+    5
+   ],
+   [
+    "Sequential machine|sequential circuit automaton",
+    4
+   ],
+   [
+    "Unambiguous finite automaton|UFA",
+    5
+   ],
+   [
+    "Jumping finite automaton|JFA",
+    5
+   ],
+   [
+    "Hedge automaton|hedge automata",
+    5
+   ],
+   [
+    "Automatic group|automatic structure",
+    5
+   ],
+   [
+    "Regular language|rational language|rational set|regular set",
+    2
+   ],
+   [
+    "Context-free language|CFL",
+    2
+   ],
+   [
+    "Context-sensitive language|CSL",
+    3
+   ],
+   [
+    "Recursively enumerable language|recursively enumerable|RE language|semi-decidable language",
+    3
+   ],
+   [
+    "Recursive language|decidable language|computable language",
+    3
+   ],
+   [
+    "Co-recursively enumerable language|co-RE|co-r.e. language",
+    4
+   ],
+   [
+    "Deterministic context-free language|DCFL|LR(k) language",
+    3
+   ],
+   [
+    "Star-free language|star-free",
+    4
+   ],
+   [
+    "Aperiodic language|aperiodic",
+    5
+   ],
+   [
+    "Dyck language|Dyck set|Dyck words",
+    3
+   ],
+   [
+    "Palindrome language|palindromes|palindrome",
+    3
+   ],
+   [
+    "Arden's rule|Arden's lemma|Ardens rule",
+    4
+   ],
+   [
+    "Shuffle product|shuffle operation|shuffle of languages",
+    3
+   ],
+   [
+    "Shuffle square|shuffle square of a language",
+    5
+   ],
+   [
+    "Kleene algebra|Kleene algebras|KA",
+    3
+   ],
+   [
+    "Star height|star height of a regular expression",
+    4
+   ],
+   [
+    "Parikh's theorem|Parikh image|Parikh mapping",
+    4
+   ],
+   [
+    "Greibach's theorem",
+    4
+   ],
+   [
+    "Inherently ambiguous language|inherent ambiguity",
+    4
+   ],
+   [
+    "Ambiguous grammar|grammar ambiguity",
+    3
+   ],
+   [
+    "Unambiguous grammar|unambiguity",
+    4
+   ],
+   [
+    "Rice's theorem|Rice theorem",
+    2
+   ],
+   [
+    "Church–Turing thesis|Church-Turing thesis|Church's thesis|Church thesis",
+    2
+   ],
+   [
+    "Halting problem|halting problem|undecidability of halting",
+    1
+   ],
+   [
+    "Post correspondence problem|PCP|Post's correspondence problem",
+    3
+   ],
+   [
+    "Chomsky–Schützenberger theorem|Chomsky-Schutzenberger representation theorem",
+    4
+   ],
+   [
+    "Entscheidungsproblem|decision problem",
+    3
+   ],
+   [
+    "Undecidable problem|undecidability",
+    2
+   ],
+   [
+    "Turing reduction|Turing reducibility",
+    3
+   ],
+   [
+    "Many-one reduction|mapping reduction|many-one reducibility",
+    3
+   ],
+   [
+    "Kleene's recursion theorem|recursion theorem|Kleene recursion theorem",
+    4
+   ],
+   [
+    "Diagonal argument|diagonalization|Cantor diagonal argument",
+    2
+   ],
+   [
+    "Busy beaver|busy beaver function|BB(n)",
+    2
+   ],
+   [
+    "Arithmetic hierarchy|arithmetical hierarchy",
+    3
+   ],
+   [
+    "Post's problem",
+    4
+   ],
+   [
+    "Kolmogorov complexity|algorithmic complexity",
+    3
+   ],
+   [
+    "Hilbert's tenth problem|Diophantine undecidability",
+    4
+   ],
+   [
+    "Cook–Levin theorem|Cook's theorem|SAT NP-completeness",
+    3
+   ],
+   [
+    "CYK algorithm|Cocke–Younger–Kasami algorithm|CKY algorithm",
+    3
+   ],
+   [
+    "Earley parser|Earley algorithm",
+    3
+   ],
+   [
+    "LL parser|LL(k) parsing|LL parsing",
+    3
+   ],
+   [
+    "LR parser|LR(k) parsing|LR parsing",
+    3
+   ],
+   [
+    "SLR parser|simple LR parser",
+    4
+   ],
+   [
+    "LALR parser|LALR|look-ahead LR parser",
+    3
+   ],
+   [
+    "GLR parser|generalized LR parser",
+    4
+   ],
+   [
+    "Packrat parser|packrat parsing",
+    4
+   ],
+   [
+    "Parsing expression grammar|PEG",
+    3
+   ],
+   [
+    "Recursive descent parser|recursive descent parsing",
+    3
+   ],
+   [
+    "Operator precedence parser|operator precedence parsing",
+    4
+   ],
+   [
+    "Shift-reduce parser|shift-reduce parsing",
+    4
+   ],
+   [
+    "Chart parser|chart parsing",
+    4
+   ],
+   [
+    "Tomita parser|Tomita's algorithm",
+    5
+   ],
+   [
+    "Shunting-yard algorithm|shunting yard",
+    3
+   ],
+   [
+    "Lexical analyzer|lexer|scanner",
+    2
+   ],
+   [
+    "Lex|lex tool",
+    3
+   ],
+   [
+    "Flex|flex lexer generator",
+    3
+   ],
+   [
+    "Ragel|Ragel state machine compiler",
+    5
+   ],
+   [
+    "Glushkov automaton|position automaton|Glushkov construction",
+    4
+   ],
+   [
+    "Brzozowski derivative|Brzozowski derivatives|derivative of a regular expression",
+    4
+   ],
+   [
+    "Antimirov partial derivatives|partial derivatives|Antimirov derivatives",
+    5
+   ],
+   [
+    "Hopcroft's algorithm|Hopcroft DFA minimization|DFA minimization",
+    3
+   ],
+   [
+    "Brzozowski's algorithm|Brzozowski minimization",
+    4
+   ],
+   [
+    "Moore's algorithm|Moore DFA minimization",
+    4
+   ],
+   [
+    "State complexity|state complexity of automata",
+    4
+   ],
+   [
+    "Syntactic monoid|syntactic semigroup",
+    4
+   ],
+   [
+    "Transition monoid|transition semigroup",
+    4
+   ],
+   [
+    "Krohn–Rhodes theorem|Krohn-Rhodes decomposition",
+    5
+   ],
+   [
+    "Eilenberg variety theorem|Eilenberg's theorem",
+    5
+   ],
+   [
+    "Schützenberger's theorem|star-free characterization",
+    5
+   ],
+   [
+    "Büchi–Elgot–Trakhtenbrot theorem|Büchi's theorem|Buchi theorem",
+    4
+   ],
+   [
+    "Emptiness problem|emptiness problem for automata",
+    4
+   ],
+   [
+    "Equivalence problem|automata equivalence",
+    4
+   ],
+   [
+    "Universality problem|universality of automata",
+    4
+   ],
+   [
+    "Membership problem|word problem for languages",
+    3
+   ],
+   [
+    "Language inclusion problem|inclusion problem",
+    5
+   ],
+   [
+    "Regular expression with backreferences|backreferences|back-references",
+    4
+   ],
+   [
+    "Automatic sequence|k-automatic sequence",
+    4
+   ],
+   [
+    "Sturmian word|Sturmian sequence",
+    4
+   ],
+   [
+    "Morphic word|morphic sequence",
+    5
+   ],
+   [
+    "Thue–Morse sequence|Thue-Morse word|Prouhet–Thue–Morse sequence",
+    3
+   ],
+   [
+    "Post canonical system|Post system|Post production system",
+    5
+   ],
+   [
+    "Markov algorithm|Markov normal algorithm|Markov chain algorithm",
+    5
+   ],
+   [
+    "String rewriting system|semi-Thue system|Thue system|rewriting system",
+    4
+   ],
+   [
+    "Turing completeness|Turing complete",
+    3
+   ],
+   [
+    "Semilinear set|semilinear language",
+    4
+   ],
+   [
+    "Tree-adjoining grammar|TAG|tree adjoining grammar",
+    4
+   ],
+   [
+    "Mildly context-sensitive grammar|mildly context-sensitive language",
+    4
+   ],
+   [
+    "Indexed grammar|indexed language",
+    4
+   ],
+   [
+    "Multiple context-free grammar|MCFG|multiple context-free language",
+    5
+   ],
+   [
+    "Regular tree grammar|regular tree language",
+    5
+   ],
+   [
+    "Lambek calculus|Lambek grammar|syntactic calculus",
+    4
+   ],
+   [
+    "Categorial grammar|categorial grammars",
+    4
+   ],
+   [
+    "Combinatory categorial grammar|CCG|combinatory categorial grammars",
+    4
+   ],
+   [
+    "Head grammar|head grammar formalism",
+    5
+   ],
+   [
+    "Dependency grammar|dependency grammars",
+    4
+   ],
+   [
+    "Attribute grammar|attributed grammar|attribute grammars",
+    3
+   ],
+   [
+    "Affix grammar|affix grammars",
+    5
+   ],
+   [
+    "Two-level grammar|van Wijngaarden grammar|two-level van Wijngaarden grammar",
+    4
+   ],
+   [
+    "Probabilistic context-free grammar|PCFG|stochastic context-free grammar|SCFG",
+    3
+   ],
+   [
+    "Weighted context-free grammar|weighted grammar",
+    5
+   ],
+   [
+    "Graph grammar|graph grammars",
+    4
+   ],
+   [
+    "Hyperedge replacement grammar|hyperedge replacement",
+    5
+   ],
+   [
+    "Shape grammar|shape grammars",
+    5
+   ],
+   [
+    "L-system|Lindenmayer system|L-systems|Lindenmayer systems",
+    3
+   ],
+   [
+    "Stochastic L-system|stochastic Lindenmayer system",
+    5
+   ],
+   [
+    "Wang tiles|Wang tile|Wang tiling",
+    3
+   ],
+   [
+    "Mazurkiewicz trace|trace theory|trace monoid",
+    4
+   ],
+   [
+    "Partially commutative monoid|partially commutative monoids",
+    5
+   ],
+   [
+    "ω-regular language|omega-regular language|omega-regular",
+    4
+   ],
+   [
+    "ω-language|omega-language|infinite word language",
+    4
+   ],
+   [
+    "Safety property|safety language",
+    5
+   ],
+   [
+    "Left recursion|left-recursive grammar",
+    3
+   ],
+   [
+    "Left factoring|left-factored grammar",
+    3
+   ],
+   [
+    "Epsilon transition|ε-transition|lambda transition",
+    3
+   ],
+   [
+    "Epsilon-closure|epsilon closure|ε-closure",
+    3
+   ],
+   [
+    "Accepting state|final state|accept state",
+    2
+   ],
+   [
+    "Start state|initial state",
+    2
+   ],
+   [
+    "Dead state|trap state|sink state",
+    3
+   ],
+   [
+    "Useless symbol|useless state|non-generating symbol",
+    4
+   ],
+   [
+    "Epsilon production|null production|ε-production",
+    4
+   ],
+   [
+    "Unit production|unit rule",
+    4
+   ],
+   [
+    "Parse tree|derivation tree|syntax tree",
+    2
+   ],
+   [
+    "Leftmost derivation|left-most derivation",
+    4
+   ],
+   [
+    "Pushdown stack|stack",
+    2
+   ],
+   [
+    "Turing machine tape|tape",
+    2
+   ],
+   [
+    "Halting state|halt state",
+    3
+   ],
+   [
+    "Transition function|transition relation",
+    3
+   ],
+   [
+    "Universal language|universal language of a machine",
+    5
+   ],
+   [
+    "Prefix code|prefix-free code",
+    3
+   ],
+   [
+    "Uniquely decodable code|unique decipherability|uniquely decipherable code",
+    4
+   ],
+   [
+    "Language concatenation|concatenation of languages",
+    2
+   ],
+   [
+    "Language complement|complement of a language",
+    2
+   ],
+   [
+    "Language intersection|intersection of languages",
+    2
+   ],
+   [
+    "Language homomorphism|string homomorphism|homomorphism",
+    3
+   ],
+   [
+    "Inverse homomorphism|inverse image under homomorphism",
+    4
+   ],
+   [
+    "Left quotient|quotient of languages|residual",
+    4
+   ],
+   [
+    "Abstract family of languages|AFL|abstract family of automata",
+    4
+   ],
+   [
+    "Full AFL|full abstract family of languages",
+    5
+   ],
+   [
+    "Ginsburg–Spanier theorem|semilinear characterization",
+    5
+   ],
+   [
+    "Interchange lemma|interchange lemma for CFLs",
+    5
+   ],
+   [
+    "Unary language|tally language",
+    4
+   ],
+   [
+    "Sparse language|sparse set",
+    4
+   ],
+   [
+    "Bounded language|bounded languages",
+    5
+   ],
+   [
+    "Reversal of a language|language reversal",
+    3
+   ],
+   [
+    "Derivation|derivation step",
+    2
+   ],
+   [
+    "Regular expression equivalence|regex equivalence",
+    4
+   ],
+   [
+    "Kleene star height problem|star height problem",
+    5
+   ],
+   [
+    "Finite automaton|finite state machine|FSM|finite-state machine",
+    1
+   ],
+   [
+    "Regular expression engine|regex engine",
+    3
+   ],
+   [
+    "Backtracking regex engine|backtracking matcher",
+    4
+   ],
+   [
+    "Thompson NFA|Thompson's NFA",
+    3
+   ],
+   [
+    "Aho–Corasick automaton|Aho-Corasick|Aho–Corasick string matching",
+    3
+   ],
+   [
+    "Knuth–Morris–Pratt automaton|KMP automaton|KMP",
+    3
+   ],
+   [
+    "Suffix automaton|DAWG|directed acyclic word graph",
+    4
+   ],
+   [
+    "Suffix tree|suffix trie",
+    3
+   ],
+   [
+    "Deterministic finite state transducer|sequential transducer",
+    5
+   ],
+   [
+    "Weighted transducer|weighted finite-state transducer|WFST",
+    5
+   ],
+   [
+    "Rational transduction|rational relation",
+    5
+   ],
+   [
+    "Deterministic pushdown transducer",
+    5
+   ],
+   [
+    "Pumping argument|pumping",
+    3
+   ],
+   [
+    "Cook's theorem|Cook's theorem for NP",
+    3
+   ],
+   [
+    "Turing degree|Turing degrees|degree of unsolvability",
+    4
+   ],
+   [
+    "Post's lattice|lattice of clones",
+    5
+   ],
+   [
+    "Recursive function|primitive recursive function|μ-recursive function",
+    3
+   ],
+   [
+    "Primitive recursive function|primitive recursion",
+    3
+   ],
+   [
+    "Ackermann function|Ackermann–Péter function",
+    3
+   ],
+   [
+    "Oracle complexity|relativization",
+    4
+   ],
+   [
+    "Blum's speedup theorem|speedup theorem",
+    5
+   ],
+   [
+    "Time hierarchy theorem|hierarchy theorem",
+    3
+   ],
+   [
+    "Space hierarchy theorem|space hierarchy",
+    4
+   ],
+   [
+    "Immerman–Szelepcsényi theorem|Immerman-Szelepcsenyi theorem",
+    5
+   ],
+   [
+    "Savitch's theorem|Savitch theorem",
+    4
+   ],
+   [
+    "Cobham–Edmonds thesis|Cobham thesis",
+    5
+   ],
+   [
+    "Language equation|language equations",
+    5
+   ],
+   [
+    "Generalized nondeterministic finite automaton|GNFA|generalised NFA",
+    4
+   ],
+   [
+    "State elimination|state elimination method",
+    4
+   ],
+   [
+    "Brzozowski–McCluskey algorithm|McNaughton–Yamada algorithm|state elimination",
+    4
+   ],
+   [
+    "McNaughton–Yamada construction|McNaughton-Yamada algorithm",
+    4
+   ],
+   [
+    "Regular expression to automaton conversion|regex to NFA conversion",
+    4
+   ],
+   [
+    "Greibach's normal form theorem",
+    5
+   ],
+   [
+    "Deterministic linear bounded automaton|DLBA",
+    4
+   ],
+   [
+    "Nondeterministic linear bounded automaton|NLBA",
+    4
+   ],
+   [
+    "Linear speedup theorem",
+    5
+   ],
+   [
+    "Space complexity|space complexity class",
+    3
+   ],
+   [
+    "Time complexity|time complexity class",
+    3
+   ],
+   [
+    "Language class|formal language class",
+    2
+   ],
+   [
+    "Deterministic context-free grammar|DCFG",
+    4
+   ],
+   [
+    "LL(1) grammar|LL(1)",
+    3
+   ],
+   [
+    "LR(1) grammar|LR(1)",
+    3
+   ],
+   [
+    "LR(0) grammar|LR(0)",
+    4
+   ],
+   [
+    "SLR(1) grammar|SLR grammar",
+    4
+   ],
+   [
+    "LALR(1) grammar|LALR grammar",
+    4
+   ],
+   [
+    "Canonical LR parser|canonical LR|LR(1) parser",
+    4
+   ],
+   [
+    "Simple precedence grammar|simple precedence parser",
+    5
+   ],
+   [
+    "Bounded-context grammar|bounded context parsing",
+    5
+   ],
+   [
+    "Top-down parser|top-down parsing",
+    3
+   ],
+   [
+    "Bottom-up parser|bottom-up parsing",
+    3
+   ],
+   [
+    "Predictive parser|predictive parsing",
+    3
+   ],
+   [
+    "Backtracking parser|backtracking parsing",
+    4
+   ],
+   [
+    "Generalized parser|generalised parsing",
+    5
+   ],
+   [
+    "Reduction (grammar)|reduce action",
+    5
+   ],
+   [
+    "Recognizer (formal languages)|language recognizer",
+    4
+   ],
+   [
+    "Stack symbol|pushdown alphabet",
+    4
+   ],
+   [
+    "Pushdown alphabet|input alphabet",
+    4
+   ],
+   [
+    "Tape alphabet|tape symbol",
+    4
+   ],
+   [
+    "Blank symbol|blank tape symbol",
+    5
+   ],
+   [
+    "Accept state (Turing machine)|reject state",
+    4
+   ],
+   [
+    "Multitape Turing machine|multi-tape Turing machine",
+    3
+   ],
+   [
+    "Multi-head finite automaton|multihead automaton",
+    4
+   ],
+   [
+    "Multi-stack automaton|multi-stack Turing machine",
+    5
+   ],
+   [
+    "Two-stack automaton|two-stack machine",
+    4
+   ],
+   [
+    "Kolmogorov-random string|incompressible string",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a concept from type theory or programming-language theory",
+  "a": [
+   [
+    "Simply typed lambda calculus|simply-typed lambda calculus|STLC|simple type theory",
+    2
+   ],
+   [
+    "Lambda calculus|λ-calculus|lambda-calculus|untyped lambda calculus",
+    1
+   ],
+   [
+    "Church encoding|Church numerals|Church booleans",
+    3
+   ],
+   [
+    "Curry–Howard correspondence|Curry-Howard isomorphism|propositions as types",
+    2
+   ],
+   [
+    "Hindley–Milner type system|Hindley-Milner|HM type system|Damas–Milner",
+    2
+   ],
+   [
+    "Algorithm W|Milner's algorithm W",
+    3
+   ],
+   [
+    "Algorithm M|Milner's algorithm M",
+    4
+   ],
+   [
+    "System F|polymorphic lambda calculus|second-order lambda calculus|λ2",
+    3
+   ],
+   [
+    "System Fω|System F-omega|F-omega|higher-order polymorphic lambda calculus",
+    4
+   ],
+   [
+    "System F-sub|System F<:|F-sub|bounded quantification",
+    4
+   ],
+   [
+    "Calculus of constructions|CoC|calculus of constructions",
+    3
+   ],
+   [
+    "Calculus of inductive constructions|CIC|inductive calculus of constructions",
+    4
+   ],
+   [
+    "Martin-Löf type theory|Martin-Lof type theory|intuitionistic type theory|MLTT",
+    3
+   ],
+   [
+    "Dependent types|dependent type system|dependent typing",
+    2
+   ],
+   [
+    "Type theory",
+    1
+   ],
+   [
+    "Type inference|type reconstruction",
+    2
+   ],
+   [
+    "Type checking|typechecking|type-checking",
+    2
+   ],
+   [
+    "Subtyping|subtype relation",
+    2
+   ],
+   [
+    "Structural subtyping|structural subtype",
+    3
+   ],
+   [
+    "Nominal typing|nominal type system|nominal subtyping",
+    3
+   ],
+   [
+    "Structural typing|structural type system",
+    3
+   ],
+   [
+    "Duck typing|duck-typing",
+    2
+   ],
+   [
+    "Gradual typing|gradually typed language",
+    3
+   ],
+   [
+    "Refinement types|refinement type|refinement typing",
+    3
+   ],
+   [
+    "Liquid types|Liquid Haskell|liquid type inference",
+    4
+   ],
+   [
+    "Linear types|linear type system|linear logic types",
+    3
+   ],
+   [
+    "Affine types|affine type system",
+    4
+   ],
+   [
+    "Uniqueness types|uniqueness typing",
+    4
+   ],
+   [
+    "Substructural type system|substructural types",
+    4
+   ],
+   [
+    "Quantitative type theory|QTT|quantitative type system",
+    5
+   ],
+   [
+    "Session types|session type|session typing",
+    4
+   ],
+   [
+    "Behavioural types|behavioral types|behavioural type system",
+    4
+   ],
+   [
+    "Effect system|effect systems|effect typing",
+    3
+   ],
+   [
+    "Algebraic effects|algebraic effect handlers|effect handlers",
+    4
+   ],
+   [
+    "Monad|monads",
+    2
+   ],
+   [
+    "Monad transformer|monad transformers|transformer stack",
+    3
+   ],
+   [
+    "Functor|functors",
+    2
+   ],
+   [
+    "Applicative functor|Applicative|applicatives",
+    3
+   ],
+   [
+    "Kind|kinds|kind system",
+    3
+   ],
+   [
+    "Higher-kinded types|higher-kinded type|HKT|higher kinded types",
+    3
+   ],
+   [
+    "Rank-N types|rank-n polymorphism|higher-rank polymorphism",
+    4
+   ],
+   [
+    "Parametric polymorphism|parametric polymorphism",
+    2
+   ],
+   [
+    "Ad hoc polymorphism|ad-hoc polymorphism",
+    3
+   ],
+   [
+    "Subtype polymorphism|subtyping polymorphism",
+    3
+   ],
+   [
+    "Existential type|existential types|existential quantification",
+    3
+   ],
+   [
+    "Universal type|universal quantification over types|universal types",
+    4
+   ],
+   [
+    "Typeclass|type class|typeclasses|type classes",
+    2
+   ],
+   [
+    "Type family|type families|associated type family",
+    4
+   ],
+   [
+    "GADT|generalized algebraic data type|generalised algebraic data type|GADTs",
+    3
+   ],
+   [
+    "Phantom type|phantom types|phantom type parameter",
+    4
+   ],
+   [
+    "Dependent pair type|Sigma type|Σ-type|dependent sum type",
+    4
+   ],
+   [
+    "Pi type|dependent function type|Π-type|dependent product type",
+    4
+   ],
+   [
+    "Identity type|propositional equality|Id type",
+    4
+   ],
+   [
+    "Univalence|univalence axiom|univalent foundations",
+    4
+   ],
+   [
+    "Homotopy type theory|HoTT|homotopy type theory",
+    3
+   ],
+   [
+    "Cubical type theory|cubical type theory",
+    5
+   ],
+   [
+    "Inductive type|inductive types|inductive data type",
+    3
+   ],
+   [
+    "Coinductive type|coinductive types|coinductive data type",
+    4
+   ],
+   [
+    "Type universe|universe hierarchy|universe (type theory)",
+    4
+   ],
+   [
+    "Girard's paradox|Girard paradox",
+    5
+   ],
+   [
+    "Curry's paradox|Curry paradox",
+    4
+   ],
+   [
+    "Russell's paradox|Russell paradox",
+    2
+   ],
+   [
+    "Strong normalization|strong normalisation|SN",
+    3
+   ],
+   [
+    "Normalization by evaluation|NbE",
+    4
+   ],
+   [
+    "Church–Rosser theorem|Church-Rosser property|Church-Rosser",
+    3
+   ],
+   [
+    "Confluence|confluence property|diamond property",
+    3
+   ],
+   [
+    "Beta reduction|β-reduction|beta-reduction",
+    2
+   ],
+   [
+    "Eta reduction|η-reduction|eta conversion|eta equivalence",
+    3
+   ],
+   [
+    "Alpha conversion|α-conversion|alpha-equivalence|alpha equivalence",
+    2
+   ],
+   [
+    "De Bruijn index|de Bruijn indices|de Bruijn notation|De Bruijn indices",
+    3
+   ],
+   [
+    "De Bruijn levels|de Bruijn level",
+    4
+   ],
+   [
+    "Combinatory logic|combinatory calculus",
+    3
+   ],
+   [
+    "SKI combinator calculus|SKI calculus|SKI combinators",
+    3
+   ],
+   [
+    "Fixed-point combinator|fixpoint combinator|fixed point combinator",
+    3
+   ],
+   [
+    "Y combinator|Y-combinator",
+    3
+   ],
+   [
+    "Z combinator|Z-combinator|applicative-order Y combinator",
+    4
+   ],
+   [
+    "Lambda lifting|lambda lifting transformation",
+    4
+   ],
+   [
+    "Closure|closures|lexical closure",
+    2
+   ],
+   [
+    "Continuation|continuations",
+    2
+   ],
+   [
+    "Continuation-passing style|CPS|continuation passing style",
+    2
+   ],
+   [
+    "Call-by-value|CBV|call by value",
+    2
+   ],
+   [
+    "Call-by-name|CBN|call by name",
+    3
+   ],
+   [
+    "Call-by-need|call by need|lazy evaluation",
+    2
+   ],
+   [
+    "Call-by-push-value|CBPV",
+    5
+   ],
+   [
+    "Operational semantics|operational semantic",
+    2
+   ],
+   [
+    "Denotational semantics|denotational semantic",
+    2
+   ],
+   [
+    "Axiomatic semantics|axiomatic semantic",
+    2
+   ],
+   [
+    "Hoare logic|Floyd–Hoare logic|Hoare calculus",
+    2
+   ],
+   [
+    "Hoare triple|Hoare triples",
+    3
+   ],
+   [
+    "Separation logic|separation logic for heap",
+    3
+   ],
+   [
+    "Weakest precondition|weakest precondition calculus|wp calculus",
+    3
+   ],
+   [
+    "Guarded command language|GCL|Dijkstra's guarded commands",
+    4
+   ],
+   [
+    "Structural operational semantics|SOS|structural operational semantic",
+    3
+   ],
+   [
+    "Big-step semantics|natural semantics|big-step operational semantics",
+    3
+   ],
+   [
+    "Small-step semantics|reduction semantics|small-step operational semantics",
+    3
+   ],
+   [
+    "CEK machine|CEK abstract machine",
+    4
+   ],
+   [
+    "SECD machine|SECD|SECD abstract machine",
+    4
+   ],
+   [
+    "Krivine machine|Krivine abstract machine",
+    5
+   ],
+   [
+    "Categorical abstract machine|CAM|categorical abstract machine",
+    5
+   ],
+   [
+    "G-machine|graph reduction machine",
+    5
+   ],
+   [
+    "Domain theory|Scott domain|Scott domains",
+    4
+   ],
+   [
+    "Knaster–Tarski theorem|Knaster-Tarski fixed point theorem|Tarski fixed point theorem",
+    3
+   ],
+   [
+    "Kleene fixed-point theorem|Kleene's fixed-point theorem",
+    4
+   ],
+   [
+    "Galois connection|Galois connections",
+    4
+   ],
+   [
+    "Abstract interpretation|abstract interpretation framework",
+    3
+   ],
+   [
+    "Dataflow analysis|data-flow analysis|data flow analysis",
+    3
+   ],
+   [
+    "Type soundness|soundness theorem for type systems",
+    3
+   ],
+   [
+    "Progress and preservation|progress theorem|preservation theorem",
+    3
+   ],
+   [
+    "Subject reduction|subject reduction theorem|type preservation",
+    4
+   ],
+   [
+    "Type erasure|type-erased|erasure semantics",
+    4
+   ],
+   [
+    "Parametricity|parametricity theorem|Reynolds' abstraction theorem",
+    4
+   ],
+   [
+    "Free theorem|free theorems|theorems for free",
+    4
+   ],
+   [
+    "Relational parametricity|relational interpretation of types",
+    4
+   ],
+   [
+    "Logical relation|logical relations|logical relations method",
+    4
+   ],
+   [
+    "Bisimulation|bisimilarity|bisimulation relation",
+    3
+   ],
+   [
+    "Simulation relation|simulation preorder|simulation",
+    3
+   ],
+   [
+    "Coinduction|coinductive proof|coinductive reasoning",
+    3
+   ],
+   [
+    "Structural induction|induction on structure",
+    2
+   ],
+   [
+    "Well-founded induction|well-founded recursion|well-founded relation",
+    3
+   ],
+   [
+    "Dynamic typing|dynamically typed|dynamic type system",
+    2
+   ],
+   [
+    "Static typing|statically typed|static type system",
+    2
+   ],
+   [
+    "Manifest typing|manifest types",
+    5
+   ],
+   [
+    "Occurs check|occurs-check",
+    3
+   ],
+   [
+    "Unification|unification algorithm|first-order unification",
+    2
+   ],
+   [
+    "Robinson's unification algorithm|Robinson unification",
+    3
+   ],
+   [
+    "Martelli–Montanari unification|Martelli-Montanari algorithm",
+    4
+   ],
+   [
+    "Principal type|principal typing|principal type scheme",
+    3
+   ],
+   [
+    "Let-polymorphism|let polymorphism|let-generalization",
+    3
+   ],
+   [
+    "Value restriction|value restriction in ML",
+    4
+   ],
+   [
+    "Typed assembly language|TAL",
+    4
+   ],
+   [
+    "Proof-carrying code|PCC|proof carrying code",
+    4
+   ],
+   [
+    "Intersection type|intersection types|intersection type system",
+    4
+   ],
+   [
+    "Union type|union types|union type system",
+    3
+   ],
+   [
+    "Recursive type|recursive types|iso-recursive types|equi-recursive types",
+    3
+   ],
+   [
+    "Lambda cube|λ-cube|Barendregt's lambda cube",
+    4
+   ],
+   [
+    "Pure type system|PTS|pure type systems",
+    4
+   ],
+   [
+    "Dependent pattern matching|dependent pattern match",
+    4
+   ],
+   [
+    "Pattern matching|pattern-matching",
+    2
+   ],
+   [
+    "Exhaustiveness checking|pattern exhaustiveness|coverage checking",
+    4
+   ],
+   [
+    "Ownership types|ownership type system",
+    4
+   ],
+   [
+    "Region-based memory management|region inference|regions",
+    4
+   ],
+   [
+    "Borrow checker|borrow checking",
+    3
+   ],
+   [
+    "Ownership (Rust)|Rust ownership system|ownership model",
+    3
+   ],
+   [
+    "Delimited continuations|shift and reset|control operators",
+    4
+   ],
+   [
+    "call/cc|call-with-current-continuation|call-with-current-continuation",
+    3
+   ],
+   [
+    "Coroutine|coroutines",
+    2
+   ],
+   [
+    "Generator|generators|generator function",
+    2
+   ],
+   [
+    "Exception handling|exceptions|exception type",
+    2
+   ],
+   [
+    "Row polymorphism|row types|row-polymorphic types",
+    4
+   ],
+   [
+    "Record type|record types|record types with width subtyping",
+    3
+   ],
+   [
+    "Variant type|variants|sum type",
+    3
+   ],
+   [
+    "Polymorphic variant|polymorphic variants",
+    4
+   ],
+   [
+    "Multi-parameter type class|MPTC|multiparameter type classes",
+    4
+   ],
+   [
+    "Functional dependency|functional dependencies",
+    4
+   ],
+   [
+    "Typestate|typestate analysis|typestates",
+    4
+   ],
+   [
+    "Type qualifier|type qualifiers",
+    5
+   ],
+   [
+    "Bidirectional typing|bidirectional type checking|bidirectional type inference",
+    4
+   ],
+   [
+    "Local type inference|local type inference",
+    4
+   ],
+   [
+    "Constraint-based type inference|constraint-based typing",
+    4
+   ],
+   [
+    "Flow typing|flow-sensitive typing",
+    4
+   ],
+   [
+    "Typed hole|typed holes",
+    4
+   ],
+   [
+    "Termination checking|totality checking",
+    4
+   ],
+   [
+    "Sized types|sized type system",
+    5
+   ],
+   [
+    "Guarded type theory|guarded recursion",
+    5
+   ],
+   [
+    "Realizability|realizability semantics|realizability interpretation",
+    5
+   ],
+   [
+    "Lambda-Pi calculus|λΠ-calculus|LF type theory",
+    5
+   ],
+   [
+    "Logical Framework|LF|Edinburgh Logical Framework",
+    4
+   ],
+   [
+    "Twelf|Twelf proof assistant",
+    5
+   ],
+   [
+    "Coq|Rocq|Coq proof assistant",
+    2
+   ],
+   [
+    "Agda|Agda proof assistant",
+    3
+   ],
+   [
+    "Lean|Lean theorem prover|Lean proof assistant",
+    2
+   ],
+   [
+    "Idris|Idris language",
+    3
+   ],
+   [
+    "Isabelle|Isabelle/HOL|Isabelle proof assistant",
+    4
+   ],
+   [
+    "Refinement calculus|refinement calculus",
+    4
+   ],
+   [
+    "Intuitionistic logic|constructive logic",
+    2
+   ],
+   [
+    "Linear logic|Girard's linear logic",
+    3
+   ],
+   [
+    "Natural deduction|natural deduction system",
+    3
+   ],
+   [
+    "Sequent calculus|Gentzen sequent calculus|LK",
+    3
+   ],
+   [
+    "Cut elimination|cut-elimination theorem|Gentzen's Hauptsatz",
+    4
+   ],
+   [
+    "Hauptsatz|Gentzen Hauptsatz",
+    5
+   ],
+   [
+    "Lambda-mu calculus|λμ-calculus",
+    5
+   ],
+   [
+    "Pi-calculus|π-calculus|pi calculus",
+    3
+   ],
+   [
+    "Process calculus|process algebra",
+    3
+   ],
+   [
+    "CCS|Calculus of Communicating Systems",
+    3
+   ],
+   [
+    "Kleisli category|Kleisli composition",
+    4
+   ],
+   [
+    "Monoidal category|monoidal categories",
+    4
+   ],
+   [
+    "Type constructor|type operator",
+    3
+   ],
+   [
+    "Type operator|type-level function",
+    4
+   ],
+   [
+    "Type-level programming|type-level computation",
+    3
+   ],
+   [
+    "Intensional type theory|extensional type theory",
+    4
+   ],
+   [
+    "Setoid type theory|setoids",
+    5
+   ],
+   [
+    "Proof irrelevance|proof-irrelevant propositions",
+    4
+   ],
+   [
+    "Dependent elimination|J rule|path induction",
+    5
+   ],
+   [
+    "Initial algebra|F-algebra|algebra semantics",
+    4
+   ],
+   [
+    "Typed lambda calculus|typed λ-calculus",
+    2
+   ],
+   [
+    "Kinding|kinding rules",
+    5
+   ],
+   [
+    "Type annotation|type annotations",
+    2
+   ],
+   [
+    "Type safety|type-safe language",
+    2
+   ],
+   [
+    "Soundness and completeness",
+    3
+   ],
+   [
+    "Fixed point type|μ-type|mu types",
+    4
+   ],
+   [
+    "Impredicativity|impredicative polymorphism",
+    4
+   ],
+   [
+    "Predicativity|predicative polymorphism",
+    4
+   ],
+   [
+    "Higher-order logic|HOL|simple type theory (HOL)",
+    3
+   ],
+   [
+    "Typing judgment|typing judgement|judgment form",
+    3
+   ],
+   [
+    "Typing rules|inference rules",
+    2
+   ],
+   [
+    "Substitution lemma|substitution lemma for type systems",
+    4
+   ],
+   [
+    "Weakening (type theory)|weakening lemma",
+    5
+   ],
+   [
+    "Inversion lemma|inversion lemma",
+    5
+   ],
+   [
+    "Canonical forms lemma|canonical forms",
+    4
+   ],
+   [
+    "Type safety theorem|type safety",
+    3
+   ],
+   [
+    "Curry–Howard–Lambek correspondence|Lambek correspondence",
+    5
+   ],
+   [
+    "Cartesian closed category|CCC|cartesian closed",
+    4
+   ],
+   [
+    "Simply typed lambda calculus with products|product types",
+    3
+   ],
+   [
+    "Sum type|coproduct type|tagged union",
+    3
+   ],
+   [
+    "Unit type|unit type (type theory)|singleton type",
+    3
+   ],
+   [
+    "Empty type|void type|bottom type",
+    3
+   ],
+   [
+    "Top type|top type|universal supertype",
+    4
+   ],
+   [
+    "Bottom type|bottom",
+    3
+   ],
+   [
+    "Option type|Maybe type|optional type",
+    2
+   ],
+   [
+    "Algebraic data type|ADT|algebraic datatype",
+    2
+   ],
+   [
+    "Product type|tuple type",
+    3
+   ],
+   [
+    "Function type|arrow type|function types",
+    2
+   ],
+   [
+    "Type application|type-level application",
+    4
+   ],
+   [
+    "Type abstraction|type lambda|type-level lambda",
+    4
+   ],
+   [
+    "Type constructor polymorphism|constructor classes",
+    4
+   ],
+   [
+    "Kind polymorphism|polykinds|poly-kinded types",
+    5
+   ],
+   [
+    "Dependent record|dependent records",
+    4
+   ],
+   [
+    "Type-directed program synthesis|program synthesis by types",
+    4
+   ],
+   [
+    "Gradual type system|gradual type checking",
+    4
+   ],
+   [
+    "Optional typing|optional type annotations",
+    3
+   ],
+   [
+    "Soft typing|soft type systems",
+    4
+   ],
+   [
+    "Set-theoretic types|semantic subtyping",
+    5
+   ],
+   [
+    "Boolean type|boolean types",
+    2
+   ],
+   [
+    "Integer type|integer types",
+    3
+   ],
+   [
+    "Mutable reference type|ref type|references",
+    3
+   ],
+   [
+    "Linear lambda calculus|linear λ-calculus",
+    4
+   ],
+   [
+    "Bunched logic|bunched implications|BI",
+    4
+   ],
+   [
+    "Logic of bunched implications|BI logic",
+    5
+   ],
+   [
+    "Ambient calculus|ambient calculus",
+    5
+   ],
+   [
+    "Join calculus|join-calculus",
+    4
+   ],
+   [
+    "Actor model|actors",
+    3
+   ],
+   [
+    "Continuation monad|continuation monad",
+    3
+   ],
+   [
+    "State monad|state monad",
+    3
+   ],
+   [
+    "Reader monad|reader monad|environment monad",
+    3
+   ],
+   [
+    "Writer monad|writer monad",
+    3
+   ],
+   [
+    "Free monad|free monads",
+    4
+   ],
+   [
+    "Identity monad|identity functor",
+    4
+   ],
+   [
+    "Comonad|comonads|co-monad",
+    4
+   ],
+   [
+    "Arrow (programming)|Arrows|arrow abstraction",
+    4
+   ],
+   [
+    "Monoid|monoidal type class",
+    3
+   ],
+   [
+    "Traversable|Traversable functor",
+    4
+   ],
+   [
+    "Foldable|foldable type class",
+    3
+   ],
+   [
+    "Kan extension|Kan extensions",
+    5
+   ],
+   [
+    "Yoneda lemma|Yoneda embedding",
+    4
+   ],
+   [
+    "Adjunction|adjunction",
+    3
+   ],
+   [
+    "Dynamic type|dynamic typing",
+    3
+   ],
+   [
+    "Typeable|Typeable type class",
+    5
+   ],
+   [
+    "Quotient type|quotient types|setoid quotient",
+    5
+   ],
+   [
+    "Higher inductive type|HIT|higher inductive types",
+    4
+   ],
+   [
+    "Church-style typing|Church-style type system|explicit typing",
+    4
+   ],
+   [
+    "Hindley's type inference algorithm",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a hashing scheme or hash-based structure",
+  "a": [
+   [
+    "Hash table|hash map|hashtable|hash-table",
+    1
+   ],
+   [
+    "HashMap|hash map (Java)|dictionary (hash)",
+    1
+   ],
+   [
+    "Hash set|hashset|HashSet",
+    2
+   ],
+   [
+    "Bloom filter|Bloom filters",
+    1
+   ],
+   [
+    "Counting Bloom filter|counting bloom filter",
+    3
+   ],
+   [
+    "Cuckoo filter|cuckoo filters",
+    3
+   ],
+   [
+    "Cuckoo hashing|cuckoo hash|cuckoo hash table",
+    3
+   ],
+   [
+    "Linear probing|linear probing hash table|linear probing hashing",
+    2
+   ],
+   [
+    "Quadratic probing|quadratic probing hashing",
+    2
+   ],
+   [
+    "Double hashing|double hash|double-hashing",
+    2
+   ],
+   [
+    "Separate chaining|chaining|hash chaining",
+    2
+   ],
+   [
+    "Open addressing|open-addressed hash table|open addressing hash table",
+    3
+   ],
+   [
+    "Robin Hood hashing|Robin Hood hash table|Robin Hood probing",
+    3
+   ],
+   [
+    "Hopscotch hashing|hopscotch hash table",
+    4
+   ],
+   [
+    "Coalesced hashing|coalesced chaining",
+    4
+   ],
+   [
+    "Ordered hash table|ordered hashing",
+    4
+   ],
+   [
+    "Extendible hashing|extendable hashing|extensible hashing",
+    4
+   ],
+   [
+    "Linear hashing|Litwin's linear hashing",
+    4
+   ],
+   [
+    "Dynamic perfect hashing|dynamic perfect hash table",
+    4
+   ],
+   [
+    "Perfect hashing|perfect hash function|perfect hash table",
+    3
+   ],
+   [
+    "Minimal perfect hash function|MPHF|minimal perfect hashing",
+    4
+   ],
+   [
+    "CHD algorithm|compress, hash and displace|CHD perfect hashing",
+    5
+   ],
+   [
+    "Consistent hashing|consistent hash ring",
+    3
+   ],
+   [
+    "Rendezvous hashing|highest random weight|HRW hashing",
+    4
+   ],
+   [
+    "Jump consistent hash|jump hash|jump consistent hashing",
+    4
+   ],
+   [
+    "Maglev hashing|Maglev load balancer hashing",
+    4
+   ],
+   [
+    "Locality-sensitive hashing|LSH|locality sensitive hashing",
+    3
+   ],
+   [
+    "MinHash|min-wise independent permutations|min hash",
+    3
+   ],
+   [
+    "SimHash|Charikar's simhash",
+    3
+   ],
+   [
+    "Random projection hashing|random hyperplane hashing",
+    4
+   ],
+   [
+    "Universal hashing|universal hash family|universal hash function",
+    3
+   ],
+   [
+    "Multiply-shift hashing|multiply-shift hash",
+    5
+   ],
+   [
+    "Tabulation hashing|simple tabulation hashing|tabulation-based hashing",
+    4
+   ],
+   [
+    "Zobrist hashing|Zobrist hash|Zobrist key",
+    3
+   ],
+   [
+    "Rolling hash|rolling hash function|rolling hashing",
+    3
+   ],
+   [
+    "Rabin–Karp algorithm|Rabin-Karp|Rabin–Karp string search",
+    2
+   ],
+   [
+    "Rabin fingerprint|Rabin fingerprinting|Rabin fingerprint hash",
+    4
+   ],
+   [
+    "Polynomial hashing|polynomial rolling hash",
+    4
+   ],
+   [
+    "Cryptographic hash function|cryptographic hash|secure hash function",
+    1
+   ],
+   [
+    "SHA-256|SHA256|SHA-2",
+    1
+   ],
+   [
+    "SHA-512|SHA512",
+    2
+   ],
+   [
+    "SHA-224|SHA224",
+    3
+   ],
+   [
+    "SHA-384|SHA384",
+    3
+   ],
+   [
+    "SHA-1|SHA1|Secure Hash Algorithm 1",
+    2
+   ],
+   [
+    "SHA-3|SHA3|Keccak-f sponge hash",
+    2
+   ],
+   [
+    "Keccak|Keccak sponge",
+    3
+   ],
+   [
+    "SHAKE128|SHAKE256|extendable-output function",
+    4
+   ],
+   [
+    "cSHAKE|KMAC|customizable SHAKE",
+    5
+   ],
+   [
+    "MD5|MD5 message digest|Message-Digest Algorithm 5",
+    1
+   ],
+   [
+    "MD4|MD4 message digest",
+    4
+   ],
+   [
+    "MD2|MD2 message digest",
+    5
+   ],
+   [
+    "BLAKE2|BLAKE2b|BLAKE2s",
+    3
+   ],
+   [
+    "BLAKE3|BLAKE3 hash",
+    3
+   ],
+   [
+    "BLAKE|BLAKE hash function",
+    4
+   ],
+   [
+    "RIPEMD-160|RIPEMD|RIPEMD160",
+    4
+   ],
+   [
+    "Whirlpool|Whirlpool hash|Whirlpool hash function",
+    4
+   ],
+   [
+    "Tiger hash|Tiger|Tiger hash function",
+    5
+   ],
+   [
+    "Skein hash|Skein|Skein hash function",
+    4
+   ],
+   [
+    "Streebog|GOST R 34.11-2012|Streebog hash",
+    5
+   ],
+   [
+    "GOST hash|GOST R 34.11-94|GOST hash function",
+    5
+   ],
+   [
+    "Grøstl|Groestl|Grøstl hash",
+    5
+   ],
+   [
+    "JH hash|JH hash function",
+    5
+   ],
+   [
+    "Blake-256|BLAKE-256",
+    5
+   ],
+   [
+    "SipHash|SipHash-2-4|SipHash function",
+    4
+   ],
+   [
+    "FNV hash|Fowler–Noll–Vo hash|FNV-1a|FNV-1",
+    3
+   ],
+   [
+    "djb2 hash|Bernstein hash|djb2",
+    4
+   ],
+   [
+    "Jenkins hash|Bob Jenkins hash|one-at-a-time hash",
+    4
+   ],
+   [
+    "lookup3|lookup3 hash|Jenkins lookup3",
+    5
+   ],
+   [
+    "SpookyHash|Spooky hash",
+    4
+   ],
+   [
+    "MurmurHash|MurmurHash3|Murmur hash|MurmurHash2",
+    3
+   ],
+   [
+    "CityHash|City hash",
+    4
+   ],
+   [
+    "FarmHash|Farm hash",
+    4
+   ],
+   [
+    "xxHash|xxhash|XXH64|XXH32",
+    3
+   ],
+   [
+    "XXH3|XXH3 hash",
+    4
+   ],
+   [
+    "HighwayHash|Highway hash",
+    5
+   ],
+   [
+    "wyhash|wy hash",
+    4
+   ],
+   [
+    "t1ha|T1HA hash",
+    5
+   ],
+   [
+    "MetroHash|Metro hash",
+    5
+   ],
+   [
+    "aHash|AHash|ahash",
+    5
+   ],
+   [
+    "GxHash|GX hash",
+    5
+   ],
+   [
+    "Pearson hashing|Pearson hash|Pearson's hash function",
+    4
+   ],
+   [
+    "Adler-32|Adler32 checksum",
+    3
+   ],
+   [
+    "CRC-32|CRC32|cyclic redundancy check",
+    2
+   ],
+   [
+    "CRC|cyclic redundancy check hash",
+    3
+   ],
+   [
+    "Wang's hash|Thomas Wang integer hash",
+    5
+   ],
+   [
+    "Knuth's multiplicative hashing|multiplicative hashing|Knuth multiplicative hash",
+    4
+   ],
+   [
+    "Fibonacci hashing|Fibonacci hash",
+    4
+   ],
+   [
+    "Merkle tree|hash tree|Merkle hash tree",
+    2
+   ],
+   [
+    "Merkle–Damgård construction|Merkle-Damgard construction|Merkle–Damgård transform",
+    3
+   ],
+   [
+    "Sponge construction|sponge function|sponge hash",
+    4
+   ],
+   [
+    "HMAC|hash-based message authentication code|keyed-hash MAC",
+    3
+   ],
+   [
+    "Hash chain|hash chains|hash-chain",
+    3
+   ],
+   [
+    "Hash-based signature|hash-based signatures",
+    4
+   ],
+   [
+    "Lamport signature|Lamport one-time signature|Lamport OTS",
+    4
+   ],
+   [
+    "Merkle signature scheme|Merkle signatures",
+    4
+   ],
+   [
+    "XMSS|eXtended Merkle Signature Scheme",
+    5
+   ],
+   [
+    "SPHINCS+|SPHINCS|stateless hash-based signature",
+    5
+   ],
+   [
+    "Hash array mapped trie|HAMT|hash array mapped tries",
+    4
+   ],
+   [
+    "Distributed hash table|DHT|distributed hash tables",
+    3
+   ],
+   [
+    "Chord protocol|Chord DHT|Chord (peer-to-peer)",
+    3
+   ],
+   [
+    "Kademlia|Kademlia DHT",
+    3
+   ],
+   [
+    "Pastry|Pastry DHT",
+    4
+   ],
+   [
+    "Tapestry|Tapestry DHT",
+    4
+   ],
+   [
+    "Content-addressable network|CAN DHT",
+    5
+   ],
+   [
+    "Scalable Bloom filter|scalable bloom filter",
+    4
+   ],
+   [
+    "Quotient filter|quotient filters",
+    4
+   ],
+   [
+    "Morton filter|Morton filters",
+    5
+   ],
+   [
+    "XOR filter|xor filter",
+    4
+   ],
+   [
+    "Binary fuse filter|binary fuse filters",
+    5
+   ],
+   [
+    "Ribbon filter|ribbon filters",
+    5
+   ],
+   [
+    "Bloomier filter|Bloomier filters",
+    5
+   ],
+   [
+    "Stable Bloom filter|stable bloom filter",
+    5
+   ],
+   [
+    "Spectral Bloom filter|spectral Bloom filter",
+    5
+   ],
+   [
+    "Count-min sketch|count-min sketches",
+    3
+   ],
+   [
+    "Count sketch|CountSketch",
+    4
+   ],
+   [
+    "HyperLogLog|HLL|HyperLogLog counter",
+    3
+   ],
+   [
+    "LogLog|LogLog counting",
+    4
+   ],
+   [
+    "Flajolet–Martin algorithm|probabilistic counting|FM sketch",
+    3
+   ],
+   [
+    "Hash consing|hash-consing|hashconsing",
+    4
+   ],
+   [
+    "String interning|interning|string interning table",
+    3
+   ],
+   [
+    "Hash join|hash-join",
+    3
+   ],
+   [
+    "Grace hash join|Grace hash join algorithm",
+    5
+   ],
+   [
+    "Hybrid hash join|hybrid hash join",
+    5
+   ],
+   [
+    "Hash partitioning|hash-based partitioning",
+    4
+   ],
+   [
+    "Hash-based sharding|hash sharding",
+    3
+   ],
+   [
+    "Key derivation function|KDF|key-derivation function",
+    3
+   ],
+   [
+    "PBKDF2|Password-Based Key Derivation Function 2",
+    3
+   ],
+   [
+    "bcrypt|bcrypt password hashing",
+    3
+   ],
+   [
+    "scrypt|scrypt key derivation",
+    4
+   ],
+   [
+    "Argon2|Argon2id|Argon2i|Argon2d",
+    3
+   ],
+   [
+    "yescrypt|yescrypt password hash",
+    5
+   ],
+   [
+    "Balloon hashing|balloon hash",
+    5
+   ],
+   [
+    "Content-addressable storage|CAS|content addressed storage",
+    3
+   ],
+   [
+    "Keyed hash function|keyed hash|keyed hashing",
+    4
+   ],
+   [
+    "Universal one-way hash function|UOWHF",
+    5
+   ],
+   [
+    "Birthday attack|birthday paradox attack",
+    2
+   ],
+   [
+    "Collision attack|hash collision attack",
+    4
+   ],
+   [
+    "Preimage attack|preimage resistance attack",
+    4
+   ],
+   [
+    "Second preimage attack|second preimage resistance",
+    4
+   ],
+   [
+    "Length extension attack|length-extension attack",
+    4
+   ],
+   [
+    "Hash flooding|hash DoS attack|hash collision denial of service",
+    4
+   ],
+   [
+    "Hash collision|collision|hash clash",
+    2
+   ],
+   [
+    "Open hashing|bucket hashing",
+    4
+   ],
+   [
+    "d-left hashing|d-left hash table|d-left",
+    5
+   ],
+   [
+    "Two-choice hashing|power of two choices|balanced allocations",
+    4
+   ],
+   [
+    "Swiss table|Swiss tables|SwissTable",
+    3
+   ],
+   [
+    "F14 hash table|F14|Meta F14",
+    5
+   ],
+   [
+    "Hash trie|hash tries",
+    5
+   ],
+   [
+    "Hash ring|hash ring",
+    3
+   ],
+   [
+    "Hash-based lookup|hash lookup",
+    3
+   ],
+   [
+    "Lazy deletion|tombstone deletion|tombstones",
+    4
+   ],
+   [
+    "Hash table resizing|rehashing|rehash",
+    3
+   ],
+   [
+    "Incremental resizing|incremental rehashing",
+    4
+   ],
+   [
+    "Dynamic hash table|dynamic hashing",
+    4
+   ],
+   [
+    "Virtual nodes|virtual node hashing",
+    4
+   ],
+   [
+    "Bucketized cuckoo hashing|bucketized cuckoo table",
+    5
+   ],
+   [
+    "Stash (cuckoo hashing)|cuckoo stash",
+    5
+   ],
+   [
+    "Hash-based index|hash index",
+    3
+   ],
+   [
+    "Hash index|hash indexes",
+    3
+   ],
+   [
+    "Kirsch–Mitzenmacher double hashing|Kirsch-Mitzenmacher scheme",
+    5
+   ],
+   [
+    "Brent's hashing|Brent's variation of hashing",
+    5
+   ],
+   [
+    "Dietzfelbinger–Meyer auf der Heide dynamic dictionary|DM dictionary",
+    5
+   ],
+   [
+    "FKS scheme|Fredman–Komlós–Szemerédi hashing|FKS perfect hashing",
+    4
+   ],
+   [
+    "Snefru|Snefru hash",
+    5
+   ],
+   [
+    "HAVAL|HAVAL hash",
+    5
+   ],
+   [
+    "Panama hash|PANAMA",
+    5
+   ],
+   [
+    "Shabal|Shabal hash",
+    5
+   ],
+   [
+    "ECHO hash|ECHO",
+    5
+   ],
+   [
+    "Fugue hash|Fugue",
+    5
+   ],
+   [
+    "Luffa hash|Luffa",
+    5
+   ],
+   [
+    "CubeHash|CubeHash hash",
+    5
+   ],
+   [
+    "Hamsi hash|Hamsi",
+    5
+   ],
+   [
+    "SHAvite-3|SHAvite",
+    5
+   ],
+   [
+    "Kupyna|Kupyna hash",
+    5
+   ],
+   [
+    "Ascon-Hash|Ascon hash|Ascon",
+    4
+   ],
+   [
+    "Gimli hash|Gimli permutation hash",
+    5
+   ],
+   [
+    "Poseidon hash|Poseidon|Poseidon2",
+    4
+   ],
+   [
+    "Rescue-Prime|Rescue hash",
+    5
+   ],
+   [
+    "MiMC hash|MiMC",
+    5
+   ],
+   [
+    "Griffin hash|Griffin",
+    5
+   ],
+   [
+    "MD6|MD6 hash",
+    4
+   ],
+   [
+    "SHA-0|SHA0|Secure Hash Algorithm 0",
+    4
+   ],
+   [
+    "SHA-512/256|SHA512/256",
+    5
+   ],
+   [
+    "Ethash|Ethash proof-of-work",
+    4
+   ],
+   [
+    "Equihash|Equihash proof-of-work",
+    5
+   ],
+   [
+    "Cuckoo Cycle|cuckoo cycle proof-of-work",
+    5
+   ],
+   [
+    "Lyra2|Lyra2 password hash",
+    5
+   ],
+   [
+    "Catena|Catena password hashing",
+    5
+   ],
+   [
+    "UMAC|UMAC MAC",
+    5
+   ],
+   [
+    "VMAC|VMAC message authentication",
+    5
+   ],
+   [
+    "Poly1305|Poly1305 MAC",
+    3
+   ],
+   [
+    "Carter–Wegman MAC|Carter-Wegman universal hashing",
+    4
+   ],
+   [
+    "Toeplitz hash|Toeplitz hashing",
+    4
+   ],
+   [
+    "Receive-side scaling|RSS hash|Toeplitz RSS",
+    5
+   ],
+   [
+    "Feature hashing|hashing trick|feature hashing trick",
+    3
+   ],
+   [
+    "b-bit minwise hashing|b-bit MinHash",
+    5
+   ],
+   [
+    "One permutation hashing|one-permutation minwise hashing",
+    5
+   ],
+   [
+    "Division method|modular hashing|division hashing",
+    3
+   ],
+   [
+    "Mid-square method|middle-square hashing",
+    4
+   ],
+   [
+    "Folding method|folding hash|digit folding",
+    4
+   ],
+   [
+    "Tiger tree hash|TTH|tree hash",
+    4
+   ],
+   [
+    "Merkle Patricia trie|Merkle–Patricia tree|MPT",
+    3
+   ],
+   [
+    "Sparse Merkle tree|SMT|sparse merkle tree",
+    4
+   ],
+   [
+    "Hash commitment|hash-based commitment",
+    3
+   ],
+   [
+    "Radix hash join|radix-partitioned hash join",
+    4
+   ],
+   [
+    "Radix partitioning|radix partitioning",
+    5
+   ],
+   [
+    "Hash aggregation|hash-based aggregation",
+    4
+   ],
+   [
+    "Python dictionary|Python dict|dict (Python)",
+    3
+   ],
+   [
+    "std::unordered_map|unordered_map|C++ unordered map",
+    3
+   ],
+   [
+    "Associative array|map (abstract data type)|dictionary (abstract data type)",
+    2
+   ],
+   [
+    "Symbol table|hash symbol table",
+    3
+   ],
+   [
+    "HMAC-DRBG|Hash-DRBG|NIST DRBG",
+    5
+   ],
+   [
+    "Mixed tabulation|mixed tabulation hashing",
+    5
+   ],
+   [
+    "Twisted tabulation|twisted tabulation hashing",
+    5
+   ],
+   [
+    "Learned hash function|learned hashing|learned index hashing",
+    5
+   ],
+   [
+    "Semantic hashing|semantic hash codes",
+    4
+   ],
+   [
+    "Iterative quantization|ITQ|iterative quantization hashing",
+    5
+   ],
+   [
+    "Spectral hashing|spectral hash codes",
+    5
+   ],
+   [
+    "Winnowing|winnowing fingerprinting",
+    4
+   ],
+   [
+    "Minimizer|minimizers|minimizer sketch",
+    4
+   ],
+   [
+    "Bottom-k sketch|KMV sketch|k minimum values sketch",
+    4
+   ],
+   [
+    "Theta sketch|theta sketching",
+    5
+   ],
+   [
+    "Consistent weighted sampling|weighted minhash|weighted MinHash",
+    5
+   ],
+   [
+    "Philox|Threefry|counter-based RNG",
+    4
+   ],
+   [
+    "SplitMix|SplitMix64|splittable pseudorandom generator",
+    4
+   ],
+   [
+    "Nilsimsa hash|Nilsimsa",
+    5
+   ],
+   [
+    "TLSH|Trend Micro Locality Sensitive Hash|TLSH hash",
+    4
+   ],
+   [
+    "ssdeep|context triggered piecewise hashing|CTPH",
+    4
+   ],
+   [
+    "sdhash|sdhash similarity digest",
+    5
+   ],
+   [
+    "Perceptual hash|pHash|image hash",
+    3
+   ],
+   [
+    "Difference hash|dHash",
+    4
+   ],
+   [
+    "Chromaprint|AcoustID fingerprint",
+    4
+   ],
+   [
+    "Git object model|git hash tree",
+    3
+   ],
+   [
+    "IPFS content identifier|CID|content identifier",
+    4
+   ],
+   [
+    "Multihash|self-describing hash",
+    4
+   ],
+   [
+    "Merkle DAG|Merkle directed acyclic graph",
+    3
+   ],
+   [
+    "Bitcoin double SHA-256|double SHA-256|SHA-256d",
+    3
+   ],
+   [
+    "Hashcash|hashcash proof-of-work",
+    3
+   ],
+   [
+    "NT hash|NTLM hash",
+    3
+   ],
+   [
+    "LM hash|LAN Manager hash",
+    3
+   ],
+   [
+    "Rainbow table|rainbow tables",
+    2
+   ],
+   [
+    "Salt (cryptography)|password salt|salting",
+    3
+   ],
+   [
+    "Key stretching|key strengthening",
+    4
+   ],
+   [
+    "NMAC|nested MAC",
+    4
+   ],
+   [
+    "HKDF|HMAC-based key derivation function",
+    4
+   ],
+   [
+    "PJW hash|ELF hash",
+    5
+   ],
+   [
+    "SuperFastHash|Hsieh hash",
+    4
+   ],
+   [
+    "Jenkins lookup2|lookup2 hash",
+    5
+   ],
+   [
+    "Fletcher's checksum|Fletcher checksum",
+    4
+   ],
+   [
+    "Hash-based dictionary|hash dictionary",
+    4
+   ],
+   [
+    "Winternitz one-time signature|WOTS|WOTS+",
+    5
+   ],
+   [
+    "Shifting Bloom filter|shifting bloom filter",
+    5
+   ],
+   [
+    "Blocked Bloom filter|blocked bloom filter",
+    5
+   ],
+   [
+    "Partitioned Bloom filter|partitioned bloom filter",
+    5
+   ],
+   [
+    "Deletable Bloom filter|Bloom filter with deletion",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name an algebraic or numeric algorithm",
+  "a": [
+   [
+    "Gaussian elimination|row reduction|row echelon reduction",
+    1
+   ],
+   [
+    "Gauss–Jordan elimination|Gauss-Jordan|reduced row echelon form",
+    2
+   ],
+   [
+    "LU decomposition|LU factorization|LU factorisation",
+    2
+   ],
+   [
+    "Cholesky decomposition|Cholesky factorization|Cholesky algorithm",
+    2
+   ],
+   [
+    "QR decomposition|QR factorization|QR factorisation",
+    2
+   ],
+   [
+    "Householder QR|Householder reflection|Householder transformation",
+    3
+   ],
+   [
+    "Givens rotation|Givens QR|Givens transformation",
+    4
+   ],
+   [
+    "Gram–Schmidt process|Gram-Schmidt orthogonalization|Gram-Schmidt",
+    2
+   ],
+   [
+    "Modified Gram–Schmidt|MGS algorithm",
+    4
+   ],
+   [
+    "Singular value decomposition|SVD|singular value decomposition algorithm",
+    2
+   ],
+   [
+    "Golub–Kahan bidiagonalization|Golub-Kahan SVD",
+    4
+   ],
+   [
+    "Eigenvalue algorithm|eigenvalue computation",
+    3
+   ],
+   [
+    "QR algorithm|QR iteration|Francis QR step",
+    3
+   ],
+   [
+    "Power iteration|power method|von Mises iteration",
+    2
+   ],
+   [
+    "Inverse iteration|inverse power method",
+    4
+   ],
+   [
+    "Rayleigh quotient iteration|Rayleigh quotient method",
+    4
+   ],
+   [
+    "Jacobi eigenvalue algorithm|Jacobi rotation method|Jacobi eigenvalue method",
+    3
+   ],
+   [
+    "Divide-and-conquer eigenvalue algorithm|divide and conquer eigensolver",
+    5
+   ],
+   [
+    "Lanczos algorithm|Lanczos iteration|Lanczos method",
+    3
+   ],
+   [
+    "Arnoldi iteration|Arnoldi method|Arnoldi process",
+    3
+   ],
+   [
+    "Conjugate gradient method|CG|conjugate gradient",
+    2
+   ],
+   [
+    "GMRES|generalized minimal residual method|generalised minimal residual method",
+    3
+   ],
+   [
+    "MINRES|minimal residual method",
+    4
+   ],
+   [
+    "BiCGSTAB|biconjugate gradient stabilized method",
+    4
+   ],
+   [
+    "Biconjugate gradient method|BiCG",
+    4
+   ],
+   [
+    "Gauss–Seidel method|Gauss-Seidel|Gauss–Seidel iteration",
+    2
+   ],
+   [
+    "Jacobi iterative method|Jacobi method for linear systems|Jacobi iteration",
+    3
+   ],
+   [
+    "Successive over-relaxation|SOR method|successive overrelaxation",
+    3
+   ],
+   [
+    "Multigrid method|multigrid|multi-grid method",
+    3
+   ],
+   [
+    "Krylov subspace method|Krylov methods|Krylov subspace solver",
+    3
+   ],
+   [
+    "Strassen algorithm|Strassen's algorithm|Strassen matrix multiplication",
+    2
+   ],
+   [
+    "Coppersmith–Winograd algorithm|Coppersmith-Winograd|CW algorithm",
+    3
+   ],
+   [
+    "Le Gall's algorithm|Le Gall matrix multiplication",
+    5
+   ],
+   [
+    "Winograd's inner product algorithm|Winograd matrix multiplication",
+    4
+   ],
+   [
+    "Cannon's algorithm|Cannon's matrix multiplication",
+    5
+   ],
+   [
+    "Fast Fourier transform|FFT|fast Fourier transformation",
+    1
+   ],
+   [
+    "Cooley–Tukey algorithm|Cooley-Tukey FFT|radix-2 FFT",
+    2
+   ],
+   [
+    "Bluestein's algorithm|chirp z-transform|Bluestein FFT",
+    4
+   ],
+   [
+    "Rader's algorithm|Rader's FFT",
+    5
+   ],
+   [
+    "Winograd Fourier transform algorithm|Winograd FFT",
+    5
+   ],
+   [
+    "Prime-factor algorithm|prime factor FFT",
+    5
+   ],
+   [
+    "Split-radix FFT|split radix algorithm",
+    5
+   ],
+   [
+    "Number-theoretic transform|NTT|number theoretic transform",
+    4
+   ],
+   [
+    "Schönhage–Strassen algorithm|Schonhage-Strassen multiplication",
+    3
+   ],
+   [
+    "Karatsuba algorithm|Karatsuba multiplication|Karatsuba method",
+    2
+   ],
+   [
+    "Toom–Cook multiplication|Toom-Cook|Toom–Cook algorithm",
+    3
+   ],
+   [
+    "Fürer's algorithm|Furer's algorithm",
+    5
+   ],
+   [
+    "Harvey–van der Hoeven algorithm|integer multiplication in O(n log n)",
+    5
+   ],
+   [
+    "Euclidean algorithm|Euclid's algorithm|GCD algorithm",
+    1
+   ],
+   [
+    "Extended Euclidean algorithm|extended GCD|Bézout coefficients algorithm",
+    2
+   ],
+   [
+    "Binary GCD algorithm|Stein's algorithm|binary Euclidean algorithm",
+    3
+   ],
+   [
+    "Lehmer's GCD algorithm|Lehmer GCD",
+    4
+   ],
+   [
+    "Sieve of Eratosthenes|Eratosthenes sieve",
+    1
+   ],
+   [
+    "Sieve of Sundaram|Sundaram sieve",
+    4
+   ],
+   [
+    "Sieve of Atkin|Atkin sieve",
+    3
+   ],
+   [
+    "Miller–Rabin primality test|Miller-Rabin test|Miller–Rabin",
+    2
+   ],
+   [
+    "Solovay–Strassen primality test|Solovay-Strassen test",
+    3
+   ],
+   [
+    "Fermat primality test|Fermat test",
+    3
+   ],
+   [
+    "AKS primality test|AKS algorithm|Agrawal–Kayal–Saxena primality test",
+    3
+   ],
+   [
+    "Baillie–PSW primality test|BPSW test",
+    4
+   ],
+   [
+    "Pollard's rho algorithm|Pollard rho|Pollard's rho factorization",
+    3
+   ],
+   [
+    "Pollard's p − 1 algorithm|Pollard p-1 algorithm",
+    4
+   ],
+   [
+    "Baby-step giant-step|Shanks' baby-step giant-step|BSGS algorithm",
+    3
+   ],
+   [
+    "Index calculus algorithm|index calculus",
+    4
+   ],
+   [
+    "Quadratic sieve|QS factoring algorithm",
+    3
+   ],
+   [
+    "General number field sieve|GNFS|number field sieve",
+    3
+   ],
+   [
+    "Special number field sieve|SNFS",
+    4
+   ],
+   [
+    "Lenstra elliptic-curve factorization|elliptic curve method|ECM factorization",
+    3
+   ],
+   [
+    "Continued fraction factorization|CFRAC",
+    5
+   ],
+   [
+    "Shor's algorithm|Shor's factoring algorithm",
+    2
+   ],
+   [
+    "Tonelli–Shanks algorithm|Tonelli-Shanks|Tonelli–Shanks",
+    3
+   ],
+   [
+    "Cipolla's algorithm|Cipolla square root algorithm",
+    5
+   ],
+   [
+    "Hensel lifting|Hensel's lemma lifting",
+    3
+   ],
+   [
+    "Chinese remainder theorem|CRT|Chinese remainder algorithm",
+    2
+   ],
+   [
+    "Garner's algorithm|Garner's formula",
+    4
+   ],
+   [
+    "Montgomery multiplication|Montgomery reduction|Montgomery modular multiplication",
+    3
+   ],
+   [
+    "Barrett reduction|Barrett modular reduction",
+    4
+   ],
+   [
+    "Montgomery ladder|Montgomery ladder algorithm",
+    4
+   ],
+   [
+    "Square-and-multiply|binary exponentiation|double-and-add",
+    2
+   ],
+   [
+    "Exponentiation by squaring|repeated squaring",
+    2
+   ],
+   [
+    "Addition chain|addition chains",
+    4
+   ],
+   [
+    "Horner's method|Horner's rule|Horner scheme",
+    2
+   ],
+   [
+    "Clenshaw algorithm|Clenshaw recurrence",
+    4
+   ],
+   [
+    "De Casteljau's algorithm|de Casteljau algorithm",
+    3
+   ],
+   [
+    "Polynomial root finding|root finding|polynomial root-finding",
+    2
+   ],
+   [
+    "Newton's method|Newton–Raphson method|Newton-Raphson",
+    1
+   ],
+   [
+    "Bisection method|interval bisection|bisection",
+    2
+   ],
+   [
+    "Secant method|secant root finding",
+    2
+   ],
+   [
+    "Brent's method|Brent's root-finding method|Brent–Dekker method",
+    3
+   ],
+   [
+    "Muller's method|Müller's method",
+    4
+   ],
+   [
+    "Halley's method|Halley iteration",
+    4
+   ],
+   [
+    "Regula falsi|false position method|method of false position",
+    3
+   ],
+   [
+    "Illinois algorithm|Illinois method",
+    5
+   ],
+   [
+    "Durand–Kerner method|Weierstrass method|Durand-Kerner iteration",
+    4
+   ],
+   [
+    "Aberth method|Aberth–Ehrlich method",
+    5
+   ],
+   [
+    "Jenkins–Traub algorithm|Jenkins-Traub method",
+    4
+   ],
+   [
+    "Laguerre's method|Laguerre iteration",
+    4
+   ],
+   [
+    "Bairstow's method|Bairstow method",
+    4
+   ],
+   [
+    "Graeffe's method|Graeffe root squaring|root squaring",
+    5
+   ],
+   [
+    "Sturm's theorem|Sturm sequence|Sturm's method",
+    3
+   ],
+   [
+    "Descartes' rule of signs|Descartes rule of signs",
+    3
+   ],
+   [
+    "Routh–Hurwitz criterion|Routh-Hurwitz test",
+    4
+   ],
+   [
+    "Resultant|Sylvester resultant|resultant of polynomials",
+    4
+   ],
+   [
+    "Gröbner basis|Buchberger's algorithm|Gröbner basis algorithm",
+    2
+   ],
+   [
+    "Faugère F4 algorithm|F4 algorithm",
+    4
+   ],
+   [
+    "Faugère F5 algorithm|F5 algorithm",
+    5
+   ],
+   [
+    "Risch algorithm|Risch integration algorithm",
+    4
+   ],
+   [
+    "Berlekamp–Massey algorithm|Berlekamp-Massey|BM algorithm",
+    3
+   ],
+   [
+    "Berlekamp's factorization algorithm|Berlekamp factorization",
+    4
+   ],
+   [
+    "Cantor–Zassenhaus algorithm|Cantor-Zassenhaus factorization",
+    4
+   ],
+   [
+    "Lenstra–Lenstra–Lovász algorithm|LLL algorithm|LLL lattice reduction",
+    3
+   ],
+   [
+    "Lattice reduction|basis reduction",
+    3
+   ],
+   [
+    "Kannan's enumeration|Kannan enumeration",
+    5
+   ],
+   [
+    "Schnorr–Euchner enumeration|Schnorr-Euchner algorithm",
+    5
+   ],
+   [
+    "Lattice sieving|sieving algorithm for lattices",
+    5
+   ],
+   [
+    "Hermite normal form|HNF",
+    4
+   ],
+   [
+    "Smith normal form|Smith normal form algorithm",
+    4
+   ],
+   [
+    "Bareiss algorithm|Bareiss fraction-free elimination",
+    4
+   ],
+   [
+    "Csanky's algorithm|Csanky determinant algorithm",
+    5
+   ],
+   [
+    "Faddeev–LeVerrier algorithm|Faddeev-LeVerrier method",
+    5
+   ],
+   [
+    "Berkowitz algorithm|Berkowitz determinant algorithm",
+    5
+   ],
+   [
+    "Hessenberg reduction|Householder reduction to Hessenberg form",
+    4
+   ],
+   [
+    "Schur decomposition|Schur form",
+    4
+   ],
+   [
+    "Moore–Penrose pseudoinverse|pseudoinverse|Moore-Penrose inverse",
+    3
+   ],
+   [
+    "Partial pivoting|pivoting|row pivoting",
+    3
+   ],
+   [
+    "Doolittle algorithm|Doolittle decomposition",
+    4
+   ],
+   [
+    "Crout's method|Crout decomposition|Crout LU",
+    4
+   ],
+   [
+    "Sherman–Morrison formula|Sherman-Morrison update",
+    4
+   ],
+   [
+    "Woodbury matrix identity|Woodbury identity",
+    4
+   ],
+   [
+    "Kahan summation algorithm|Kahan summation|compensated summation",
+    3
+   ],
+   [
+    "Pairwise summation|cascade summation",
+    5
+   ],
+   [
+    "Welford's algorithm|Welford's online algorithm|online variance",
+    3
+   ],
+   [
+    "Gauss–Legendre algorithm|Gauss-Legendre pi algorithm",
+    3
+   ],
+   [
+    "Brent–Salamin algorithm|Gauss–Brent–Salamin algorithm",
+    4
+   ],
+   [
+    "Borwein's algorithm|Borwein algorithm for pi",
+    4
+   ],
+   [
+    "Chudnovsky algorithm|Chudnovsky formula for pi",
+    4
+   ],
+   [
+    "Spigot algorithm|spigot algorithm for pi",
+    4
+   ],
+   [
+    "Bailey–Borwein–Plouffe formula|BBP formula|BBP algorithm",
+    3
+   ],
+   [
+    "CORDIC|CORDIC algorithm|coordinate rotation digital computer",
+    3
+   ],
+   [
+    "Babylonian method|Heron's method|Heron's formula for square roots",
+    2
+   ],
+   [
+    "Digit-by-digit square root algorithm|long square root",
+    5
+   ],
+   [
+    "Goldschmidt division|Goldschmidt algorithm",
+    4
+   ],
+   [
+    "SRT division|SRT division algorithm|Sweeney–Robertson–Tocher division",
+    4
+   ],
+   [
+    "Restoring division|restoring division algorithm",
+    5
+   ],
+   [
+    "Non-restoring division|non-restoring division algorithm",
+    5
+   ],
+   [
+    "Booth's multiplication algorithm|Booth's algorithm|Booth multiplier",
+    3
+   ],
+   [
+    "Wallace tree|Wallace tree multiplier",
+    4
+   ],
+   [
+    "Dadda multiplier|Dadda tree",
+    5
+   ],
+   [
+    "Russian peasant multiplication|Ancient Egyptian multiplication|peasant multiplication",
+    3
+   ],
+   [
+    "Shift-and-add multiplication|shift and add multiplication",
+    5
+   ],
+   [
+    "Simpson's rule|Simpson rule",
+    2
+   ],
+   [
+    "Trapezoidal rule|trapezoid rule|trapezium rule",
+    2
+   ],
+   [
+    "Romberg's method|Romberg integration",
+    3
+   ],
+   [
+    "Gaussian quadrature|Gauss quadrature|Gauss–Legendre quadrature",
+    3
+   ],
+   [
+    "Clenshaw–Curtis quadrature|Clenshaw-Curtis",
+    4
+   ],
+   [
+    "Gauss–Kronrod quadrature|Gauss-Kronrod rule",
+    4
+   ],
+   [
+    "Monte Carlo integration|Monte Carlo method",
+    2
+   ],
+   [
+    "Runge–Kutta methods|Runge-Kutta|RK4|classical Runge–Kutta",
+    2
+   ],
+   [
+    "Euler method|forward Euler method|explicit Euler",
+    2
+   ],
+   [
+    "Midpoint method|modified Euler method",
+    3
+   ],
+   [
+    "Adams–Bashforth method|Adams-Bashforth",
+    3
+   ],
+   [
+    "Adams–Moulton method|Adams-Moulton",
+    4
+   ],
+   [
+    "Backward differentiation formula|BDF method|Gear's method",
+    4
+   ],
+   [
+    "Verlet integration|Störmer–Verlet method|velocity Verlet",
+    3
+   ],
+   [
+    "Symplectic integrator|symplectic integration",
+    4
+   ],
+   [
+    "Leapfrog integration|leapfrog method",
+    4
+   ],
+   [
+    "Richardson extrapolation|Richardson extrapolation method",
+    4
+   ],
+   [
+    "Aitken's delta-squared process|Aitken acceleration|Aitken extrapolation",
+    4
+   ],
+   [
+    "Levenberg–Marquardt algorithm|Levenberg-Marquardt|damped least squares",
+    3
+   ],
+   [
+    "Nelder–Mead method|downhill simplex method|Nelder-Mead",
+    2
+   ],
+   [
+    "Gradient descent|steepest descent",
+    2
+   ],
+   [
+    "Stochastic gradient descent|SGD",
+    2
+   ],
+   [
+    "Quasi-Newton method|quasi-Newton",
+    3
+   ],
+   [
+    "BFGS|Broyden–Fletcher–Goldfarb–Shanno|BFGS method",
+    3
+   ],
+   [
+    "L-BFGS|limited-memory BFGS|limited memory BFGS",
+    4
+   ],
+   [
+    "Davidon–Fletcher–Powell method|DFP method|DFP",
+    4
+   ],
+   [
+    "Simulated annealing|annealing",
+    3
+   ],
+   [
+    "Interior-point method|interior point method",
+    3
+   ],
+   [
+    "Simplex method|simplex algorithm|Dantzig's simplex method",
+    2
+   ],
+   [
+    "Ellipsoid method|ellipsoid algorithm",
+    3
+   ],
+   [
+    "Karmarkar's algorithm|Karmarkar algorithm",
+    4
+   ],
+   [
+    "Fast inverse square root|fast inverse sqrt|Quake inverse square root",
+    3
+   ],
+   [
+    "Ziggurat algorithm|ziggurat method",
+    5
+   ],
+   [
+    "Box–Muller transform|Box-Muller method|Box–Muller",
+    3
+   ],
+   [
+    "Marsaglia polar method|polar method",
+    4
+   ],
+   [
+    "Inverse transform sampling|inversion method",
+    4
+   ],
+   [
+    "Rejection sampling|acceptance–rejection method",
+    3
+   ],
+   [
+    "Mersenne Twister|MT19937|Mersenne twister PRNG",
+    3
+   ],
+   [
+    "Linear congruential generator|LCG|linear congruential method",
+    3
+   ],
+   [
+    "Lehmer random number generator|Park–Miller generator|MINSTD",
+    4
+   ],
+   [
+    "Xorshift|xorshift generator|xorshift RNG",
+    4
+   ],
+   [
+    "Blum Blum Shub|BBS generator",
+    4
+   ],
+   [
+    "Middle-square method|middle square method",
+    5
+   ],
+   [
+    "Fisher–Yates shuffle|Knuth shuffle|Fisher-Yates",
+    2
+   ],
+   [
+    "Taylor series|Taylor expansion|Maclaurin series",
+    3
+   ],
+   [
+    "Padé approximant|Padé approximation|Padé approximants",
+    3
+   ],
+   [
+    "Chebyshev polynomials|Chebyshev approximation",
+    3
+   ],
+   [
+    "Remez algorithm|Remez exchange algorithm",
+    4
+   ],
+   [
+    "Lanczos approximation|Lanczos approximation for gamma",
+    4
+   ],
+   [
+    "Stirling's approximation|Stirling's formula",
+    3
+   ],
+   [
+    "Wang–Landau algorithm|Wang-Landau sampling",
+    5
+   ],
+   [
+    "Metropolis–Hastings algorithm|Metropolis algorithm|Metropolis–Hastings",
+    2
+   ],
+   [
+    "Gibbs sampling|Gibbs sampler",
+    3
+   ],
+   [
+    "Hamiltonian Monte Carlo|HMC|Hybrid Monte Carlo",
+    3
+   ],
+   [
+    "Expectation–maximization algorithm|EM algorithm|expectation maximization",
+    2
+   ],
+   [
+    "Newton's method for optimization|Newton's optimization method",
+    3
+   ],
+   [
+    "Trust-region method|trust region method",
+    3
+   ],
+   [
+    "Conjugate gradient for optimization|nonlinear conjugate gradient",
+    4
+   ],
+   [
+    "Powell's method|Powell's conjugate direction method",
+    4
+   ],
+   [
+    "Golden-section search|golden section search",
+    3
+   ],
+   [
+    "Ternary search|ternary search algorithm",
+    3
+   ],
+   [
+    "Brent's minimization method|Brent's optimization",
+    5
+   ],
+   [
+    "Fibonacci search|Fibonacci search technique",
+    5
+   ],
+   [
+    "Hungarian algorithm|Kuhn–Munkres algorithm|assignment algorithm",
+    3
+   ],
+   [
+    "Edmonds' blossom algorithm|blossom algorithm",
+    4
+   ],
+   [
+    "Ford–Fulkerson algorithm|max-flow algorithm|Ford-Fulkerson",
+    2
+   ],
+   [
+    "Dinic's algorithm|Dinitz algorithm",
+    4
+   ],
+   [
+    "Push–relabel algorithm|Goldberg–Tarjan algorithm",
+    4
+   ],
+   [
+    "Kalman filter|Kalman filtering|linear quadratic estimator",
+    2
+   ],
+   [
+    "Extended Kalman filter|EKF",
+    3
+   ],
+   [
+    "Unscented Kalman filter|UKF",
+    4
+   ],
+   [
+    "Particle filter|sequential Monte Carlo|bootstrap filter",
+    3
+   ],
+   [
+    "Newton–Cotes formulas|Newton-Cotes quadrature",
+    3
+   ],
+   [
+    "Boole's rule|Bode's rule|Boole's quadrature",
+    4
+   ],
+   [
+    "Adaptive Simpson's method|adaptive quadrature",
+    3
+   ],
+   [
+    "Tanh-sinh quadrature|double exponential quadrature",
+    5
+   ],
+   [
+    "Gauss–Hermite quadrature|Hermite quadrature",
+    4
+   ],
+   [
+    "Gauss–Laguerre quadrature|Laguerre quadrature",
+    5
+   ],
+   [
+    "Filon's method|Filon quadrature",
+    5
+   ],
+   [
+    "Runge–Kutta–Fehlberg method|RKF45|Fehlberg method",
+    4
+   ],
+   [
+    "Dormand–Prince method|DOPRI5|Dormand-Prince",
+    3
+   ],
+   [
+    "Bogacki–Shampine method|BS23",
+    5
+   ],
+   [
+    "Heun's method|improved Euler method|explicit trapezoid method",
+    3
+   ],
+   [
+    "Crank–Nicolson method|Crank-Nicolson scheme",
+    3
+   ],
+   [
+    "Lax–Wendroff method|Lax-Wendroff scheme",
+    4
+   ],
+   [
+    "Finite difference method|finite differences|finite difference scheme",
+    2
+   ],
+   [
+    "Finite element method|FEM|finite element analysis",
+    2
+   ],
+   [
+    "Finite volume method|FVM",
+    4
+   ],
+   [
+    "Spectral method|pseudospectral method",
+    4
+   ],
+   [
+    "Method of lines|line method",
+    4
+   ],
+   [
+    "Fast multipole method|FMM|Greengard–Rokhlin algorithm",
+    3
+   ],
+   [
+    "Barnes–Hut algorithm|Barnes-Hut simulation",
+    3
+   ],
+   [
+    "Fast Gauss transform|fast Gauss transform algorithm",
+    5
+   ],
+   [
+    "Nyström method|Nystrom method",
+    5
+   ],
+   [
+    "Iterative refinement|iterative refinement of linear systems",
+    4
+   ],
+   [
+    "Incomplete LU factorization|ILU|incomplete Cholesky",
+    4
+   ],
+   [
+    "Preconditioned conjugate gradient|PCG|preconditioned CG",
+    3
+   ],
+   [
+    "Algebraic multigrid|AMG",
+    4
+   ],
+   [
+    "Cyclic reduction|cyclic reduction algorithm",
+    5
+   ],
+   [
+    "Thomas algorithm|tridiagonal matrix algorithm|TDMA",
+    3
+   ],
+   [
+    "Strassen–Winograd algorithm|Winograd variant of Strassen",
+    4
+   ],
+   [
+    "Method of Four Russians|four Russians algorithm",
+    4
+   ],
+   [
+    "Dixon's factorization method|Dixon's method",
+    4
+   ],
+   [
+    "Lucas–Lehmer test|Lucas-Lehmer primality test|Lucas–Lehmer",
+    2
+   ],
+   [
+    "Pépin's test|Pépin primality test",
+    4
+   ],
+   [
+    "Proth's theorem|Proth primality test",
+    5
+   ],
+   [
+    "Lucas primality test|Lucas test",
+    3
+   ],
+   [
+    "Frobenius primality test|Frobenius pseudoprime test",
+    5
+   ],
+   [
+    "Segmented sieve|segmented sieve of Eratosthenes",
+    4
+   ],
+   [
+    "Wheel factorization|wheel sieve",
+    5
+   ],
+   [
+    "Trial division|trial division factorization",
+    3
+   ],
+   [
+    "Fermat's factorization method|Fermat factorization",
+    3
+   ],
+   [
+    "SQUFOF|Shanks' square forms factorization|square forms factorization",
+    4
+   ],
+   [
+    "Williams's p+1 algorithm|Williams p+1 method",
+    4
+   ],
+   [
+    "Cornacchia's algorithm|Cornacchia method",
+    5
+   ],
+   [
+    "Schoof's algorithm|Schoof point counting algorithm",
+    4
+   ],
+   [
+    "SEA algorithm|Schoof–Elkies–Atkin algorithm",
+    4
+   ],
+   [
+    "Pohlig–Hellman algorithm|Pohlig-Hellman",
+    3
+   ],
+   [
+    "Pollard's kangaroo algorithm|Pollard kangaroo|lambda method",
+    4
+   ],
+   [
+    "Edwards curve addition formulas|Edwards addition law",
+    5
+   ],
+   [
+    "Elliptic curve point addition|elliptic curve group law",
+    4
+   ],
+   [
+    "Projective coordinates|homogeneous coordinates",
+    5
+   ],
+   [
+    "Jacobian coordinates|Jacobian projective coordinates",
+    5
+   ],
+   [
+    "Miller's algorithm|Miller loop|Miller's pairing algorithm",
+    4
+   ],
+   [
+    "Tate pairing|Tate–Lichtenbaum pairing",
+    4
+   ],
+   [
+    "Weil pairing|Weil pairing computation",
+    3
+   ],
+   [
+    "Ate pairing|ate pairing computation",
+    5
+   ],
+   [
+    "Optimal ate pairing|optimal ate",
+    5
+   ],
+   [
+    "Coppersmith's method|Coppersmith's theorem for small roots",
+    4
+   ],
+   [
+    "Wiener's attack|Wiener attack|continued fraction attack on RSA",
+    4
+   ],
+   [
+    "Half-GCD algorithm|half-gcd",
+    5
+   ],
+   [
+    "Polynomial multiplication|polynomial multiplication algorithm",
+    3
+   ],
+   [
+    "Modular exponentiation|modular exponentiation algorithm",
+    2
+   ],
+   [
+    "Fast Walsh–Hadamard transform|FWHT|Walsh–Hadamard transform",
+    3
+   ],
+   [
+    "Discrete wavelet transform|DWT|wavelet transform",
+    3
+   ],
+   [
+    "Discrete cosine transform|DCT|DCT-II",
+    2
+   ],
+   [
+    "Discrete Hartley transform|Hartley transform",
+    5
+   ],
+   [
+    "Goertzel algorithm|Goertzel filter",
+    4
+   ],
+   [
+    "Discrete Hilbert transform|Hilbert transform",
+    4
+   ],
+   [
+    "Radix-4 FFT|radix-4 algorithm",
+    4
+   ],
+   [
+    "Good–Thomas algorithm|Good-Thomas FFT",
+    5
+   ],
+   [
+    "Mixed-radix FFT|mixed radix FFT",
+    5
+   ],
+   [
+    "Kronecker substitution|Kronecker's trick",
+    4
+   ],
+   [
+    "Lagrange interpolation|Lagrange polynomial interpolation|polynomial interpolation",
+    2
+   ],
+   [
+    "Newton interpolation|Newton's divided differences|divided differences",
+    3
+   ],
+   [
+    "Neville's algorithm|Neville's method",
+    4
+   ],
+   [
+    "Hermite interpolation|Hermite interpolating polynomial",
+    4
+   ],
+   [
+    "Cubic spline interpolation|cubic spline|spline interpolation",
+    2
+   ],
+   [
+    "Thiele's interpolation formula|Thiele continued fraction interpolation",
+    5
+   ],
+   [
+    "Barycentric Lagrange interpolation|barycentric interpolation",
+    4
+   ],
+   [
+    "Estrin's scheme|Estrin's method|polynomial evaluation scheme",
+    4
+   ],
+   [
+    "Cardano's method|Cardano's formula|Cardano formula",
+    3
+   ],
+   [
+    "Ferrari's method|Ferrari's solution of the quartic",
+    4
+   ],
+   [
+    "Quadratic formula|quadratic equation solver",
+    1
+   ],
+   [
+    "Stern–Brocot tree|Stern-Brocot algorithm",
+    4
+   ],
+   [
+    "Continued fraction expansion|continued fraction algorithm|continued fractions",
+    3
+   ],
+   [
+    "Lentz's algorithm|Lentz method",
+    5
+   ],
+   [
+    "Integer square root|isqrt|integer square root algorithm",
+    4
+   ],
+   [
+    "Arithmetic–geometric mean|AGM|Gauss AGM",
+    4
+   ],
+   [
+    "Matrix multiplication algorithm|matrix multiplication",
+    2
+   ],
+   [
+    "Matrix inversion|inverse matrix computation",
+    2
+   ],
+   [
+    "Cramer's rule|Cramer's rule algorithm",
+    2
+   ],
+   [
+    "Laplace expansion|cofactor expansion|determinant by cofactors",
+    3
+   ],
+   [
+    "Matrix exponentiation|matrix power|matrix exponentiation by squaring",
+    3
+   ],
+   [
+    "Determinant|determinant computation",
+    2
+   ]
+  ]
+ }
+]

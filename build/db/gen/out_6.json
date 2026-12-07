@@ -1,0 +1,3174 @@
+[
+ {
+  "q": "Name a model of computation",
+  "a": [
+   [
+    "Turing machine|TM|Turing-machine|deterministic Turing machine",
+    1
+   ],
+   [
+    "Universal Turing machine|UTM|universal TM",
+    3
+   ],
+   [
+    "Nondeterministic Turing machine|NTM|nondeterministic TM",
+    2
+   ],
+   [
+    "Probabilistic Turing machine|PTM|randomized Turing machine",
+    3
+   ],
+   [
+    "Quantum Turing machine|QTM",
+    3
+   ],
+   [
+    "Oracle Turing machine|oracle machine|Turing machine with oracle",
+    3
+   ],
+   [
+    "Alternating Turing machine|ATM",
+    4
+   ],
+   [
+    "Multitape Turing machine|multi-tape Turing machine|multitape TM",
+    3
+   ],
+   [
+    "Oblivious Turing machine|oblivious TM",
+    5
+   ],
+   [
+    "Reversible Turing machine|reversible TM|reversible Turing machines",
+    4
+   ],
+   [
+    "Linear bounded automaton|LBA|linear-bounded automaton",
+    3
+   ],
+   [
+    "Interactive Turing machine|interactive TM|ITM",
+    5
+   ],
+   [
+    "Infinite-time Turing machine|ITTM|infinite time Turing machine",
+    5
+   ],
+   [
+    "Accelerating Turing machine|accelerating TM",
+    5
+   ],
+   [
+    "Post–Turing machine|Post-Turing machine|Post machine",
+    4
+   ],
+   [
+    "Zeno machine|Zeno computer",
+    5
+   ],
+   [
+    "Stochastic Turing machine|stochastic TM",
+    5
+   ],
+   [
+    "Turing machine with advice|advice model|Turing machine with advice strings",
+    5
+   ],
+   [
+    "Finite automaton|finite state automaton|finite-state automaton|FSA|FA",
+    1
+   ],
+   [
+    "Finite-state machine|finite state machine|FSM",
+    1
+   ],
+   [
+    "Deterministic finite automaton|DFA|deterministic finite-state automaton",
+    2
+   ],
+   [
+    "Nondeterministic finite automaton|NFA|nondeterministic finite-state automaton",
+    2
+   ],
+   [
+    "Two-way finite automaton|2DFA|2NFA|two-way automaton",
+    4
+   ],
+   [
+    "Multi-head finite automaton|multihead automaton|k-head automaton",
+    5
+   ],
+   [
+    "Probabilistic finite automaton|PFA|probabilistic automaton|stochastic automaton",
+    4
+   ],
+   [
+    "Weighted automaton|weighted automata|semiring automaton",
+    5
+   ],
+   [
+    "Alternating finite automaton|AFA",
+    5
+   ],
+   [
+    "Pushdown automaton|PDA|pushdown automata",
+    2
+   ],
+   [
+    "Deterministic pushdown automaton|DPDA|deterministic PDA",
+    3
+   ],
+   [
+    "Nondeterministic pushdown automaton|NPDA",
+    4
+   ],
+   [
+    "Two-stack automaton|two-stack pushdown automaton|2PDA",
+    4
+   ],
+   [
+    "Visibly pushdown automaton|VPA|visibly pushdown automata",
+    5
+   ],
+   [
+    "Stack automaton|stack automata",
+    5
+   ],
+   [
+    "Queue automaton|queue automata",
+    5
+   ],
+   [
+    "Counter automaton|counter machine",
+    4
+   ],
+   [
+    "Minsky machine|Minsky register machine",
+    4
+   ],
+   [
+    "Register machine|register machines",
+    3
+   ],
+   [
+    "Random-access machine|random access machine|RAM|RAM model",
+    2
+   ],
+   [
+    "Random-access stored-program machine|RASP|random access stored program machine",
+    4
+   ],
+   [
+    "Unlimited register machine|URM",
+    5
+   ],
+   [
+    "Abacus machine|abacus model",
+    5
+   ],
+   [
+    "Pointer machine|Kolmogorov–Uspensky machine|Kolmogorov-Uspensky machine|KUM",
+    5
+   ],
+   [
+    "Kolmogorov machine",
+    5
+   ],
+   [
+    "Storage modification machine|SMM|Schönhage machine|Schonhage machine",
+    5
+   ],
+   [
+    "Word RAM|word-RAM|word random-access machine",
+    4
+   ],
+   [
+    "Real RAM|real-RAM model|real random-access machine",
+    4
+   ],
+   [
+    "Blum–Shub–Smale machine|Blum-Shub-Smale machine|BSS machine|BSS model",
+    4
+   ],
+   [
+    "Cell-probe model|cell probe model",
+    5
+   ],
+   [
+    "Parallel random-access machine|PRAM|parallel RAM",
+    3
+   ],
+   [
+    "Quantum random-access machine|QRAM|quantum RAM",
+    4
+   ],
+   [
+    "Oblivious random-access machine|oblivious RAM|ORAM",
+    4
+   ],
+   [
+    "Stored-program computer|von Neumann architecture|von Neumann machine|stored program machine",
+    2
+   ],
+   [
+    "Harvard architecture|Harvard machine",
+    3
+   ],
+   [
+    "Stack machine|stack-based machine|stack machine model",
+    3
+   ],
+   [
+    "Post canonical system|Post system|canonical system|Post production system",
+    4
+   ],
+   [
+    "Tag system|Post tag system|tag machine",
+    5
+   ],
+   [
+    "Cyclic tag system|cyclic tag",
+    5
+   ],
+   [
+    "Markov algorithm|Markov normal algorithm|Markov algorithms",
+    5
+   ],
+   [
+    "String rewriting system|semi-Thue system|Thue system|string rewriting|semi-Thue",
+    4
+   ],
+   [
+    "Term rewriting system|term rewriting|term rewrite system",
+    3
+   ],
+   [
+    "Graph rewriting|graph transformation system|graph transformation",
+    4
+   ],
+   [
+    "Combinatory logic|combinatory calculus|combinators",
+    3
+   ],
+   [
+    "SKI calculus|SKI combinator calculus|SK combinator calculus|SKI",
+    3
+   ],
+   [
+    "Lambda calculus|λ-calculus|lambda-calculus|λ calculus|untyped lambda calculus",
+    1
+   ],
+   [
+    "Simply typed lambda calculus|STLC|simply typed λ-calculus|simple type theory",
+    3
+   ],
+   [
+    "System F|Polymorphic lambda calculus|second-order lambda calculus|Girard–Reynolds System F",
+    3
+   ],
+   [
+    "System F-omega|System Fω|System F omega|Fω",
+    4
+   ],
+   [
+    "Lambda cube|λ-cube",
+    4
+   ],
+   [
+    "Calculus of constructions|CoC|Coquand–Huet calculus of constructions",
+    4
+   ],
+   [
+    "Calculus of inductive constructions|CIC",
+    4
+   ],
+   [
+    "Martin-Löf type theory|MLTT|intuitionistic type theory|Martin-Löf's type theory",
+    4
+   ],
+   [
+    "Gödel's System T|System T|Gödel System T",
+    4
+   ],
+   [
+    "λμ-calculus|lambda-mu calculus|lambda-mu",
+    5
+   ],
+   [
+    "λσ-calculus|lambda-sigma calculus|lambda sigma calculus",
+    5
+   ],
+   [
+    "Quantum lambda calculus|quantum λ-calculus",
+    5
+   ],
+   [
+    "Pi-calculus|π-calculus|pi calculus|picalc",
+    3
+   ],
+   [
+    "Join calculus|join-calculus",
+    4
+   ],
+   [
+    "Ambient calculus|ambient calculi",
+    5
+   ],
+   [
+    "Spi calculus|spi-calculus",
+    5
+   ],
+   [
+    "Rho-calculus|ρ-calculus|rho calculus",
+    5
+   ],
+   [
+    "Fusion calculus|fusion calculi",
+    5
+   ],
+   [
+    "Calculus of communicating systems|CCS|Milner's CCS",
+    3
+   ],
+   [
+    "Communicating sequential processes|CSP|Hoare's CSP",
+    3
+   ],
+   [
+    "Process calculus|process algebra|process calculi",
+    3
+   ],
+   [
+    "Bigraphs|bigraphical reactive systems|bigraph",
+    5
+   ],
+   [
+    "Actor model|actors model|Hewitt actor model|actor model of computation",
+    2
+   ],
+   [
+    "Petri net|Petri nets|place/transition net|P/T net|Petri-net",
+    3
+   ],
+   [
+    "Colored Petri net|coloured Petri net|CPN",
+    4
+   ],
+   [
+    "Vector addition system with states|VASS|vector addition system|VAS",
+    5
+   ],
+   [
+    "Dataflow model|dataflow computation|dataflow architecture",
+    4
+   ],
+   [
+    "Kahn process network|KPN|Kahn networks",
+    5
+   ],
+   [
+    "Synchronous dataflow|SDF|synchronous data flow",
+    5
+   ],
+   [
+    "Interaction nets|interaction net",
+    5
+   ],
+   [
+    "Chemical abstract machine|CHAM",
+    5
+   ],
+   [
+    "Gamma formalism|Gamma model|Gamma calculus",
+    5
+   ],
+   [
+    "Cellular automaton|cellular automata|CA",
+    2
+   ],
+   [
+    "Game of Life|Conway's Game of Life|Life|Life cellular automaton",
+    2
+   ],
+   [
+    "Rule 110|Rule 110 cellular automaton|Rule 110 automaton",
+    4
+   ],
+   [
+    "Langton's ant|Langton's Ant|Langton ant",
+    4
+   ],
+   [
+    "Turmite|Langton's turmite|turmites",
+    5
+   ],
+   [
+    "Wang tiles|Wang tiling|Wang tile system|Wang tiling model",
+    4
+   ],
+   [
+    "Tile assembly model|abstract tile assembly model|aTAM|TAM",
+    4
+   ],
+   [
+    "Quantum cellular automaton|QCA|quantum cellular automata",
+    4
+   ],
+   [
+    "Boolean circuit|circuit model|Boolean circuits|combinational circuit",
+    2
+   ],
+   [
+    "Circuit family|uniform circuit family|non-uniform circuit family",
+    4
+   ],
+   [
+    "Threshold circuit|threshold circuits|threshold gate circuit",
+    4
+   ],
+   [
+    "Boolean formula|formula model|Boolean formulas|propositional formula",
+    4
+   ],
+   [
+    "Branching program|BP|branching programs",
+    3
+   ],
+   [
+    "Binary decision diagram|BDD|binary decision diagrams",
+    3
+   ],
+   [
+    "Ordered binary decision diagram|OBDD|ordered BDD",
+    4
+   ],
+   [
+    "Read-once branching program|read-once BP|read-once branching programs",
+    5
+   ],
+   [
+    "Decision tree|decision trees|decision tree model",
+    3
+   ],
+   [
+    "Algebraic decision tree|algebraic decision trees",
+    5
+   ],
+   [
+    "Arithmetic circuit|algebraic circuit|arithmetic circuits",
+    4
+   ],
+   [
+    "Straight-line program|SLP|straight-line programs",
+    5
+   ],
+   [
+    "Sorting network|comparator network|comparison network|sorting networks",
+    4
+   ],
+   [
+    "Switching network|switching networks",
+    5
+   ],
+   [
+    "Systolic array|systolic arrays|systolic architecture",
+    4
+   ],
+   [
+    "Sequential transducer|finite-state transducer|FST|transducer",
+    3
+   ],
+   [
+    "Pushdown transducer|pushdown transducers",
+    4
+   ],
+   [
+    "Mealy machine|Mealy automaton",
+    3
+   ],
+   [
+    "Moore machine|Moore automaton",
+    3
+   ],
+   [
+    "Büchi automaton|Buchi automaton|Büchi automata",
+    4
+   ],
+   [
+    "Muller automaton|Muller automata",
+    5
+   ],
+   [
+    "Rabin automaton|Rabin automata|Rabin–Scott automaton",
+    5
+   ],
+   [
+    "Parity automaton|parity automata",
+    5
+   ],
+   [
+    "Timed automaton|timed automata|timed-automaton",
+    4
+   ],
+   [
+    "Hybrid automaton|hybrid automata",
+    4
+   ],
+   [
+    "Tree automaton|tree automata|tree automaton model",
+    4
+   ],
+   [
+    "Nested word automaton|nested word automata|NWA",
+    5
+   ],
+   [
+    "Tree-walking automaton|tree walking automata|TWA",
+    5
+   ],
+   [
+    "Register automaton|register automata",
+    5
+   ],
+   [
+    "Automaton|automata|automaton",
+    2
+   ],
+   [
+    "Regular expression|regular expressions|regex model",
+    2
+   ],
+   [
+    "Context-free grammar|CFG|context-free grammars",
+    2
+   ],
+   [
+    "L-system|Lindenmayer system|L-systems",
+    4
+   ],
+   [
+    "Cellular neural network|cellular neural networks",
+    4
+   ],
+   [
+    "Quantum computer|quantum computing model|quantum computation",
+    1
+   ],
+   [
+    "Quantum circuit|quantum circuit model|quantum gate model|gate model",
+    2
+   ],
+   [
+    "Measurement-based quantum computation|MBQC|one-way quantum computer|cluster state model",
+    4
+   ],
+   [
+    "Adiabatic quantum computation|AQC|adiabatic quantum computer",
+    3
+   ],
+   [
+    "Quantum annealing|quantum annealer|quantum annealing model",
+    3
+   ],
+   [
+    "Topological quantum computation|TQC|topological quantum computer",
+    4
+   ],
+   [
+    "Continuous-variable quantum computation|CV quantum computing|continuous-variable quantum computing",
+    5
+   ],
+   [
+    "Quantum walk|discrete-time quantum walk|continuous-time quantum walk|quantum random walk",
+    4
+   ],
+   [
+    "Quantum finite automaton|QFA|measure-once quantum finite automaton|measure-many quantum finite automaton",
+    5
+   ],
+   [
+    "Boson sampling|boson sampling model",
+    4
+   ],
+   [
+    "IQP circuit|instantaneous quantum polynomial circuit|IQP",
+    5
+   ],
+   [
+    "DQC1 model|deterministic quantum computation with one clean qubit|one clean qubit model",
+    5
+   ],
+   [
+    "Matchgate circuit|matchgates|matchgate computation",
+    5
+   ],
+   [
+    "Clifford circuit|Clifford circuits|stabilizer circuit",
+    4
+   ],
+   [
+    "Quantum query model|quantum decision tree|quantum query complexity model",
+    4
+   ],
+   [
+    "Reversible circuit|reversible computing|reversible logic gates",
+    4
+   ],
+   [
+    "Billiard-ball computer|billiard ball model|billiard-ball model|BBM",
+    4
+   ],
+   [
+    "Chemical reaction network|CRN|chemical reaction networks",
+    4
+   ],
+   [
+    "DNA computing|DNA computer|DNA computation|molecular computing",
+    3
+   ],
+   [
+    "Membrane computing|P systems|P system|membrane systems",
+    4
+   ],
+   [
+    "Spiking neural P system|SN P system|spiking neural P systems",
+    5
+   ],
+   [
+    "Spiking neural network|SNN|spiking neuron model",
+    3
+   ],
+   [
+    "Boolean network|Boolean networks|Kauffman network",
+    4
+   ],
+   [
+    "Random Boolean network|RBN|random Boolean networks",
+    4
+   ],
+   [
+    "Hopfield network|Hopfield model|Hopfield neural network",
+    3
+   ],
+   [
+    "Perceptron|perceptron model|single-layer perceptron",
+    3
+   ],
+   [
+    "Neural Turing machine|neural Turing machines|Neural Turing Machine",
+    3
+   ],
+   [
+    "Differentiable neural computer|DNC",
+    4
+   ],
+   [
+    "Liquid state machine|LSM",
+    5
+   ],
+   [
+    "Echo state network|ESN|echo state networks",
+    5
+   ],
+   [
+    "Reservoir computing|reservoir computer",
+    4
+   ],
+   [
+    "Hyperdimensional computing|vector symbolic architecture|VSA",
+    4
+   ],
+   [
+    "Analog computer|analog computing|analogue computer",
+    2
+   ],
+   [
+    "General-purpose analog computer|GPAC|Shannon's GPAC",
+    5
+   ],
+   [
+    "Analog recurrent neural network|analog neural network",
+    5
+   ],
+   [
+    "Hypercomputer|hypercomputation|hypercomputing",
+    4
+   ],
+   [
+    "Supertask machine|supertask",
+    5
+   ],
+   [
+    "Malament–Hogarth spacetime|Malament-Hogarth spacetime|MH spacetime",
+    5
+   ],
+   [
+    "Random oracle model|random oracle",
+    3
+   ],
+   [
+    "Generic group model|generic group",
+    4
+   ],
+   [
+    "Ising machine|coherent Ising machine|CIM",
+    4
+   ],
+   [
+    "Optical computing|optical computer|photonic computer",
+    3
+   ],
+   [
+    "Neuromorphic computing|neuromorphic computer",
+    3
+   ],
+   [
+    "Recursive function|μ-recursive function|general recursive function|partial recursive function|Kleene's recursive functions",
+    3
+   ],
+   [
+    "Primitive recursive functions|primitive recursion",
+    4
+   ],
+   [
+    "Herbrand–Gödel computability|Herbrand-Gödel recursion",
+    5
+   ],
+   [
+    "Fractran|FRACTRAN",
+    4
+   ],
+   [
+    "Abstract state machine|ASM|Gurevich's abstract state machines",
+    4
+   ],
+   [
+    "Evolving algebra|evolving algebras",
+    5
+   ],
+   [
+    "Arthur–Merlin protocol|Arthur-Merlin|AM protocol",
+    4
+   ],
+   [
+    "Interactive proof system|interactive proof",
+    3
+   ],
+   [
+    "Probabilistically checkable proof|PCP|PCP model",
+    4
+   ],
+   [
+    "Geometry of interaction|GoI|Girard's geometry of interaction",
+    5
+   ],
+   [
+    "Proof net|proof nets",
+    5
+   ],
+   [
+    "Logic programming|logic programming model|Horn clause logic",
+    3
+   ],
+   [
+    "Bulk synchronous parallel|BSP model|BSP",
+    4
+   ],
+   [
+    "LogP model|LogP",
+    4
+   ],
+   [
+    "Massively parallel computation|MPC model",
+    4
+   ],
+   [
+    "External memory model|I/O model|external memory machine",
+    4
+   ],
+   [
+    "Cache-oblivious model|ideal cache model",
+    5
+   ],
+   [
+    "Work-depth model|work–depth model|work and span model",
+    4
+   ],
+   [
+    "Fork-join model|fork–join model",
+    4
+   ],
+   [
+    "Congested clique model|congested clique",
+    5
+   ],
+   [
+    "LOCAL model|LOCAL model of distributed computation",
+    4
+   ],
+   [
+    "CONGEST model|CONGEST",
+    4
+   ],
+   [
+    "Shared-memory model|asynchronous shared memory model",
+    3
+   ],
+   [
+    "Message-passing model|message passing model",
+    3
+   ],
+   [
+    "Streaming model|data stream model|streaming algorithm model",
+    4
+   ],
+   [
+    "Communication complexity model|two-party communication model|communication model",
+    4
+   ],
+   [
+    "Query complexity model|query model",
+    4
+   ],
+   [
+    "Property testing|property testing model",
+    4
+   ],
+   [
+    "PAC learning model|PAC model|probably approximately correct learning|PAC learning",
+    3
+   ],
+   [
+    "Mistake-bound model|mistake bound model|online learning model",
+    5
+   ],
+   [
+    "Online algorithm|online model",
+    4
+   ],
+   [
+    "Two-dimensional Turing machine|2D Turing machine|two-dimensional automaton",
+    5
+   ],
+   [
+    "Blum complexity model|Blum axioms|Blum's abstract computational complexity",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a TCS conference",
+  "a": [
+   [
+    "STOC|Symposium on Theory of Computing|ACM STOC",
+    1
+   ],
+   [
+    "FOCS|Symposium on Foundations of Computer Science|IEEE FOCS|Annual Symposium on Foundations of Computer Science",
+    2
+   ],
+   [
+    "SODA|ACM-SIAM Symposium on Discrete Algorithms|Symposium on Discrete Algorithms",
+    2
+   ],
+   [
+    "ICALP|International Colloquium on Automata, Languages and Programming|International Colloquium on Automata Languages and Programming",
+    2
+   ],
+   [
+    "CCC|Computational Complexity Conference|IEEE Conference on Computational Complexity",
+    2
+   ],
+   [
+    "ESA|European Symposium on Algorithms",
+    3
+   ],
+   [
+    "ITCS|Innovations in Theoretical Computer Science|ITCS conference",
+    3
+   ],
+   [
+    "APPROX|International Workshop on Approximation Algorithms for Combinatorial Optimization Problems",
+    4
+   ],
+   [
+    "RANDOM|International Workshop on Randomization and Computation|RANDOM workshop",
+    4
+   ],
+   [
+    "COLT|Conference on Learning Theory",
+    3
+   ],
+   [
+    "LICS|Logic in Computer Science|Symposium on Logic in Computer Science",
+    3
+   ],
+   [
+    "CAV|Computer Aided Verification|International Conference on Computer Aided Verification",
+    3
+   ],
+   [
+    "MFCS|Mathematical Foundations of Computer Science|International Symposium on Mathematical Foundations of Computer Science",
+    3
+   ],
+   [
+    "STACS|Symposium on Theoretical Aspects of Computer Science|Theoretical Aspects of Computer Science",
+    3
+   ],
+   [
+    "FSTTCS|Foundations of Software Technology and Theoretical Computer Science|FST&TCS",
+    4
+   ],
+   [
+    "CSR|Computer Science Symposium in Russia|International Computer Science Symposium in Russia",
+    4
+   ],
+   [
+    "FCT|Fundamentals of Computation Theory|International Symposium on Fundamentals of Computation Theory",
+    4
+   ],
+   [
+    "ISAAC|International Symposium on Algorithms and Computation",
+    4
+   ],
+   [
+    "SWAT|Scandinavian Symposium and Workshops on Algorithm Theory|Scandinavian Symposium on Algorithm Theory",
+    4
+   ],
+   [
+    "WADS|Workshop on Algorithms and Data Structures|Algorithms and Data Structures Symposium",
+    4
+   ],
+   [
+    "WAOA|Workshop on Approximation and Online Algorithms",
+    5
+   ],
+   [
+    "IPCO|Integer Programming and Combinatorial Optimization|Integer Programming and Combinatorial Optimization conference",
+    4
+   ],
+   [
+    "SPAA|Symposium on Parallelism in Algorithms and Architectures",
+    3
+   ],
+   [
+    "PODC|Principles of Distributed Computing|ACM Symposium on Principles of Distributed Computing",
+    3
+   ],
+   [
+    "DISC|International Symposium on Distributed Computing|Distributed Computing conference",
+    4
+   ],
+   [
+    "SIROCCO|Structural Information and Communication Complexity",
+    5
+   ],
+   [
+    "OPODIS|International Conference on Principles of Distributed Systems",
+    5
+   ],
+   [
+    "SSS|Stabilization, Safety, and Security of Distributed Systems",
+    5
+   ],
+   [
+    "PODS|Principles of Database Systems|Symposium on Principles of Database Systems",
+    3
+   ],
+   [
+    "ICDT|International Conference on Database Theory|Database Theory conference",
+    4
+   ],
+   [
+    "EC|ACM Conference on Economics and Computation|Economics and Computation",
+    3
+   ],
+   [
+    "WINE|Web and Internet Economics|Workshop on Internet and Network Economics",
+    4
+   ],
+   [
+    "SAGT|Symposium on Algorithmic Game Theory",
+    4
+   ],
+   [
+    "SAT|International Conference on Theory and Applications of Satisfiability Testing|Theory and Applications of Satisfiability Testing",
+    3
+   ],
+   [
+    "CP|International Conference on Principles and Practice of Constraint Programming|Constraint Programming conference",
+    4
+   ],
+   [
+    "CONCUR|International Conference on Concurrency Theory|Concurrency Theory conference",
+    3
+   ],
+   [
+    "FoSSaCS|Foundations of Software Science and Computation Structures",
+    4
+   ],
+   [
+    "TACAS|Tools and Algorithms for the Construction and Analysis of Systems",
+    3
+   ],
+   [
+    "ATVA|Automated Technology for Verification and Analysis",
+    5
+   ],
+   [
+    "FMCAD|Formal Methods in Computer-Aided Design",
+    4
+   ],
+   [
+    "FM|Formal Methods symposium|International Symposium on Formal Methods",
+    4
+   ],
+   [
+    "ESOP|European Symposium on Programming",
+    4
+   ],
+   [
+    "POPL|Principles of Programming Languages|ACM SIGPLAN-SIGACT POPL",
+    2
+   ],
+   [
+    "PLDI|Programming Language Design and Implementation",
+    3
+   ],
+   [
+    "ICFP|International Conference on Functional Programming",
+    3
+   ],
+   [
+    "MFPS|Mathematical Foundations of Programming Semantics",
+    4
+   ],
+   [
+    "CSL|Computer Science Logic|Conference on Computer Science Logic",
+    4
+   ],
+   [
+    "TLCA|Typed Lambda Calculi and Applications",
+    4
+   ],
+   [
+    "FSCD|Formal Structures for Computation and Deduction",
+    5
+   ],
+   [
+    "RTA|Rewriting Techniques and Applications|International Conference on Rewriting Techniques and Applications",
+    4
+   ],
+   [
+    "FroCoS|Frontiers of Combining Systems",
+    5
+   ],
+   [
+    "TABLEAUX|Automated Reasoning with Analytic Tableaux and Related Methods",
+    5
+   ],
+   [
+    "IJCAR|International Joint Conference on Automated Reasoning",
+    4
+   ],
+   [
+    "CADE|Conference on Automated Deduction|International Conference on Automated Deduction",
+    4
+   ],
+   [
+    "ITP|Interactive Theorem Proving|International Conference on Interactive Theorem Proving",
+    4
+   ],
+   [
+    "CPP|Certified Programs and Proofs",
+    5
+   ],
+   [
+    "TYPES|Types for Proofs and Programs|TYPES workshop",
+    5
+   ],
+   [
+    "ISSAC|International Symposium on Symbolic and Algebraic Computation",
+    4
+   ],
+   [
+    "ANTS|Algorithmic Number Theory Symposium",
+    4
+   ],
+   [
+    "SoCG|Symposium on Computational Geometry|Symposium on Computational Geometry (SoCG)",
+    4
+   ],
+   [
+    "GD|Graph Drawing|International Symposium on Graph Drawing",
+    4
+   ],
+   [
+    "CCCG|Canadian Conference on Computational Geometry",
+    5
+   ],
+   [
+    "EuroCG|European Workshop on Computational Geometry",
+    5
+   ],
+   [
+    "ALENEX|Algorithm Engineering and Experiments|Workshop on Algorithm Engineering and Experiments",
+    4
+   ],
+   [
+    "SEA|Symposium on Experimental Algorithms|International Symposium on Experimental Algorithms",
+    4
+   ],
+   [
+    "DCC|Data Compression Conference",
+    4
+   ],
+   [
+    "CPM|Combinatorial Pattern Matching|Symposium on Combinatorial Pattern Matching",
+    4
+   ],
+   [
+    "SPIRE|String Processing and Information Retrieval",
+    5
+   ],
+   [
+    "IPEC|IWPEC|Parameterized and Exact Computation|International Symposium on Parameterized and Exact Computation",
+    4
+   ],
+   [
+    "COCOON|Computing and Combinatorics Conference|International Computing and Combinatorics Conference",
+    4
+   ],
+   [
+    "COCOA|Combinatorial Optimization and Applications",
+    5
+   ],
+   [
+    "IWOCA|International Workshop on Combinatorial Algorithms",
+    5
+   ],
+   [
+    "ALT|Algorithmic Learning Theory|International Conference on Algorithmic Learning Theory",
+    4
+   ],
+   [
+    "FUN|Fun with Algorithms|International Conference on Fun with Algorithms",
+    5
+   ],
+   [
+    "CIAC|Italian Conference on Algorithms and Complexity|Conference on Algorithms and Complexity",
+    5
+   ],
+   [
+    "LATIN|LATIN Symposium|Latin American Theoretical Informatics Symposium",
+    4
+   ],
+   [
+    "LATA|Language and Automata Theory and Applications",
+    5
+   ],
+   [
+    "DLT|Developments in Language Theory",
+    4
+   ],
+   [
+    "CIAA|Conference on Implementation and Application of Automata",
+    5
+   ],
+   [
+    "WORDS|International Conference on Words",
+    5
+   ],
+   [
+    "UCNC|Unconventional Computation and Natural Computation|Unconventional Computation and Natural Computation conference",
+    5
+   ],
+   [
+    "CiE|Computability in Europe|Computability in Europe conference",
+    4
+   ],
+   [
+    "TAMC|Theory and Applications of Models of Computation",
+    4
+   ],
+   [
+    "ICTAC|International Colloquium on Theoretical Aspects of Computing",
+    4
+   ],
+   [
+    "SOFSEM|Conference on Current Trends in Theory and Practice of Computer Science",
+    4
+   ],
+   [
+    "IFIP TCS|IFIP International Conference on Theoretical Computer Science",
+    5
+   ],
+   [
+    "FORTE|Formal Techniques for Distributed Objects, Components and Systems",
+    5
+   ],
+   [
+    "QIP|Quantum Information Processing|Workshop on Quantum Information Processing",
+    4
+   ],
+   [
+    "TQC|Theory of Quantum Computation, Communication and Cryptography|Conference on the Theory of Quantum Computation, Communication and Cryptography",
+    4
+   ],
+   [
+    "TCC|Theory of Cryptography Conference|Theory of Cryptography",
+    4
+   ],
+   [
+    "CRYPTO|Crypto|International Cryptology Conference",
+    3
+   ],
+   [
+    "EUROCRYPT|Eurocrypt|Annual International Conference on the Theory and Applications of Cryptographic Techniques",
+    3
+   ],
+   [
+    "ASIACRYPT|Asiacrypt",
+    4
+   ],
+   [
+    "PKC|Public-Key Cryptography|International Conference on Practice and Theory of Public-Key Cryptography",
+    4
+   ],
+   [
+    "FSE|Fast Software Encryption",
+    5
+   ],
+   [
+    "PPoPP|Principles and Practice of Parallel Programming",
+    4
+   ],
+   [
+    "HSCC|Hybrid Systems: Computation and Control",
+    4
+   ],
+   [
+    "SIAM DM|SIAM Conference on Discrete Mathematics",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a package manager",
+  "a": [
+   [
+    "npm|Node Package Manager|node package manager",
+    1
+   ],
+   [
+    "Yarn|yarn package manager|Yarn Classic",
+    2
+   ],
+   [
+    "pnpm|performant npm|pnpm package manager",
+    2
+   ],
+   [
+    "Bun|bun package manager|bun install",
+    3
+   ],
+   [
+    "Bower|bower package manager",
+    3
+   ],
+   [
+    "JSPM|JavaScript Package Manager|jspm",
+    5
+   ],
+   [
+    "Corepack|node corepack",
+    5
+   ],
+   [
+    "pip|Pip Installs Packages|pip package installer",
+    1
+   ],
+   [
+    "conda|Anaconda package manager|Conda",
+    1
+   ],
+   [
+    "Miniconda|conda-forge installer",
+    4
+   ],
+   [
+    "mamba|mamba package manager|micromamba",
+    3
+   ],
+   [
+    "Poetry|python-poetry",
+    2
+   ],
+   [
+    "Pipenv|pipenv",
+    3
+   ],
+   [
+    "PDM|Python Development Master",
+    4
+   ],
+   [
+    "Hatch|hatch python",
+    4
+   ],
+   [
+    "uv|Astral uv|uv package manager",
+    2
+   ],
+   [
+    "pipx|pip install isolated",
+    3
+   ],
+   [
+    "Pixi|pixi package manager",
+    4
+   ],
+   [
+    "easy_install|Easy Install|setuptools",
+    4
+   ],
+   [
+    "Rye|rye python",
+    5
+   ],
+   [
+    "RubyGems|rubygems|gem|Gem",
+    1
+   ],
+   [
+    "Bundler|bundle|bundler gem",
+    2
+   ],
+   [
+    "Cargo|Cargo package manager|crates.io",
+    1
+   ],
+   [
+    "rustup|rustup toolchain manager",
+    4
+   ],
+   [
+    "Go modules|go mod|go get|Go package manager",
+    2
+   ],
+   [
+    "dep|Go dep",
+    5
+   ],
+   [
+    "Glide|glide Go package manager",
+    5
+   ],
+   [
+    "Composer|PHP Composer|composer",
+    1
+   ],
+   [
+    "PEAR|PHP Extension and Application Repository",
+    4
+   ],
+   [
+    "Maven|Apache Maven|mvn",
+    1
+   ],
+   [
+    "Gradle|Gradle build tool",
+    2
+   ],
+   [
+    "Apache Ivy|Ivy|ivy dependency manager",
+    4
+   ],
+   [
+    "Leiningen|lein|Clojure Leiningen",
+    4
+   ],
+   [
+    "sbt|Scala Build Tool|simple build tool",
+    3
+   ],
+   [
+    "Coursier|cs Scala launcher",
+    4
+   ],
+   [
+    "Mix|Elixir Mix|mix build tool",
+    3
+   ],
+   [
+    "Hex|hex.pm|Hex package manager",
+    4
+   ],
+   [
+    "rebar3|rebar|Erlang rebar",
+    4
+   ],
+   [
+    "Cabal|Common Architecture for Building Applications and Libraries|cabal-install",
+    3
+   ],
+   [
+    "Haskell Stack|stack tool",
+    4
+   ],
+   [
+    "opam|OCaml Package Manager|opam package manager",
+    3
+   ],
+   [
+    "Nix|Nix package manager|nix-env",
+    2
+   ],
+   [
+    "Guix|GNU Guix|guix package manager",
+    3
+   ],
+   [
+    "Spack|spack HPC package manager",
+    4
+   ],
+   [
+    "EasyBuild|eb easybuild",
+    4
+   ],
+   [
+    "Conan|Conan C++ package manager|conan",
+    3
+   ],
+   [
+    "vcpkg|Microsoft vcpkg",
+    3
+   ],
+   [
+    "CPM.cmake|CPM package manager",
+    5
+   ],
+   [
+    "clib|C package manager",
+    5
+   ],
+   [
+    "Homebrew|brew|Homebrew package manager",
+    1
+   ],
+   [
+    "Linuxbrew|linuxbrew",
+    4
+   ],
+   [
+    "MacPorts|Macports|port command",
+    3
+   ],
+   [
+    "Fink|Fink package manager",
+    5
+   ],
+   [
+    "Cask|Homebrew Cask|brew cask",
+    3
+   ],
+   [
+    "apt|APT|Advanced Package Tool|apt-get",
+    1
+   ],
+   [
+    "aptitude|aptitude package manager",
+    3
+   ],
+   [
+    "dpkg|Debian package manager|dpkg tool",
+    3
+   ],
+   [
+    "dnf|DNF|Dandified YUM",
+    2
+   ],
+   [
+    "yum|Yellowdog Updater Modified|YUM",
+    2
+   ],
+   [
+    "rpm|RPM|RPM Package Manager|Red Hat Package Manager",
+    2
+   ],
+   [
+    "zypper|ZYpp|openSUSE zypper",
+    3
+   ],
+   [
+    "pacman|Arch Linux pacman",
+    2
+   ],
+   [
+    "yay|yay AUR helper|AUR helper",
+    4
+   ],
+   [
+    "paru|paru AUR helper",
+    5
+   ],
+   [
+    "Portage|emerge|Gentoo Portage",
+    3
+   ],
+   [
+    "apk|Alpine Package Keeper|apk-tools",
+    3
+   ],
+   [
+    "xbps|X Binary Package System|xbps-install",
+    5
+   ],
+   [
+    "pkgtool|slackpkg|Slackware package manager",
+    5
+   ],
+   [
+    "pkgin|pkgin NetBSD",
+    5
+   ],
+   [
+    "pkgsrc|NetBSD pkgsrc",
+    4
+   ],
+   [
+    "pkg_add|OpenBSD pkg_add|OpenBSD package tool",
+    4
+   ],
+   [
+    "FreeBSD pkg|pkg(8)|FreeBSD package manager",
+    3
+   ],
+   [
+    "FreeBSD Ports|ports collection|FreeBSD ports",
+    3
+   ],
+   [
+    "Solaris pkg|Image Packaging System|IPS|pkg(1)",
+    4
+   ],
+   [
+    "Chocolatey|choco|Chocolatey package manager",
+    2
+   ],
+   [
+    "Scoop|scoop Windows|Scoop package manager",
+    3
+   ],
+   [
+    "WinGet|winget|Windows Package Manager",
+    2
+   ],
+   [
+    "NuGet|nuget|NuGet package manager",
+    1
+   ],
+   [
+    "Paket|Paket package manager",
+    4
+   ],
+   [
+    "Snap|snapd|Snap package system",
+    3
+   ],
+   [
+    "Flatpak|flatpak",
+    3
+   ],
+   [
+    "Cygwin setup|Cygwin installer|setup.exe",
+    5
+   ],
+   [
+    "Julia Pkg|Pkg.jl|Julia package manager",
+    3
+   ],
+   [
+    "renv|R environment manager|renv R package",
+    4
+   ],
+   [
+    "LuaRocks|luarocks|Lua Rocks",
+    3
+   ],
+   [
+    "CPAN|cpan|Comprehensive Perl Archive Network",
+    2
+   ],
+   [
+    "cpanm|cpanminus|App::cpanminus",
+    4
+   ],
+   [
+    "PPM|ActivePerl Package Manager|ppm",
+    4
+   ],
+   [
+    "zef|Raku zef|zef Raku package manager",
+    5
+   ],
+   [
+    "dub|DUB|dub D package manager",
+    4
+   ],
+   [
+    "Nimble|nimble Nim package manager",
+    4
+   ],
+   [
+    "Shards|Crystal Shards|shards Crystal",
+    4
+   ],
+   [
+    "pub|Dart pub|pub.dev",
+    3
+   ],
+   [
+    "SwiftPM|Swift Package Manager|SPM",
+    2
+   ],
+   [
+    "CocoaPods|Cocoapods|pod",
+    2
+   ],
+   [
+    "Carthage|Carthage Swift",
+    3
+   ],
+   [
+    "Mint|Swift Mint",
+    5
+   ],
+   [
+    "Quicklisp|quicklisp|Common Lisp Quicklisp",
+    3
+   ],
+   [
+    "Roswell|ros Common Lisp",
+    5
+   ],
+   [
+    "Metacello|Metacello Smalltalk",
+    5
+   ],
+   [
+    "teapot|Tcl Teapot|TclTeapot",
+    5
+   ],
+   [
+    "raco pkg|raco|Racket package manager",
+    4
+   ],
+   [
+    "Alire|Alire Ada package manager|alr",
+    4
+   ],
+   [
+    "fpm|Fortran Package Manager|fpm Fortran",
+    4
+   ],
+   [
+    "haxelib|Haxe package manager",
+    4
+   ],
+   [
+    "Elm package manager|elm package|Elm",
+    4
+   ],
+   [
+    "Spago|spago PureScript package manager|PureScript Spago",
+    4
+   ],
+   [
+    "Lake|Lean Lake|lake Lean package manager",
+    3
+   ],
+   [
+    "Pack|pack Idris|Idris package manager",
+    5
+   ],
+   [
+    "vpm|V package manager|v package manager",
+    5
+   ],
+   [
+    "wapm|WebAssembly Package Manager",
+    4
+   ],
+   [
+    "Grape|Groovy Grape|Grape Groovy",
+    5
+   ],
+   [
+    "Ansible Galaxy|ansible-galaxy",
+    4
+   ],
+   [
+    "Berkshelf|Berkshelf Chef",
+    4
+   ],
+   [
+    "Helm|Kubernetes package manager|helm chart manager",
+    2
+   ],
+   [
+    "Krew|kubectl plugin manager|krew kubectl",
+    4
+   ],
+   [
+    "Jsonnet bundler|jb|jsonnet-bundler",
+    5
+   ],
+   [
+    "Bazel module|bzlmod|Bazel modules",
+    4
+   ],
+   [
+    "PlatformIO|PIO|PlatformIO package manager",
+    3
+   ],
+   [
+    "Arduino Library Manager|Arduino CLI library manager",
+    3
+   ],
+   [
+    "sdkmanager|Android SDK Manager|Android sdkmanager",
+    4
+   ],
+   [
+    "Unity Package Manager|UPM|Unity PM",
+    4
+   ],
+   [
+    "vim-plug|Vim-Plug|plug.vim",
+    3
+   ],
+   [
+    "Vundle|Vundle.vim|Vundle vim",
+    4
+   ],
+   [
+    "Pathogen|pathogen.vim",
+    5
+   ],
+   [
+    "packer.nvim|Packer nvim|packer",
+    3
+   ],
+   [
+    "lazy.nvim|Lazy.nvim|lazy nvim",
+    3
+   ],
+   [
+    "Emacs package.el|package.el|MELPA|ELPA",
+    4
+   ],
+   [
+    "zplug|Zplug zsh|zplug zsh plugin manager",
+    4
+   ],
+   [
+    "Antigen|antigen zsh",
+    5
+   ],
+   [
+    "zinit|zinit zsh",
+    4
+   ],
+   [
+    "component|Component package manager|component.json",
+    5
+   ],
+   [
+    "SWI-Prolog pack|pack.pl|SWI pack",
+    5
+   ],
+   [
+    "CRAN package manager|install.packages|R install.packages",
+    3
+   ],
+   [
+    "Pkgr|pkgr R package manager",
+    5
+   ],
+   [
+    "ESP-IDF component manager|IDF Component Manager",
+    5
+   ],
+   [
+    "xmake repo|xrepo|xmake package manager",
+    5
+   ],
+   [
+    "pyenv|pyenv manager",
+    5
+   ],
+   [
+    "pip-tools|pip-compile",
+    4
+   ],
+   [
+    "Flit|flit python packaging",
+    4
+   ],
+   [
+    "Ender.js|Ender",
+    5
+   ],
+   [
+    "binstall|cargo-binstall",
+    5
+   ],
+   [
+    "Eopkg|Solus package manager",
+    4
+   ],
+   [
+    "PiSi|Pisi package manager",
+    5
+   ],
+   [
+    "urpmi|Mandriva urpmi|DrakRPM",
+    4
+   ],
+   [
+    "Conary|Conary package manager",
+    5
+   ],
+   [
+    "swupd|Clear Linux swupd|software update tool",
+    5
+   ],
+   [
+    "installpkg|Slackware installpkg",
+    5
+   ],
+   [
+    "Entropy|Sabayon Entropy",
+    5
+   ],
+   [
+    "pkgman|HaikuPorts|Haiku package manager",
+    4
+   ],
+   [
+    "Pacstall|Pacstall Ubuntu package manager",
+    5
+   ],
+   [
+    "KISS package manager|kiss linux pkg",
+    5
+   ],
+   [
+    "prt-get|CRUX prt-get",
+    5
+   ],
+   [
+    "Buckaroo|buckaroo C++ package manager",
+    5
+   ],
+   [
+    "cget|cget C++ package manager",
+    5
+   ],
+   [
+    "Meson WrapDB|Meson wrap|meson wrap",
+    4
+   ],
+   [
+    "Zig package manager|zig fetch",
+    4
+   ],
+   [
+    "erlang.mk|erlang.mk package manager",
+    5
+   ],
+   [
+    "Pony stable|stable package manager Pony",
+    5
+   ],
+   [
+    "puppet module|Puppet module tool|puppet module install",
+    5
+   ],
+   [
+    "Swiftly|swiftly toolchain manager",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a network or distributed protocol",
+  "a": [
+   [
+    "TCP|Transmission Control Protocol",
+    1
+   ],
+   [
+    "UDP|User Datagram Protocol",
+    1
+   ],
+   [
+    "Internet Protocol|IP|IP protocol",
+    1
+   ],
+   [
+    "IPv4|Internet Protocol version 4",
+    1
+   ],
+   [
+    "IPv6|Internet Protocol version 6",
+    1
+   ],
+   [
+    "ICMP|Internet Control Message Protocol",
+    2
+   ],
+   [
+    "ICMPv6|Internet Control Message Protocol version 6",
+    4
+   ],
+   [
+    "IGMP|Internet Group Management Protocol",
+    3
+   ],
+   [
+    "ARP|Address Resolution Protocol",
+    2
+   ],
+   [
+    "RARP|Reverse Address Resolution Protocol",
+    4
+   ],
+   [
+    "NDP|Neighbor Discovery Protocol|Neighbour Discovery Protocol",
+    3
+   ],
+   [
+    "DHCP|Dynamic Host Configuration Protocol",
+    1
+   ],
+   [
+    "BOOTP|Bootstrap Protocol",
+    3
+   ],
+   [
+    "PXE|Preboot Execution Environment",
+    4
+   ],
+   [
+    "DNS|Domain Name System",
+    1
+   ],
+   [
+    "mDNS|Multicast DNS|Multicast Domain Name System",
+    3
+   ],
+   [
+    "LLMNR|Link-Local Multicast Name Resolution",
+    4
+   ],
+   [
+    "NetBIOS|NetBIOS over TCP/IP|NBT",
+    4
+   ],
+   [
+    "DNSSEC|DNS Security Extensions",
+    3
+   ],
+   [
+    "DNS over HTTPS|DoH",
+    3
+   ],
+   [
+    "DNS over TLS|DoT",
+    3
+   ],
+   [
+    "DNS over QUIC|DoQ",
+    5
+   ],
+   [
+    "HTTP|Hypertext Transfer Protocol",
+    1
+   ],
+   [
+    "HTTPS|HTTP Secure|Hypertext Transfer Protocol Secure",
+    1
+   ],
+   [
+    "HTTP/2|HTTP2",
+    2
+   ],
+   [
+    "HTTP/3|HTTP3",
+    3
+   ],
+   [
+    "QUIC|Quick UDP Internet Connections",
+    2
+   ],
+   [
+    "SPDY|SPDY protocol",
+    4
+   ],
+   [
+    "WebSocket|WebSocket protocol|WS",
+    2
+   ],
+   [
+    "WebRTC|Web Real-Time Communication",
+    2
+   ],
+   [
+    "FTP|File Transfer Protocol",
+    1
+   ],
+   [
+    "FTPS|FTP over SSL|FTP Secure",
+    4
+   ],
+   [
+    "SFTP|SSH File Transfer Protocol|Secure File Transfer Protocol",
+    2
+   ],
+   [
+    "TFTP|Trivial File Transfer Protocol",
+    3
+   ],
+   [
+    "SMTP|Simple Mail Transfer Protocol",
+    1
+   ],
+   [
+    "POP3|Post Office Protocol version 3|POP",
+    2
+   ],
+   [
+    "IMAP|Internet Message Access Protocol|IMAP4",
+    2
+   ],
+   [
+    "S/MIME|Secure/Multipurpose Internet Mail Extensions",
+    4
+   ],
+   [
+    "PGP|Pretty Good Privacy|OpenPGP",
+    3
+   ],
+   [
+    "Telnet|TELNET",
+    2
+   ],
+   [
+    "SSH|Secure Shell|SSH-2",
+    1
+   ],
+   [
+    "rlogin|remote login protocol",
+    5
+   ],
+   [
+    "rsh|remote shell|rshd",
+    5
+   ],
+   [
+    "NNTP|Network News Transfer Protocol",
+    4
+   ],
+   [
+    "Gopher|Gopher protocol",
+    4
+   ],
+   [
+    "Finger|Finger protocol|RFC 1288",
+    5
+   ],
+   [
+    "IRC|Internet Relay Chat",
+    2
+   ],
+   [
+    "XMPP|Extensible Messaging and Presence Protocol|Jabber",
+    3
+   ],
+   [
+    "SIP|Session Initiation Protocol",
+    3
+   ],
+   [
+    "RTP|Real-time Transport Protocol|Real-time Transport Protocol (RTP)",
+    3
+   ],
+   [
+    "RTCP|RTP Control Protocol",
+    4
+   ],
+   [
+    "SRTP|Secure Real-time Transport Protocol",
+    4
+   ],
+   [
+    "RTSP|Real Time Streaming Protocol",
+    3
+   ],
+   [
+    "H.323|ITU H.323",
+    4
+   ],
+   [
+    "ICE|Interactive Connectivity Establishment",
+    4
+   ],
+   [
+    "STUN|Session Traversal Utilities for NAT",
+    4
+   ],
+   [
+    "TURN|Traversal Using Relays around NAT",
+    4
+   ],
+   [
+    "DTLS|Datagram Transport Layer Security",
+    4
+   ],
+   [
+    "MQTT|Message Queuing Telemetry Transport",
+    2
+   ],
+   [
+    "MQTT-SN|MQTT for Sensor Networks",
+    5
+   ],
+   [
+    "CoAP|Constrained Application Protocol",
+    3
+   ],
+   [
+    "AMQP|Advanced Message Queuing Protocol",
+    3
+   ],
+   [
+    "STOMP|Simple Text Oriented Messaging Protocol",
+    4
+   ],
+   [
+    "ZeroMQ protocol|ZMTP|ZMQ protocol",
+    4
+   ],
+   [
+    "NATS protocol|NATS",
+    4
+   ],
+   [
+    "DDS|Data Distribution Service",
+    3
+   ],
+   [
+    "RTPS|Real-Time Publish-Subscribe",
+    5
+   ],
+   [
+    "SOAP|Simple Object Access Protocol",
+    3
+   ],
+   [
+    "XML-RPC|XML Remote Procedure Call",
+    4
+   ],
+   [
+    "JSON-RPC|JSON Remote Procedure Call",
+    4
+   ],
+   [
+    "gRPC|gRPC Remote Procedure Call|google RPC",
+    3
+   ],
+   [
+    "RPC|Remote Procedure Call|ONC RPC|Sun RPC",
+    3
+   ],
+   [
+    "XDR|External Data Representation",
+    5
+   ],
+   [
+    "CORBA|Common Object Request Broker Architecture",
+    4
+   ],
+   [
+    "IIOP|Internet Inter-ORB Protocol",
+    4
+   ],
+   [
+    "Java RMI|RMI|Java Remote Method Invocation",
+    4
+   ],
+   [
+    "DCOM|Distributed Component Object Model",
+    4
+   ],
+   [
+    "Apache Thrift|Thrift protocol",
+    4
+   ],
+   [
+    "NFS|Network File System",
+    2
+   ],
+   [
+    "SMB|Server Message Block|SMB protocol",
+    2
+   ],
+   [
+    "CIFS|Common Internet File System",
+    3
+   ],
+   [
+    "AFP|Apple Filing Protocol",
+    3
+   ],
+   [
+    "9P|Plan 9 protocol|9P2000",
+    4
+   ],
+   [
+    "WebDAV|Web Distributed Authoring and Versioning",
+    3
+   ],
+   [
+    "CalDAV|Calendar Extensions to WebDAV",
+    4
+   ],
+   [
+    "CardDAV|vCard Extensions to WebDAV",
+    4
+   ],
+   [
+    "iSCSI|Internet Small Computer Systems Interface",
+    3
+   ],
+   [
+    "FCoE|Fibre Channel over Ethernet",
+    4
+   ],
+   [
+    "Fibre Channel Protocol|FCP|Fibre Channel",
+    4
+   ],
+   [
+    "SNMP|Simple Network Management Protocol",
+    2
+   ],
+   [
+    "NTP|Network Time Protocol",
+    2
+   ],
+   [
+    "SNTP|Simple Network Time Protocol",
+    4
+   ],
+   [
+    "PTP|Precision Time Protocol|IEEE 1588",
+    3
+   ],
+   [
+    "RADIUS|Remote Authentication Dial-In User Service",
+    3
+   ],
+   [
+    "Diameter|Diameter protocol",
+    4
+   ],
+   [
+    "TACACS+|Terminal Access Controller Access-Control System Plus",
+    4
+   ],
+   [
+    "LDAP|Lightweight Directory Access Protocol",
+    2
+   ],
+   [
+    "Kerberos|Kerberos protocol",
+    2
+   ],
+   [
+    "OAuth|OAuth 2.0|OAuth protocol",
+    2
+   ],
+   [
+    "OpenID Connect|OIDC",
+    3
+   ],
+   [
+    "SAML|Security Assertion Markup Language",
+    3
+   ],
+   [
+    "EAP|Extensible Authentication Protocol",
+    3
+   ],
+   [
+    "PEAP|Protected EAP",
+    4
+   ],
+   [
+    "EAP-TLS|EAP Transport Layer Security",
+    4
+   ],
+   [
+    "CHAP|Challenge-Handshake Authentication Protocol",
+    4
+   ],
+   [
+    "PAP|Password Authentication Protocol",
+    4
+   ],
+   [
+    "SRP|Secure Remote Password protocol|Secure Remote Password",
+    4
+   ],
+   [
+    "802.1X|IEEE 802.1X",
+    3
+   ],
+   [
+    "TLS|Transport Layer Security|TLS 1.3|SSL/TLS",
+    1
+   ],
+   [
+    "SSL|Secure Sockets Layer|SSLv3",
+    2
+   ],
+   [
+    "IPsec|Internet Protocol Security",
+    2
+   ],
+   [
+    "IKE|Internet Key Exchange|IKEv2",
+    3
+   ],
+   [
+    "L2TP|Layer 2 Tunneling Protocol",
+    3
+   ],
+   [
+    "PPTP|Point-to-Point Tunneling Protocol",
+    3
+   ],
+   [
+    "OpenVPN protocol|OpenVPN",
+    4
+   ],
+   [
+    "WireGuard|WireGuard protocol",
+    3
+   ],
+   [
+    "PPP|Point-to-Point Protocol",
+    2
+   ],
+   [
+    "PPPoE|Point-to-Point Protocol over Ethernet",
+    3
+   ],
+   [
+    "SLIP|Serial Line Internet Protocol",
+    4
+   ],
+   [
+    "HDLC|High-Level Data Link Control",
+    3
+   ],
+   [
+    "Ethernet|IEEE 802.3|Ethernet protocol",
+    1
+   ],
+   [
+    "Wi-Fi|IEEE 802.11|802.11|WLAN",
+    1
+   ],
+   [
+    "Bluetooth|Bluetooth protocol stack",
+    1
+   ],
+   [
+    "Zigbee|ZigBee|IEEE 802.15.4",
+    3
+   ],
+   [
+    "Z-Wave|ZWave",
+    4
+   ],
+   [
+    "Thread|Thread networking protocol",
+    4
+   ],
+   [
+    "Matter|Matter smart home protocol",
+    4
+   ],
+   [
+    "6LoWPAN|IPv6 over Low-Power Wireless Personal Area Networks",
+    5
+   ],
+   [
+    "LoRaWAN|LoRa WAN",
+    4
+   ],
+   [
+    "NFC|Near Field Communication",
+    3
+   ],
+   [
+    "LTE|Long Term Evolution",
+    3
+   ],
+   [
+    "New Radio|5G NR|NR",
+    4
+   ],
+   [
+    "GTP|GPRS Tunneling Protocol",
+    4
+   ],
+   [
+    "SS7|Signaling System No. 7",
+    4
+   ],
+   [
+    "SMPP|Short Message Peer-to-Peer",
+    4
+   ],
+   [
+    "USSD|Unstructured Supplementary Service Data",
+    4
+   ],
+   [
+    "DOCSIS|Data Over Cable Service Interface Specification",
+    4
+   ],
+   [
+    "X.25|X25",
+    4
+   ],
+   [
+    "Frame Relay|frame relay protocol",
+    4
+   ],
+   [
+    "ATM|Asynchronous Transfer Mode",
+    3
+   ],
+   [
+    "SONET|Synchronous Optical Networking",
+    4
+   ],
+   [
+    "SDH|Synchronous Digital Hierarchy",
+    4
+   ],
+   [
+    "MPLS|Multiprotocol Label Switching",
+    3
+   ],
+   [
+    "OSPF|Open Shortest Path First",
+    3
+   ],
+   [
+    "RIP|Routing Information Protocol|RIPv2",
+    3
+   ],
+   [
+    "EIGRP|Enhanced Interior Gateway Routing Protocol",
+    4
+   ],
+   [
+    "IS-IS|Intermediate System to Intermediate System",
+    4
+   ],
+   [
+    "BGP|Border Gateway Protocol|BGP-4",
+    2
+   ],
+   [
+    "BGPsec|BGP security extensions",
+    5
+   ],
+   [
+    "RPKI|Resource Public Key Infrastructure",
+    4
+   ],
+   [
+    "EGP|Exterior Gateway Protocol",
+    5
+   ],
+   [
+    "IGRP|Interior Gateway Routing Protocol",
+    5
+   ],
+   [
+    "HSRP|Hot Standby Router Protocol",
+    4
+   ],
+   [
+    "VRRP|Virtual Router Redundancy Protocol",
+    4
+   ],
+   [
+    "STP|Spanning Tree Protocol|IEEE 802.1D",
+    3
+   ],
+   [
+    "RSTP|Rapid Spanning Tree Protocol|IEEE 802.1w",
+    4
+   ],
+   [
+    "LACP|Link Aggregation Control Protocol|IEEE 802.3ad",
+    4
+   ],
+   [
+    "LLDP|Link Layer Discovery Protocol",
+    4
+   ],
+   [
+    "CDP|Cisco Discovery Protocol",
+    4
+   ],
+   [
+    "IEEE 802.1Q|802.1Q|VLAN tagging",
+    3
+   ],
+   [
+    "VXLAN|Virtual Extensible LAN",
+    3
+   ],
+   [
+    "GRE|Generic Routing Encapsulation",
+    3
+   ],
+   [
+    "MPTCP|Multipath TCP|Multipath Transmission Control Protocol",
+    3
+   ],
+   [
+    "SCTP|Stream Control Transmission Protocol",
+    3
+   ],
+   [
+    "DCCP|Datagram Congestion Control Protocol",
+    4
+   ],
+   [
+    "RSVP|Resource Reservation Protocol",
+    4
+   ],
+   [
+    "PIM|Protocol Independent Multicast",
+    4
+   ],
+   [
+    "MSDP|Multicast Source Discovery Protocol",
+    5
+   ],
+   [
+    "TCP Fast Open|TFO",
+    4
+   ],
+   [
+    "BBR|Bottleneck Bandwidth and Round-trip propagation time",
+    4
+   ],
+   [
+    "CUBIC|CUBIC TCP",
+    4
+   ],
+   [
+    "TCP Reno|Reno",
+    5
+   ],
+   [
+    "TCP Vegas|Vegas",
+    5
+   ],
+   [
+    "Explicit Congestion Notification|ECN",
+    5
+   ],
+   [
+    "Go-Back-N|GBN protocol|Go-Back-N ARQ",
+    4
+   ],
+   [
+    "Selective Repeat|selective repeat ARQ|SR protocol",
+    4
+   ],
+   [
+    "Stop-and-wait ARQ|stop-and-wait protocol",
+    4
+   ],
+   [
+    "Sliding window protocol|sliding window",
+    4
+   ],
+   [
+    "Token ring|IEEE 802.5|token ring protocol",
+    4
+   ],
+   [
+    "Token bus|IEEE 802.4",
+    5
+   ],
+   [
+    "FDDI|Fiber Distributed Data Interface",
+    4
+   ],
+   [
+    "ALOHA|ALOHAnet|pure ALOHA|slotted ALOHA",
+    4
+   ],
+   [
+    "CSMA/CD|Carrier Sense Multiple Access with Collision Detection",
+    3
+   ],
+   [
+    "CSMA/CA|Carrier Sense Multiple Access with Collision Avoidance",
+    3
+   ],
+   [
+    "ATM Adaptation?|X",
+    5
+   ],
+   [
+    "Bisync|Binary Synchronous Communications|BSC protocol",
+    5
+   ],
+   [
+    "DDCMP|Digital Data Communications Message Protocol",
+    5
+   ],
+   [
+    "UUCP|Unix-to-Unix Copy Protocol",
+    4
+   ],
+   [
+    "XMODEM|XModem protocol",
+    4
+   ],
+   [
+    "YMODEM|Ymodem protocol",
+    5
+   ],
+   [
+    "ZMODEM|Zmodem protocol",
+    5
+   ],
+   [
+    "Kermit|Kermit protocol",
+    5
+   ],
+   [
+    "OBEX|Object Exchange protocol",
+    5
+   ],
+   [
+    "EDI|Electronic Data Interchange",
+    3
+   ],
+   [
+    "AS2|Applicability Statement 2",
+    4
+   ],
+   [
+    "UPnP|Universal Plug and Play",
+    3
+   ],
+   [
+    "SSDP|Simple Service Discovery Protocol",
+    4
+   ],
+   [
+    "Bonjour|mDNS-SD|Apple Bonjour",
+    3
+   ],
+   [
+    "Service Location Protocol|SLP",
+    4
+   ],
+   [
+    "WS-Discovery|WSD",
+    5
+   ],
+   [
+    "RDP|Remote Desktop Protocol",
+    2
+   ],
+   [
+    "VNC|Virtual Network Computing|RFB protocol|Remote Framebuffer",
+    3
+   ],
+   [
+    "X11 protocol|X Window System protocol|X11|X protocol",
+    3
+   ],
+   [
+    "Wayland protocol|Wayland",
+    3
+   ],
+   [
+    "SPICE|Simple Protocol for Independent Computing Environments",
+    5
+   ],
+   [
+    "Redis protocol|RESP|REdis Serialization Protocol",
+    3
+   ],
+   [
+    "Memcached protocol|memcache protocol",
+    3
+   ],
+   [
+    "Kafka protocol|Apache Kafka protocol",
+    3
+   ],
+   [
+    "PostgreSQL wire protocol|PostgreSQL frontend/backend protocol",
+    4
+   ],
+   [
+    "MySQL protocol|MySQL client/server protocol",
+    4
+   ],
+   [
+    "TDS|Tabular Data Stream|Tabular Data Stream protocol",
+    4
+   ],
+   [
+    "Syslog|syslog protocol|RFC 5424",
+    3
+   ],
+   [
+    "Matrix protocol|Matrix.org protocol|Matrix",
+    3
+   ],
+   [
+    "ActivityPub|ActivityPub protocol",
+    3
+   ],
+   [
+    "Nostr|Nostr protocol",
+    4
+   ],
+   [
+    "Gemini protocol|Gemini",
+    4
+   ],
+   [
+    "IPFS|InterPlanetary File System|IPFS protocol",
+    3
+   ],
+   [
+    "Git protocol|Git smart protocol|git:// protocol",
+    4
+   ],
+   [
+    "rsync protocol|rsync",
+    3
+   ],
+   [
+    "BitTorrent|BitTorrent protocol|BitTorrent P2P",
+    2
+   ],
+   [
+    "eDonkey|eD2k|eDonkey protocol",
+    5
+   ],
+   [
+    "Gnutella|Gnutella protocol",
+    4
+   ],
+   [
+    "Kademlia|Kademlia DHT|Kademlia protocol",
+    4
+   ],
+   [
+    "Chord|Chord DHT|Chord protocol",
+    4
+   ],
+   [
+    "Pastry|Pastry DHT|Pastry protocol",
+    5
+   ],
+   [
+    "Tapestry|Tapestry DHT",
+    5
+   ],
+   [
+    "Content-addressable network|CAN DHT",
+    5
+   ],
+   [
+    "Ethereum wire protocol|devp2p|DEVp2p",
+    4
+   ],
+   [
+    "Bitcoin protocol|Bitcoin P2P protocol",
+    3
+   ],
+   [
+    "Tor|The Onion Router|Tor protocol|onion routing",
+    2
+   ],
+   [
+    "I2P|Invisible Internet Project|I2P protocol",
+    4
+   ],
+   [
+    "Shadowsocks|Shadowsocks protocol",
+    4
+   ],
+   [
+    "VMess|V2Ray VMess",
+    5
+   ],
+   [
+    "Noise Protocol|Noise protocol framework|Noise",
+    4
+   ],
+   [
+    "Signal protocol|Double Ratchet|Signal Protocol",
+    3
+   ],
+   [
+    "OTR|Off-the-Record Messaging|OTR protocol",
+    4
+   ],
+   [
+    "Mix network|mixnet|Chaumian mix network",
+    4
+   ],
+   [
+    "DC-net|DC-nets|dining cryptographers protocol",
+    5
+   ],
+   [
+    "Oblivious transfer|OT protocol",
+    4
+   ],
+   [
+    "Garbled circuits|Yao's garbled circuits|garbled circuit protocol",
+    4
+   ],
+   [
+    "Diffie–Hellman key exchange|Diffie-Hellman|DH key exchange|Diffie-Hellman protocol",
+    2
+   ],
+   [
+    "Station-to-station protocol|STS protocol",
+    5
+   ],
+   [
+    "Needham–Schroeder protocol|Needham-Schroeder|NS protocol",
+    4
+   ],
+   [
+    "Otway–Rees protocol|Otway-Rees",
+    5
+   ],
+   [
+    "Yahalom protocol|Yahalom",
+    5
+   ],
+   [
+    "Dolev–Strong protocol|Dolev-Strong",
+    5
+   ],
+   [
+    "Gossip protocol|epidemic protocol|gossip-based protocol|gossip",
+    3
+   ],
+   [
+    "Raft|Raft consensus|Raft consensus algorithm",
+    2
+   ],
+   [
+    "Paxos|Paxos protocol|Lamport's Paxos|Paxos consensus",
+    2
+   ],
+   [
+    "Multi-Paxos|Multi-Paxos protocol",
+    3
+   ],
+   [
+    "Fast Paxos|Fast Paxos protocol",
+    5
+   ],
+   [
+    "Flexible Paxos|Flexible Paxos protocol",
+    5
+   ],
+   [
+    "EPaxos|Egalitarian Paxos",
+    5
+   ],
+   [
+    "Mencius|Mencius protocol",
+    5
+   ],
+   [
+    "Viewstamped Replication|VR protocol|viewstamped replication",
+    4
+   ],
+   [
+    "Zab|ZooKeeper Atomic Broadcast|ZAB protocol",
+    4
+   ],
+   [
+    "PBFT|Practical Byzantine Fault Tolerance",
+    3
+   ],
+   [
+    "Byzantine fault tolerance|BFT protocol|BFT",
+    3
+   ],
+   [
+    "Tendermint|Tendermint BFT",
+    4
+   ],
+   [
+    "HotStuff|HotStuff protocol",
+    4
+   ],
+   [
+    "Two-phase commit|2PC|two-phase commit protocol",
+    3
+   ],
+   [
+    "Three-phase commit|3PC",
+    4
+   ],
+   [
+    "Two-phase locking|2PL|two-phase locking protocol",
+    3
+   ],
+   [
+    "Chandy–Lamport snapshot|Chandy-Lamport algorithm|distributed snapshot algorithm",
+    4
+   ],
+   [
+    "Lamport clock|Lamport timestamps|Lamport logical clock",
+    4
+   ],
+   [
+    "Vector clock|vector clocks|vector clock algorithm",
+    4
+   ],
+   [
+    "Hybrid logical clock|HLC",
+    5
+   ],
+   [
+    "Ricart–Agrawala algorithm|Ricart-Agrawala|Ricart–Agrawala mutual exclusion",
+    5
+   ],
+   [
+    "Maekawa's algorithm|Maekawa algorithm",
+    5
+   ],
+   [
+    "Bully algorithm|bully election algorithm",
+    4
+   ],
+   [
+    "Chang-Roberts algorithm|Chang and Roberts election|ring election algorithm",
+    5
+   ],
+   [
+    "Phase King algorithm|Phase King",
+    5
+   ],
+   [
+    "Chain replication|chain replication protocol",
+    4
+   ],
+   [
+    "Primary-backup replication|primary-backup protocol",
+    4
+   ],
+   [
+    "Quorum protocol|quorum-based protocol|quorum consensus",
+    4
+   ],
+   [
+    "Operational transformation|OT algorithm",
+    4
+   ],
+   [
+    "Calvin protocol|Calvin deterministic database protocol",
+    5
+   ],
+   [
+    "Percolator|Percolator protocol",
+    5
+   ],
+   [
+    "Hashgraph|Hashgraph consensus",
+    4
+   ],
+   [
+    "Avalanche consensus|Snowball protocol|Snowflake protocol",
+    4
+   ],
+   [
+    "Proof of work|PoW|proof-of-work consensus",
+    2
+   ],
+   [
+    "Proof of stake|PoS|proof-of-stake consensus",
+    2
+   ],
+   [
+    "Nakamoto consensus|longest chain rule",
+    3
+   ],
+   [
+    "Ouroboros|Ouroboros consensus",
+    4
+   ],
+   [
+    "Algorand|Pure Proof of Stake|Algorand consensus",
+    4
+   ],
+   [
+    "Casper FFG|Casper|Casper the Friendly Finality Gadget",
+    4
+   ],
+   [
+    "GHOST protocol|GHOST|Greedy Heaviest Observed Sub-Tree",
+    4
+   ],
+   [
+    "IOTA Tangle|Tangle|Tangle DAG",
+    4
+   ],
+   [
+    "Hashed timelock contracts|HTLC|hash time-locked contract",
+    4
+   ],
+   [
+    "Lightning protocol|Lightning Network protocol|BOLT",
+    4
+   ],
+   [
+    "Stratum protocol|Stratum mining protocol",
+    4
+   ],
+   [
+    "Gossip-based membership protocol|SWIM|SWIM protocol",
+    4
+   ],
+   [
+    "Bluetooth Low Energy|BLE",
+    3
+   ],
+   [
+    "ANT protocol|ANT+|ANT wireless",
+    5
+   ],
+   [
+    "IEEE 1394|FireWire|IEEE 1394 protocol",
+    4
+   ],
+   [
+    "USB protocol|Universal Serial Bus protocol|USB",
+    2
+   ],
+   [
+    "Thunderbolt protocol|Thunderbolt",
+    4
+   ],
+   [
+    "I2C|Inter-Integrated Circuit|I²C",
+    3
+   ],
+   [
+    "SPI|Serial Peripheral Interface",
+    3
+   ],
+   [
+    "UART|Universal Asynchronous Receiver-Transmitter",
+    3
+   ],
+   [
+    "1-Wire|One-Wire protocol|Dallas 1-Wire",
+    4
+   ],
+   [
+    "RS-485|EIA-485|RS485",
+    4
+   ],
+   [
+    "RS-232|EIA-232|RS232",
+    3
+   ],
+   [
+    "Modbus|Modbus protocol|Modbus RTU|Modbus TCP",
+    3
+   ],
+   [
+    "DNP3|Distributed Network Protocol 3",
+    4
+   ],
+   [
+    "OPC UA|OPC Unified Architecture|OPC-UA",
+    4
+   ],
+   [
+    "PROFINET|Process Field Net",
+    4
+   ],
+   [
+    "EtherCAT|Ethernet for Control Automation Technology",
+    4
+   ],
+   [
+    "CAN|Controller Area Network|CAN bus|CAN protocol",
+    2
+   ],
+   [
+    "CANopen|CAN open",
+    4
+   ],
+   [
+    "LIN|Local Interconnect Network",
+    5
+   ],
+   [
+    "FlexRay|FlexRay protocol",
+    5
+   ],
+   [
+    "PROFIBUS|Process Field Bus",
+    4
+   ],
+   [
+    "HART|Highway Addressable Remote Transducer",
+    5
+   ],
+   [
+    "BACnet|Building Automation and Control Network",
+    4
+   ],
+   [
+    "KNX|KNX protocol|Konnex",
+    5
+   ]
+  ]
+ }
+]

@@ -1,0 +1,3046 @@
+[
+ {
+  "q": "Name a machine learning researcher",
+  "hint": "Surname is enough.",
+  "g": 1,
+  "person": true,
+  "a": [
+   [
+    "Geoffrey Hinton|Hinton",
+    1
+   ],
+   [
+    "Yann LeCun|LeCun",
+    1
+   ],
+   [
+    "Yoshua Bengio|Bengio",
+    1
+   ],
+   [
+    "Andrew Ng|Ng",
+    1
+   ],
+   [
+    "Ian Goodfellow|Goodfellow",
+    2
+   ],
+   [
+    "Andrej Karpathy|Karpathy",
+    2
+   ],
+   [
+    "Fei-Fei Li|Li",
+    2
+   ],
+   [
+    "Demis Hassabis|Hassabis",
+    2
+   ],
+   [
+    "Ilya Sutskever|Sutskever",
+    2
+   ],
+   [
+    "Jeff Dean|Dean",
+    2
+   ],
+   [
+    "Sebastian Thrun|Thrun",
+    2
+   ],
+   [
+    "Michael Jordan|Jordan",
+    2
+   ],
+   [
+    "Judea Pearl|Pearl",
+    2
+   ],
+   [
+    "Richard Sutton|Rich Sutton|Sutton",
+    2
+   ],
+   [
+    "Marvin Minsky|Minsky",
+    2
+   ],
+   [
+    "Alan Turing|Turing",
+    3
+   ],
+   [
+    "Vladimir Vapnik|Vapnik",
+    3
+   ],
+   [
+    "Alexey Chervonenkis|Chervonenkis",
+    5
+   ],
+   [
+    "Corinna Cortes|Cortes",
+    3
+   ],
+   [
+    "Leslie Valiant|Valiant",
+    3
+   ],
+   [
+    "David Rumelhart|Rumelhart",
+    3
+   ],
+   [
+    "Ronald Williams|Williams",
+    4
+   ],
+   [
+    "Paul Werbos|Werbos",
+    4
+   ],
+   [
+    "Frank Rosenblatt|Rosenblatt",
+    3
+   ],
+   [
+    "Seymour Papert|Papert",
+    4
+   ],
+   [
+    "John McCarthy|McCarthy",
+    3
+   ],
+   [
+    "Arthur Samuel|Samuel",
+    4
+   ],
+   [
+    "Tom Mitchell|Mitchell",
+    3
+   ],
+   [
+    "Pedro Domingos|Domingos",
+    4
+   ],
+   [
+    "Zoubin Ghahramani|Ghahramani",
+    4
+   ],
+   [
+    "Bernhard Scholkopf|Schölkopf",
+    4
+   ],
+   [
+    "Alex Smola|Smola",
+    4
+   ],
+   [
+    "Jurgen Schmidhuber|Schmidhuber",
+    3
+   ],
+   [
+    "Sepp Hochreiter|Hochreiter",
+    3
+   ],
+   [
+    "Yee Whye Teh|Teh",
+    5
+   ],
+   [
+    "Max Welling|Welling",
+    4
+   ],
+   [
+    "Christopher Bishop|Bishop",
+    4
+   ],
+   [
+    "Kevin Murphy|Murphy",
+    4
+   ],
+   [
+    "Daphne Koller|Koller",
+    3
+   ],
+   [
+    "Nando de Freitas|de Freitas|Freitas",
+    5
+   ],
+   [
+    "Andrew Barto|Barto",
+    3
+   ],
+   [
+    "Chelsea Finn|Finn",
+    3
+   ],
+   [
+    "Sergey Levine|Levine",
+    3
+   ],
+   [
+    "Pieter Abbeel|Abbeel",
+    3
+   ],
+   [
+    "John Schulman|Schulman",
+    4
+   ],
+   [
+    "Oriol Vinyals|Vinyals",
+    4
+   ],
+   [
+    "Noam Shazeer|Shazeer",
+    4
+   ],
+   [
+    "Ashish Vaswani|Vaswani",
+    4
+   ],
+   [
+    "Jakob Uszkoreit|Uszkoreit",
+    5
+   ],
+   [
+    "Lukasz Kaiser|Łukasz Kaiser|Kaiser",
+    4
+   ],
+   [
+    "Aidan Gomez|Gomez",
+    4
+   ],
+   [
+    "Quoc Le|Le",
+    4
+   ],
+   [
+    "Tomas Mikolov|Mikolov",
+    4
+   ],
+   [
+    "Richard Socher|Socher",
+    4
+   ],
+   [
+    "Christopher Manning|Manning",
+    4
+   ],
+   [
+    "Dan Jurafsky|Jurafsky",
+    4
+   ],
+   [
+    "Kyunghyun Cho|Cho",
+    4
+   ],
+   [
+    "Dzmitry Bahdanau|Bahdanau",
+    4
+   ],
+   [
+    "Ruslan Salakhutdinov|Salakhutdinov",
+    4
+   ],
+   [
+    "Alex Krizhevsky|Krizhevsky",
+    3
+   ],
+   [
+    "Rob Fergus|Fergus",
+    4
+   ],
+   [
+    "Jitendra Malik|Malik",
+    4
+   ],
+   [
+    "Trevor Darrell|Darrell",
+    4
+   ],
+   [
+    "Antonio Torralba|Torralba",
+    5
+   ],
+   [
+    "Kaiming He|He",
+    3
+   ],
+   [
+    "Ross Girshick|Girshick",
+    4
+   ],
+   [
+    "Stuart Russell|Russell",
+    3
+   ],
+   [
+    "Peter Norvig|Norvig",
+    3
+   ],
+   [
+    "Herbert Simon|Simon",
+    3
+   ],
+   [
+    "Allen Newell|Newell",
+    4
+   ],
+   [
+    "John Hopfield|Hopfield",
+    3
+   ],
+   [
+    "Stephen Grossberg|Grossberg",
+    5
+   ],
+   [
+    "Teuvo Kohonen|Kohonen",
+    4
+   ],
+   [
+    "Terrence Sejnowski|Sejnowski",
+    4
+   ],
+   [
+    "Bernard Widrow|Widrow",
+    5
+   ],
+   [
+    "Marcian Hoff|Ted Hoff|Hoff",
+    5
+   ],
+   [
+    "Warren McCulloch|McCulloch",
+    4
+   ],
+   [
+    "Walter Pitts|Pitts",
+    4
+   ],
+   [
+    "Donald Hebb|Hebb",
+    4
+   ],
+   [
+    "Norbert Wiener|Wiener",
+    5
+   ],
+   [
+    "Christopher Watkins|Watkins",
+    5
+   ],
+   [
+    "Peter Dayan|Dayan",
+    5
+   ],
+   [
+    "David Silver|Silver",
+    3
+   ],
+   [
+    "Volodymyr Mnih|Mnih",
+    4
+   ],
+   [
+    "Koray Kavukcuoglu|Kavukcuoglu",
+    5
+   ],
+   [
+    "Shane Legg|Legg",
+    5
+   ],
+   [
+    "Marc Bellemare|Bellemare",
+    5
+   ],
+   [
+    "Tim Lillicrap|Lillicrap",
+    5
+   ],
+   [
+    "Diederik Kingma|Kingma",
+    4
+   ],
+   [
+    "David Duvenaud|Duvenaud",
+    5
+   ],
+   [
+    "Tianqi Chen|Chen",
+    4
+   ],
+   [
+    "Hugo Larochelle|Larochelle",
+    5
+   ],
+   [
+    "Aaron Courville|Courville",
+    5
+   ],
+   [
+    "Pascal Vincent|Vincent",
+    5
+   ],
+   [
+    "Leon Bottou|Bottou",
+    5
+   ],
+   [
+    "Xavier Glorot|Glorot",
+    4
+   ],
+   [
+    "Sanjeev Arora|Arora",
+    4
+   ],
+   [
+    "Michael Kearns|Kearns",
+    4
+   ],
+   [
+    "Robert Schapire|Schapire",
+    4
+   ],
+   [
+    "Yoav Freund|Freund",
+    4
+   ],
+   [
+    "Leo Breiman|Breiman",
+    4
+   ],
+   [
+    "Jerome Friedman|Friedman",
+    4
+   ],
+   [
+    "Trevor Hastie|Hastie",
+    5
+   ],
+   [
+    "Robert Tibshirani|Tibshirani",
+    5
+   ],
+   [
+    "Bradley Efron|Efron",
+    5
+   ],
+   [
+    "Ben Recht|Recht",
+    5
+   ],
+   [
+    "Moritz Hardt|Hardt",
+    5
+   ],
+   [
+    "Kilian Weinberger|Weinberger",
+    5
+   ],
+   [
+    "Eric Xing|Xing",
+    5
+   ],
+   [
+    "Tom Dietterich|Dietterich",
+    4
+   ],
+   [
+    "Ryszard Michalski|Michalski",
+    5
+   ],
+   [
+    "Ross Quinlan|Quinlan",
+    4
+   ],
+   [
+    "Gary Marcus|Marcus",
+    3
+   ],
+   [
+    "Francois Chollet|Chollet",
+    4
+   ],
+   [
+    "Melanie Mitchell",
+    5
+   ],
+   [
+    "Alex Graves|Graves",
+    4
+   ],
+   [
+    "Timnit Gebru|Gebru",
+    4
+   ],
+   [
+    "Joy Buolamwini|Buolamwini",
+    5
+   ],
+   [
+    "Joelle Pineau|Pineau",
+    4
+   ],
+   [
+    "Doina Precup|Precup",
+    4
+   ],
+   [
+    "Adam Coates|Coates",
+    5
+   ],
+   [
+    "Raia Hadsell|Hadsell",
+    5
+   ],
+   [
+    "Cynthia Breazeal|Breazeal",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a programming language designer",
+  "hint": "Surname is enough.",
+  "g": 1,
+  "person": true,
+  "a": [
+   [
+    "Dennis Ritchie|Ritchie",
+    1
+   ],
+   [
+    "Bjarne Stroustrup|Stroustrup|Bjarne",
+    1
+   ],
+   [
+    "Guido van Rossum|van Rossum|Rossum",
+    1
+   ],
+   [
+    "James Gosling|Gosling",
+    2
+   ],
+   [
+    "Brendan Eich|Eich",
+    2
+   ],
+   [
+    "Larry Wall|Wall",
+    2
+   ],
+   [
+    "Yukihiro Matsumoto|Matsumoto|Matz",
+    2
+   ],
+   [
+    "Rich Hickey|Hickey",
+    3
+   ],
+   [
+    "Anders Hejlsberg|Hejlsberg",
+    2
+   ],
+   [
+    "Niklaus Wirth|Wirth",
+    2
+   ],
+   [
+    "John McCarthy|McCarthy",
+    2
+   ],
+   [
+    "Alan Kay|Kay",
+    2
+   ],
+   [
+    "Ken Thompson|Thompson",
+    2
+   ],
+   [
+    "John Backus|Backus",
+    2
+   ],
+   [
+    "Peter Naur|Naur",
+    4
+   ],
+   [
+    "Kenneth Iverson|Iverson",
+    3
+   ],
+   [
+    "Jean Ichbiah|Ichbiah",
+    5
+   ],
+   [
+    "Jean Sammet|Sammet",
+    4
+   ],
+   [
+    "Grace Hopper|Hopper",
+    2
+   ],
+   [
+    "Ole-Johan Dahl|Dahl",
+    4
+   ],
+   [
+    "Kristen Nygaard|Nygaard",
+    4
+   ],
+   [
+    "Tony Hoare|Hoare",
+    3
+   ],
+   [
+    "Robin Milner|Milner",
+    4
+   ],
+   [
+    "Simon Peyton Jones|Peyton Jones|SPJ",
+    3
+   ],
+   [
+    "Philip Wadler|Wadler",
+    4
+   ],
+   [
+    "Martin Odersky|Odersky",
+    3
+   ],
+   [
+    "Joe Armstrong|Armstrong",
+    3
+   ],
+   [
+    "Rob Pike|Pike",
+    3
+   ],
+   [
+    "Robert Griesemer|Griesemer",
+    5
+   ],
+   [
+    "Brian Kernighan|Kernighan",
+    3
+   ],
+   [
+    "Chris Lattner|Lattner",
+    3
+   ],
+   [
+    "Jeremy Ashkenas|Ashkenas",
+    5
+   ],
+   [
+    "Bertrand Meyer|Meyer",
+    4
+   ],
+   [
+    "Barbara Liskov|Liskov",
+    3
+   ],
+   [
+    "Rod Burstall|Burstall",
+    5
+   ],
+   [
+    "Luca Cardelli|Cardelli",
+    5
+   ],
+   [
+    "Xavier Leroy|Leroy",
+    4
+   ],
+   [
+    "Didier Remy|Rémy",
+    5
+   ],
+   [
+    "Jacques Garrigue|Garrigue",
+    5
+   ],
+   [
+    "Damien Doligez|Doligez",
+    5
+   ],
+   [
+    "Gilles Kahn|Kahn",
+    4
+   ],
+   [
+    "Alain Colmerauer|Colmerauer",
+    4
+   ],
+   [
+    "Bob Harper|Harper",
+    5
+   ],
+   [
+    "Greg Morrisett|Morrisett",
+    5
+   ],
+   [
+    "Paul Hudak|Hudak",
+    5
+   ],
+   [
+    "Lennart Augustsson|Augustsson",
+    5
+   ],
+   [
+    "Rasmus Lerdorf|Lerdorf",
+    3
+   ],
+   [
+    "Andi Gutmans|Gutmans",
+    5
+   ],
+   [
+    "Zeev Suraski|Suraski",
+    5
+   ],
+   [
+    "Jim Hugunin|Hugunin",
+    5
+   ],
+   [
+    "Matthias Felleisen|Felleisen",
+    5
+   ],
+   [
+    "Guy Steele|Steele",
+    4
+   ],
+   [
+    "Gerald Sussman|Sussman",
+    4
+   ],
+   [
+    "Dan Ingalls|Ingalls",
+    4
+   ],
+   [
+    "Adele Goldberg|Goldberg",
+    4
+   ],
+   [
+    "Larry Tesler|Tesler",
+    5
+   ],
+   [
+    "Bob Barton|Barton",
+    5
+   ],
+   [
+    "Stephen Wolfram|Wolfram",
+    4
+   ],
+   [
+    "Erik Meijer|Meijer",
+    5
+   ],
+   [
+    "Seymour Papert|Papert",
+    4
+   ],
+   [
+    "Wally Feurzeig|Feurzeig",
+    5
+   ],
+   [
+    "Cynthia Solomon|Solomon",
+    5
+   ],
+   [
+    "Chuck Moore|Charles Moore|Moore",
+    4
+   ],
+   [
+    "Ralph Griswold|Griswold",
+    5
+   ],
+   [
+    "Hal Abelson|Abelson",
+    4
+   ],
+   [
+    "Christopher Strachey|Strachey",
+    4
+   ],
+   [
+    "Peter Landin|Landin",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a woman who shaped computing",
+  "hint": "Surname is enough.",
+  "g": 1,
+  "person": true,
+  "a": [
+   [
+    "Ada Lovelace|Lovelace|Ada",
+    1
+   ],
+   [
+    "Grace Hopper|Hopper|Grace Murray Hopper",
+    1
+   ],
+   [
+    "Margaret Hamilton|Hamilton",
+    2
+   ],
+   [
+    "Katherine Johnson|Johnson",
+    2
+   ],
+   [
+    "Hedy Lamarr|Lamarr",
+    2
+   ],
+   [
+    "Frances Allen|Allen|Fran Allen",
+    3
+   ],
+   [
+    "Barbara Liskov|Liskov",
+    2
+   ],
+   [
+    "Jean Bartik|Bartik|Jean Jennings Bartik",
+    3
+   ],
+   [
+    "Kay McNulty|McNulty",
+    4
+   ],
+   [
+    "Betty Holberton|Holberton|Betty Snyder Holberton",
+    4
+   ],
+   [
+    "Frances Bilas|Bilas|Fran Bilas",
+    5
+   ],
+   [
+    "Marlyn Wescoff Meltzer|Wescoff|Meltzer",
+    5
+   ],
+   [
+    "Ruth Teitelbaum|Teitelbaum",
+    5
+   ],
+   [
+    "Adele Goldberg|Goldberg",
+    3
+   ],
+   [
+    "Shafi Goldwasser|Goldwasser",
+    3
+   ],
+   [
+    "Radia Perlman|Perlman",
+    3
+   ],
+   [
+    "Karen Sparck Jones|Spärck Jones|Jones",
+    3
+   ],
+   [
+    "Mary Shaw|Shaw",
+    4
+   ],
+   [
+    "Lynn Conway|Conway",
+    3
+   ],
+   [
+    "Dame Stephanie Shirley|Stephanie Shirley|Shirley",
+    4
+   ],
+   [
+    "Mary Kenneth Keller|Keller",
+    4
+   ],
+   [
+    "Anita Borg|Borg",
+    3
+   ],
+   [
+    "Susan Kare|Kare",
+    3
+   ],
+   [
+    "Cynthia Dwork|Dwork",
+    3
+   ],
+   [
+    "Joan Clarke|Clarke",
+    5
+   ],
+   [
+    "Mavis Batey|Batey",
+    5
+   ],
+   [
+    "Sophie Wilson|Wilson",
+    4
+   ],
+   [
+    "Ann Hardy|Hardy",
+    5
+   ],
+   [
+    "Elaine Weyuker|Weyuker",
+    5
+   ],
+   [
+    "Jennifer Widom|Widom",
+    4
+   ],
+   [
+    "Margo Seltzer|Seltzer",
+    4
+   ],
+   [
+    "Sheila Greibach|Greibach",
+    4
+   ],
+   [
+    "Judith Estrin|Estrin",
+    5
+   ],
+   [
+    "Shirley Ann Jackson|Jackson",
+    5
+   ],
+   [
+    "Latanya Sweeney|Sweeney",
+    4
+   ],
+   [
+    "Lucy Suchman|Suchman",
+    5
+   ],
+   [
+    "Diane Greene|Greene",
+    4
+   ],
+   [
+    "Ruzena Bajcsy|Bajcsy",
+    5
+   ],
+   [
+    "Eva Tardos|Tardos",
+    4
+   ],
+   [
+    "Lenore Blum|Blum",
+    4
+   ],
+   [
+    "Nancy Lynch|Lynch",
+    4
+   ],
+   [
+    "Barbara Grosz|Grosz",
+    4
+   ],
+   [
+    "Mary Lou Soffa|Soffa",
+    5
+   ],
+   [
+    "Patricia Selinger|Selinger",
+    5
+   ],
+   [
+    "Dorothy Denning|Denning",
+    4
+   ],
+   [
+    "Evelyn Berezin|Berezin",
+    5
+   ],
+   [
+    "Dana Angluin|Angluin",
+    4
+   ],
+   [
+    "Erna Schneider Hoover|Hoover",
+    5
+   ],
+   [
+    "Christine Darden|Darden",
+    5
+   ],
+   [
+    "Joy Buolamwini|Buolamwini",
+    5
+   ],
+   [
+    "Timnit Gebru|Gebru",
+    4
+   ],
+   [
+    "Cynthia Breazeal|Breazeal",
+    5
+   ],
+   [
+    "Ida Rhodes|Rhodes",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a computer vision algorithm or model",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "SIFT|Scale-Invariant Feature Transform",
+    1
+   ],
+   [
+    "YOLO|You Only Look Once",
+    1
+   ],
+   [
+    "ResNet|Residual Network|Deep Residual Network",
+    1
+   ],
+   [
+    "VGG|VGGNet|VGG-16",
+    1
+   ],
+   [
+    "AlexNet",
+    1
+   ],
+   [
+    "Canny edge detector|Canny|Canny edge detection",
+    2
+   ],
+   [
+    "Sobel operator|Sobel|Sobel filter",
+    2
+   ],
+   [
+    "Harris corner detector|Harris|Harris-Stephens corner detector|Harris-Stephens",
+    2
+   ],
+   [
+    "SURF|Speeded Up Robust Features",
+    3
+   ],
+   [
+    "ORB|Oriented FAST and Rotated BRIEF",
+    2
+   ],
+   [
+    "FAST|Features from Accelerated Segment Test",
+    3
+   ],
+   [
+    "BRIEF|Binary Robust Independent Elementary Features",
+    4
+   ],
+   [
+    "BRISK|Binary Robust Invariant Scalable Keypoints",
+    4
+   ],
+   [
+    "AKAZE|Accelerated-KAZE",
+    4
+   ],
+   [
+    "KAZE",
+    4
+   ],
+   [
+    "HOG|Histogram of Oriented Gradients",
+    2
+   ],
+   [
+    "LBP|Local Binary Patterns|Local Binary Pattern",
+    3
+   ],
+   [
+    "Viola-Jones|Viola-Jones detector|Viola-Jones face detector",
+    2
+   ],
+   [
+    "Haar cascade|Haar cascades|Haar-like features|Haar features",
+    3
+   ],
+   [
+    "SSD|Single Shot MultiBox Detector|Single Shot Detector",
+    3
+   ],
+   [
+    "YOLOv2|YOLO9000",
+    3
+   ],
+   [
+    "YOLOv3",
+    2
+   ],
+   [
+    "YOLOv4",
+    3
+   ],
+   [
+    "YOLOv5",
+    2
+   ],
+   [
+    "YOLOv8",
+    2
+   ],
+   [
+    "YOLOX",
+    4
+   ],
+   [
+    "Faster R-CNN|Faster Region-based CNN",
+    2
+   ],
+   [
+    "R-CNN|Regions with CNN features",
+    2
+   ],
+   [
+    "Fast R-CNN",
+    3
+   ],
+   [
+    "Mask R-CNN",
+    2
+   ],
+   [
+    "Cascade R-CNN",
+    4
+   ],
+   [
+    "Sparse R-CNN",
+    5
+   ],
+   [
+    "RetinaNet|Focal loss detector",
+    3
+   ],
+   [
+    "EfficientDet",
+    3
+   ],
+   [
+    "EfficientNet",
+    2
+   ],
+   [
+    "EfficientNetV2",
+    4
+   ],
+   [
+    "GoogLeNet|Inception v1",
+    2
+   ],
+   [
+    "Inception-v3",
+    3
+   ],
+   [
+    "Xception",
+    3
+   ],
+   [
+    "MobileNet|MobileNets",
+    2
+   ],
+   [
+    "MobileNetV2",
+    3
+   ],
+   [
+    "MobileNetV3",
+    3
+   ],
+   [
+    "ShuffleNet",
+    4
+   ],
+   [
+    "SqueezeNet",
+    3
+   ],
+   [
+    "DenseNet",
+    3
+   ],
+   [
+    "ResNeXt",
+    4
+   ],
+   [
+    "Wide ResNet",
+    5
+   ],
+   [
+    "Res2Net",
+    5
+   ],
+   [
+    "RegNet",
+    4
+   ],
+   [
+    "ConvNeXt",
+    3
+   ],
+   [
+    "LeNet|LeNet-5",
+    2
+   ],
+   [
+    "Network in Network|NiN",
+    5
+   ],
+   [
+    "Neocognitron",
+    4
+   ],
+   [
+    "U-Net",
+    2
+   ],
+   [
+    "DeepLab|DeepLabv3",
+    3
+   ],
+   [
+    "FCN|Fully Convolutional Network",
+    3
+   ],
+   [
+    "SegNet",
+    4
+   ],
+   [
+    "PSPNet|Pyramid Scene Parsing Network",
+    4
+   ],
+   [
+    "Mask2Former",
+    4
+   ],
+   [
+    "Segment Anything|Segment Anything Model|SAM",
+    2
+   ],
+   [
+    "SegFormer",
+    4
+   ],
+   [
+    "HRNet|High-Resolution Network",
+    4
+   ],
+   [
+    "Feature Pyramid Network|FPN",
+    4
+   ],
+   [
+    "Panoptic FPN",
+    5
+   ],
+   [
+    "ViTDet",
+    5
+   ],
+   [
+    "Vision Transformer|ViT",
+    2
+   ],
+   [
+    "DeiT|Data-efficient Image Transformer",
+    5
+   ],
+   [
+    "Swin Transformer|Swin",
+    3
+   ],
+   [
+    "DETR|Detection Transformer",
+    3
+   ],
+   [
+    "Grounding DINO",
+    4
+   ],
+   [
+    "CLIP|Contrastive Language-Image Pre-training",
+    2
+   ],
+   [
+    "OpenCLIP",
+    5
+   ],
+   [
+    "DINO",
+    4
+   ],
+   [
+    "DINOv2",
+    3
+   ],
+   [
+    "Masked Autoencoder|MAE",
+    4
+   ],
+   [
+    "SimCLR",
+    3
+   ],
+   [
+    "MoCo|Momentum Contrast",
+    4
+   ],
+   [
+    "BYOL|Bootstrap Your Own Latent",
+    5
+   ],
+   [
+    "SwAV",
+    5
+   ],
+   [
+    "I3D|Inflated 3D ConvNet",
+    5
+   ],
+   [
+    "SlowFast",
+    5
+   ],
+   [
+    "TSN|Temporal Segment Networks",
+    5
+   ],
+   [
+    "TimeSformer",
+    5
+   ],
+   [
+    "VideoMAE",
+    5
+   ],
+   [
+    "C3D",
+    5
+   ],
+   [
+    "Two-stream network|Two-stream CNN",
+    5
+   ],
+   [
+    "Lucas-Kanade|KLT|Kanade-Lucas-Tomasi",
+    3
+   ],
+   [
+    "Horn-Schunck",
+    5
+   ],
+   [
+    "FlowNet",
+    5
+   ],
+   [
+    "RAFT",
+    4
+   ],
+   [
+    "Hough transform|Hough",
+    3
+   ],
+   [
+    "RANSAC|Random sample consensus",
+    2
+   ],
+   [
+    "Marching cubes",
+    4
+   ],
+   [
+    "Structure from motion|SfM",
+    3
+   ],
+   [
+    "Bundle adjustment",
+    4
+   ],
+   [
+    "SLAM|Simultaneous localization and mapping",
+    3
+   ],
+   [
+    "ORB-SLAM",
+    4
+   ],
+   [
+    "LSD-SLAM",
+    5
+   ],
+   [
+    "Mean shift",
+    4
+   ],
+   [
+    "CamShift|Continuously Adaptive Mean Shift",
+    5
+   ],
+   [
+    "Watershed|Watershed segmentation",
+    3
+   ],
+   [
+    "Otsu's method|Otsu|Otsu thresholding",
+    3
+   ],
+   [
+    "Gabor filter|Gabor",
+    4
+   ],
+   [
+    "Laplacian of Gaussian|LoG",
+    4
+   ],
+   [
+    "Difference of Gaussians|DoG",
+    4
+   ],
+   [
+    "Eigenfaces",
+    3
+   ],
+   [
+    "Fisherfaces",
+    4
+   ],
+   [
+    "Active appearance model|AAM",
+    4
+   ],
+   [
+    "Active shape model|ASM|Point distribution model",
+    5
+   ],
+   [
+    "Deformable part model|DPM",
+    4
+   ],
+   [
+    "Non-maximum suppression|NMS",
+    3
+   ],
+   [
+    "Bag of visual words|BoVW|Bag of words",
+    3
+   ],
+   [
+    "VLAD|Vector of locally aggregated descriptors",
+    5
+   ],
+   [
+    "Fisher vector",
+    5
+   ],
+   [
+    "Spatial pyramid matching|SPM",
+    5
+   ],
+   [
+    "Dense SIFT",
+    5
+   ],
+   [
+    "GIST",
+    5
+   ],
+   [
+    "Deformable convolution|Deformable convolutional network",
+    5
+   ],
+   [
+    "Pix2Pix",
+    3
+   ],
+   [
+    "CycleGAN",
+    3
+   ],
+   [
+    "StyleGAN",
+    3
+   ],
+   [
+    "StyleGAN2",
+    4
+   ],
+   [
+    "StyleGAN3",
+    4
+   ],
+   [
+    "BigGAN",
+    4
+   ],
+   [
+    "DCGAN|Deep convolutional GAN",
+    3
+   ],
+   [
+    "Progressive GAN|ProGAN",
+    4
+   ],
+   [
+    "Neural radiance fields|NeRF",
+    3
+   ],
+   [
+    "3D Gaussian Splatting|Gaussian splatting|3DGS",
+    3
+   ],
+   [
+    "Instant-NGP",
+    5
+   ],
+   [
+    "Stable Diffusion",
+    2
+   ],
+   [
+    "Siamese network|Siamese neural network",
+    4
+   ],
+   [
+    "Spatial transformer network|STN",
+    4
+   ],
+   [
+    "Capsule network|CapsNet",
+    4
+   ],
+   [
+    "Tesseract OCR|Tesseract",
+    3
+   ],
+   [
+    "EAST text detector|EAST",
+    5
+   ],
+   [
+    "CRNN|Convolutional recurrent neural network",
+    5
+   ],
+   [
+    "ICP|Iterative closest point",
+    3
+   ],
+   [
+    "PointNet",
+    3
+   ],
+   [
+    "PointNet++",
+    4
+   ],
+   [
+    "VoxelNet",
+    5
+   ],
+   [
+    "PointPillars",
+    5
+   ],
+   [
+    "Non-local means|NL-means",
+    5
+   ],
+   [
+    "Bilateral filter",
+    4
+   ],
+   [
+    "Guided filter",
+    5
+   ],
+   [
+    "Median filter",
+    3
+   ],
+   [
+    "Gaussian blur|Gaussian filter",
+    3
+   ],
+   [
+    "CLAHE|Contrast Limited Adaptive Histogram Equalization",
+    4
+   ],
+   [
+    "Histogram equalization",
+    3
+   ],
+   [
+    "Photometric stereo",
+    5
+   ],
+   [
+    "Semi-global matching|SGM",
+    4
+   ],
+   [
+    "Graph cut|Graph cuts",
+    4
+   ],
+   [
+    "GrabCut",
+    3
+   ],
+   [
+    "Snakes|Active contour|Active contour model",
+    4
+   ],
+   [
+    "Level set|Level set method",
+    4
+   ],
+   [
+    "Chan-Vese|Chan-Vese segmentation",
+    5
+   ],
+   [
+    "Felzenszwalb segmentation|Efficient graph-based segmentation",
+    5
+   ],
+   [
+    "SLIC superpixels|SLIC",
+    4
+   ],
+   [
+    "Shape context",
+    5
+   ],
+   [
+    "Perona-Malik|anisotropic diffusion",
+    5
+   ],
+   [
+    "Total variation denoising|Rudin-Osher-Fatemi|ROF",
+    4
+   ],
+   [
+    "Shi-Tomasi|Good features to track",
+    4
+   ],
+   [
+    "Hessian-affine|Hessian affine detector",
+    5
+   ],
+   [
+    "MSER|Maximally stable extremal regions",
+    4
+   ],
+   [
+    "Marr-Hildreth",
+    5
+   ],
+   [
+    "DeepDream",
+    3
+   ],
+   [
+    "Neural style transfer",
+    3
+   ],
+   [
+    "SRCNN|Super-resolution convolutional neural network",
+    4
+   ],
+   [
+    "ESRGAN|Enhanced Super-Resolution GAN",
+    4
+   ],
+   [
+    "Real-ESRGAN",
+    4
+   ],
+   [
+    "EDSR|Enhanced Deep Residual Networks",
+    5
+   ],
+   [
+    "DnCNN",
+    5
+   ],
+   [
+    "BM3D",
+    4
+   ],
+   [
+    "OpenPose",
+    4
+   ],
+   [
+    "PoseNet",
+    5
+   ],
+   [
+    "Stacked hourglass|Hourglass network",
+    5
+   ],
+   [
+    "Gaussian mixture background subtraction|MOG|MOG2",
+    4
+   ],
+   [
+    "ViBe",
+    5
+   ],
+   [
+    "SORT|Simple Online and Realtime Tracking",
+    4
+   ],
+   [
+    "DeepSORT",
+    4
+   ],
+   [
+    "ByteTrack",
+    4
+   ],
+   [
+    "SiamFC",
+    5
+   ],
+   [
+    "KCF|Kernelized correlation filters",
+    5
+   ],
+   [
+    "Dense optical flow",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a natural language processing technique or model",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Word2Vec",
+    1
+   ],
+   [
+    "GloVe|Global Vectors for Word Representation",
+    1
+   ],
+   [
+    "BERT|Bidirectional Encoder Representations from Transformers",
+    1
+   ],
+   [
+    "GPT|Generative Pre-trained Transformer",
+    1
+   ],
+   [
+    "GPT-2",
+    2
+   ],
+   [
+    "GPT-3",
+    2
+   ],
+   [
+    "GPT-4",
+    2
+   ],
+   [
+    "Transformer|Attention Is All You Need",
+    1
+   ],
+   [
+    "Seq2seq|Sequence-to-sequence",
+    2
+   ],
+   [
+    "LSTM|Long short-term memory",
+    2
+   ],
+   [
+    "GRU|Gated recurrent unit",
+    2
+   ],
+   [
+    "RNN|Recurrent neural network",
+    1
+   ],
+   [
+    "Bag of words|BoW",
+    2
+   ],
+   [
+    "TF-IDF|Term frequency-inverse document frequency",
+    2
+   ],
+   [
+    "Latent Dirichlet Allocation|LDA",
+    2
+   ],
+   [
+    "Latent semantic analysis|LSA|Latent semantic indexing|LSI",
+    3
+   ],
+   [
+    "Non-negative matrix factorization|NMF",
+    4
+   ],
+   [
+    "Hidden Markov model|HMM",
+    2
+   ],
+   [
+    "Conditional random field|CRF",
+    2
+   ],
+   [
+    "Maximum entropy model|MaxEnt|Maximum entropy classifier",
+    4
+   ],
+   [
+    "N-gram|n-gram model",
+    2
+   ],
+   [
+    "Naive Bayes|Naive Bayes classifier",
+    2
+   ],
+   [
+    "Viterbi algorithm|Viterbi",
+    3
+   ],
+   [
+    "Earley parser|Earley",
+    4
+   ],
+   [
+    "CYK algorithm|CKY|Cocke-Younger-Kasami",
+    4
+   ],
+   [
+    "Porter stemmer|Porter stemming|Porter stemming algorithm",
+    3
+   ],
+   [
+    "Snowball stemmer|Snowball",
+    4
+   ],
+   [
+    "Lancaster stemmer",
+    5
+   ],
+   [
+    "Lemmatization|Lemmatisation",
+    3
+   ],
+   [
+    "Byte pair encoding|BPE",
+    2
+   ],
+   [
+    "WordPiece",
+    3
+   ],
+   [
+    "SentencePiece",
+    3
+   ],
+   [
+    "Unigram language model",
+    4
+   ],
+   [
+    "ELMo|Embeddings from Language Models",
+    2
+   ],
+   [
+    "ULMFiT|Universal Language Model Fine-tuning",
+    3
+   ],
+   [
+    "RoBERTa",
+    2
+   ],
+   [
+    "ALBERT",
+    3
+   ],
+   [
+    "DistilBERT",
+    3
+   ],
+   [
+    "XLNet",
+    3
+   ],
+   [
+    "T5|Text-to-Text Transfer Transformer",
+    2
+   ],
+   [
+    "BART",
+    3
+   ],
+   [
+    "mBART",
+    4
+   ],
+   [
+    "mT5",
+    4
+   ],
+   [
+    "Flan-T5",
+    4
+   ],
+   [
+    "UL2",
+    5
+   ],
+   [
+    "LLaMA|Llama 1",
+    2
+   ],
+   [
+    "Llama 2",
+    2
+   ],
+   [
+    "Llama 3",
+    2
+   ],
+   [
+    "Mistral|Mistral 7B",
+    2
+   ],
+   [
+    "Mixtral|Mixtral of Experts",
+    3
+   ],
+   [
+    "Gemini",
+    2
+   ],
+   [
+    "Claude",
+    2
+   ],
+   [
+    "PaLM|Pathways Language Model",
+    3
+   ],
+   [
+    "Falcon",
+    3
+   ],
+   [
+    "BLOOM",
+    3
+   ],
+   [
+    "OPT|Open Pre-trained Transformer",
+    4
+   ],
+   [
+    "GPT-J",
+    4
+   ],
+   [
+    "GPT-NeoX",
+    4
+   ],
+   [
+    "Pythia",
+    5
+   ],
+   [
+    "Phi|Phi-2|Phi-3",
+    3
+   ],
+   [
+    "Qwen",
+    3
+   ],
+   [
+    "Vicuna",
+    4
+   ],
+   [
+    "Alpaca",
+    3
+   ],
+   [
+    "Gemma",
+    3
+   ],
+   [
+    "DeepSeek",
+    3
+   ],
+   [
+    "ERNIE",
+    4
+   ],
+   [
+    "Chinchilla",
+    4
+   ],
+   [
+    "Gopher",
+    5
+   ],
+   [
+    "Megatron-LM|Megatron",
+    4
+   ],
+   [
+    "Switch Transformer",
+    5
+   ],
+   [
+    "Mixture of experts|MoE",
+    3
+   ],
+   [
+    "RLHF|Reinforcement learning from human feedback",
+    2
+   ],
+   [
+    "DPO|Direct preference optimization",
+    3
+   ],
+   [
+    "Chain-of-thought prompting|Chain of thought|CoT",
+    2
+   ],
+   [
+    "In-context learning|ICL",
+    2
+   ],
+   [
+    "Few-shot prompting|Few-shot learning",
+    3
+   ],
+   [
+    "Retrieval-augmented generation|RAG",
+    2
+   ],
+   [
+    "LoRA|Low-Rank Adaptation",
+    2
+   ],
+   [
+    "QLoRA|Quantized LoRA",
+    3
+   ],
+   [
+    "Adapter tuning|Adapters",
+    4
+   ],
+   [
+    "Prefix tuning",
+    4
+   ],
+   [
+    "Prompt tuning",
+    3
+   ],
+   [
+    "Instruction tuning",
+    3
+   ],
+   [
+    "Knowledge distillation|Distillation",
+    3
+   ],
+   [
+    "Attention mechanism|Attention",
+    1
+   ],
+   [
+    "Self-attention",
+    2
+   ],
+   [
+    "Multi-head attention|Multi-headed attention",
+    2
+   ],
+   [
+    "Cross-attention",
+    3
+   ],
+   [
+    "Sparse attention",
+    4
+   ],
+   [
+    "FlashAttention",
+    3
+   ],
+   [
+    "Longformer",
+    4
+   ],
+   [
+    "BigBird",
+    4
+   ],
+   [
+    "Reformer",
+    5
+   ],
+   [
+    "Linformer",
+    5
+   ],
+   [
+    "Performer",
+    5
+   ],
+   [
+    "Transformer-XL",
+    4
+   ],
+   [
+    "Mamba",
+    3
+   ],
+   [
+    "State space model|SSM|S4",
+    4
+   ],
+   [
+    "Doc2Vec|Paragraph vectors",
+    4
+   ],
+   [
+    "FastText",
+    3
+   ],
+   [
+    "Universal Sentence Encoder",
+    5
+   ],
+   [
+    "InferSent",
+    5
+   ],
+   [
+    "Sentence-BERT|SBERT",
+    4
+   ],
+   [
+    "Pointer-generator network|Pointer generator",
+    5
+   ],
+   [
+    "Beam search",
+    2
+   ],
+   [
+    "Greedy decoding",
+    4
+   ],
+   [
+    "Nucleus sampling|Top-p sampling|Top-p",
+    3
+   ],
+   [
+    "Top-k sampling|Top-k",
+    3
+   ],
+   [
+    "Temperature sampling",
+    4
+   ],
+   [
+    "Neural machine translation|NMT",
+    2
+   ],
+   [
+    "Statistical machine translation|SMT",
+    4
+   ],
+   [
+    "IBM Model 1|IBM models",
+    5
+   ],
+   [
+    "Shift-reduce parser",
+    4
+   ],
+   [
+    "Recursive neural network|Recursive neural networks",
+    5
+   ],
+   [
+    "Tree-LSTM",
+    5
+   ],
+   [
+    "Pointer network",
+    4
+   ],
+   [
+    "Copy mechanism",
+    5
+   ],
+   [
+    "Bahdanau attention|Additive attention",
+    4
+   ],
+   [
+    "Luong attention|Multiplicative attention",
+    5
+   ],
+   [
+    "Memory network|Memory networks",
+    5
+   ],
+   [
+    "TextCNN|Convolutional neural network for text",
+    4
+   ],
+   [
+    "Hierarchical attention network|HAN",
+    5
+   ],
+   [
+    "ESIM",
+    5
+   ],
+   [
+    "BiDAF|Bi-directional attention flow",
+    5
+   ],
+   [
+    "Word embeddings|Word embedding",
+    3
+   ],
+   [
+    "Distributional semantics",
+    4
+   ],
+   [
+    "Pointwise mutual information|PMI",
+    4
+   ],
+   [
+    "Brown clustering",
+    5
+   ],
+   [
+    "Averaged perceptron",
+    5
+   ],
+   [
+    "VADER",
+    4
+   ],
+   [
+    "TextRank",
+    4
+   ],
+   [
+    "LexRank",
+    5
+   ],
+   [
+    "RAKE|Rapid Automatic Keyword Extraction",
+    5
+   ],
+   [
+    "YAKE",
+    5
+   ],
+   [
+    "Lesk algorithm|Lesk",
+    4
+   ],
+   [
+    "Metaphone",
+    5
+   ],
+   [
+    "Double Metaphone",
+    5
+   ],
+   [
+    "Masked language modeling|MLM",
+    2
+   ],
+   [
+    "Next sentence prediction",
+    4
+   ],
+   [
+    "Causal language modeling",
+    4
+   ],
+   [
+    "Dense passage retrieval|DPR",
+    4
+   ],
+   [
+    "ColBERT",
+    4
+   ],
+   [
+    "BM25|Okapi BM25",
+    3
+   ],
+   [
+    "Hierarchical softmax",
+    5
+   ],
+   [
+    "Negative sampling",
+    4
+   ],
+   [
+    "Noise contrastive estimation|NCE",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a reinforcement learning algorithm",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Q-learning|Watkins Q-learning",
+    1
+   ],
+   [
+    "SARSA|State-Action-Reward-State-Action",
+    2
+   ],
+   [
+    "Deep Q-Network|DQN",
+    1
+   ],
+   [
+    "Double DQN|Double Deep Q-Network|DDQN",
+    3
+   ],
+   [
+    "Dueling DQN|Dueling network architecture",
+    4
+   ],
+   [
+    "Rainbow|Rainbow DQN",
+    3
+   ],
+   [
+    "REINFORCE|Monte Carlo policy gradient",
+    3
+   ],
+   [
+    "Policy gradient|Vanilla policy gradient",
+    2
+   ],
+   [
+    "Actor-critic",
+    2
+   ],
+   [
+    "A2C|Advantage actor-critic",
+    3
+   ],
+   [
+    "A3C|Asynchronous advantage actor-critic",
+    3
+   ],
+   [
+    "PPO|Proximal Policy Optimization|Proximal Policy Optimisation",
+    1
+   ],
+   [
+    "TRPO|Trust Region Policy Optimization",
+    3
+   ],
+   [
+    "DDPG|Deep Deterministic Policy Gradient",
+    2
+   ],
+   [
+    "TD3|Twin Delayed DDPG",
+    3
+   ],
+   [
+    "SAC|Soft Actor-Critic",
+    3
+   ],
+   [
+    "MPO|Maximum a posteriori policy optimization",
+    5
+   ],
+   [
+    "Monte Carlo Tree Search|MCTS",
+    1
+   ],
+   [
+    "AlphaZero",
+    2
+   ],
+   [
+    "AlphaGo",
+    2
+   ],
+   [
+    "MuZero",
+    3
+   ],
+   [
+    "Dyna-Q|Dyna",
+    4
+   ],
+   [
+    "TD learning|Temporal difference learning|TD(0)|TD(lambda)",
+    2
+   ],
+   [
+    "Monte Carlo control",
+    3
+   ],
+   [
+    "Value iteration",
+    3
+   ],
+   [
+    "Policy iteration",
+    3
+   ],
+   [
+    "Expected SARSA",
+    4
+   ],
+   [
+    "Double Q-learning",
+    4
+   ],
+   [
+    "Q(lambda)|Watkins Q(lambda)",
+    5
+   ],
+   [
+    "Sarsa lambda",
+    4
+   ],
+   [
+    "Fitted Q iteration|FQI",
+    5
+   ],
+   [
+    "Least squares policy iteration|LSPI",
+    5
+   ],
+   [
+    "Least-squares TD|LSTD",
+    5
+   ],
+   [
+    "Epsilon-greedy|ε-greedy",
+    2
+   ],
+   [
+    "Upper confidence bound|UCB|UCB1",
+    3
+   ],
+   [
+    "LinUCB",
+    4
+   ],
+   [
+    "EXP3",
+    5
+   ],
+   [
+    "Thompson sampling",
+    3
+   ],
+   [
+    "Boltzmann exploration",
+    5
+   ],
+   [
+    "Hindsight experience replay|HER",
+    4
+   ],
+   [
+    "Experience replay",
+    3
+   ],
+   [
+    "Prioritized experience replay|PER",
+    4
+   ],
+   [
+    "Imitation learning",
+    3
+   ],
+   [
+    "Behavior cloning|Behaviour cloning",
+    3
+   ],
+   [
+    "DAgger|Dataset Aggregation",
+    4
+   ],
+   [
+    "Inverse reinforcement learning|IRL",
+    4
+   ],
+   [
+    "Maximum entropy IRL",
+    5
+   ],
+   [
+    "GAIL|Generative adversarial imitation learning",
+    5
+   ],
+   [
+    "Intrinsic Curiosity Module|ICM",
+    5
+   ],
+   [
+    "Count-based exploration",
+    5
+   ],
+   [
+    "Random network distillation|RND",
+    5
+   ],
+   [
+    "Options framework|Options",
+    4
+   ],
+   [
+    "Feudal networks",
+    5
+   ],
+   [
+    "World models",
+    4
+   ],
+   [
+    "Dreamer|DreamerV2|DreamerV3",
+    4
+   ],
+   [
+    "PlaNet",
+    5
+   ],
+   [
+    "Model predictive control|MPC",
+    3
+   ],
+   [
+    "Linear quadratic regulator|LQR",
+    4
+   ],
+   [
+    "Cross-entropy method|CEM",
+    4
+   ],
+   [
+    "Evolution strategies|ES",
+    4
+   ],
+   [
+    "Natural policy gradient",
+    5
+   ],
+   [
+    "Natural actor-critic",
+    5
+   ],
+   [
+    "PILCO",
+    5
+   ],
+   [
+    "Guided policy search",
+    5
+   ],
+   [
+    "Generalized advantage estimation|GAE",
+    4
+   ],
+   [
+    "Retrace",
+    5
+   ],
+   [
+    "V-trace",
+    5
+   ],
+   [
+    "IMPALA",
+    5
+   ],
+   [
+    "Ape-X",
+    5
+   ],
+   [
+    "R2D2",
+    5
+   ],
+   [
+    "Agent57",
+    5
+   ],
+   [
+    "NGU|Never Give Up",
+    5
+   ],
+   [
+    "Decision transformer",
+    4
+   ],
+   [
+    "Conservative Q-learning|CQL",
+    4
+   ],
+   [
+    "Batch-constrained Q-learning|BCQ",
+    5
+   ],
+   [
+    "Implicit Q-learning|IQL",
+    5
+   ],
+   [
+    "Reward shaping",
+    3
+   ],
+   [
+    "Potential-based reward shaping",
+    5
+   ],
+   [
+    "Self-play",
+    3
+   ],
+   [
+    "Counterfactual regret minimization|CFR|Counterfactual regret minimisation",
+    4
+   ],
+   [
+    "Deep CFR",
+    5
+   ],
+   [
+    "Fictitious play",
+    5
+   ],
+   [
+    "MADDPG|Multi-agent DDPG",
+    5
+   ],
+   [
+    "QMIX",
+    4
+   ],
+   [
+    "VDN|Value decomposition networks",
+    5
+   ],
+   [
+    "MAPPO",
+    5
+   ],
+   [
+    "COMA|Counterfactual multi-agent policy gradients",
+    5
+   ],
+   [
+    "Successor representation",
+    5
+   ],
+   [
+    "Gittins index",
+    5
+   ],
+   [
+    "Multi-armed bandits|Multi-armed bandit",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Name a neural network layer or activation function",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Dense layer|Fully connected layer|Linear layer",
+    1
+   ],
+   [
+    "Convolutional layer|Convolution layer|Conv layer|Conv2d",
+    1
+   ],
+   [
+    "Pooling layer|Pooling",
+    2
+   ],
+   [
+    "Max pooling|Max pool",
+    1
+   ],
+   [
+    "Average pooling|Average pool|AvgPool",
+    2
+   ],
+   [
+    "Global average pooling|GAP|Global average pool",
+    3
+   ],
+   [
+    "Batch normalization|BatchNorm|Batch normalisation",
+    1
+   ],
+   [
+    "Layer normalization|LayerNorm",
+    2
+   ],
+   [
+    "Group normalization|GroupNorm",
+    4
+   ],
+   [
+    "Instance normalization|InstanceNorm",
+    4
+   ],
+   [
+    "Weight normalization",
+    5
+   ],
+   [
+    "Local response normalization|LRN",
+    5
+   ],
+   [
+    "Dropout",
+    1
+   ],
+   [
+    "Spatial dropout",
+    5
+   ],
+   [
+    "DropConnect",
+    5
+   ],
+   [
+    "Embedding layer|Embedding",
+    2
+   ],
+   [
+    "LSTM|Long short-term memory cell",
+    2
+   ],
+   [
+    "GRU|Gated recurrent unit cell",
+    2
+   ],
+   [
+    "Attention layer|Self-attention layer",
+    3
+   ],
+   [
+    "Multi-head attention",
+    2
+   ],
+   [
+    "Transformer block|Transformer encoder layer",
+    3
+   ],
+   [
+    "Residual connection|Skip connection|Residual block",
+    2
+   ],
+   [
+    "Input layer",
+    3
+   ],
+   [
+    "Flatten layer|Flatten",
+    2
+   ],
+   [
+    "Reshape layer",
+    4
+   ],
+   [
+    "Upsampling|Upsample layer",
+    3
+   ],
+   [
+    "Transposed convolution|Transpose convolution|Deconvolution|ConvTranspose",
+    3
+   ],
+   [
+    "Dilated convolution|Atrous convolution|Dilated conv",
+    3
+   ],
+   [
+    "Depthwise convolution|Depthwise separable convolution",
+    3
+   ],
+   [
+    "Pointwise convolution|1x1 convolution",
+    3
+   ],
+   [
+    "Grouped convolution",
+    4
+   ],
+   [
+    "Separable convolution",
+    4
+   ],
+   [
+    "Inception module",
+    3
+   ],
+   [
+    "Squeeze-and-excitation block|SE block|Squeeze and excitation",
+    4
+   ],
+   [
+    "Spatial pyramid pooling|SPP",
+    4
+   ],
+   [
+    "RoI pooling|RoIPool",
+    4
+   ],
+   [
+    "RoIAlign",
+    4
+   ],
+   [
+    "Adaptive pooling",
+    4
+   ],
+   [
+    "Lp pooling",
+    5
+   ],
+   [
+    "Softmax layer|Softmax",
+    1
+   ],
+   [
+    "ReLU|Rectified linear unit|Rectifier",
+    1
+   ],
+   [
+    "Sigmoid|Logistic function|Logistic sigmoid",
+    1
+   ],
+   [
+    "Tanh|Hyperbolic tangent",
+    1
+   ],
+   [
+    "Leaky ReLU|Leaky rectified linear unit",
+    2
+   ],
+   [
+    "Parametric ReLU|PReLU",
+    3
+   ],
+   [
+    "ELU|Exponential linear unit",
+    3
+   ],
+   [
+    "SELU|Scaled exponential linear unit",
+    4
+   ],
+   [
+    "GELU|Gaussian error linear unit",
+    2
+   ],
+   [
+    "Swish|SiLU|Sigmoid linear unit",
+    2
+   ],
+   [
+    "Mish",
+    3
+   ],
+   [
+    "GLU|Gated linear unit",
+    4
+   ],
+   [
+    "SwiGLU",
+    4
+   ],
+   [
+    "ReGLU",
+    5
+   ],
+   [
+    "GeGLU",
+    5
+   ],
+   [
+    "Softplus",
+    3
+   ],
+   [
+    "Softsign",
+    5
+   ],
+   [
+    "Hard sigmoid",
+    4
+   ],
+   [
+    "Hard swish",
+    4
+   ],
+   [
+    "ReLU6",
+    4
+   ],
+   [
+    "Maxout",
+    5
+   ],
+   [
+    "Hardtanh",
+    4
+   ],
+   [
+    "Log-softmax",
+    4
+   ],
+   [
+    "Softmin",
+    5
+   ],
+   [
+    "Sparsemax",
+    5
+   ],
+   [
+    "CELU",
+    5
+   ],
+   [
+    "Identity activation|Linear activation|Identity function",
+    3
+   ],
+   [
+    "Step function|Heaviside step function|Threshold function",
+    3
+   ],
+   [
+    "Radial basis function layer|RBF layer|RBF",
+    3
+   ],
+   [
+    "Bottleneck layer|Bottleneck",
+    3
+   ],
+   [
+    "Positional encoding|Positional embedding",
+    2
+   ],
+   [
+    "Rotary positional embedding|RoPE",
+    3
+   ],
+   [
+    "ALiBi|Attention with Linear Biases",
+    4
+   ],
+   [
+    "Highway layer|Highway network",
+    5
+   ],
+   [
+    "Capsule layer",
+    4
+   ],
+   [
+    "Dense block",
+    4
+   ],
+   [
+    "Fire module",
+    5
+   ],
+   [
+    "Inverted residual block",
+    4
+   ],
+   [
+    "Mixture of experts layer|MoE layer",
+    4
+   ],
+   [
+    "Feed-forward network|FFN",
+    3
+   ],
+   [
+    "Pixel shuffle|Sub-pixel convolution",
+    4
+   ],
+   [
+    "Concatenation layer|Concatenate layer",
+    4
+   ],
+   [
+    "Add layer",
+    5
+   ],
+   [
+    "Batch renormalization",
+    5
+   ],
+   [
+    "Adaptive instance normalization|AdaIN",
+    4
+   ],
+   [
+    "Bent identity",
+    5
+   ]
+  ]
+ }
+]

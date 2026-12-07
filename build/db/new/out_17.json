@@ -1,0 +1,2335 @@
+[
+ {
+  "q": "Name a famously fast- or slow-growing function",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Ackermann function|Ackermann|Ackermann-Peter function|A(m,n)|Ackermann-Peter",
+    4
+   ],
+   [
+    "Busy Beaver function|Busy Beaver|BB|BB(n)|Rado function",
+    3
+   ],
+   [
+    "Fast-growing hierarchy|FGH",
+    4
+   ],
+   [
+    "Hardy hierarchy|Hardy function|Hardy functions",
+    5
+   ],
+   [
+    "Graham's function|Graham function|Graham",
+    4
+   ],
+   [
+    "Tetration|hyper-4|iterated exponential|power tower|tower function",
+    4
+   ],
+   [
+    "Hyperoperation|hyperoperations|hyperoperation sequence",
+    4
+   ],
+   [
+    "Knuth up-arrow notation|Knuth arrow notation|up-arrow notation|Knuth's up-arrow",
+    4
+   ],
+   [
+    "Exponential function|exp|e^x|exponential|exp(x)",
+    1
+   ],
+   [
+    "Factorial|n!|factorial function|factorials",
+    1
+   ],
+   [
+    "Double factorial|double factorials",
+    4
+   ],
+   [
+    "Superfactorial|sf|superfactorials",
+    5
+   ],
+   [
+    "Hyperfactorial|hyperfactorials",
+    5
+   ],
+   [
+    "Subfactorial|derangement number",
+    4
+   ],
+   [
+    "Doubly exponential function|double exponential|doubly exponential",
+    3
+   ],
+   [
+    "Fibonacci|Fibonacci numbers|Fibonacci sequence|fib|F_n|Fibonacci function",
+    1
+   ],
+   [
+    "Lucas numbers|Lucas sequence",
+    5
+   ],
+   [
+    "Catalan number|Catalan numbers|Catalan|Catalan function",
+    3
+   ],
+   [
+    "Bell number|Bell numbers|Bell function",
+    4
+   ],
+   [
+    "Stirling numbers|Stirling number|Stirling numbers of the second kind",
+    4
+   ],
+   [
+    "Ackermann inverse|inverse Ackermann function|alpha(n)|inverse Ackermann",
+    4
+   ],
+   [
+    "Iterated logarithm|log star|log*|iterated log",
+    4
+   ],
+   [
+    "Logarithm|logarithmic function|natural log|ln",
+    1
+   ],
+   [
+    "Square root|sqrt|square root function|root",
+    1
+   ],
+   [
+    "Cube root|cube root function",
+    2
+   ],
+   [
+    "Linear function|linear growth|linear|O(n)",
+    1
+   ],
+   [
+    "Polynomial|polynomial function|quadratic|quadratic function|cubic function",
+    2
+   ],
+   [
+    "Polylogarithm|polylog|Li_s(z)",
+    5
+   ],
+   [
+    "Harmonic number|harmonic numbers|H_n|harmonic series",
+    3
+   ],
+   [
+    "Partition function|p(n)|integer partition function",
+    3
+   ],
+   [
+    "Gamma function|Gamma|Euler gamma function",
+    2
+   ],
+   [
+    "Beta function|Euler beta function|B(x,y)",
+    4
+   ],
+   [
+    "Prime-counting function|pi(x)|π(x)|prime pi function",
+    3
+   ],
+   [
+    "Chebyshev function|theta function|psi function|Chebyshev theta",
+    5
+   ],
+   [
+    "Veblen function|Veblen hierarchy|Veblen functions",
+    5
+   ],
+   [
+    "Buchholz function|Buchholz hierarchy|Buchholz's function",
+    5
+   ],
+   [
+    "Bachmann function|Bachmann's function|ordinal collapsing function",
+    5
+   ],
+   [
+    "Sudan function|Sudan's function",
+    5
+   ],
+   [
+    "Goodstein sequence|Goodstein function|Goodstein's theorem",
+    5
+   ],
+   [
+    "TREE function|Friedman TREE function|TREE(n)|Harvey Friedman TREE",
+    5
+   ],
+   [
+    "Rayo function|Rayo's number function|Rayo",
+    5
+   ],
+   [
+    "Busy beaver shift function|S(n) busy beaver",
+    5
+   ],
+   [
+    "Lambert W function|Lambert W|product log",
+    4
+   ],
+   [
+    "Primorial|primorials",
+    4
+   ],
+   [
+    "Logarithmic integral|li(x)|logarithmic integral function",
+    4
+   ],
+   [
+    "Riemann R function|Riemann prime counting function|R(x)|Riemann's R function",
+    5
+   ],
+   [
+    "Superpolynomial function|superpolynomial",
+    3
+   ],
+   [
+    "Subpolynomial function|subpolynomial",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a paradox",
+  "hint": "Logic, probability, CS, set theory.",
+  "person": false,
+  "a": [
+   [
+    "Russell's paradox|Russell paradox|Russell's set paradox|Russell set paradox|Russell's antinomy",
+    1
+   ],
+   [
+    "Liar paradox|liar|liar's paradox|Epimenides paradox|Epimenides",
+    1
+   ],
+   [
+    "Barber paradox|barber|barber of Seville paradox",
+    2
+   ],
+   [
+    "Burali-Forti paradox|Burali-Forti",
+    4
+   ],
+   [
+    "Berry paradox|Berry",
+    4
+   ],
+   [
+    "Richard's paradox|Richard paradox",
+    5
+   ],
+   [
+    "Grelling-Nelson paradox|Grelling paradox|heterological paradox|Grelling's paradox|Nelson paradox",
+    5
+   ],
+   [
+    "Curry's paradox|Curry paradox|Löb paradox",
+    4
+   ],
+   [
+    "Yablo's paradox|Yablo paradox|Yablo",
+    4
+   ],
+   [
+    "Sorites paradox|sorites|heap paradox|paradox of the heap|Eubulides heap",
+    2
+   ],
+   [
+    "Monty Hall problem|Monty Hall|Monty Hall paradox|three doors problem",
+    1
+   ],
+   [
+    "Birthday paradox|birthday problem|birthday",
+    1
+   ],
+   [
+    "Bertrand's box paradox|box paradox|three box paradox",
+    3
+   ],
+   [
+    "Bertrand's paradox|Bertrand paradox|chord paradox|random chord paradox",
+    3
+   ],
+   [
+    "Simpson's paradox|Simpson paradox|Yule-Simpson effect|Yule Simpson paradox",
+    2
+   ],
+   [
+    "Newcomb's paradox|Newcomb problem|Newcomb",
+    3
+   ],
+   [
+    "Two envelopes paradox|two envelope problem|two-envelope paradox|exchange paradox",
+    3
+   ],
+   [
+    "St. Petersburg paradox|Saint Petersburg paradox|St. Petersburg game",
+    3
+   ],
+   [
+    "Allais paradox|Allais",
+    4
+   ],
+   [
+    "Ellsberg paradox|Ellsberg",
+    4
+   ],
+   [
+    "Braess's paradox|Braess paradox|Braess",
+    4
+   ],
+   [
+    "Zeno's paradox|Zeno paradox|Zeno|Zeno's paradoxes|Achilles and the tortoise|Achilles paradox|dichotomy paradox",
+    1
+   ],
+   [
+    "Hilbert's paradox of the Grand Hotel|Hilbert's hotel|Hilbert hotel|Grand Hotel paradox",
+    3
+   ],
+   [
+    "Skolem's paradox|Skolem paradox|Skolem",
+    4
+   ],
+   [
+    "Banach-Tarski paradox|Banach-Tarski",
+    3
+   ],
+   [
+    "Hausdorff paradox|Hausdorff",
+    5
+   ],
+   [
+    "Galileo's paradox|Galileo paradox|Galileo",
+    4
+   ],
+   [
+    "Cantor's paradox|Cantor paradox|Cantor",
+    4
+   ],
+   [
+    "Hempel's paradox|raven paradox|ravens paradox|Hempel's raven paradox|Hempel raven paradox",
+    3
+   ],
+   [
+    "Goodman's paradox|grue paradox|new riddle of induction",
+    4
+   ],
+   [
+    "Paradoxes of material implication|material implication paradox|paradox of material implication",
+    4
+   ],
+   [
+    "Paradox of entailment|entailment paradox",
+    5
+   ],
+   [
+    "Fermi paradox|Fermi",
+    2
+   ],
+   [
+    "Olbers' paradox|Olbers",
+    4
+   ],
+   [
+    "Moravec's paradox|Moravec paradox|Moravec",
+    3
+   ],
+   [
+    "Parrondo's paradox|Parrondo paradox|Parrondo",
+    4
+   ],
+   [
+    "Hangman's paradox|hangman paradox|hangman",
+    4
+   ],
+   [
+    "Unexpected hanging paradox|surprise examination paradox|surprise exam paradox|unexpected examination paradox",
+    4
+   ],
+   [
+    "Preface paradox|preface",
+    4
+   ],
+   [
+    "Lottery paradox|lottery",
+    4
+   ],
+   [
+    "Pinocchio paradox|Pinocchio",
+    5
+   ],
+   [
+    "Quine's paradox|Quine paradox|Quine",
+    5
+   ],
+   [
+    "Repugnant conclusion|Parfit's paradox|mere addition paradox|Parfit repugnant conclusion",
+    5
+   ],
+   [
+    "Sleeping Beauty problem|Sleeping Beauty paradox|Sleeping Beauty",
+    4
+   ],
+   [
+    "Doomsday argument|doomsday paradox|Carter's doomsday argument",
+    4
+   ],
+   [
+    "Boy or girl paradox|two child problem|two children problem|Mr Smith paradox",
+    3
+   ],
+   [
+    "Friendship paradox|friend paradox",
+    3
+   ],
+   [
+    "Inspection paradox|waiting time paradox|length-biased sampling paradox",
+    4
+   ],
+   [
+    "Accuracy paradox",
+    4
+   ],
+   [
+    "Girard's paradox|Girard paradox",
+    5
+   ],
+   [
+    "Kleene-Rosser paradox|Kleene-Rosser",
+    5
+   ],
+   [
+    "Ross-Littlewood paradox|Littlewood paradox",
+    5
+   ],
+   [
+    "Thomson's lamp|Thomson lamp|Thomson's lamp paradox|lamp paradox",
+    4
+   ],
+   [
+    "Lindley's paradox|Lindley paradox|Lindley",
+    5
+   ],
+   [
+    "Stein's paradox|Stein paradox|Stein",
+    4
+   ],
+   [
+    "Will Rogers phenomenon|Will Rogers paradox|Will Rogers",
+    5
+   ],
+   [
+    "Carroll's paradox|Lewis Carroll paradox|What the Tortoise Said to Achilles|Tortoise paradox",
+    5
+   ],
+   [
+    "Hardy paradox|Hardy's paradox",
+    5
+   ],
+   [
+    "Principle of explosion|ex falso quodlibet|ex falso|explosion",
+    3
+   ],
+   [
+    "Condorcet paradox|Condorcet's paradox|voting paradox|Condorcet",
+    3
+   ],
+   [
+    "Arrow's paradox|Arrow paradox|Arrow's impossibility theorem",
+    4
+   ],
+   [
+    "Nontransitive dice|Efron's dice|intransitive dice|Efron dice",
+    4
+   ],
+   [
+    "Berkson's paradox|Berkson paradox|Berkson",
+    4
+   ],
+   [
+    "Freedman's paradox|Freedman paradox",
+    5
+   ],
+   [
+    "Vitali set|Vitali non-measurable set|Vitali paradox",
+    4
+   ],
+   [
+    "Grandfather paradox|grandfather",
+    3
+   ],
+   [
+    "Finsler's paradox|Finsler paradox",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a famous thought experiment or toy problem in CS",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Turing test|imitation game|Turing's imitation game|Turing imitation game|Turing",
+    1
+   ],
+   [
+    "Chinese room|Searle's Chinese room|Chinese room argument|Searle Chinese room",
+    2
+   ],
+   [
+    "Halting problem|undecidability of the halting problem|halting",
+    2
+   ],
+   [
+    "Dining philosophers problem|dining philosophers|philosophers problem|Dijkstra's dining philosophers",
+    2
+   ],
+   [
+    "Two generals problem|two generals|coordinated attack problem",
+    3
+   ],
+   [
+    "Byzantine generals problem|Byzantine generals|Byzantine fault",
+    3
+   ],
+   [
+    "Sleeping barber problem|sleeping barber|barber problem|Dijkstra sleeping barber",
+    3
+   ],
+   [
+    "Producer-consumer problem|producer consumer|bounded buffer problem|bounded buffer",
+    2
+   ],
+   [
+    "Readers-writers problem|reader-writer problem|readers-writers",
+    2
+   ],
+   [
+    "Cigarette smokers problem|cigarette smokers|cigarette smoker problem",
+    4
+   ],
+   [
+    "Santa Claus problem|Santa Claus",
+    4
+   ],
+   [
+    "Dining cryptographers problem|dining cryptographers|DC-net",
+    4
+   ],
+   [
+    "Traveling salesman problem|travelling salesman problem|TSP|traveling salesperson problem|salesman problem",
+    1
+   ],
+   [
+    "Knapsack problem|knapsack|0/1 knapsack|0-1 knapsack problem",
+    1
+   ],
+   [
+    "Bin packing problem|bin packing",
+    2
+   ],
+   [
+    "Graph coloring problem|graph colouring problem|graph coloring|chromatic number problem",
+    2
+   ],
+   [
+    "Vertex cover problem|vertex cover",
+    3
+   ],
+   [
+    "Set cover problem|set cover",
+    3
+   ],
+   [
+    "Hamiltonian path problem|Hamiltonian cycle problem|Hamiltonian cycle|Hamiltonian path",
+    2
+   ],
+   [
+    "Boolean satisfiability problem|satisfiability problem|SAT|SAT problem|Boolean satisfiability",
+    1
+   ],
+   [
+    "Infinite monkey theorem|infinite monkey|monkeys typing Shakespeare",
+    4
+   ],
+   [
+    "Blocks world problem|blocks world|blocks world planning problem",
+    3
+   ],
+   [
+    "Coupon collector's problem|coupon collector problem|coupon collector",
+    3
+   ],
+   [
+    "Secretary problem|marriage problem|optimal stopping problem|secretary",
+    3
+   ],
+   [
+    "Ski rental problem|ski rental",
+    3
+   ],
+   [
+    "Gambler's ruin problem|gambler's ruin",
+    3
+   ],
+   [
+    "Ballot problem|ballot theorem",
+    4
+   ],
+   [
+    "Yao's millionaires' problem|Yao's millionaire problem|millionaires problem|millionaire problem",
+    3
+   ],
+   [
+    "Socialist millionaire problem|socialist millionaires problem",
+    5
+   ],
+   [
+    "Muddy children puzzle|muddy children problem|muddy children|cheating husbands puzzle",
+    4
+   ],
+   [
+    "Three wise men puzzle|wise men puzzle|wise men problem",
+    4
+   ],
+   [
+    "Hat puzzle|hats puzzle|hat problem|hat riddle",
+    4
+   ],
+   [
+    "Prisoner's dilemma|PD",
+    1
+   ],
+   [
+    "Stag hunt|stag hunt game",
+    4
+   ],
+   [
+    "Game of chicken|chicken game|chicken",
+    3
+   ],
+   [
+    "Ultimatum game|ultimatum",
+    4
+   ],
+   [
+    "Lamport's bakery algorithm|bakery algorithm|Lamport bakery",
+    4
+   ],
+   [
+    "Chang-Roberts algorithm|leader election problem|ring leader election|leader election",
+    4
+   ],
+   [
+    "Consensus problem|consensus",
+    3
+   ],
+   [
+    "Mutual exclusion problem|mutual exclusion|mutex problem",
+    3
+   ],
+   [
+    "Critical section problem|critical section",
+    4
+   ],
+   [
+    "Dekker's algorithm|Dekker algorithm|Dekker's solution",
+    4
+   ],
+   [
+    "Peterson's algorithm|Peterson algorithm|Peterson's solution|Peterson lock",
+    3
+   ],
+   [
+    "FizzBuzz|fizzbuzz problem",
+    2
+   ],
+   [
+    "Two Sum problem|Two Sum",
+    3
+   ],
+   [
+    "Seven bridges of Königsberg|Konigsberg bridges|Konigsberg bridge problem|bridges of Königsberg",
+    2
+   ],
+   [
+    "Water jug problem|water pouring puzzle|die hard jug problem|water jugs problem",
+    3
+   ],
+   [
+    "Josephus problem|Josephus",
+    3
+   ],
+   [
+    "Jeep problem|exploration problem",
+    5
+   ],
+   [
+    "Rendezvous problem|rendezvous search",
+    5
+   ],
+   [
+    "Pancake problem|pancake sorting|pancake flipping problem",
+    3
+   ],
+   [
+    "Stable marriage problem|stable matching problem|Gale-Shapley|stable marriage",
+    3
+   ],
+   [
+    "Game of Life|Conway's Game of Life|Conway Game of Life|Life|Life cellular automaton",
+    2
+   ],
+   [
+    "Langton's ant|Langton ant",
+    4
+   ],
+   [
+    "Trolley problem|trolley|trolley dilemma|trolley car problem",
+    4
+   ],
+   [
+    "Paperclip maximizer|paperclip maximiser|paperclip problem",
+    3
+   ],
+   [
+    "Roko's basilisk|basilisk",
+    4
+   ],
+   [
+    "Eight queens problem|eight queens|n-queens problem|N queens|8 queens",
+    1
+   ],
+   [
+    "Monkey and banana problem|monkey and bananas|monkey banana problem",
+    4
+   ],
+   [
+    "Egg dropping problem|egg drop problem|egg drop puzzle|two eggs problem",
+    3
+   ],
+   [
+    "Two-phase commit|two-phase commit protocol|2PC",
+    4
+   ],
+   [
+    "Rule 110|rule 110 cellular automaton",
+    4
+   ],
+   [
+    "Rule 30|rule 30 cellular automaton",
+    4
+   ],
+   [
+    "Monty Hall problem|Monty Hall",
+    1
+   ],
+   [
+    "Birthday problem|birthday paradox",
+    1
+   ],
+   [
+    "Newcomb's paradox|Newcomb problem|Newcomb's problem",
+    3
+   ],
+   [
+    "Oblivious transfer|OT|1-out-of-2 oblivious transfer",
+    3
+   ],
+   [
+    "Zero-knowledge proof|ZKP|ZK proof",
+    2
+   ],
+   [
+    "Ali Baba cave|cave of Ali Baba|Ali Baba problem",
+    4
+   ],
+   [
+    "Traveler's dilemma|traveller's dilemma|traveler dilemma",
+    4
+   ],
+   [
+    "Centipede game|centipede",
+    4
+   ],
+   [
+    "Cake cutting problem|cake-cutting|envy-free cake cutting",
+    4
+   ],
+   [
+    "Fair division problem|fair division",
+    4
+   ],
+   [
+    "Gossip problem|gossiping problem|telephone problem|gossip protocol",
+    4
+   ],
+   [
+    "Cutting stock problem|cutting stock",
+    3
+   ],
+   [
+    "Job-shop scheduling|job shop problem",
+    3
+   ],
+   [
+    "Post correspondence problem|PCP|Post's correspondence problem",
+    4
+   ],
+   [
+    "Word problem|word problem for groups",
+    4
+   ],
+   [
+    "Wang tiles|Wang tiling|tiling problem|Wang tiling problem",
+    4
+   ],
+   [
+    "Entscheidungsproblem|decision problem|Hilbert's Entscheidungsproblem",
+    3
+   ],
+   [
+    "Hilbert's tenth problem|Diophantine problem|Hilbert tenth problem",
+    4
+   ],
+   [
+    "Graph isomorphism problem|graph isomorphism|GI|isomorphism problem",
+    3
+   ],
+   [
+    "Subgraph isomorphism problem|subgraph isomorphism",
+    4
+   ],
+   [
+    "Shortest path problem|shortest path|SSSP|all-pairs shortest path",
+    2
+   ],
+   [
+    "Maximum flow problem|max flow|maximum flow",
+    3
+   ],
+   [
+    "Assignment problem|assignment",
+    3
+   ],
+   [
+    "Set partition problem|partition problem|number partitioning problem",
+    3
+   ],
+   [
+    "Subset sum problem|subset sum",
+    2
+   ],
+   [
+    "Longest common subsequence|LCS problem|LCS",
+    3
+   ],
+   [
+    "Edit distance|Levenshtein distance|string edit distance|Levenshtein problem",
+    3
+   ],
+   [
+    "Elevator problem|elevator scheduling problem|elevator algorithm",
+    4
+   ],
+   [
+    "Sequence alignment|alignment problem",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a classic algorithmic puzzle",
+  "hint": "Tower of Hanoi, eight queens...",
+  "person": false,
+  "a": [
+   [
+    "Tower of Hanoi|Towers of Hanoi|Tower of Hanoi puzzle|Hanoi|Tower of Brahma|Lucas tower",
+    1
+   ],
+   [
+    "Eight queens puzzle|eight queens|8 queens|n-queens|n queens problem|eight queens problem",
+    1
+   ],
+   [
+    "Knight's tour|knight's tour problem|knight tour",
+    2
+   ],
+   [
+    "Sudoku|Sudoku puzzle|Nanpure",
+    2
+   ],
+   [
+    "Sliding puzzle|15 puzzle|fifteen puzzle|Sam Loyd puzzle|Boss puzzle|sliding tile puzzle",
+    2
+   ],
+   [
+    "Rubik's Cube|Rubik cube|Magic Cube|Rubik",
+    2
+   ],
+   [
+    "Missionaries and cannibals|missionaries and cannibals problem|jealous husbands problem",
+    3
+   ],
+   [
+    "Wolf, goat and cabbage|wolf goat cabbage|river crossing puzzle|fox goose and beans|fox goose beans",
+    2
+   ],
+   [
+    "Eight-puzzle|8-puzzle",
+    3
+   ],
+   [
+    "Bridge and torch problem|bridge and torch|torch problem|bridge crossing problem",
+    4
+   ],
+   [
+    "Chinese postman problem|Chinese postman|route inspection problem",
+    4
+   ],
+   [
+    "Coin change problem|coin change|change-making problem",
+    2
+   ],
+   [
+    "Lights Out|Lights Out puzzle|lights out game",
+    3
+   ],
+   [
+    "Nim|Nim game",
+    2
+   ],
+   [
+    "Mastermind|Mastermind game|code-breaking game|mastermind code breaking",
+    3
+   ],
+   [
+    "Wordle|Wordle puzzle",
+    4
+   ],
+   [
+    "Peg solitaire|peg solitaire puzzle|solitaire puzzle",
+    3
+   ],
+   [
+    "Tangram|tangrams",
+    5
+   ],
+   [
+    "Nine men's morris|nine men morris|Merelles|morris game",
+    4
+   ],
+   [
+    "Kakuro|kakuro puzzle",
+    4
+   ],
+   [
+    "KenKen|Calcudoku",
+    4
+   ],
+   [
+    "Nonogram|Picross|nonograms|nonogram puzzle",
+    4
+   ],
+   [
+    "Minesweeper",
+    3
+   ],
+   [
+    "Sokoban|sokoban puzzle",
+    4
+   ],
+   [
+    "Magic square|magic squares",
+    3
+   ],
+   [
+    "Riffle shuffle|riffle shuffle problem|Gilbert-Shannon-Reeds model",
+    5
+   ],
+   [
+    "Faro shuffle|faro shuffles|perfect shuffle|perfect shuffles",
+    4
+   ],
+   [
+    "Bulls and cows|cows and bulls|bulls and cows game",
+    4
+   ],
+   [
+    "Hangman|hangman game",
+    2
+   ],
+   [
+    "Twenty questions|20 questions|twenty questions game",
+    3
+   ],
+   [
+    "Monkey and bananas problem|monkey and banana problem|monkey and bananas|monkey banana problem",
+    4
+   ],
+   [
+    "Chinese rings|Baguenaudier|puzzle rings|Chinese rings puzzle",
+    4
+   ],
+   [
+    "Bachet's weights problem|Bachet weights problem|Bachet's problem|weights puzzle",
+    4
+   ],
+   [
+    "Coin weighing problem|counterfeit coin problem|12 coin problem|twelve coin puzzle|counterfeit coin puzzle",
+    4
+   ],
+   [
+    "100 prisoners problem|100 prisoners|prisoners and boxes|prisoners and boxes problem",
+    4
+   ],
+   [
+    "Pirate problem|pirates and gold|pirate game|pirates problem",
+    4
+   ],
+   [
+    "Knights and knaves|knights and knaves puzzle|Smullyan puzzles|knights and knaves problem",
+    4
+   ],
+   [
+    "Stable marriage problem|Gale-Shapley|stable matching|stable marriage",
+    3
+   ],
+   [
+    "Seven bridges of Königsberg|Konigsberg bridge problem|Konigsberg|Euler's bridges",
+    2
+   ],
+   [
+    "Egg dropping problem|egg drop problem|egg drop puzzle|two eggs puzzle",
+    3
+   ],
+   [
+    "Pancake problem|pancake sorting|burnt pancake problem|pancake flipping problem",
+    3
+   ],
+   [
+    "Josephus problem|Josephus",
+    3
+   ],
+   [
+    "Hat puzzle|hats puzzle|hat riddle|hat problem",
+    4
+   ],
+   [
+    "Muddy children puzzle|muddy children",
+    4
+   ],
+   [
+    "Wise men puzzle|three wise men|wise men problem",
+    4
+   ],
+   [
+    "Slitherlink|loop puzzle",
+    5
+   ],
+   [
+    "Hashiwokakero|Bridges puzzle|Hashi|Hashi puzzle",
+    5
+   ],
+   [
+    "Jeep problem|jeep crossing problem|desert crossing problem",
+    5
+   ],
+   [
+    "Futoshiki|futoshiki puzzle",
+    4
+   ],
+   [
+    "Four color theorem|four colour theorem|four-color problem|four colour problem",
+    3
+   ],
+   [
+    "Three utilities problem|utilities problem|utility problem|three houses three utilities",
+    4
+   ],
+   [
+    "Monkey and coconuts|monkeys and coconuts|pirates and coconuts problem",
+    5
+   ],
+   [
+    "Chomp|chocolate bar game|chocolate bar problem",
+    4
+   ],
+   [
+    "Connect Four|Connect 4|four in a row",
+    3
+   ],
+   [
+    "Tic-tac-toe|noughts and crosses|naughts and crosses",
+    2
+   ],
+   [
+    "Reversi|Othello",
+    3
+   ],
+   [
+    "Fox and geese|hare and hounds",
+    4
+   ],
+   [
+    "Cryptarithm|cryptarithmetic puzzle|verbal arithmetic|alphametic",
+    3
+   ],
+   [
+    "Matchstick puzzle|matchstick problem|matchstick puzzles",
+    5
+   ],
+   [
+    "Soma cube|soma puzzle|Soma",
+    5
+   ],
+   [
+    "Cube packing problem|packing puzzle",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a combinatorial object",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Graph|graphs|network graph",
+    1
+   ],
+   [
+    "Tree|trees|tree graph",
+    1
+   ],
+   [
+    "Binary tree|binary trees|binary search tree|BST",
+    1
+   ],
+   [
+    "Rooted tree|rooted trees",
+    2
+   ],
+   [
+    "Free tree|unrooted tree|free trees",
+    3
+   ],
+   [
+    "Forest|forests|spanning forest",
+    2
+   ],
+   [
+    "Path graph|path|P_n|linear graph",
+    2
+   ],
+   [
+    "Cycle graph|cycle|cyclic graph|C_n|ring graph",
+    2
+   ],
+   [
+    "Complete graph|clique graph|K_n|complete graphs",
+    2
+   ],
+   [
+    "Bipartite graph|bipartite|bigraph",
+    2
+   ],
+   [
+    "Complete bipartite graph|K_{m,n}|complete bipartite",
+    3
+   ],
+   [
+    "Hypercube|n-cube|Q_n|hypercube graph|cube graph",
+    2
+   ],
+   [
+    "Petersen graph|Petersen",
+    3
+   ],
+   [
+    "Kneser graph|Kneser",
+    4
+   ],
+   [
+    "Turán graph|Turán",
+    4
+   ],
+   [
+    "Paley graph|Paley",
+    4
+   ],
+   [
+    "Wheel graph|wheel|wheel graph W_n",
+    3
+   ],
+   [
+    "Star graph|star|star graph K_{1,n}|K_{1,n}",
+    2
+   ],
+   [
+    "Grid graph|lattice graph|square grid|grid|mesh graph",
+    2
+   ],
+   [
+    "Torus graph|toroidal grid|torus|toroidal graph",
+    3
+   ],
+   [
+    "Line graph|line graphs",
+    3
+   ],
+   [
+    "Dual graph|planar dual|dual",
+    3
+   ],
+   [
+    "Planar graph|planar|planar graphs",
+    2
+   ],
+   [
+    "Tournament|tournament graph|tournaments",
+    3
+   ],
+   [
+    "Regular graph|k-regular graph|regular",
+    3
+   ],
+   [
+    "Strongly regular graph|SRG",
+    4
+   ],
+   [
+    "Expander graph|expander|expanders",
+    4
+   ],
+   [
+    "Cayley graph|Cayley",
+    4
+   ],
+   [
+    "Hamming graph|Hamming",
+    4
+   ],
+   [
+    "Johnson graph|Johnson",
+    5
+   ],
+   [
+    "Odd graph|odd graphs",
+    5
+   ],
+   [
+    "Möbius ladder|Möbius ladder graph",
+    4
+   ],
+   [
+    "Möbius–Kantor graph",
+    5
+   ],
+   [
+    "Heawood graph|Heawood",
+    5
+   ],
+   [
+    "Tutte graph|Tutte",
+    5
+   ],
+   [
+    "Clebsch graph|Greenwood-Gleason graph|Clebsch",
+    5
+   ],
+   [
+    "Desargues graph|Desargues",
+    5
+   ],
+   [
+    "Dodecahedral graph|dodecahedron graph|dodecahedron",
+    4
+   ],
+   [
+    "Icosahedral graph|icosahedron graph|icosahedron",
+    5
+   ],
+   [
+    "Octahedral graph|octahedron graph|octahedron",
+    5
+   ],
+   [
+    "cubical graph|cube",
+    3
+   ],
+   [
+    "Friendship graph|windmill graph|dutch windmill graph",
+    5
+   ],
+   [
+    "Lollipop graph|lollipop",
+    5
+   ],
+   [
+    "Barbell graph|dumbbell graph|barbell",
+    5
+   ],
+   [
+    "Book graph|book graphs",
+    5
+   ],
+   [
+    "Crown graph|crown",
+    5
+   ],
+   [
+    "Chordal graph|chordal|triangulated graph",
+    4
+   ],
+   [
+    "Interval graph|interval",
+    4
+   ],
+   [
+    "Permutation graph|permutation graphs",
+    5
+   ],
+   [
+    "Comparability graph|comparability",
+    5
+   ],
+   [
+    "Perfect graph|perfect graphs|perfect",
+    4
+   ],
+   [
+    "Split graph|split",
+    5
+   ],
+   [
+    "Threshold graph|threshold",
+    5
+   ],
+   [
+    "Cograph|cographs|complement-reducible graph",
+    5
+   ],
+   [
+    "Trivially perfect graph|trivially perfect",
+    5
+   ],
+   [
+    "Block graph|block graphs",
+    5
+   ],
+   [
+    "Apex graph|apex",
+    5
+   ],
+   [
+    "Outerplanar graph|outerplanar|outerplanar graphs",
+    4
+   ],
+   [
+    "Series-parallel graph",
+    5
+   ],
+   [
+    "k-tree|k-trees",
+    5
+   ],
+   [
+    "Halin graph|Halin",
+    5
+   ],
+   [
+    "Matroid|matroids",
+    3
+   ],
+   [
+    "Graphic matroid|cycle matroid",
+    4
+   ],
+   [
+    "Uniform matroid|uniform matroids",
+    4
+   ],
+   [
+    "Transversal matroid|transversal matroids",
+    5
+   ],
+   [
+    "Simplicial complex|simplicial complexes",
+    3
+   ],
+   [
+    "Hypergraph|hypergraphs",
+    3
+   ],
+   [
+    "Multigraph|multigraphs|multiple graph",
+    3
+   ],
+   [
+    "Directed graph|digraph|digraphs|directed graphs",
+    2
+   ],
+   [
+    "Flow network|network|flow networks",
+    3
+   ],
+   [
+    "Partially ordered set|poset|posets|partial order|partial orders",
+    2
+   ],
+   [
+    "Lattice|lattices|lattice poset",
+    3
+   ],
+   [
+    "Boolean lattice|Boolean algebra|powerset lattice|Boolean lattices",
+    4
+   ],
+   [
+    "Distributive lattice|distributive lattices",
+    4
+   ],
+   [
+    "Chain|total order|linear order|chains",
+    2
+   ],
+   [
+    "Antichain|antichains",
+    4
+   ],
+   [
+    "Young diagram|Ferrers diagram|Young tableau|Young diagrams",
+    3
+   ],
+   [
+    "Standard Young tableau|SYT|standard Young tableaux|Young tableaux",
+    4
+   ],
+   [
+    "Integer partition|partition|partitions|integer partitions",
+    2
+   ],
+   [
+    "Composition|compositions|weak composition",
+    3
+   ],
+   [
+    "Permutation|permutations|perm",
+    1
+   ],
+   [
+    "Derangement|derangements|derangement permutation",
+    4
+   ],
+   [
+    "Combination|combinations|k-subset|k-combination",
+    1
+   ],
+   [
+    "Multiset|multisets|bag",
+    3
+   ],
+   [
+    "Set|sets",
+    1
+   ],
+   [
+    "Subset|subsets|power set",
+    2
+   ],
+   [
+    "Necklace|necklaces|necklace problem",
+    4
+   ],
+   [
+    "Bracelet|bracelets|bracelet combinatorics",
+    5
+   ],
+   [
+    "Dyck path|Dyck paths|Dyck word|Dyck words|Dyck language",
+    4
+   ],
+   [
+    "Motzkin path|Motzkin paths",
+    5
+   ],
+   [
+    "Lattice path|lattice paths|Delannoy path|Delannoy paths",
+    4
+   ],
+   [
+    "Binary string|bit string|binary strings|bit strings",
+    2
+   ],
+   [
+    "De Bruijn sequence|de Bruijn sequences|de Bruijn",
+    3
+   ],
+   [
+    "De Bruijn graph|de Bruijn graphs",
+    4
+   ],
+   [
+    "Gray code|reflected Gray code|binary reflected Gray code|Gray codes",
+    3
+   ],
+   [
+    "Latin square|latin squares",
+    3
+   ],
+   [
+    "Steiner system|Steiner systems|Steiner triple system|STS",
+    4
+   ],
+   [
+    "Balanced incomplete block design|BIBD|block design|block designs|combinatorial design",
+    4
+   ],
+   [
+    "Fano plane|Fano",
+    4
+   ],
+   [
+    "Projective plane|projective planes",
+    5
+   ],
+   [
+    "Hadamard matrix|Hadamard matrices|Hadamard",
+    4
+   ],
+   [
+    "Permutation matrix|permutation matrices",
+    4
+   ],
+   [
+    "Alternating sign matrix|alternating sign matrices|ASM",
+    5
+   ],
+   [
+    "Orthogonal array|orthogonal arrays",
+    5
+   ],
+   [
+    "Stirling number|Stirling numbers|Stirling numbers of the second kind|Stirling",
+    4
+   ],
+   [
+    "Bell number|Bell numbers|Bell",
+    4
+   ],
+   [
+    "Catalan number|Catalan numbers|Catalan",
+    3
+   ],
+   [
+    "Eulerian number|Eulerian numbers|Eulerian",
+    5
+   ],
+   [
+    "Narayana number|Narayana numbers|Narayana",
+    5
+   ],
+   [
+    "Motzkin number|Motzkin numbers",
+    5
+   ],
+   [
+    "Schröder number|large Schröder number|Schröder numbers",
+    5
+   ],
+   [
+    "Ballot sequence|ballot sequences|ballot problem",
+    4
+   ],
+   [
+    "Matching|graph matching|matchings",
+    3
+   ],
+   [
+    "Perfect matching|perfect matchings",
+    3
+   ],
+   [
+    "Spanning tree|spanning trees",
+    2
+   ],
+   [
+    "Minimum spanning tree|MST|minimum spanning trees",
+    2
+   ],
+   [
+    "Graph cut|cut|minimum cut|min cut",
+    3
+   ],
+   [
+    "Clique|cliques|complete subgraph",
+    2
+   ],
+   [
+    "Independent set|stable set|independent sets|independence number",
+    3
+   ],
+   [
+    "Dominating set|dominating sets|domination",
+    4
+   ],
+   [
+    "Vertex cover|vertex covers",
+    3
+   ],
+   [
+    "Hitting set|hitting sets",
+    4
+   ],
+   [
+    "Transversal|transversals",
+    4
+   ],
+   [
+    "Ramsey number|Ramsey numbers|Ramsey graph",
+    4
+   ],
+   [
+    "Polyomino|polyominoes",
+    4
+   ],
+   [
+    "Pentomino|pentominoes",
+    4
+   ],
+   [
+    "Tetromino|tetrominoes",
+    3
+   ],
+   [
+    "Domino|dominoes|domino tilings",
+    3
+   ],
+   [
+    "Polytope|polytopes|polyhedron|polyhedra",
+    3
+   ],
+   [
+    "Simplex|simplices|n-simplex",
+    3
+   ],
+   [
+    "Cross polytope|orthoplex|cross polytopes",
+    5
+   ],
+   [
+    "Permutohedron|permutahedron",
+    5
+   ],
+   [
+    "Associahedron|associahedra",
+    5
+   ],
+   [
+    "Hyperplane arrangement|hyperplane arrangements|arrangement",
+    5
+   ],
+   [
+    "Golomb ruler|Golomb rulers|Golomb",
+    4
+   ],
+   [
+    "Costas array|Costas arrays|Costas",
+    5
+   ],
+   [
+    "Sidon set|Sidon sets|Sidon",
+    5
+   ],
+   [
+    "Covering array|covering arrays",
+    5
+   ],
+   [
+    "Mutually orthogonal Latin squares|MOLS|orthogonal Latin squares",
+    5
+   ],
+   [
+    "Hamiltonian cycle|Hamiltonian path|Hamiltonian graph",
+    2
+   ],
+   [
+    "Eulerian circuit|Eulerian trail|Eulerian path|Euler tour",
+    2
+   ],
+   [
+    "Chordless cycle|induced cycle",
+    5
+   ],
+   [
+    "Graph coloring|graph colouring|coloring|colouring|chromatic number",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Name a functional programming concept",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Lambda calculus|λ-calculus|lambda calc|untyped lambda calculus",
+    1
+   ],
+   [
+    "Higher-order function|HOF|higher-order functions",
+    1
+   ],
+   [
+    "Closure|closures|lexical closure",
+    1
+   ],
+   [
+    "Currying|curry|curried function",
+    1
+   ],
+   [
+    "Partial application|partial function application|partially applied function",
+    2
+   ],
+   [
+    "Pure function|pure functions|purity|pure",
+    1
+   ],
+   [
+    "Referential transparency|referential transparency property",
+    2
+   ],
+   [
+    "Immutability|immutable|immutable data|immutable data structures",
+    1
+   ],
+   [
+    "Monad|monads|monadic",
+    1
+   ],
+   [
+    "Functor|functors",
+    1
+   ],
+   [
+    "Applicative functor|applicative",
+    2
+   ],
+   [
+    "Monoid|monoids",
+    2
+   ],
+   [
+    "Semigroup|semigroups",
+    3
+   ],
+   [
+    "Lens|lenses|van Laarhoven lens",
+    3
+   ],
+   [
+    "Type class|typeclasses",
+    2
+   ],
+   [
+    "Algebraic data type|ADT|ADTs|algebraic data types",
+    2
+   ],
+   [
+    "Sum type|sum types|tagged union|discriminated union|variant type|coproduct type",
+    2
+   ],
+   [
+    "Product type|product types|record type|tuple type",
+    2
+   ],
+   [
+    "Pattern matching|match expression",
+    2
+   ],
+   [
+    "Recursion|recursive function|recursive functions",
+    1
+   ],
+   [
+    "Tail call optimization|tail call optimisation|TCO|tail recursion|tail call elimination",
+    2
+   ],
+   [
+    "Continuation|continuations",
+    3
+   ],
+   [
+    "Continuation-passing style|CPS",
+    3
+   ],
+   [
+    "Fixed-point combinator|fixpoint combinator",
+    4
+   ],
+   [
+    "Y combinator",
+    4
+   ],
+   [
+    "Memoization|memoisation|memo|memoized function",
+    2
+   ],
+   [
+    "Lazy evaluation|laziness|lazy|call-by-need",
+    2
+   ],
+   [
+    "Strict evaluation|eager evaluation|strictness|eagerness",
+    4
+   ],
+   [
+    "Call by name",
+    4
+   ],
+   [
+    "Call by value|pass by value",
+    3
+   ],
+   [
+    "Call by reference|pass by reference",
+    4
+   ],
+   [
+    "Call by sharing|call by object",
+    5
+   ],
+   [
+    "Thunk|thunks",
+    4
+   ],
+   [
+    "Stream|streams|lazy list|lazy sequence",
+    3
+   ],
+   [
+    "Infinite list|infinite stream|infinite data structure",
+    4
+   ],
+   [
+    "Fold|folds|reduce|catamorphism over lists",
+    1
+   ],
+   [
+    "Left fold|foldl|fold left|left folds",
+    3
+   ],
+   [
+    "Right fold|foldr|fold right|right folds",
+    3
+   ],
+   [
+    "Map|map function|mapping|map higher-order function",
+    1
+   ],
+   [
+    "Filter|filtering|filter function",
+    1
+   ],
+   [
+    "Zip|zipWith|zipping",
+    3
+   ],
+   [
+    "Scan|scanl|scans|prefix sums|prefix scan",
+    4
+   ],
+   [
+    "Unfold|unfolds|anamorphism|anamorphisms",
+    4
+   ],
+   [
+    "Catamorphism|cata|catamorphisms",
+    4
+   ],
+   [
+    "Hylomorphism|hylo|hylomorphisms",
+    5
+   ],
+   [
+    "Paramorphism|para|paramorphisms",
+    5
+   ],
+   [
+    "Apomorphism|apo|apomorphisms",
+    5
+   ],
+   [
+    "Recursion schemes|recursion scheme",
+    4
+   ],
+   [
+    "Bifunctor|bifunctors",
+    4
+   ],
+   [
+    "Traversable|traversable functor|traverse|traversals over functors",
+    4
+   ],
+   [
+    "Foldable|Foldable type class",
+    3
+   ],
+   [
+    "Kleisli arrow|Kleisli category|Kleisli",
+    5
+   ],
+   [
+    "Monad transformer|monad transformers|monad transformer stack",
+    4
+   ],
+   [
+    "Free monad|free monads",
+    5
+   ],
+   [
+    "Reader monad|Reader",
+    3
+   ],
+   [
+    "Writer monad|Writer",
+    3
+   ],
+   [
+    "State monad|State",
+    2
+   ],
+   [
+    "IO monad|IO|IO type",
+    3
+   ],
+   [
+    "Maybe monad|Maybe|Option|option type|Optional|Maybe type",
+    2
+   ],
+   [
+    "Either monad|Either|Either type",
+    3
+   ],
+   [
+    "Result type|Result|Result monad",
+    3
+   ],
+   [
+    "List monad|list comprehension|list comprehensions",
+    3
+   ],
+   [
+    "Do notation|do",
+    3
+   ],
+   [
+    "Coroutine|coroutines",
+    4
+   ],
+   [
+    "Algebraic effects|algebraic effect|effect system|effect systems",
+    4
+   ],
+   [
+    "Effect handler|effect handlers|effect handling",
+    5
+   ],
+   [
+    "Higher-kinded type|HKT|higher kinded types",
+    4
+   ],
+   [
+    "Parametric polymorphism|parametricity|generics|generic programming|generic",
+    2
+   ],
+   [
+    "Polymorphism|polymorphic function|polymorphic types",
+    2
+   ],
+   [
+    "Dependent type|dependent types|dependently typed|dependent typing",
+    4
+   ],
+   [
+    "Linear type|linear types|linear typing",
+    5
+   ],
+   [
+    "Uniqueness type|uniqueness types",
+    5
+   ],
+   [
+    "Refinement type|refinement types",
+    4
+   ],
+   [
+    "Phantom type|phantom types",
+    5
+   ],
+   [
+    "GADT|GADTs|generalized algebraic data type|generalised algebraic data type|generalized algebraic data types",
+    4
+   ],
+   [
+    "Existential type|existential types|existential quantification",
+    4
+   ],
+   [
+    "Rank-N types|rank N polymorphism|higher-rank polymorphism",
+    5
+   ],
+   [
+    "Type inference|type reconstruction|type inferencing",
+    3
+   ],
+   [
+    "Hindley-Milner|HM type system|Damas-Milner|Hindley-Milner type system",
+    4
+   ],
+   [
+    "Curry-Howard correspondence|Curry Howard|Curry-Howard isomorphism|propositions as types",
+    4
+   ],
+   [
+    "Unification|unification algorithm",
+    4
+   ],
+   [
+    "Persistent data structure|persistent data structures|persistence|structural sharing",
+    3
+   ],
+   [
+    "Zipper|zippers|list zipper",
+    4
+   ],
+   [
+    "Trampolining|trampoline|trampolines",
+    5
+   ],
+   [
+    "Point-free style|point-free|tacit programming",
+    3
+   ],
+   [
+    "Eta reduction|η-reduction",
+    4
+   ],
+   [
+    "Beta reduction",
+    4
+   ],
+   [
+    "Alpha conversion|α-conversion",
+    4
+   ],
+   [
+    "Church encoding|Church encodings|Church numerals|Church numeral",
+    4
+   ],
+   [
+    "Combinator|combinators|combinatory logic",
+    3
+   ],
+   [
+    "Arrow|arrows|Arrow type class",
+    5
+   ],
+   [
+    "Comonad|comonads",
+    5
+   ],
+   [
+    "Profunctor|profunctors|profunctor optics",
+    5
+   ],
+   [
+    "Category theory|category|categories",
+    3
+   ],
+   [
+    "Natural transformation|natural transformations",
+    4
+   ],
+   [
+    "Yoneda lemma|Yoneda|Yoneda embedding",
+    5
+   ],
+   [
+    "Adjunction|adjunctions|adjoint functor",
+    5
+   ],
+   [
+    "Side effect|side effects|side-effecting",
+    2
+   ],
+   [
+    "Idempotence|idempotent|idempotent function",
+    3
+   ],
+   [
+    "Function composition|composition|compose|function pipeline",
+    2
+   ],
+   [
+    "Pipe operator|pipe|pipeline operator|pipeline",
+    3
+   ],
+   [
+    "Transducer|transducers",
+    4
+   ],
+   [
+    "Functional reactive programming|FRP|reactive programming",
+    4
+   ],
+   [
+    "Purely functional data structure|purely functional data structures|purely functional",
+    4
+   ],
+   [
+    "Finger tree|finger trees",
+    5
+   ],
+   [
+    "Banker's queue|banker's queues",
+    5
+   ],
+   [
+    "Monad laws|monad law",
+    4
+   ],
+   [
+    "Prism|prisms",
+    5
+   ],
+   [
+    "Traversal|optics traversal",
+    4
+   ],
+   [
+    "Tagless final|finally tagless|tagless final style",
+    5
+   ],
+   [
+    "Data types à la carte",
+    5
+   ],
+   [
+    "Let polymorphism|let-bound polymorphism",
+    4
+   ],
+   [
+    "Monomorphization|monomorphisation",
+    5
+   ],
+   [
+    "Supercompilation|supercompiler",
+    5
+   ],
+   [
+    "Deforestation|fusion|stream fusion|foldr/build|shortcut fusion",
+    5
+   ],
+   [
+    "Partial evaluation|partial evaluator",
+    5
+   ],
+   [
+    "Closure conversion|closure conversions",
+    5
+   ],
+   [
+    "Lambda lifting|lambda lift",
+    5
+   ],
+   [
+    "Defunctionalization|defunctionalisation|defunctionalized",
+    5
+   ],
+   [
+    "Fixed point|fixpoint|least fixed point",
+    3
+   ],
+   [
+    "Strictness analysis|strictness analyzer",
+    5
+   ],
+   [
+    "Church-Rosser property|Church Rosser|confluence",
+    4
+   ],
+   [
+    "Normal form|beta normal form",
+    3
+   ],
+   [
+    "Head normal form|weak head normal form|WHNF|HNF",
+    4
+   ],
+   [
+    "Monoidal functor|monoidal functors",
+    5
+   ],
+   [
+    "Equational reasoning",
+    4
+   ],
+   [
+    "Hoare logic|Hoare triple",
+    5
+   ],
+   [
+    "Type erasure|erasure",
+    4
+   ],
+   [
+    "Z combinator",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a combinator",
+  "hint": "S, K, I, Y...",
+  "person": false,
+  "a": [
+   [
+    "I combinator|identity combinator|I|idiot|Idiot combinator|identity function",
+    1
+   ],
+   [
+    "K combinator|K|Kestrel|constant combinator|Kestrel combinator|konstant",
+    2
+   ],
+   [
+    "S combinator|S|Starling|Starling combinator|substitution combinator",
+    2
+   ],
+   [
+    "Y combinator|Y|Curry's Y combinator|Curry Y combinator|fixed-point combinator",
+    2
+   ],
+   [
+    "B combinator|B|Bluebird|bluebird combinator|composition combinator",
+    3
+   ],
+   [
+    "C combinator|C|Cardinal|cardinal combinator|flip combinator|flip",
+    3
+   ],
+   [
+    "W combinator|W|Warbler|warbler combinator|duplicator|duplicator combinator",
+    3
+   ],
+   [
+    "T combinator|T|Thrush|thrush combinator",
+    4
+   ],
+   [
+    "M combinator|M|Mockingbird|mockingbird combinator|self-application combinator",
+    4
+   ],
+   [
+    "Z combinator|Z|applicative-order Y combinator|strict fixed-point combinator",
+    3
+   ],
+   [
+    "Turing combinator|Turing fixed-point combinator|Θ combinator|Theta combinator|Turing's fixed-point combinator",
+    4
+   ],
+   [
+    "Owl combinator|O combinator|Owl|O",
+    4
+   ],
+   [
+    "Blackbird combinator|B1 combinator|Blackbird|B1",
+    5
+   ],
+   [
+    "Dove combinator|D combinator|Dove|D",
+    5
+   ],
+   [
+    "Eagle combinator|E combinator|Eagle|E",
+    5
+   ],
+   [
+    "Finch combinator|F combinator|Finch|F",
+    5
+   ],
+   [
+    "Goldfinch combinator|G combinator|Goldfinch|G",
+    5
+   ],
+   [
+    "Hummingbird combinator|H combinator|Hummingbird|H",
+    5
+   ],
+   [
+    "Jay combinator|J combinator|Jay|J",
+    5
+   ],
+   [
+    "Lark combinator|L combinator|Lark|L",
+    5
+   ],
+   [
+    "Queer bird combinator|Q combinator|Queer bird|Q",
+    5
+   ],
+   [
+    "Robin combinator|R combinator|Robin|R",
+    5
+   ],
+   [
+    "Vireo combinator|V combinator|Vireo|pairing combinator|V",
+    5
+   ],
+   [
+    "Phoenix combinator|Phoenix|Phi combinator|Phi",
+    5
+   ],
+   [
+    "Psi combinator|Psi",
+    5
+   ],
+   [
+    "Iota combinator|iota",
+    5
+   ],
+   [
+    "SKI combinator calculus|SKI calculus|SKI|SKI combinators|combinatory SKI",
+    2
+   ],
+   [
+    "SK combinator calculus|SK calculus|SK combinators|SK",
+    3
+   ],
+   [
+    "BCKW combinator basis|BCKW system|BCKW",
+    4
+   ],
+   [
+    "Combinatory logic|combinatory calculus|combinator calculus",
+    3
+   ],
+   [
+    "Combinatory algebra|combinatory algebras",
+    4
+   ]
+  ]
+ }
+]

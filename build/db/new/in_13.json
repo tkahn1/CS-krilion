@@ -1,0 +1,32 @@
+[
+ {
+  "q": "Name a character encoding",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a build tool",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a testing framework",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a message queue or event-streaming platform",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a networking hardware device",
+  "hint": "",
+  "g": 1,
+  "person": false
+ }
+]

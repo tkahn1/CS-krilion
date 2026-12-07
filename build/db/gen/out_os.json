@@ -1,0 +1,2331 @@
+[
+ {
+  "q": "Name an operating system",
+  "a": [
+   [
+    "Apple DOS",
+    2
+   ],
+   [
+    "OpenSolaris",
+    2
+   ],
+   [
+    "Debian GNU/kFreeBSD",
+    2
+   ],
+   [
+    "XigmaNAS|NAS4Free",
+    2
+   ],
+   [
+    "CentOS Stream",
+    2
+   ],
+   [
+    "Ubuntu Unity",
+    2
+   ],
+   [
+    "Ubuntu Budgie",
+    2
+   ],
+   [
+    "Ubuntu Studio",
+    2
+   ],
+   [
+    "Ubuntu Cinnamon",
+    2
+   ],
+   [
+    "Ubuntu Kylin",
+    2
+   ],
+   [
+    "Ubuntu GNOME",
+    2
+   ],
+   [
+    "LineageOS for microG",
+    2
+   ],
+   [
+    "CopperheadOS",
+    2
+   ],
+   [
+    "Replicant",
+    2
+   ],
+   [
+    "Android 12L",
+    3
+   ],
+   [
+    "Android Go|Android Go edition",
+    3
+   ],
+   [
+    "Roku OS",
+    3
+   ],
+   [
+    "Orbis OS",
+    3
+   ],
+   [
+    "Prospero OS",
+    3
+   ],
+   [
+    "Nintendo Switch system software|Horizon OS|Nintendo Horizon",
+    3
+   ],
+   [
+    "Xbox system software",
+    3
+   ],
+   [
+    "Nintendo 3DS system software",
+    3
+   ],
+   [
+    "Nintendo Wii system software",
+    3
+   ],
+   [
+    "Nintendo Wii U system software",
+    3
+   ],
+   [
+    "Nintendo DSi system software",
+    3
+   ],
+   [
+    "PlayStation 3 system software|CellOS",
+    3
+   ],
+   [
+    "IBM OS/400",
+    3
+   ],
+   [
+    "IBM z/VM",
+    3
+   ],
+   [
+    "IBM OS/390",
+    3
+   ],
+   [
+    "IBM DOS/VSE",
+    3
+   ],
+   [
+    "IBM VSE/ESA",
+    3
+   ],
+   [
+    "WebOS OSE",
+    3
+   ],
+   [
+    "OpenEuler",
+    3
+   ],
+   [
+    "Deepin-derived UOS|Unity Operating System",
+    3
+   ],
+   [
+    "Astra Linux",
+    3
+   ],
+   [
+    "Red Star OS",
+    3
+   ],
+   [
+    "NeoKylin",
+    3
+   ],
+   [
+    "UbuntuDDE",
+    3
+   ],
+   [
+    "Ubuntu Sway Remix",
+    3
+   ],
+   [
+    "BlendOS",
+    3
+   ],
+   [
+    "AerynOS|Serpent OS",
+    3
+   ],
+   [
+    "ClearOS",
+    3
+   ],
+   [
+    "Endless OS",
+    3
+   ],
+   [
+    "Emmabuntus",
+    3
+   ],
+   [
+    "Trident",
+    3
+   ],
+   [
+    "EasyOS",
+    3
+   ],
+   [
+    "SparkyLinux",
+    3
+   ],
+   [
+    "Porteus",
+    3
+   ],
+   [
+    "Porteus Kiosk",
+    3
+   ],
+   [
+    "SliTaz",
+    3
+   ],
+   [
+    "Slitaz GNU/Linux",
+    3
+   ],
+   [
+    "Calculate Linux",
+    3
+   ],
+   [
+    "NuTyX",
+    3
+   ],
+   [
+    "KaOS",
+    3
+   ],
+   [
+    "AOSC OS",
+    3
+   ],
+   [
+    "Adélie Linux",
+    3
+   ],
+   [
+    "Bedrock Linux",
+    3
+   ],
+   [
+    "GParted Live",
+    3
+   ],
+   [
+    "Clonezilla Live",
+    3
+   ],
+   [
+    "SystemRescue|SystemRescueCd",
+    3
+   ],
+   [
+    "Finnix",
+    3
+   ],
+   [
+    "Grml",
+    3
+   ],
+   [
+    "Rescuezilla",
+    3
+   ],
+   [
+    "RIPLinux",
+    3
+   ],
+   [
+    "Parted Magic",
+    3
+   ],
+   [
+    "ALT Linux",
+    3
+   ],
+   [
+    "ROSA Linux",
+    3
+   ],
+   [
+    "Openmamba",
+    3
+   ],
+   [
+    "CRUX",
+    3
+   ],
+   [
+    "BunsenLabs",
+    3
+   ],
+   [
+    "ArchBang",
+    3
+   ],
+   [
+    "Archcraft",
+    3
+   ],
+   [
+    "ArchLabs",
+    3
+   ],
+   [
+    "Antergos",
+    3
+   ],
+   [
+    "RebornOS",
+    3
+   ],
+   [
+    "SDesk",
+    3
+   ],
+   [
+    "StormOS",
+    3
+   ],
+   [
+    "Bluestar Linux",
+    3
+   ],
+   [
+    "Crystal Linux",
+    3
+   ],
+   [
+    "Athena OS",
+    3
+   ],
+   [
+    "Mabox Linux",
+    3
+   ],
+   [
+    "DietPi",
+    3
+   ],
+   [
+    "Armbian",
+    3
+   ],
+   [
+    "LibreELEC",
+    3
+   ],
+   [
+    "CoreELEC",
+    3
+   ],
+   [
+    "OSMC",
+    3
+   ],
+   [
+    "Volumio",
+    3
+   ],
+   [
+    "Moode Audio",
+    3
+   ],
+   [
+    "piCorePlayer",
+    3
+   ],
+   [
+    "OpenMediaVault|OMV",
+    3
+   ],
+   [
+    "Unraid",
+    3
+   ],
+   [
+    "Rockstor",
+    3
+   ],
+   [
+    "Xpenology",
+    3
+   ],
+   [
+    "Synology DSM|DiskStation Manager",
+    3
+   ],
+   [
+    "QNAP QTS",
+    3
+   ],
+   [
+    "QNAP QuTS hero",
+    3
+   ],
+   [
+    "Asustor ADM",
+    3
+   ],
+   [
+    "TOS for TerraMaster",
+    3
+   ],
+   [
+    "Parsix GNU/Linux",
+    3
+   ],
+   [
+    "Kwort",
+    3
+   ],
+   [
+    "Lunar Linux",
+    3
+   ],
+   [
+    "Source Mage GNU/Linux",
+    3
+   ],
+   [
+    "Funtoo Linux",
+    3
+   ],
+   [
+    "Pentoo",
+    3
+   ],
+   [
+    "Chakra Linux",
+    3
+   ],
+   [
+    "Frugalware",
+    3
+   ],
+   [
+    "Salix OS",
+    3
+   ],
+   [
+    "Zenwalk",
+    3
+   ],
+   [
+    "Absolute Linux",
+    3
+   ],
+   [
+    "VectorLinux",
+    3
+   ],
+   [
+    "Wifislax",
+    3
+   ],
+   [
+    "BackTrack",
+    3
+   ],
+   [
+    "BackBox Linux",
+    3
+   ],
+   [
+    "CAINE|Computer Aided INvestigative Environment",
+    3
+   ],
+   [
+    "Kali NetHunter",
+    3
+   ],
+   [
+    "REMnux",
+    3
+   ],
+   [
+    "NST|Network Security Toolkit",
+    3
+   ],
+   [
+    "Security Onion",
+    3
+   ],
+   [
+    "SELKS",
+    3
+   ],
+   [
+    "IPFire",
+    3
+   ],
+   [
+    "Smoothwall",
+    3
+   ],
+   [
+    "Endian Firewall",
+    3
+   ],
+   [
+    "eBox Platform|Zentyal",
+    3
+   ],
+   [
+    "NethServer",
+    3
+   ],
+   [
+    "SME Server",
+    3
+   ],
+   [
+    "ClarkConnect",
+    3
+   ],
+   [
+    "Astaro Security Linux",
+    3
+   ],
+   [
+    "Sophos Firewall OS|SFOS",
+    3
+   ],
+   [
+    "Untangle NG Firewall|Arista NG Firewall",
+    3
+   ],
+   [
+    "Juniper ScreenOS",
+    3
+   ],
+   [
+    "Cisco NX-OS",
+    3
+   ],
+   [
+    "Cisco IOS XR",
+    3
+   ],
+   [
+    "Cisco IOS XE",
+    3
+   ],
+   [
+    "Cisco CatOS",
+    3
+   ],
+   [
+    "Cumulus RMP",
+    3
+   ],
+   [
+    "Dell OS10",
+    3
+   ],
+   [
+    "Dell Networking OS9|Force10 Operating System",
+    3
+   ],
+   [
+    "ExtremeXOS",
+    3
+   ],
+   [
+    "Extreme VOSS",
+    3
+   ],
+   [
+    "HPE Comware",
+    3
+   ],
+   [
+    "ArubaOS",
+    3
+   ],
+   [
+    "ArubaOS-CX|AOS-CX",
+    3
+   ],
+   [
+    "MikroTik SwOS",
+    3
+   ],
+   [
+    "EdgeOS",
+    3
+   ],
+   [
+    "Ubiquiti UniFi OS",
+    3
+   ],
+   [
+    "Turris OS",
+    3
+   ],
+   [
+    "Gargoyle Router Management Utility",
+    3
+   ],
+   [
+    "RavynOS|AiryxOS",
+    4
+   ],
+   [
+    "NomadBSD",
+    4
+   ],
+   [
+    "FuryBSD",
+    4
+   ],
+   [
+    "HelloSystem",
+    4
+   ],
+   [
+    "HardenedBSD",
+    4
+   ],
+   [
+    "LibertyBSD",
+    4
+   ],
+   [
+    "Bitrig",
+    4
+   ],
+   [
+    "MirOS BSD",
+    4
+   ],
+   [
+    "ekkoBSD",
+    4
+   ],
+   [
+    "OpenDarwin",
+    4
+   ],
+   [
+    "PureDarwin",
+    4
+   ],
+   [
+    "BSD/OS|BSDi BSD/OS|BSD/386",
+    4
+   ],
+   [
+    "386BSD",
+    4
+   ],
+   [
+    "4.4BSD",
+    4
+   ],
+   [
+    "4.4BSD-Lite",
+    4
+   ],
+   [
+    "4.3BSD",
+    4
+   ],
+   [
+    "4.2BSD",
+    4
+   ],
+   [
+    "4.1BSD",
+    4
+   ],
+   [
+    "4BSD",
+    4
+   ],
+   [
+    "3BSD",
+    4
+   ],
+   [
+    "2.11BSD",
+    4
+   ],
+   [
+    "2.10BSD",
+    4
+   ],
+   [
+    "2.9BSD",
+    4
+   ],
+   [
+    "2.8BSD",
+    4
+   ],
+   [
+    "1BSD",
+    4
+   ],
+   [
+    "RetroBSD",
+    4
+   ],
+   [
+    "LiteBSD",
+    4
+   ],
+   [
+    "UZIX",
+    4
+   ],
+   [
+    "UZI",
+    4
+   ],
+   [
+    "FUZIX",
+    4
+   ],
+   [
+    "NetBSD/evbarm",
+    4
+   ],
+   [
+    "Debian GNU/NetBSD",
+    4
+   ],
+   [
+    "Debian GNU/Hurd",
+    4
+   ],
+   [
+    "Arch Hurd",
+    4
+   ],
+   [
+    "Guix GNU/Hurd",
+    4
+   ],
+   [
+    "9front",
+    4
+   ],
+   [
+    "9legacy",
+    4
+   ],
+   [
+    "9atom",
+    4
+   ],
+   [
+    "JehanneOS|Jehanne",
+    4
+   ],
+   [
+    "Plan B",
+    4
+   ],
+   [
+    "Octopus OS",
+    4
+   ],
+   [
+    "Harvey OS",
+    4
+   ],
+   [
+    "Nix (Plan 9 derivative)|Nix Plan 9",
+    4
+   ],
+   [
+    "ToaruOS",
+    4
+   ],
+   [
+    "Sortix",
+    4
+   ],
+   [
+    "Visopsys",
+    4
+   ],
+   [
+    "KolibriOS",
+    4
+   ],
+   [
+    "DexOS",
+    4
+   ],
+   [
+    "MikeOS",
+    4
+   ],
+   [
+    "Snowdrop OS",
+    4
+   ],
+   [
+    "Týndur",
+    4
+   ],
+   [
+    "Brutal OS",
+    4
+   ],
+   [
+    "LemonOS",
+    4
+   ],
+   [
+    "SynestiaOS",
+    4
+   ],
+   [
+    "SayoriOS",
+    4
+   ],
+   [
+    "Sanos",
+    4
+   ],
+   [
+    "Sculpt OS",
+    4
+   ],
+   [
+    "AquilaOS",
+    4
+   ],
+   [
+    "ArcaOS",
+    4
+   ],
+   [
+    "eComStation",
+    4
+   ],
+   [
+    "AtheOS",
+    4
+   ],
+   [
+    "Syllable Desktop",
+    4
+   ],
+   [
+    "Syllable Server",
+    4
+   ],
+   [
+    "Zeta|ZETA OS",
+    4
+   ],
+   [
+    "AmigaOS 4",
+    4
+   ],
+   [
+    "MorphOS",
+    4
+   ],
+   [
+    "AspireOS",
+    4
+   ],
+   [
+    "AROS Vision",
+    4
+   ],
+   [
+    "Amiga Unix|AMIX",
+    4
+   ],
+   [
+    "TRIPOS",
+    4
+   ],
+   [
+    "Atari TOS",
+    4
+   ],
+   [
+    "MultiTOS",
+    4
+   ],
+   [
+    "FreeMiNT",
+    4
+   ],
+   [
+    "EasyMiNT",
+    4
+   ],
+   [
+    "MagiC",
+    4
+   ],
+   [
+    "EmuTOS",
+    4
+   ],
+   [
+    "Atari DOS 2",
+    4
+   ],
+   [
+    "SpartaDOS",
+    4
+   ],
+   [
+    "MyDOS",
+    4
+   ],
+   [
+    "OSS DOS XL",
+    4
+   ],
+   [
+    "DOS XE",
+    4
+   ],
+   [
+    "Apple ProDOS",
+    4
+   ],
+   [
+    "Apple SOS|Sophisticated Operating System",
+    4
+   ],
+   [
+    "GS/OS",
+    4
+   ],
+   [
+    "UCSD p-System|UCSD Pascal",
+    4
+   ],
+   [
+    "ROM-DOS|Datalight ROM-DOS",
+    4
+   ],
+   [
+    "PTS-DOS",
+    4
+   ],
+   [
+    "RXDOS",
+    4
+   ],
+   [
+    "NewDOS/80",
+    4
+   ],
+   [
+    "LDOS",
+    4
+   ],
+   [
+    "LS-DOS",
+    4
+   ],
+   [
+    "TRSDOS",
+    4
+   ],
+   [
+    "Multiuser DOS",
+    4
+   ],
+   [
+    "REAL/32",
+    4
+   ],
+   [
+    "FlexOS",
+    4
+   ],
+   [
+    "Concurrent DOS",
+    4
+   ],
+   [
+    "MP/M-86",
+    4
+   ],
+   [
+    "CP/M-68K",
+    4
+   ],
+   [
+    "CP/M Plus|CP/M 3",
+    4
+   ],
+   [
+    "CP/M-8000",
+    4
+   ],
+   [
+    "DOS Plus",
+    4
+   ],
+   [
+    "Personal CP/M",
+    4
+   ],
+   [
+    "MSX-DOS",
+    4
+   ],
+   [
+    "Nextor",
+    4
+   ],
+   [
+    "HDOS|Heath Disk Operating System",
+    4
+   ],
+   [
+    "Cromemco CDOS",
+    4
+   ],
+   [
+    "Cromix",
+    4
+   ],
+   [
+    "PC-MOS/386",
+    4
+   ],
+   [
+    "MultiDOS Plus",
+    4
+   ],
+   [
+    "FLEX|FLEX Disk Operating System",
+    4
+   ],
+   [
+    "UniFLEX",
+    4
+   ],
+   [
+    "OS-9|Microware OS-9",
+    4
+   ],
+   [
+    "NitrOS-9",
+    4
+   ],
+   [
+    "OS-9000",
+    4
+   ],
+   [
+    "PET DOS",
+    4
+   ],
+   [
+    "Commodore GEOS",
+    4
+   ],
+   [
+    "Wheels GEOS",
+    4
+   ],
+   [
+    "MegaPatch 3",
+    4
+   ],
+   [
+    "Wings OS",
+    4
+   ],
+   [
+    "LUnix|Little Unix",
+    4
+   ],
+   [
+    "CP/J",
+    4
+   ],
+   [
+    "SymbOS",
+    4
+   ],
+   [
+    "FutureOS",
+    4
+   ],
+   [
+    "AMSDOS",
+    4
+   ],
+   [
+    "ParaDOS",
+    4
+   ],
+   [
+    "BonnyDOS",
+    4
+   ],
+   [
+    "AMX RTOS",
+    4
+   ],
+   [
+    "IBM Series/1 EDX|Event Driven Executive",
+    4
+   ],
+   [
+    "VRTX",
+    4
+   ],
+   [
+    "VelOSity",
+    4
+   ],
+   [
+    "OpenRTOS",
+    4
+   ],
+   [
+    "SafeRTOS",
+    4
+   ],
+   [
+    "Salvo RTOS",
+    4
+   ],
+   [
+    "CMX-RTX",
+    4
+   ],
+   [
+    "CMX-Tiny+",
+    4
+   ],
+   [
+    "MQX",
+    4
+   ],
+   [
+    "DSP/BIOS",
+    4
+   ],
+   [
+    "TI-RTOS|SYS/BIOS",
+    4
+   ],
+   [
+    "µC/OS-II",
+    4
+   ],
+   [
+    "µC/OS-III|uCOS-III",
+    4
+   ],
+   [
+    "TOPPERS/ASP",
+    4
+   ],
+   [
+    "TOPPERS/HRP",
+    4
+   ],
+   [
+    "T-Kernel",
+    4
+   ],
+   [
+    "ITRON|microITRON",
+    4
+   ],
+   [
+    "TRON|The Real-time Operating system Nucleus",
+    4
+   ],
+   [
+    "AUTOSAR OS",
+    4
+   ],
+   [
+    "OSEK",
+    4
+   ],
+   [
+    "Trampoline RTOS",
+    4
+   ],
+   [
+    "ERIKA Enterprise",
+    4
+   ],
+   [
+    "OSEKtime",
+    4
+   ],
+   [
+    "RT-Thread",
+    4
+   ],
+   [
+    "TencentOS Tiny",
+    4
+   ],
+   [
+    "AliOS Things",
+    4
+   ],
+   [
+    "OneOS",
+    4
+   ],
+   [
+    "Nut/OS",
+    4
+   ],
+   [
+    "AvrX",
+    4
+   ],
+   [
+    "Femto OS",
+    4
+   ],
+   [
+    "MatriX OS",
+    4
+   ],
+   [
+    "BeRTOS",
+    4
+   ],
+   [
+    "Atomthreads",
+    4
+   ],
+   [
+    "CoOS",
+    4
+   ],
+   [
+    "DuinOS",
+    4
+   ],
+   [
+    "RTLinux",
+    4
+   ],
+   [
+    "RTAI|RealTime Application Interface",
+    4
+   ],
+   [
+    "Xenomai",
+    4
+   ],
+   [
+    "MaRTE OS",
+    4
+   ],
+   [
+    "LynxSecure",
+    4
+   ],
+   [
+    "Prex",
+    4
+   ],
+   [
+    "QNX 4",
+    4
+   ],
+   [
+    "SMX RTOS",
+    4
+   ],
+   [
+    "SMX",
+    4
+   ],
+   [
+    "Deos|DDC-I Deos",
+    4
+   ],
+   [
+    "AirOS",
+    4
+   ],
+   [
+    "OpenComRTOS",
+    4
+   ],
+   [
+    "Intime|TenAsys INtime",
+    4
+   ],
+   [
+    "On Time RTOS-32",
+    4
+   ],
+   [
+    "IntervalZero RTX|RTX64",
+    4
+   ],
+   [
+    "RTTarget-32",
+    4
+   ],
+   [
+    "VxWorks 653",
+    4
+   ],
+   [
+    "VxWorks Cert Edition",
+    4
+   ],
+   [
+    "QNX OS for Safety",
+    4
+   ],
+   [
+    "FunkOS",
+    4
+   ],
+   [
+    "VM/ESA",
+    5
+   ],
+   [
+    "VM/SP",
+    5
+   ],
+   [
+    "VM/XA SP",
+    5
+   ],
+   [
+    "VM/SE",
+    5
+   ],
+   [
+    "VM/BSE",
+    5
+   ],
+   [
+    "OS/VS2 SVS",
+    5
+   ],
+   [
+    "MVS/System Extensions|MVS/SE",
+    5
+   ],
+   [
+    "MVS/System Product|MVS/SP",
+    5
+   ],
+   [
+    "BOS/360",
+    5
+   ],
+   [
+    "TOS/360",
+    5
+   ],
+   [
+    "DOS/VS",
+    5
+   ],
+   [
+    "DOS/360 RJE",
+    5
+   ],
+   [
+    "RTOS/360",
+    5
+   ],
+   [
+    "TSS/370",
+    5
+   ],
+   [
+    "DPPX|Distributed Processing Programming Executive",
+    5
+   ],
+   [
+    "DPPX/370",
+    5
+   ],
+   [
+    "DPCX|Distributed Processing Control Executive",
+    5
+   ],
+   [
+    "MUSIC/SP|McGill University System for Interactive Computing",
+    5
+   ],
+   [
+    "ORVYL",
+    5
+   ],
+   [
+    "WYLBUR",
+    5
+   ],
+   [
+    "ACP|Airline Control Program",
+    5
+   ],
+   [
+    "AIX/370",
+    5
+   ],
+   [
+    "AIX/ESA",
+    5
+   ],
+   [
+    "AIX RT",
+    5
+   ],
+   [
+    "AIX PS/2",
+    5
+   ],
+   [
+    "AIX/6000",
+    5
+   ],
+   [
+    "IBM IX/370",
+    5
+   ],
+   [
+    "IBM VM/IX",
+    5
+   ],
+   [
+    "Amdahl UTS",
+    5
+   ],
+   [
+    "UTS for Amdahl",
+    5
+   ],
+   [
+    "IBM System/36 SSP|System Support Program",
+    5
+   ],
+   [
+    "Advanced System/36 SSP",
+    5
+   ],
+   [
+    "IBM System/38 CPF|Control Program Facility",
+    5
+   ],
+   [
+    "System/34 SSP",
+    5
+   ],
+   [
+    "System/32 Control Program",
+    5
+   ],
+   [
+    "IBM 1130 DMS|Disk Monitor System",
+    5
+   ],
+   [
+    "IBM 704 GM-NAA I/O",
+    5
+   ],
+   [
+    "SHARE Operating System|IBM SOS",
+    5
+   ],
+   [
+    "IBSYS",
+    5
+   ],
+   [
+    "FORTRAN Monitor System|FMS",
+    5
+   ],
+   [
+    "BESYS",
+    5
+   ],
+   [
+    "UMES|University of Michigan Executive System",
+    5
+   ],
+   [
+    "MAMOS",
+    5
+   ],
+   [
+    "Titan Supervisor",
+    5
+   ],
+   [
+    "Manchester MU5 MUSS|Manchester University Software System",
+    5
+   ],
+   [
+    "Manchester University Supervisor System",
+    5
+   ],
+   [
+    "UNIVAC OS/1100",
+    5
+   ],
+   [
+    "OS/2200",
+    5
+   ],
+   [
+    "UNIVAC OS/3",
+    5
+   ],
+   [
+    "UNIVAC OS/4",
+    5
+   ],
+   [
+    "UNIVAC OS/7",
+    5
+   ],
+   [
+    "VS/9|VMOS",
+    5
+   ],
+   [
+    "BS1000",
+    5
+   ],
+   [
+    "Fujitsu XSP",
+    5
+   ],
+   [
+    "Fujitsu UXP/V",
+    5
+   ],
+   [
+    "Hitachi VOS3",
+    5
+   ],
+   [
+    "Hitachi VOS1",
+    5
+   ],
+   [
+    "Hitachi HI-UX",
+    5
+   ],
+   [
+    "NEC ACOS-2",
+    5
+   ],
+   [
+    "NEC ACOS-4",
+    5
+   ],
+   [
+    "NEC SUPER-UX",
+    5
+   ],
+   [
+    "OS/32|Interdata OS/32",
+    5
+   ],
+   [
+    "Interdata DOS",
+    5
+   ],
+   [
+    "Real-Time Batch Monitor|RTBM",
+    5
+   ],
+   [
+    "Perkin-Elmer OS/32",
+    5
+   ],
+   [
+    "Gould MPX-32",
+    5
+   ],
+   [
+    "ConvexOS",
+    5
+   ],
+   [
+    "SPP-UX",
+    5
+   ],
+   [
+    "DG/UX",
+    5
+   ],
+   [
+    "Data General RDOS|RDOS",
+    5
+   ],
+   [
+    "AOS/VS|Advanced Operating System/Virtual Storage",
+    5
+   ],
+   [
+    "AOS/VS II",
+    5
+   ],
+   [
+    "Data General DOS",
+    5
+   ],
+   [
+    "Data General RTOS",
+    5
+   ],
+   [
+    "Data General SOS",
+    5
+   ],
+   [
+    "HP MPE|Multiprogramming Executive",
+    5
+   ],
+   [
+    "MPE V",
+    5
+   ],
+   [
+    "MPE/iX",
+    5
+   ],
+   [
+    "HP RTE",
+    5
+   ],
+   [
+    "HP RTE-II",
+    5
+   ],
+   [
+    "HP RTE-IVB",
+    5
+   ],
+   [
+    "HP RTE-A",
+    5
+   ],
+   [
+    "HP TSB|HP Time-Shared BASIC",
+    5
+   ],
+   [
+    "HP Domain/OS|Apollo Domain/OS",
+    5
+   ],
+   [
+    "Apollo Domain/IX|DOMAIN/IX",
+    5
+   ],
+   [
+    "Apollo Aegis",
+    5
+   ],
+   [
+    "GCOS 3",
+    5
+   ],
+   [
+    "GCOS 6",
+    5
+   ],
+   [
+    "GCOS 7",
+    5
+   ],
+   [
+    "GCOS 8",
+    5
+   ],
+   [
+    "CP-6",
+    5
+   ],
+   [
+    "DTSS|Dartmouth Time-Sharing System",
+    5
+   ],
+   [
+    "GE GECOS|General Electric Comprehensive Operating Supervisor",
+    5
+   ],
+   [
+    "Honeywell CP-5",
+    5
+   ],
+   [
+    "Honeywell CP-V",
+    5
+   ],
+   [
+    "Xerox UTS",
+    5
+   ],
+   [
+    "Xerox CP-V",
+    5
+   ],
+   [
+    "Xerox BPM/BTM",
+    5
+   ],
+   [
+    "SDS 940 Berkeley Timesharing System",
+    5
+   ],
+   [
+    "Boeing TSS",
+    5
+   ],
+   [
+    "JOSS",
+    5
+   ],
+   [
+    "SDS 9300 MONARCH",
+    5
+   ],
+   [
+    "B5500 MCP",
+    5
+   ],
+   [
+    "B6500 MCP",
+    5
+   ],
+   [
+    "B6700 MCP",
+    5
+   ],
+   [
+    "B2000 MCP",
+    5
+   ],
+   [
+    "Burroughs B1700 MCP",
+    5
+   ],
+   [
+    "Burroughs SDL",
+    5
+   ],
+   [
+    "Unisys OS 2200",
+    5
+   ],
+   [
+    "CDC SCOPE 2.1",
+    5
+   ],
+   [
+    "CDC SCOPE 3.4",
+    5
+   ],
+   [
+    "CDC NOS|Network Operating System",
+    5
+   ],
+   [
+    "CDC NOS/BE",
+    5
+   ],
+   [
+    "CDC NOS/VE",
+    5
+   ],
+   [
+    "CDC MACE",
+    5
+   ],
+   [
+    "CDC Chippewa Operating System|Chippewa OS",
+    5
+   ],
+   [
+    "CDC SCOPE 2",
+    5
+   ],
+   [
+    "Control Data Kronos",
+    5
+   ],
+   [
+    "CDC 1604 CO-OP Monitor",
+    5
+   ],
+   [
+    "CDC EP/IX",
+    5
+   ],
+   [
+    "CDC VSOS",
+    5
+   ],
+   [
+    "Cray Time Sharing System|Cray CTSS",
+    5
+   ],
+   [
+    "UNICOS/mk",
+    5
+   ],
+   [
+    "UNICOS/mp",
+    5
+   ],
+   [
+    "Cray UNICOS",
+    5
+   ],
+   [
+    "Livermore LTSS|Livermore Time Sharing System",
+    5
+   ],
+   [
+    "NLTSS|Network Livermore Time Sharing System",
+    5
+   ],
+   [
+    "DEMOS|Distributed Environment for Multiple Operating Systems",
+    5
+   ],
+   [
+    "System V/386",
+    5
+   ],
+   [
+    "System V/68",
+    5
+   ],
+   [
+    "Unix System V Release 4",
+    5
+   ],
+   [
+    "Unix System V Release 3|SVR3",
+    5
+   ],
+   [
+    "Unix System V Release 2|SVR2",
+    5
+   ],
+   [
+    "Unix System V Release 1|SVR1",
+    5
+   ],
+   [
+    "PWB/UNIX|Programmer's Workbench UNIX",
+    5
+   ],
+   [
+    "UNIX/32V",
+    5
+   ],
+   [
+    "Version 6 Unix|V6 UNIX",
+    5
+   ],
+   [
+    "Version 5 Unix|V5 UNIX",
+    5
+   ],
+   [
+    "Version 4 Unix|V4 UNIX",
+    5
+   ],
+   [
+    "Version 3 Unix|V3 UNIX",
+    5
+   ],
+   [
+    "Version 2 Unix|V2 UNIX",
+    5
+   ],
+   [
+    "Version 1 Unix|V1 UNIX",
+    5
+   ],
+   [
+    "UNOS",
+    5
+   ],
+   [
+    "VENIX",
+    5
+   ],
+   [
+    "Xenix System V",
+    5
+   ],
+   [
+    "Interactive UNIX",
+    5
+   ],
+   [
+    "ISC UNIX",
+    5
+   ],
+   [
+    "ESIX|Everex System V UNIX",
+    5
+   ],
+   [
+    "Microport UNIX",
+    5
+   ],
+   [
+    "Dell UNIX",
+    5
+   ],
+   [
+    "Consensys UNIX",
+    5
+   ],
+   [
+    "NCR MP-RAS",
+    5
+   ],
+   [
+    "Pyramid OSx",
+    5
+   ],
+   [
+    "Pyramid DC/OSx",
+    5
+   ],
+   [
+    "Sequent DYNIX",
+    5
+   ],
+   [
+    "Stellar Stellix",
+    5
+   ],
+   [
+    "Stardent UNIX System V",
+    5
+   ],
+   [
+    "MachTen",
+    5
+   ],
+   [
+    "UniSoft UniPlus+",
+    5
+   ],
+   [
+    "Motorola System V/88",
+    5
+   ],
+   [
+    "Motorola System V/68",
+    5
+   ],
+   [
+    "Siemens SINIX",
+    5
+   ],
+   [
+    "Reliant UNIX",
+    5
+   ],
+   [
+    "Sony NEWS-OS",
+    5
+   ],
+   [
+    "Sony Aperios",
+    5
+   ],
+   [
+    "SGI IRIX 6.5",
+    5
+   ],
+   [
+    "SunOS 4.1.4",
+    5
+   ],
+   [
+    "SunOS 5|Solaris 2",
+    5
+   ],
+   [
+    "Solaris 11",
+    5
+   ],
+   [
+    "Solaris Express Community Edition|SXCE",
+    5
+   ],
+   [
+    "Indiana OpenSolaris",
+    5
+   ],
+   [
+    "Tribblix",
+    5
+   ],
+   [
+    "OpenSXCE",
+    5
+   ],
+   [
+    "DilOS",
+    5
+   ],
+   [
+    "SchilliX",
+    5
+   ],
+   [
+    "BeleniX",
+    5
+   ],
+   [
+    "MilaX",
+    5
+   ],
+   [
+    "Jaris OS",
+    5
+   ],
+   [
+    "StormOS (illumos)",
+    5
+   ],
+   [
+    "MartUX",
+    5
+   ],
+   [
+    "Dyson illumos",
+    5
+   ],
+   [
+    "EON ZFS Storage",
+    5
+   ],
+   [
+    "NexentaStor",
+    5
+   ],
+   [
+    "Nexenta Core Platform",
+    5
+   ],
+   [
+    "Nexenta OS",
+    5
+   ],
+   [
+    "JavaOS",
+    5
+   ],
+   [
+    "JavaStation JavaOS",
+    5
+   ],
+   [
+    "Texas Instruments Explorer operating system",
+    5
+   ],
+   [
+    "TI Explorer Lisp Machine OS",
+    5
+   ],
+   [
+    "TI MicroExplorer operating system",
+    5
+   ],
+   [
+    "Xerox Interlisp-D",
+    5
+   ],
+   [
+    "Handheld PC 2000",
+    5
+   ],
+   [
+    "Pocket PC 2002",
+    5
+   ],
+   [
+    "Pocket PC 2000",
+    5
+   ],
+   [
+    "Palm OS Cobalt",
+    5
+   ],
+   [
+    "Palm OS Garnet",
+    5
+   ],
+   [
+    "Palm OS 5",
+    5
+   ],
+   [
+    "Palm OS 4",
+    5
+   ],
+   [
+    "Palm OS 3",
+    5
+   ],
+   [
+    "Palm OS 2",
+    5
+   ],
+   [
+    "Palm OS 1",
+    5
+   ],
+   [
+    "PC/GEOS|GeoWorks Ensemble",
+    5
+   ],
+   [
+    "NewDeal Office",
+    5
+   ],
+   [
+    "Breadbox Ensemble",
+    5
+   ],
+   [
+    "Nokia 9000 Communicator GEOS",
+    5
+   ],
+   [
+    "Magic Cap",
+    5
+   ],
+   [
+    "PenPoint OS",
+    5
+   ],
+   [
+    "GO PenPoint",
+    5
+   ],
+   [
+    "EPOC16|SIBO",
+    5
+   ],
+   [
+    "EPOC32",
+    5
+   ],
+   [
+    "Psion Series 3 SIBO",
+    5
+   ],
+   [
+    "Psion Series 5 EPOC",
+    5
+   ],
+   [
+    "Symbian OS S60|Series 60",
+    5
+   ],
+   [
+    "Symbian^3",
+    5
+   ],
+   [
+    "Symbian Belle",
+    5
+   ],
+   [
+    "Symbian Anna",
+    5
+   ],
+   [
+    "UIQ",
+    5
+   ],
+   [
+    "Series 80",
+    5
+   ],
+   [
+    "Series 90",
+    5
+   ],
+   [
+    "Nokia Series 40|S40",
+    5
+   ],
+   [
+    "Asha Platform|Nokia Asha",
+    5
+   ],
+   [
+    "Nokia OS",
+    5
+   ],
+   [
+    "Nokia N-Gage OS",
+    5
+   ],
+   [
+    "Danger Hiptop OS|DangerOS",
+    5
+   ],
+   [
+    "Microsoft Kin OS",
+    5
+   ],
+   [
+    "Windows Powered Smartphone",
+    5
+   ],
+   [
+    "Windows Powered Pocket PC",
+    5
+   ],
+   [
+    "Windows Mobile 2003",
+    5
+   ],
+   [
+    "Windows Mobile 2003 SE",
+    5
+   ],
+   [
+    "Windows Mobile 6.1",
+    5
+   ],
+   [
+    "Windows Phone 7.5 Mango",
+    5
+   ],
+   [
+    "Windows Phone 7.8",
+    5
+   ],
+   [
+    "Windows 10 Mobile",
+    5
+   ],
+   [
+    "Windows Embedded Handheld",
+    5
+   ],
+   [
+    "Windows Embedded Compact",
+    5
+   ],
+   [
+    "Windows CE 5.0",
+    5
+   ],
+   [
+    "Windows CE 6.0",
+    5
+   ],
+   [
+    "Windows Embedded CE 6.0",
+    5
+   ],
+   [
+    "Windows Embedded Standard 7",
+    5
+   ],
+   [
+    "Windows Embedded POSReady 2009",
+    5
+   ],
+   [
+    "Windows Embedded POSReady 7",
+    5
+   ],
+   [
+    "Windows IoT Core",
+    5
+   ],
+   [
+    "Windows IoT Enterprise",
+    5
+   ],
+   [
+    "Windows Fundamentals for Legacy PCs|WinFLP",
+    5
+   ],
+   [
+    "Windows Thin PC",
+    5
+   ],
+   [
+    "Windows PE|WinPE",
+    5
+   ],
+   [
+    "Windows NT 3.51",
+    5
+   ],
+   [
+    "Windows Server 2008 R2",
+    5
+   ],
+   [
+    "Windows Server 2012 R2",
+    5
+   ],
+   [
+    "Windows MultiPoint Server",
+    5
+   ],
+   [
+    "Windows Storage Server",
+    5
+   ],
+   [
+    "Hyper-V Server",
+    5
+   ]
+  ]
+ }
+]

@@ -1,0 +1,22 @@
+[
+ {
+  "q": "Name a programming language",
+  "hint": "Esoteric and proof-assistant languages sink deepest.",
+  "person": false
+ },
+ {
+  "q": "Name a theorem from combinatorics or graph theory",
+  "hint": "Extra credit, spiritually, if it shows up in a TCS proof.",
+  "person": false
+ },
+ {
+  "q": "Name a database system",
+  "hint": "Products or research systems.",
+  "person": false
+ },
+ {
+  "q": "Name a computer peripheral",
+  "hint": "Anything you plug in, old or new.",
+  "person": false
+ }
+]

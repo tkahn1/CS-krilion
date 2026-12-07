@@ -1,0 +1,22 @@
+[
+ {
+  "q": "Name a famous integer sequence",
+  "hint": "Counting, recursion, number theory.",
+  "person": false
+ },
+ {
+  "q": "Name a web development framework",
+  "hint": "Frontend or backend.",
+  "person": false
+ },
+ {
+  "q": "Name a probabilistic tool or inequality",
+  "hint": "The things in every randomized-algorithms lecture.",
+  "person": false
+ },
+ {
+  "q": "Name a famous computer or early computing machine",
+  "hint": "",
+  "person": false
+ }
+]

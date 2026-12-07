@@ -1,0 +1,1819 @@
+[
+ {
+  "q": "Name a quantum computing researcher",
+  "hint": "Surname is enough.",
+  "person": true,
+  "a": [
+   [
+    "Peter Shor|Shor",
+    1
+   ],
+   [
+    "Lov Grover|Grover",
+    1
+   ],
+   [
+    "Richard Feynman|Feynman",
+    1
+   ],
+   [
+    "David Deutsch|Deutsch",
+    1
+   ],
+   [
+    "Charles Bennett|Bennett",
+    2
+   ],
+   [
+    "Gilles Brassard|Brassard",
+    2
+   ],
+   [
+    "Artur Ekert|Ekert",
+    2
+   ],
+   [
+    "John Preskill|Preskill",
+    2
+   ],
+   [
+    "Scott Aaronson|Aaronson",
+    2
+   ],
+   [
+    "Seth Lloyd|Lloyd",
+    2
+   ],
+   [
+    "Daniel Simon|Simon",
+    2
+   ],
+   [
+    "Umesh Vazirani|Vazirani",
+    3
+   ],
+   [
+    "Dorit Aharonov|Aharonov",
+    3
+   ],
+   [
+    "Aram Harrow|Harrow",
+    3
+   ],
+   [
+    "Andrew Childs|Childs",
+    3
+   ],
+   [
+    "Michele Mosca|Mosca",
+    3
+   ],
+   [
+    "Richard Cleve|Cleve",
+    3
+   ],
+   [
+    "Wim van Dam|van Dam",
+    4
+   ],
+   [
+    "Alexei Kitaev|Kitaev",
+    3
+   ],
+   [
+    "Sergei Bravyi|Bravyi",
+    4
+   ],
+   [
+    "Barbara Terhal|Terhal",
+    4
+   ],
+   [
+    "David DiVincenzo|DiVincenzo",
+    3
+   ],
+   [
+    "Emanuel Knill|Knill",
+    4
+   ],
+   [
+    "Raymond Laflamme|Laflamme",
+    4
+   ],
+   [
+    "Daniel Gottesman|Gottesman",
+    4
+   ],
+   [
+    "Isaac Chuang|Chuang",
+    3
+   ],
+   [
+    "Michael Nielsen|Nielsen",
+    3
+   ],
+   [
+    "Hoi-Kwong Lo|Lo",
+    4
+   ],
+   [
+    "Ignacio Cirac|Cirac",
+    4
+   ],
+   [
+    "Peter Zoller|Zoller",
+    4
+   ],
+   [
+    "David Wineland|Wineland",
+    3
+   ],
+   [
+    "Christopher Monroe|Monroe",
+    4
+   ],
+   [
+    "Rainer Blatt|Blatt",
+    5
+   ],
+   [
+    "Ben Reichardt|Reichardt",
+    5
+   ],
+   [
+    "Julia Kempe|Kempe",
+    4
+   ],
+   [
+    "Oded Regev|Regev",
+    5
+   ],
+   [
+    "John Martinis|Martinis",
+    3
+   ],
+   [
+    "Hartmut Neven|Neven",
+    5
+   ],
+   [
+    "Ryan Babbush|Babbush",
+    5
+   ],
+   [
+    "Craig Gidney|Gidney",
+    4
+   ],
+   [
+    "Austin Fowler|Fowler",
+    5
+   ],
+   [
+    "Matthew Hastings|Hastings",
+    5
+   ],
+   [
+    "Bill Fefferman|Fefferman",
+    5
+   ],
+   [
+    "Nicolas Gisin|Gisin",
+    4
+   ],
+   [
+    "Valerio Scarani|Scarani",
+    5
+   ],
+   [
+    "Richard Jozsa|Jozsa",
+    4
+   ],
+   [
+    "Patrick Hayden|Hayden",
+    4
+   ],
+   [
+    "Asher Peres|Peres",
+    4
+   ],
+   [
+    "Benjamin Schumacher|Schumacher",
+    4
+   ],
+   [
+    "William Wootters|Wootters",
+    4
+   ],
+   [
+    "Wojciech Zurek|Zurek",
+    4
+   ],
+   [
+    "Ashley Montanaro|Montanaro",
+    4
+   ],
+   [
+    "Andris Ambainis|Ambainis",
+    4
+   ],
+   [
+    "Mario Szegedy|Szegedy",
+    4
+   ],
+   [
+    "Edward Farhi|Farhi",
+    4
+   ],
+   [
+    "Jacob Biamonte|Biamonte",
+    5
+   ],
+   [
+    "Robert Raussendorf|Raussendorf",
+    5
+   ],
+   [
+    "Hans Briegel|Briegel",
+    5
+   ],
+   [
+    "Eleanor Rieffel|Rieffel",
+    5
+   ],
+   [
+    "Wolfgang Dur|Dur",
+    5
+   ],
+   [
+    "Sandu Popescu|Popescu",
+    5
+   ],
+   [
+    "Lieven Vandersypen|Vandersypen",
+    5
+   ],
+   [
+    "Mikhail Lukin|Lukin",
+    4
+   ],
+   [
+    "Jay Gambetta|Gambetta",
+    4
+   ],
+   [
+    "Kristan Temme|Temme",
+    5
+   ],
+   [
+    "Andrew Steane|Steane",
+    4
+   ],
+   [
+    "Robert Calderbank|Calderbank",
+    4
+   ],
+   [
+    "Peter Selinger|Selinger",
+    5
+   ],
+   [
+    "Bob Coecke|Coecke",
+    5
+   ],
+   [
+    "Jens Eisert|Eisert",
+    5
+   ],
+   [
+    "Greg Kuperberg|Kuperberg",
+    5
+   ],
+   [
+    "Andrew Cross|Cross",
+    5
+   ],
+   [
+    "Mark Hillery|Hillery",
+    5
+   ],
+   [
+    "Gerald Milburn|Milburn",
+    5
+   ],
+   [
+    "Daniel Lidar|Lidar",
+    4
+   ],
+   [
+    "Todd Brun|Brun",
+    5
+   ],
+   [
+    "Shohini Ghose|Ghose",
+    5
+   ],
+   [
+    "Christopher Fuchs|Fuchs",
+    5
+   ],
+   [
+    "Carlton Caves|Caves",
+    5
+   ],
+   [
+    "Howard Carmichael|Carmichael",
+    5
+   ],
+   [
+    "Joseph Emerson|Emerson",
+    5
+   ],
+   [
+    "David Poulin|Poulin",
+    5
+   ],
+   [
+    "Thomas Vidick|Vidick",
+    4
+   ],
+   [
+    "Henry Yuen|Yuen",
+    5
+   ],
+   [
+    "Anand Natarajan|Natarajan",
+    5
+   ],
+   [
+    "John Watrous|Watrous",
+    4
+   ],
+   [
+    "Harry Buhrman|Buhrman",
+    4
+   ],
+   [
+    "Igor Devetak|Devetak",
+    5
+   ],
+   [
+    "Renato Renner|Renner",
+    5
+   ],
+   [
+    "Matthias Christandl|Christandl",
+    5
+   ],
+   [
+    "Stephanie Wehner|Wehner",
+    5
+   ],
+   [
+    "Lucien Hardy|Hardy",
+    5
+   ],
+   [
+    "Paul Benioff|Benioff",
+    4
+   ],
+   [
+    "Yuri Manin|Manin",
+    4
+   ],
+   [
+    "Tobias Osborne|Osborne",
+    5
+   ],
+   [
+    "Terry Rudolph|Rudolph",
+    5
+   ],
+   [
+    "Vadim Smelyanskiy|Smelyanskiy",
+    5
+   ],
+   [
+    "Lidia del Rio|del Rio",
+    5
+   ],
+   [
+    "Nathan Wiebe|Wiebe",
+    5
+   ],
+   [
+    "Dave Bacon|Bacon",
+    5
+   ],
+   [
+    "Michal Horodecki|Horodecki",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a Knuth Prize or Nevanlinna/Abacus Medal winner",
+  "hint": "Surname is enough.",
+  "person": true,
+  "a": [
+   [
+    "Avi Wigderson",
+    1
+   ],
+   [
+    "László Babai",
+    1
+   ],
+   [
+    "Cynthia Dwork",
+    1
+   ],
+   [
+    "Robert Tarjan",
+    1
+   ],
+   [
+    "Peter W. Shor|Peter Shor",
+    1
+   ],
+   [
+    "Leslie G. Valiant|Leslie Valiant",
+    2
+   ],
+   [
+    "Andrew C.-C. Yao|Andrew Yao",
+    2
+   ],
+   [
+    "László Lovász",
+    2
+   ],
+   [
+    "Christos Papadimitriou",
+    2
+   ],
+   [
+    "Constantinos Daskalakis",
+    2
+   ],
+   [
+    "Éva Tardos",
+    2
+   ],
+   [
+    "Volker Strassen",
+    2
+   ],
+   [
+    "Noga Alon",
+    3
+   ],
+   [
+    "Daniel Spielman",
+    3
+   ],
+   [
+    "Nancy Lynch",
+    3
+   ],
+   [
+    "Oded Goldreich",
+    3
+   ],
+   [
+    "Johan Håstad",
+    3
+   ],
+   [
+    "Leonid Levin",
+    3
+   ],
+   [
+    "Jon Kleinberg",
+    3
+   ],
+   [
+    "Mihalis Yannakakis",
+    3
+   ],
+   [
+    "Moshe Vardi",
+    3
+   ],
+   [
+    "Noam Nisan",
+    3
+   ],
+   [
+    "Subhash Khot",
+    4
+   ],
+   [
+    "Madhu Sudan",
+    4
+   ],
+   [
+    "Alexander A. Razborov|Alexander Razborov",
+    4
+   ],
+   [
+    "Mark Braverman",
+    4
+   ],
+   [
+    "Shayan Oveis Gharan|Shayan Oveis-Gharan|Oveis Gharan",
+    4
+   ],
+   [
+    "Jeffrey D. Ullman|Jeffrey Ullman",
+    4
+   ],
+   [
+    "Moni Naor",
+    4
+   ],
+   [
+    "Rajeev Alur",
+    4
+   ],
+   [
+    "Miklos Ajtai|Miklós Ajtai",
+    4
+   ],
+   [
+    "Micha Sharir",
+    5
+   ],
+   [
+    "Richard J. Lipton|Richard Lipton",
+    5
+   ],
+   [
+    "Gary L. Miller|Gary Miller",
+    5
+   ],
+   [
+    "Ravi Kannan",
+    5
+   ],
+   [
+    "David S. Johnson|David Johnson",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a bioinformatics algorithm or tool",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "BLAST|Basic Local Alignment Search Tool",
+    1
+   ],
+   [
+    "FASTA|FASTA sequence aligner",
+    1
+   ],
+   [
+    "Smith-Waterman|Smith-Waterman algorithm",
+    1
+   ],
+   [
+    "Needleman-Wunsch",
+    1
+   ],
+   [
+    "Clustal Omega|Clustal|ClustalW",
+    1
+   ],
+   [
+    "MUSCLE|Multiple sequence comparison by log-expectation",
+    2
+   ],
+   [
+    "MAFFT",
+    2
+   ],
+   [
+    "Burrows-Wheeler Aligner|BWA",
+    1
+   ],
+   [
+    "Bowtie|Bowtie2",
+    2
+   ],
+   [
+    "STAR|Spliced Transcripts Alignment to a Reference|STAR aligner",
+    3
+   ],
+   [
+    "HISAT2|HISAT|Hierarchical Indexing for Spliced Alignment",
+    3
+   ],
+   [
+    "SAMtools",
+    2
+   ],
+   [
+    "BEDTools",
+    3
+   ],
+   [
+    "GATK|Genome Analysis Toolkit",
+    2
+   ],
+   [
+    "Picard|Picard tools",
+    3
+   ],
+   [
+    "FastQC",
+    2
+   ],
+   [
+    "Trimmomatic",
+    3
+   ],
+   [
+    "Cutadapt",
+    3
+   ],
+   [
+    "Salmon",
+    3
+   ],
+   [
+    "kallisto",
+    3
+   ],
+   [
+    "DESeq2|DESeq",
+    2
+   ],
+   [
+    "edgeR",
+    3
+   ],
+   [
+    "limma",
+    3
+   ],
+   [
+    "featureCounts",
+    4
+   ],
+   [
+    "HTSeq",
+    4
+   ],
+   [
+    "Cufflinks",
+    3
+   ],
+   [
+    "StringTie",
+    4
+   ],
+   [
+    "DIAMOND|Diamond aligner",
+    4
+   ],
+   [
+    "Minimap2|Minimap",
+    3
+   ],
+   [
+    "MUMmer|MUMmer aligner",
+    4
+   ],
+   [
+    "Velvet",
+    3
+   ],
+   [
+    "SPAdes|St. Petersburg genome assembler",
+    3
+   ],
+   [
+    "MEGAHIT",
+    4
+   ],
+   [
+    "ABySS|Assembly by short sequences",
+    4
+   ],
+   [
+    "Canu",
+    4
+   ],
+   [
+    "Flye",
+    4
+   ],
+   [
+    "hifiasm",
+    4
+   ],
+   [
+    "Trinity|Trinity RNA-seq assembler",
+    3
+   ],
+   [
+    "Bioconductor",
+    3
+   ],
+   [
+    "Cytoscape",
+    3
+   ],
+   [
+    "STRING|STRING database",
+    3
+   ],
+   [
+    "Pfam|Protein families database",
+    3
+   ],
+   [
+    "InterProScan|InterPro",
+    3
+   ],
+   [
+    "HMMER|Hidden Markov model package",
+    3
+   ],
+   [
+    "Viterbi algorithm|Viterbi",
+    2
+   ],
+   [
+    "Baum-Welch algorithm|Baum Welch|Forward-backward algorithm",
+    4
+   ],
+   [
+    "Forward algorithm",
+    4
+   ],
+   [
+    "Gibbs sampling|Gibbs sampler",
+    3
+   ],
+   [
+    "Felsenstein pruning|Felsenstein's pruning algorithm|Pruning algorithm",
+    4
+   ],
+   [
+    "UPGMA|Unweighted pair group method with arithmetic mean",
+    3
+   ],
+   [
+    "Neighbor-joining|Neighbour-joining|Saitou-Nei",
+    3
+   ],
+   [
+    "RAxML|Randomized axelerated maximum likelihood",
+    3
+   ],
+   [
+    "IQ-TREE",
+    4
+   ],
+   [
+    "PhyML",
+    4
+   ],
+   [
+    "FastTree",
+    4
+   ],
+   [
+    "MrBayes",
+    4
+   ],
+   [
+    "BEAST|Bayesian evolutionary analysis by sampling trees",
+    3
+   ],
+   [
+    "T-Coffee",
+    4
+   ],
+   [
+    "ProbCons",
+    5
+   ],
+   [
+    "Kalign",
+    5
+   ],
+   [
+    "MAGMA",
+    5
+   ],
+   [
+    "PLINK",
+    3
+   ],
+   [
+    "STRUCTURE|Structure software",
+    4
+   ],
+   [
+    "ADMIXTURE",
+    4
+   ],
+   [
+    "Ensembl",
+    3
+   ],
+   [
+    "GenBank",
+    2
+   ],
+   [
+    "UniProt",
+    2
+   ],
+   [
+    "PDB|Protein Data Bank",
+    2
+   ],
+   [
+    "KEGG|Kyoto Encyclopedia of Genes and Genomes",
+    3
+   ],
+   [
+    "Gene Ontology|GO",
+    3
+   ],
+   [
+    "Phred",
+    3
+   ],
+   [
+    "Phrap",
+    4
+   ],
+   [
+    "ClustalW2",
+    4
+   ],
+   [
+    "SOAP|SOAPdenovo",
+    4
+   ],
+   [
+    "Suffix array",
+    3
+   ],
+   [
+    "Suffix tree",
+    3
+   ],
+   [
+    "FM-index|Ferragina-Manzini index",
+    4
+   ],
+   [
+    "Burrows-Wheeler transform|BWT",
+    3
+   ],
+   [
+    "Aho-Corasick",
+    4
+   ],
+   [
+    "k-mer counting|Jellyfish",
+    4
+   ],
+   [
+    "KMC",
+    5
+   ],
+   [
+    "Mash",
+    4
+   ],
+   [
+    "Sourmash",
+    5
+   ],
+   [
+    "MinHash",
+    4
+   ],
+   [
+    "Kraken|Kraken taxonomic classifier",
+    4
+   ],
+   [
+    "Centrifuge",
+    5
+   ],
+   [
+    "MetaPhlAn",
+    4
+   ],
+   [
+    "QIIME|Quantitative Insights Into Microbial Ecology",
+    3
+   ],
+   [
+    "DADA2",
+    4
+   ],
+   [
+    "Mothur",
+    4
+   ],
+   [
+    "Hidden Markov model|HMM",
+    2
+   ],
+   [
+    "Markov chain Monte Carlo|MCMC|Metropolis-Hastings",
+    2
+   ],
+   [
+    "Metropolis-Hastings",
+    3
+   ],
+   [
+    "Hirschberg algorithm|Hirschberg",
+    5
+   ],
+   [
+    "Myers bit-vector algorithm|Myers algorithm",
+    5
+   ],
+   [
+    "Ukkonen algorithm|Ukkonen",
+    5
+   ],
+   [
+    "Rabin-Karp",
+    4
+   ],
+   [
+    "Knuth-Morris-Pratt|KMP",
+    3
+   ],
+   [
+    "Boyer-Moore",
+    3
+   ],
+   [
+    "Landau-Vishkin",
+    5
+   ],
+   [
+    "Four Russians|Method of Four Russians",
+    5
+   ],
+   [
+    "Sequence logo",
+    5
+   ],
+   [
+    "Levenshtein distance|Edit distance",
+    3
+   ],
+   [
+    "Jukes-Cantor model|Jukes Cantor",
+    4
+   ],
+   [
+    "Kimura model|Kimura 2-parameter",
+    4
+   ],
+   [
+    "Tajima's D|Tajima",
+    4
+   ],
+   [
+    "Fst",
+    4
+   ],
+   [
+    "Genome-wide association study|GWAS",
+    3
+   ],
+   [
+    "Principal component analysis|PCA",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Name a page replacement or caching policy",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Least Recently Used|LRU",
+    1
+   ],
+   [
+    "First In First Out|FIFO",
+    1
+   ],
+   [
+    "Least Frequently Used|LFU",
+    1
+   ],
+   [
+    "Most Recently Used|MRU",
+    2
+   ],
+   [
+    "Clock|Clock algorithm|Second chance",
+    2
+   ],
+   [
+    "Random replacement|Random eviction|Random",
+    2
+   ],
+   [
+    "Optimal replacement|Belady's algorithm|Belady's optimal|OPT|MIN",
+    2
+   ],
+   [
+    "Working set|Working set model",
+    3
+   ],
+   [
+    "Adaptive Replacement Cache|ARC",
+    3
+   ],
+   [
+    "Clock with Adaptive Replacement|CAR",
+    4
+   ],
+   [
+    "LIRS|Low inter-reference recency set",
+    3
+   ],
+   [
+    "CLOCK-Pro",
+    4
+   ],
+   [
+    "2Q|Two queues",
+    4
+   ],
+   [
+    "LRU-K|LRU-2",
+    4
+   ],
+   [
+    "Segmented LRU|SLRU",
+    3
+   ],
+   [
+    "TinyLFU",
+    4
+   ],
+   [
+    "W-TinyLFU|Window TinyLFU",
+    4
+   ],
+   [
+    "Not Recently Used|NRU",
+    3
+   ],
+   [
+    "Not Most Recently Used|NMRU",
+    4
+   ],
+   [
+    "Pseudo-LRU|PLRU",
+    3
+   ],
+   [
+    "Tree-PLRU",
+    4
+   ],
+   [
+    "Bit-PLRU",
+    5
+   ],
+   [
+    "Aging algorithm|Aging",
+    4
+   ],
+   [
+    "Multi-Queue|MQ cache",
+    4
+   ],
+   [
+    "LRFU|Least recently/frequently used",
+    4
+   ],
+   [
+    "EELRU|Early eviction LRU",
+    5
+   ],
+   [
+    "Greedy-Dual",
+    4
+   ],
+   [
+    "GreedyDual-Size|GDS",
+    4
+   ],
+   [
+    "GDSF|Greedy-Dual Size Frequency",
+    4
+   ],
+   [
+    "LFRU|Least frequently recently used",
+    4
+   ],
+   [
+    "Hyperbolic caching|Hyperbolic",
+    5
+   ],
+   [
+    "S3-FIFO",
+    5
+   ],
+   [
+    "SIEVE",
+    5
+   ],
+   [
+    "RRIP|Re-reference interval prediction",
+    4
+   ],
+   [
+    "SRRIP|Static RRIP",
+    5
+   ],
+   [
+    "BRRIP|Bimodal RRIP",
+    5
+   ],
+   [
+    "DRRIP|Dynamic RRIP",
+    5
+   ],
+   [
+    "Hawkeye|Hawkeye replacement",
+    5
+   ],
+   [
+    "Mockingjay",
+    5
+   ],
+   [
+    "Dynamic Insertion Policy|DIP|LRU insertion policy",
+    5
+   ],
+   [
+    "GCLOCK|Generalized clock",
+    5
+   ],
+   [
+    "WSClock|Working set clock",
+    4
+   ],
+   [
+    "Second chance FIFO",
+    4
+   ],
+   [
+    "Enhanced clock|Enhanced second chance",
+    5
+   ],
+   [
+    "FIFO-2|FIFO with second chance",
+    5
+   ],
+   [
+    "Least Recently Used with Second Chance",
+    5
+   ],
+   [
+    "Random clock",
+    5
+   ],
+   [
+    "Size-based eviction|SIZE policy|Size",
+    4
+   ],
+   [
+    "Marking algorithm|Marking",
+    4
+   ],
+   [
+    "Least Expected Future Access|LEFA",
+    5
+   ],
+   [
+    "Time-to-live eviction|TTL",
+    3
+   ],
+   [
+    "Hot-cold clock",
+    5
+   ],
+   [
+    "Two-handed clock",
+    5
+   ],
+   [
+    "Stack algorithm|Mattson stack algorithm",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a query-processing or join algorithm",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Nested loop join|NLJ",
+    1
+   ],
+   [
+    "Hash join",
+    1
+   ],
+   [
+    "Sort-merge join|SMJ|Merge join",
+    1
+   ],
+   [
+    "Index nested loop join|INLJ",
+    2
+   ],
+   [
+    "Block nested loop join|BNLJ",
+    3
+   ],
+   [
+    "Grace hash join|Grace",
+    3
+   ],
+   [
+    "Hybrid hash join|Hybrid hash",
+    4
+   ],
+   [
+    "Symmetric hash join|SHJ|Pipelined hash join",
+    3
+   ],
+   [
+    "Radix hash join|Radix join",
+    4
+   ],
+   [
+    "Partitioned hash join",
+    4
+   ],
+   [
+    "Bloom join|Bloom filter join",
+    4
+   ],
+   [
+    "Semi-join",
+    3
+   ],
+   [
+    "Anti-join",
+    4
+   ],
+   [
+    "Band join",
+    4
+   ],
+   [
+    "Theta join",
+    3
+   ],
+   [
+    "Equi-join",
+    3
+   ],
+   [
+    "Natural join",
+    2
+   ],
+   [
+    "Outer join|Left outer join|Full outer join",
+    2
+   ],
+   [
+    "Cross join|Cartesian product|Cartesian join",
+    2
+   ],
+   [
+    "Hash aggregation|Hash-based aggregation",
+    3
+   ],
+   [
+    "Sort-based aggregation",
+    4
+   ],
+   [
+    "Yannakakis algorithm|Yannakakis",
+    4
+   ],
+   [
+    "Worst-case optimal join|WCOJ",
+    4
+   ],
+   [
+    "Leapfrog triejoin|Leapfrog",
+    4
+   ],
+   [
+    "Generic join",
+    4
+   ],
+   [
+    "NPRR|Ngo-Porat-Re-Rudra algorithm",
+    5
+   ],
+   [
+    "Zig-zag join",
+    5
+   ],
+   [
+    "Index-merge join",
+    5
+   ],
+   [
+    "Ring join",
+    5
+   ],
+   [
+    "Selinger algorithm|System R join ordering|System R",
+    3
+   ],
+   [
+    "Cascades optimizer|Cascades",
+    4
+   ],
+   [
+    "Volcano optimizer|Volcano",
+    3
+   ],
+   [
+    "Volcano iterator model|Iterator model|Volcano model",
+    3
+   ],
+   [
+    "Columbia optimizer|Columbia",
+    5
+   ],
+   [
+    "Greedy join ordering|Greedy join",
+    4
+   ],
+   [
+    "Left-deep join tree|Left-deep plan",
+    3
+   ],
+   [
+    "Bushy join tree|Bushy plan",
+    4
+   ],
+   [
+    "Bitmap join index|Bitmap join",
+    4
+   ],
+   [
+    "Bitmap index",
+    3
+   ],
+   [
+    "Materialized view",
+    3
+   ],
+   [
+    "B-tree index|B+ tree",
+    2
+   ],
+   [
+    "Hash index",
+    3
+   ],
+   [
+    "Merge sort",
+    2
+   ],
+   [
+    "External merge sort|External sort",
+    3
+   ],
+   [
+    "Quicksort",
+    1
+   ],
+   [
+    "Heapsort",
+    3
+   ],
+   [
+    "Timsort",
+    3
+   ],
+   [
+    "Adaptive join",
+    5
+   ],
+   [
+    "Pipelined join",
+    4
+   ],
+   [
+    "Exchange operator|Volcano exchange operator",
+    5
+   ],
+   [
+    "Vectorized execution|Vectorized query processing",
+    4
+   ],
+   [
+    "Zone map",
+    5
+   ],
+   [
+    "Index scan|Index-only scan",
+    3
+   ],
+   [
+    "Sequential scan|Table scan|Full scan",
+    2
+   ],
+   [
+    "Eddies|Eddy routing",
+    5
+   ],
+   [
+    "Adaptive query processing",
+    5
+   ],
+   [
+    "Hash-based join",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a normal form",
+  "hint": "From any area: logic, databases, grammars, matrices...",
+  "person": false,
+  "a": [
+   [
+    "First normal form|1NF",
+    1
+   ],
+   [
+    "Second normal form|2NF",
+    1
+   ],
+   [
+    "Third normal form|3NF",
+    1
+   ],
+   [
+    "Boyce-Codd normal form|BCNF",
+    1
+   ],
+   [
+    "Fourth normal form|4NF",
+    2
+   ],
+   [
+    "Fifth normal form|5NF|Project-join normal form|PJNF",
+    2
+   ],
+   [
+    "Sixth normal form|6NF",
+    3
+   ],
+   [
+    "Domain-key normal form|DKNF",
+    3
+   ],
+   [
+    "Essential tuple normal form|ETNF",
+    4
+   ],
+   [
+    "Elementary key normal form|EKNF",
+    5
+   ],
+   [
+    "Conjunctive normal form|CNF",
+    1
+   ],
+   [
+    "Disjunctive normal form|DNF",
+    1
+   ],
+   [
+    "Negation normal form|NNF",
+    2
+   ],
+   [
+    "Prenex normal form|Prenex form",
+    2
+   ],
+   [
+    "Skolem normal form|Skolem form",
+    4
+   ],
+   [
+    "Clausal normal form",
+    3
+   ],
+   [
+    "Algebraic normal form|ANF|Zhegalkin polynomial",
+    4
+   ],
+   [
+    "Chomsky normal form|CNF grammar",
+    2
+   ],
+   [
+    "Greibach normal form|GNF",
+    3
+   ],
+   [
+    "Kuroda normal form",
+    5
+   ],
+   [
+    "Jordan normal form|Jordan canonical form",
+    2
+   ],
+   [
+    "Smith normal form|Smith canonical form",
+    3
+   ],
+   [
+    "Hermite normal form|HNF",
+    4
+   ],
+   [
+    "Frobenius normal form|Rational canonical form",
+    5
+   ],
+   [
+    "Tate normal form",
+    5
+   ],
+   [
+    "Weierstrass normal form|Weierstrass form",
+    4
+   ],
+   [
+    "Lambda normal form|Beta normal form",
+    3
+   ],
+   [
+    "Head normal form|HNF lambda",
+    4
+   ],
+   [
+    "Weak head normal form|WHNF",
+    3
+   ],
+   [
+    "Eta-long normal form",
+    5
+   ],
+   [
+    "Canonical disjunctive normal form|Canonical DNF",
+    4
+   ],
+   [
+    "Complete disjunctive normal form|Full disjunctive normal form",
+    5
+   ],
+   [
+    "Schur normal form|Real Schur form",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name an asymptotic growth rate",
+  "hint": "O(1), O(n log n), and stranger.",
+  "person": false,
+  "a": [
+   [
+    "O(1)|Constant time",
+    1
+   ],
+   [
+    "O(log n)|Logarithmic",
+    1
+   ],
+   [
+    "O(n)|Linear",
+    1
+   ],
+   [
+    "O(n log n)|Linearithmic",
+    1
+   ],
+   [
+    "O(n^2)|Quadratic",
+    1
+   ],
+   [
+    "O(n^3)|Cubic",
+    1
+   ],
+   [
+    "O(2^n)|Exponential",
+    1
+   ],
+   [
+    "O(n!)|Factorial",
+    1
+   ],
+   [
+    "O(n^k)|Polynomial",
+    1
+   ],
+   [
+    "O(sqrt n)|Square root",
+    2
+   ],
+   [
+    "O(log log n)|Double logarithmic",
+    3
+   ],
+   [
+    "O(log* n)|Log-star|Iterated logarithm",
+    3
+   ],
+   [
+    "O(n log* n)",
+    4
+   ],
+   [
+    "O(n log log n)",
+    4
+   ],
+   [
+    "O(n^c)",
+    2
+   ],
+   [
+    "O(n^(1+epsilon))",
+    3
+   ],
+   [
+    "O(n^omega)|Matrix multiplication exponent",
+    3
+   ],
+   [
+    "O(n^2.373)",
+    4
+   ],
+   [
+    "O(n^(log2 7))|O(n^2.807)|Strassen",
+    3
+   ],
+   [
+    "O(n^1.5)",
+    3
+   ],
+   [
+    "O(n^(3/2))",
+    3
+   ],
+   [
+    "O(n^2 log n)",
+    3
+   ],
+   [
+    "O(n log^2 n)",
+    3
+   ],
+   [
+    "O(n log^k n)|Polylogarithmic",
+    3
+   ],
+   [
+    "O(log^2 n)",
+    3
+   ],
+   [
+    "O(log^k n)|Polylog",
+    3
+   ],
+   [
+    "O(2^(sqrt n))|Subexponential",
+    3
+   ],
+   [
+    "O(2^(O(sqrt n)))",
+    4
+   ],
+   [
+    "O(n^(log n))|Quasipolynomial",
+    4
+   ],
+   [
+    "O(2^(n/2))|Meet in the middle",
+    3
+   ],
+   [
+    "O(c^n)|Exponential base c",
+    2
+   ],
+   [
+    "O(2^n / n)|Shannon bound",
+    4
+   ],
+   [
+    "O(n^n)",
+    3
+   ],
+   [
+    "O(2^(2^n))|Doubly exponential",
+    4
+   ],
+   [
+    "O(alpha(n))|Inverse Ackermann|Inverse Ackermann function",
+    4
+   ],
+   [
+    "O(n alpha(n))",
+    4
+   ],
+   [
+    "O(n^(1/2))",
+    4
+   ],
+   [
+    "O(n^(1/3))",
+    4
+   ],
+   [
+    "O(exp(n^(1/3)))",
+    5
+   ],
+   [
+    "O(n^epsilon)",
+    4
+   ],
+   [
+    "O(poly n)|Polynomial time",
+    2
+   ],
+   [
+    "O(exp n)",
+    3
+   ],
+   [
+    "O(n sqrt n log n)",
+    5
+   ],
+   [
+    "O(n^2 / log n)",
+    5
+   ],
+   [
+    "Theta(n)|Theta|Big Theta",
+    2
+   ],
+   [
+    "Omega(n)|Big Omega",
+    2
+   ],
+   [
+    "Omega(n log n)",
+    3
+   ],
+   [
+    "Theta(n log n)",
+    3
+   ],
+   [
+    "O(n^(2/3))",
+    5
+   ],
+   [
+    "O(log n / log log n)",
+    5
+   ],
+   [
+    "O(n log^3 n)",
+    5
+   ],
+   [
+    "O(n^(1+1/k))",
+    5
+   ]
+  ]
+ }
+]

@@ -1,0 +1,2134 @@
+[
+ {
+  "q": "Name a computer vision task",
+  "hint": "Name a standard task that takes images or video as input and produces a prediction, measurement, or structured output.",
+  "a": [
+   [
+    "Image classification",
+    1
+   ],
+   [
+    "Object detection",
+    1
+   ],
+   [
+    "Image segmentation",
+    1
+   ],
+   [
+    "Semantic segmentation",
+    1
+   ],
+   [
+    "Instance segmentation",
+    1
+   ],
+   [
+    "Face recognition",
+    1
+   ],
+   [
+    "Image denoising",
+    1
+   ],
+   [
+    "Image super-resolution",
+    1
+   ],
+   [
+    "Pose estimation",
+    2
+   ],
+   [
+    "Optical flow estimation",
+    2
+   ],
+   [
+    "Depth estimation",
+    2
+   ],
+   [
+    "Visual odometry",
+    2
+   ],
+   [
+    "Image registration",
+    2
+   ],
+   [
+    "Object tracking",
+    2
+   ],
+   [
+    "Scene recognition",
+    2
+   ],
+   [
+    "Image captioning",
+    2
+   ],
+   [
+    "Panoptic segmentation",
+    3
+   ],
+   [
+    "Keypoint detection",
+    3
+   ],
+   [
+    "Human pose estimation",
+    3
+   ],
+   [
+    "Monocular depth estimation",
+    3
+   ],
+   [
+    "Stereo matching",
+    3
+   ],
+   [
+    "3D reconstruction",
+    3
+   ],
+   [
+    "Visual localization",
+    3
+   ],
+   [
+    "Action recognition",
+    3
+   ],
+   [
+    "Visual question answering",
+    4
+   ],
+   [
+    "Referring expression comprehension",
+    4
+   ],
+   [
+    "Open-vocabulary detection",
+    4
+   ],
+   [
+    "Instance retrieval",
+    4
+   ],
+   [
+    "Change detection",
+    4
+   ],
+   [
+    "Salient object detection",
+    4
+   ],
+   [
+    "Image matting",
+    4
+   ],
+   [
+    "Semantic correspondence",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a shading or lighting model in computer graphics",
+  "hint": "Give the name of a standard model or technique for computing surface appearance or illumination.",
+  "a": [
+   [
+    "Phong reflection model",
+    1
+   ],
+   [
+    "Gouraud shading",
+    1
+   ],
+   [
+    "Blinn–Phong reflection model",
+    1
+   ],
+   [
+    "Lambertian reflectance",
+    1
+   ],
+   [
+    "Flat shading",
+    1
+   ],
+   [
+    "Cook–Torrance model",
+    1
+   ],
+   [
+    "Oren–Nayar model",
+    1
+   ],
+   [
+    "Ambient occlusion",
+    1
+   ],
+   [
+    "Phong shading",
+    2
+   ],
+   [
+    "Disney principled BRDF",
+    2
+   ],
+   [
+    "Ward reflectance model",
+    2
+   ],
+   [
+    "Minnaert reflectance",
+    2
+   ],
+   [
+    "Ashikhmin–Shirley BRDF",
+    2
+   ],
+   [
+    "Schlick approximation",
+    2
+   ],
+   [
+    "Blinn–Phong shading",
+    2
+   ],
+   [
+    "Lambert shading",
+    2
+   ],
+   [
+    "Microfacet model",
+    3
+   ],
+   [
+    "Beckmann distribution",
+    3
+   ],
+   [
+    "GGX distribution",
+    3
+   ],
+   [
+    "Fresnel–Schlick approximation",
+    3
+   ],
+   [
+    "Kajiya–Kay model",
+    3
+   ],
+   [
+    "Anisotropic Ward model",
+    3
+   ],
+   [
+    "Henyey–Greenstein phase function",
+    3
+   ],
+   [
+    "Torrance–Sparrow model",
+    3
+   ],
+   [
+    "Bidirectional reflectance distribution function",
+    4
+   ],
+   [
+    "Bidirectional transmittance distribution function",
+    4
+   ],
+   [
+    "Subsurface scattering model",
+    4
+   ],
+   [
+    "Precomputed radiance transfer",
+    4
+   ],
+   [
+    "Spherical harmonics lighting",
+    4
+   ],
+   [
+    "Image-based lighting",
+    4
+   ],
+   [
+    "Physically based rendering",
+    4
+   ],
+   [
+    "Thin-film interference model",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a 3D geometry representation used in graphics",
+  "hint": "Give a standard data structure or representation for 3D shape, scene geometry, or spatial occupancy.",
+  "a": [
+   [
+    "Triangle mesh",
+    1
+   ],
+   [
+    "Point cloud",
+    1
+   ],
+   [
+    "Voxel grid",
+    1
+   ],
+   [
+    "Polygon mesh",
+    1
+   ],
+   [
+    "Height map",
+    1
+   ],
+   [
+    "Signed distance field",
+    1
+   ],
+   [
+    "Bounding volume hierarchy",
+    1
+   ],
+   [
+    "Octree",
+    1
+   ],
+   [
+    "Half-edge mesh",
+    2
+   ],
+   [
+    "Winged-edge data structure",
+    2
+   ],
+   [
+    "Boundary representation",
+    2
+   ],
+   [
+    "Constructive solid geometry",
+    2
+   ],
+   [
+    "Level set",
+    2
+   ],
+   [
+    "Tetrahedral mesh",
+    2
+   ],
+   [
+    "Uniform grid",
+    2
+   ],
+   [
+    "Sparse voxel octree",
+    2
+   ],
+   [
+    "Brush model",
+    3
+   ],
+   [
+    "NURBS surface",
+    3
+   ],
+   [
+    "Subdivision surface",
+    3
+   ],
+   [
+    "Implicit surface",
+    3
+   ],
+   [
+    "Surfels",
+    3
+   ],
+   [
+    "Point-based surface",
+    3
+   ],
+   [
+    "Adaptive mesh refinement",
+    3
+   ],
+   [
+    "Binary space partition tree",
+    3
+   ],
+   [
+    "Directed acyclic graph scene representation",
+    4
+   ],
+   [
+    "Displacement field",
+    4
+   ],
+   [
+    "Truncated signed distance field",
+    4
+   ],
+   [
+    "Sparse voxel DAG",
+    4
+   ],
+   [
+    "Non-uniform rational B-spline",
+    4
+   ],
+   [
+    "Generalized cylinder",
+    4
+   ],
+   [
+    "Meshlet",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name an approach for adapting a pretrained machine learning model",
+  "hint": "Give the name of a standard method for adapting a model that has already been pretrained.",
+  "a": [
+   [
+    "Transfer learning",
+    1
+   ],
+   [
+    "Fine-tuning",
+    1
+   ],
+   [
+    "Full fine-tuning",
+    1
+   ],
+   [
+    "Supervised fine-tuning",
+    1
+   ],
+   [
+    "Instruction tuning",
+    1
+   ],
+   [
+    "Parameter-efficient fine-tuning",
+    1
+   ],
+   [
+    "Prompt tuning",
+    1
+   ],
+   [
+    "Feature extraction",
+    1
+   ],
+   [
+    "LoRA",
+    2
+   ],
+   [
+    "Adapter tuning",
+    2
+   ],
+   [
+    "Prefix tuning",
+    2
+   ],
+   [
+    "QLoRA",
+    2
+   ],
+   [
+    "BitFit",
+    2
+   ],
+   [
+    "Domain-adaptive pretraining",
+    2
+   ],
+   [
+    "Continued pretraining",
+    2
+   ],
+   [
+    "Reinforcement learning from human feedback",
+    2
+   ],
+   [
+    "Direct Preference Optimization",
+    3
+   ],
+   [
+    "RLHF",
+    3
+   ],
+   [
+    "RLAIF",
+    3
+   ],
+   [
+    "PPO fine-tuning",
+    3
+   ],
+   [
+    "IA3",
+    3
+   ],
+   [
+    "AdaLoRA",
+    3
+   ],
+   [
+    "DoRA",
+    3
+   ],
+   [
+    "Rejection sampling fine-tuning",
+    3
+   ],
+   [
+    "KTO",
+    4
+   ],
+   [
+    "ORPO",
+    4
+   ],
+   [
+    "SimPO",
+    4
+   ],
+   [
+    "LoRA+",
+    4
+   ],
+   [
+    "VeRA",
+    4
+   ],
+   [
+    "Compacter",
+    4
+   ],
+   [
+    "Low-rank adaptation",
+    4
+   ],
+   [
+    "Knowledge distillation",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name an AI safety evaluation or governance framework",
+  "hint": "Give the name of a framework, protocol, or evaluation suite used to assess or govern AI safety.",
+  "a": [
+   [
+    "NIST AI Risk Management Framework",
+    1
+   ],
+   [
+    "Model Cards",
+    1
+   ],
+   [
+    "Datasheets for Datasets",
+    1
+   ],
+   [
+    "Red teaming",
+    1
+   ],
+   [
+    "AI impact assessment",
+    1
+   ],
+   [
+    "Responsible AI Standard",
+    1
+   ],
+   [
+    "MITRE ATLAS",
+    1
+   ],
+   [
+    "OWASP Top 10 for LLM Applications",
+    1
+   ],
+   [
+    "EU AI Act",
+    2
+   ],
+   [
+    "OECD AI Principles",
+    2
+   ],
+   [
+    "UNESCO Recommendation on the Ethics of AI",
+    2
+   ],
+   [
+    "ISO/IEC 42001",
+    2
+   ],
+   [
+    "ISO/IEC 23894",
+    2
+   ],
+   [
+    "Partnership on AI Tenets",
+    2
+   ],
+   [
+    "Frontier AI Safety Commitments",
+    2
+   ],
+   [
+    "AI Safety Institute evaluations",
+    2
+   ],
+   [
+    "NIST Generative AI Profile",
+    3
+   ],
+   [
+    "NIST AI RMF Playbook",
+    3
+   ],
+   [
+    "Microsoft Responsible AI Standard",
+    3
+   ],
+   [
+    "Google SAIF",
+    3
+   ],
+   [
+    "Anthropic Responsible Scaling Policy",
+    3
+   ],
+   [
+    "OpenAI Preparedness Framework",
+    3
+   ],
+   [
+    "UK AI Safety Institute Inspect",
+    3
+   ],
+   [
+    "MLCommons AILuminate",
+    3
+   ],
+   [
+    "Constitutional AI",
+    4
+   ],
+   [
+    "Responsible AI Impact Assessment",
+    4
+   ],
+   [
+    "Algorithmic Impact Assessment",
+    4
+   ],
+   [
+    "AI Verify",
+    4
+   ],
+   [
+    "Model Evaluation and Threat Research (METR)",
+    4
+   ],
+   [
+    "MLCommons AI Safety",
+    4
+   ],
+   [
+    "Coalition for Content Provenance and Authenticity",
+    4
+   ],
+   [
+    "Frontier Model Forum Safety Framework",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name an AI evaluation metric",
+  "hint": "Give the name of a metric commonly used to score predictions or generated outputs from AI systems.",
+  "a": [
+   [
+    "Accuracy",
+    1
+   ],
+   [
+    "Precision",
+    1
+   ],
+   [
+    "Recall",
+    1
+   ],
+   [
+    "F1 score",
+    1
+   ],
+   [
+    "Area under the ROC curve",
+    1
+   ],
+   [
+    "Mean squared error",
+    1
+   ],
+   [
+    "BLEU",
+    1
+   ],
+   [
+    "ROUGE",
+    1
+   ],
+   [
+    "Intersection over Union",
+    2
+   ],
+   [
+    "Mean average precision",
+    2
+   ],
+   [
+    "Perplexity",
+    2
+   ],
+   [
+    "Exact match",
+    2
+   ],
+   [
+    "Word error rate",
+    2
+   ],
+   [
+    "Character error rate",
+    2
+   ],
+   [
+    "Brier score",
+    2
+   ],
+   [
+    "Log loss",
+    2
+   ],
+   [
+    "CIDEr",
+    3
+   ],
+   [
+    "METEOR",
+    3
+   ],
+   [
+    "SPICE",
+    3
+   ],
+   [
+    "Fréchet Inception Distance",
+    3
+   ],
+   [
+    "Inception Score",
+    3
+   ],
+   [
+    "Expected calibration error",
+    3
+   ],
+   [
+    "Matthews correlation coefficient",
+    3
+   ],
+   [
+    "Normalized discounted cumulative gain",
+    3
+   ],
+   [
+    "BERTScore",
+    4
+   ],
+   [
+    "COMET score",
+    4
+   ],
+   [
+    "CLIP score",
+    4
+   ],
+   [
+    "Kernel Inception Distance",
+    4
+   ],
+   [
+    "Structural Similarity Index Measure",
+    4
+   ],
+   [
+    "Peak signal-to-noise ratio",
+    4
+   ],
+   [
+    "Diversity score",
+    4
+   ],
+   [
+    "Pass@k",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a method for explaining a machine learning prediction",
+  "hint": "Give the name of a method that attributes, visualizes, or explains a model's prediction.",
+  "a": [
+   [
+    "Feature importance",
+    1
+   ],
+   [
+    "Saliency map",
+    1
+   ],
+   [
+    "Integrated Gradients",
+    1
+   ],
+   [
+    "LIME",
+    1
+   ],
+   [
+    "SHAP",
+    1
+   ],
+   [
+    "Grad-CAM",
+    1
+   ],
+   [
+    "Permutation importance",
+    1
+   ],
+   [
+    "Partial dependence plot",
+    1
+   ],
+   [
+    "Accumulated local effects",
+    2
+   ],
+   [
+    "Individual conditional expectation",
+    2
+   ],
+   [
+    "DeepLIFT",
+    2
+   ],
+   [
+    "Layer-wise relevance propagation",
+    2
+   ],
+   [
+    "SmoothGrad",
+    2
+   ],
+   [
+    "Occlusion sensitivity",
+    2
+   ],
+   [
+    "Counterfactual explanation",
+    2
+   ],
+   [
+    "Anchors",
+    2
+   ],
+   [
+    "Kernel SHAP",
+    3
+   ],
+   [
+    "TreeSHAP",
+    3
+   ],
+   [
+    "Deep SHAP",
+    3
+   ],
+   [
+    "Guided Backpropagation",
+    3
+   ],
+   [
+    "Class Activation Mapping",
+    3
+   ],
+   [
+    "Concept Activation Vectors",
+    3
+   ],
+   [
+    "Influence functions",
+    3
+   ],
+   [
+    "Prototypes and criticisms",
+    3
+   ],
+   [
+    "TCAV",
+    4
+   ],
+   [
+    "Meaningful Perturbation",
+    4
+   ],
+   [
+    "RISE",
+    4
+   ],
+   [
+    "Neuron conductance",
+    4
+   ],
+   [
+    "Expected gradients",
+    4
+   ],
+   [
+    "Conductance attribution",
+    4
+   ],
+   [
+    "Sufficient input subset",
+    4
+   ],
+   [
+    "Representer point selection",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a data augmentation method used in machine learning",
+  "hint": "Give the name of a transformation or training strategy used to create augmented examples.",
+  "a": [
+   [
+    "Random crop",
+    1
+   ],
+   [
+    "Horizontal flip",
+    1
+   ],
+   [
+    "Color jitter",
+    1
+   ],
+   [
+    "Mixup",
+    1
+   ],
+   [
+    "Cutout",
+    1
+   ],
+   [
+    "CutMix",
+    1
+   ],
+   [
+    "Random rotation",
+    1
+   ],
+   [
+    "Gaussian noise",
+    1
+   ],
+   [
+    "Random erasing",
+    2
+   ],
+   [
+    "AutoAugment",
+    2
+   ],
+   [
+    "RandAugment",
+    2
+   ],
+   [
+    "AugMix",
+    2
+   ],
+   [
+    "Mosaic augmentation",
+    2
+   ],
+   [
+    "SpecAugment",
+    2
+   ],
+   [
+    "Back-translation",
+    2
+   ],
+   [
+    "Token masking",
+    2
+   ],
+   [
+    "TrivialAugment",
+    3
+   ],
+   [
+    "GridMask",
+    3
+   ],
+   [
+    "Puzzle Mix",
+    3
+   ],
+   [
+    "Manifold Mixup",
+    3
+   ],
+   [
+    "FMix",
+    3
+   ],
+   [
+    "Hide-and-Seek",
+    3
+   ],
+   [
+    "Copy-Paste augmentation",
+    3
+   ],
+   [
+    "Test-time augmentation",
+    3
+   ],
+   [
+    "AugMax",
+    4
+   ],
+   [
+    "Augmented Random Search",
+    4
+   ],
+   [
+    "Adversarial training",
+    4
+   ],
+   [
+    "Fourier domain adaptation",
+    4
+   ],
+   [
+    "Style transfer augmentation",
+    4
+   ],
+   [
+    "Domain randomization",
+    4
+   ],
+   [
+    "Synthetic-to-real augmentation",
+    4
+   ],
+   [
+    "RandConv",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a public-key cryptosystem",
+  "hint": "Give the name of a public-key encryption, key exchange, or signature scheme.",
+  "a": [
+   [
+    "RSA",
+    1
+   ],
+   [
+    "ElGamal",
+    1
+   ],
+   [
+    "Elliptic-curve Diffie–Hellman",
+    1
+   ],
+   [
+    "DSA",
+    1
+   ],
+   [
+    "ECDSA",
+    1
+   ],
+   [
+    "EdDSA",
+    1
+   ],
+   [
+    "Rabin cryptosystem",
+    1
+   ],
+   [
+    "Paillier cryptosystem",
+    2
+   ],
+   [
+    "NTRU",
+    2
+   ],
+   [
+    "McEliece cryptosystem",
+    2
+   ],
+   [
+    "Lattice-based cryptography",
+    2
+   ],
+   [
+    "Schnorr signature",
+    2
+   ],
+   [
+    "BLS signature",
+    2
+   ],
+   [
+    "X25519",
+    2
+   ],
+   [
+    "Curve25519",
+    2
+   ],
+   [
+    "Kyber",
+    3
+   ],
+   [
+    "Dilithium",
+    3
+   ],
+   [
+    "FrodoKEM",
+    3
+   ],
+   [
+    "Falcon signature",
+    3
+   ],
+   [
+    "SPHINCS+",
+    3
+   ],
+   [
+    "Goldwasser–Micali cryptosystem",
+    3
+   ],
+   [
+    "Cramer–Shoup cryptosystem",
+    3
+   ],
+   [
+    "Boneh–Lynn–Shacham signature",
+    3
+   ],
+   [
+    "Classic McEliece",
+    4
+   ],
+   [
+    "BIKE",
+    4
+   ],
+   [
+    "HQC",
+    4
+   ],
+   [
+    "UOV signature scheme",
+    4
+   ],
+   [
+    "Niederreiter cryptosystem",
+    4
+   ],
+   [
+    "Cocks identity-based encryption",
+    4
+   ],
+   [
+    "NTS-KEM",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a cryptographic protocol for secure communication",
+  "hint": "Give the name of a widely known protocol or standard used to establish or protect communications.",
+  "a": [
+   [
+    "TLS",
+    1
+   ],
+   [
+    "HTTPS",
+    1
+   ],
+   [
+    "SSH",
+    1
+   ],
+   [
+    "IPsec",
+    1
+   ],
+   [
+    "WireGuard",
+    1
+   ],
+   [
+    "Signal Protocol",
+    1
+   ],
+   [
+    "Kerberos",
+    1
+   ],
+   [
+    "OpenVPN",
+    1
+   ],
+   [
+    "Transport Layer Security 1.3",
+    2
+   ],
+   [
+    "QUIC",
+    2
+   ],
+   [
+    "Noise Protocol Framework",
+    2
+   ],
+   [
+    "OMEMO",
+    2
+   ],
+   [
+    "Off-the-Record Messaging",
+    2
+   ],
+   [
+    "IKEv2",
+    2
+   ],
+   [
+    "WPA3",
+    2
+   ],
+   [
+    "S/MIME",
+    2
+   ],
+   [
+    "Double Ratchet",
+    3
+   ],
+   [
+    "X3DH",
+    3
+   ],
+   [
+    "MLS",
+    3
+   ],
+   [
+    "OPAQUE",
+    3
+   ],
+   [
+    "WireGuard NoiseIK",
+    3
+   ],
+   [
+    "OpenPGP",
+    3
+   ],
+   [
+    "IKEv1",
+    3
+   ],
+   [
+    "DTLS",
+    3
+   ],
+   [
+    "SIGMA protocol",
+    4
+   ],
+   [
+    "Station-to-Station protocol",
+    4
+   ],
+   [
+    "HMQV",
+    4
+   ],
+   [
+    "Cramer–Shoup authenticated key exchange",
+    4
+   ],
+   [
+    "TLS Encrypted Client Hello",
+    4
+   ],
+   [
+    "Oblivious HTTP",
+    4
+   ],
+   [
+    "EDHOC",
+    4
+   ],
+   [
+    "Group Domain of Interpretation",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a cryptographic commitment or zero-knowledge construction",
+  "hint": "Give the name of a standard primitive or construction used for commitments or zero-knowledge proofs.",
+  "a": [
+   [
+    "Pedersen commitment",
+    1
+   ],
+   [
+    "Merkle tree",
+    1
+   ],
+   [
+    "zk-SNARK",
+    1
+   ],
+   [
+    "zk-STARK",
+    1
+   ],
+   [
+    "Bulletproofs",
+    1
+   ],
+   [
+    "Sigma protocol",
+    1
+   ],
+   [
+    "Fiat–Shamir transform",
+    1
+   ],
+   [
+    "Commitment scheme",
+    1
+   ],
+   [
+    "Groth16",
+    2
+   ],
+   [
+    "Plonk",
+    2
+   ],
+   [
+    "Schnorr proof",
+    2
+   ],
+   [
+    "Pedersen hash",
+    2
+   ],
+   [
+    "KZG commitment",
+    2
+   ],
+   [
+    "Interactive oracle proof",
+    2
+   ],
+   [
+    "Zero-knowledge succinct non-interactive argument",
+    2
+   ],
+   [
+    "Range proof",
+    2
+   ],
+   [
+    "Marlin",
+    3
+   ],
+   [
+    "Aurora proof system",
+    3
+   ],
+   [
+    "Ligero",
+    3
+   ],
+   [
+    "Spartan proof system",
+    3
+   ],
+   [
+    "Halo proof system",
+    3
+   ],
+   [
+    "Nova folding scheme",
+    3
+   ],
+   [
+    "Hyrax",
+    3
+   ],
+   [
+    "Bulletproof inner-product argument",
+    3
+   ],
+   [
+    "Bünz–Fisch–Szepieniec accumulator",
+    4
+   ],
+   [
+    "Bayer–Groth proof",
+    4
+   ],
+   [
+    "DARK proof",
+    4
+   ],
+   [
+    "FRI protocol",
+    4
+   ],
+   [
+    "Polynomial commitment scheme",
+    4
+   ],
+   [
+    "Polynomial IOP",
+    4
+   ],
+   [
+    "Verkle commitment",
+    4
+   ],
+   [
+    "Inner product argument",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a source coding or data compression algorithm",
+  "hint": "Give the name of an algorithm used to encode data compactly or reconstruct it from a compressed representation.",
+  "a": [
+   [
+    "Huffman coding",
+    1
+   ],
+   [
+    "Lempel–Ziv–Welch",
+    1
+   ],
+   [
+    "Run-length encoding",
+    1
+   ],
+   [
+    "Arithmetic coding",
+    1
+   ],
+   [
+    "Deflate",
+    1
+   ],
+   [
+    "Burrows–Wheeler transform",
+    1
+   ],
+   [
+    "LZ77",
+    1
+   ],
+   [
+    "LZ78",
+    1
+   ],
+   [
+    "Range coding",
+    2
+   ],
+   [
+    "Brotli",
+    2
+   ],
+   [
+    "Zstandard",
+    2
+   ],
+   [
+    "LZMA",
+    2
+   ],
+   [
+    "PPM compression",
+    2
+   ],
+   [
+    "Adaptive Huffman coding",
+    2
+   ],
+   [
+    "Canonical Huffman coding",
+    2
+   ],
+   [
+    "Golomb coding",
+    2
+   ],
+   [
+    "Asymmetric numeral systems",
+    3
+   ],
+   [
+    "Finite-state entropy",
+    3
+   ],
+   [
+    "Context mixing",
+    3
+   ],
+   [
+    "Move-to-front transform",
+    3
+   ],
+   [
+    "LZ4",
+    3
+   ],
+   [
+    "Snappy",
+    3
+   ],
+   [
+    "bzip2",
+    3
+   ],
+   [
+    "LZO",
+    3
+   ],
+   [
+    "Tunstall coding",
+    4
+   ],
+   [
+    "Enumerative coding",
+    4
+   ],
+   [
+    "Rice coding",
+    4
+   ],
+   [
+    "Exp-Golomb coding",
+    4
+   ],
+   [
+    "ANS",
+    4
+   ],
+   [
+    "LZSS",
+    4
+   ],
+   [
+    "LZRW",
+    4
+   ],
+   [
+    "Grammar-based compression",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a numerical method for simulating a dynamical system",
+  "hint": "Give the name of a numerical integration method used to simulate time-dependent equations.",
+  "a": [
+   [
+    "Euler method",
+    1
+   ],
+   [
+    "Runge–Kutta method",
+    1
+   ],
+   [
+    "Fourth-order Runge–Kutta",
+    1
+   ],
+   [
+    "Leapfrog method",
+    1
+   ],
+   [
+    "Verlet integration",
+    1
+   ],
+   [
+    "Euler–Maruyama method",
+    1
+   ],
+   [
+    "Backward Euler method",
+    1
+   ],
+   [
+    "Crank–Nicolson method",
+    1
+   ],
+   [
+    "Adams–Bashforth method",
+    2
+   ],
+   [
+    "Adams–Moulton method",
+    2
+   ],
+   [
+    "Dormand–Prince method",
+    2
+   ],
+   [
+    "Newmark-beta method",
+    2
+   ],
+   [
+    "Symplectic Euler",
+    2
+   ],
+   [
+    "Velocity Verlet",
+    2
+   ],
+   [
+    "Störmer–Verlet method",
+    2
+   ],
+   [
+    "Implicit midpoint method",
+    2
+   ],
+   [
+    "BDF method",
+    3
+   ],
+   [
+    "Exponential integrator",
+    3
+   ],
+   [
+    "Operator splitting",
+    3
+   ],
+   [
+    "Strang splitting",
+    3
+   ],
+   [
+    "Spectral method",
+    3
+   ],
+   [
+    "Finite difference method",
+    3
+   ],
+   [
+    "Finite volume method",
+    3
+   ],
+   [
+    "Finite element method",
+    3
+   ],
+   [
+    "Generalized-alpha method",
+    4
+   ],
+   [
+    "Gauss–Legendre Runge–Kutta method",
+    4
+   ],
+   [
+    "Rosenbrock method",
+    4
+   ],
+   [
+    "Chebyshev spectral method",
+    4
+   ],
+   [
+    "Discontinuous Galerkin method",
+    4
+   ],
+   [
+    "Lattice Boltzmann method",
+    4
+   ],
+   [
+    "Smoothed particle hydrodynamics",
+    4
+   ],
+   [
+    "Adaptive time stepping",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a molecular or physical simulation method",
+  "hint": "Give the name of a method used to simulate molecular, particle, or physical systems.",
+  "a": [
+   [
+    "Molecular dynamics",
+    1
+   ],
+   [
+    "Monte Carlo simulation",
+    1
+   ],
+   [
+    "Metropolis algorithm",
+    1
+   ],
+   [
+    "Ising model simulation",
+    1
+   ],
+   [
+    "N-body simulation",
+    1
+   ],
+   [
+    "Finite element analysis",
+    1
+   ],
+   [
+    "Computational fluid dynamics",
+    1
+   ],
+   [
+    "Discrete event simulation",
+    1
+   ],
+   [
+    "Lattice Boltzmann method",
+    2
+   ],
+   [
+    "Smoothed particle hydrodynamics",
+    2
+   ],
+   [
+    "Dissipative particle dynamics",
+    2
+   ],
+   [
+    "Brownian dynamics",
+    2
+   ],
+   [
+    "Kinetic Monte Carlo",
+    2
+   ],
+   [
+    "Gillespie algorithm",
+    2
+   ],
+   [
+    "Cellular automaton",
+    2
+   ],
+   [
+    "Molecular mechanics",
+    2
+   ],
+   [
+    "Density functional theory",
+    3
+   ],
+   [
+    "Car–Parrinello molecular dynamics",
+    3
+   ],
+   [
+    "Replica exchange molecular dynamics",
+    3
+   ],
+   [
+    "Dissipative particle dynamics",
+    3
+   ],
+   [
+    "Particle-in-cell method",
+    3
+   ],
+   [
+    "Direct simulation Monte Carlo",
+    3
+   ],
+   [
+    "Discrete element method",
+    3
+   ],
+   [
+    "Rigid body dynamics",
+    3
+   ],
+   [
+    "Ab initio molecular dynamics",
+    4
+   ],
+   [
+    "Path integral molecular dynamics",
+    4
+   ],
+   [
+    "Hybrid Monte Carlo",
+    4
+   ],
+   [
+    "Wang–Landau sampling",
+    4
+   ],
+   [
+    "Multicanonical sampling",
+    4
+   ],
+   [
+    "Quantum Monte Carlo",
+    4
+   ],
+   [
+    "Dynamical mean-field theory",
+    4
+   ],
+   [
+    "Langevin dynamics",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name an agent-based modeling or simulation platform",
+  "hint": "Give the name of a software platform or framework used to build agent-based or multi-agent simulations.",
+  "a": [
+   [
+    "NetLogo",
+    1
+   ],
+   [
+    "Mesa",
+    1
+   ],
+   [
+    "Repast",
+    1
+   ],
+   [
+    "AnyLogic",
+    1
+   ],
+   [
+    "GAMA Platform",
+    1
+   ],
+   [
+    "MASON",
+    1
+   ],
+   [
+    "Agent-Based Modeling Laboratory",
+    1
+   ],
+   [
+    "StarLogo",
+    1
+   ],
+   [
+    "FLAME GPU",
+    2
+   ],
+   [
+    "Agents.jl",
+    2
+   ],
+   [
+    "ABM Framework",
+    2
+   ],
+   [
+    "Cormas",
+    2
+   ],
+   [
+    "NetLogo Web",
+    2
+   ],
+   [
+    "Repast Simphony",
+    2
+   ],
+   [
+    "Swarm",
+    2
+   ],
+   [
+    "Ascape",
+    2
+   ],
+   [
+    "FLAME",
+    3
+   ],
+   [
+    "EpiModel",
+    3
+   ],
+   [
+    "Mesa Geo",
+    3
+   ],
+   [
+    "AgentPy",
+    3
+   ],
+   [
+    "GAMA",
+    3
+   ],
+   [
+    "Cougaar",
+    3
+   ],
+   [
+    "Jason",
+    3
+   ],
+   [
+    "JADE",
+    3
+   ],
+   [
+    "NVIDIA Omniverse Replicator",
+    4
+   ],
+   [
+    "SPARKS",
+    4
+   ],
+   [
+    "MadKit",
+    4
+   ],
+   [
+    "Repast HPC",
+    4
+   ],
+   [
+    "MASS",
+    4
+   ],
+   [
+    "MASON GPU",
+    4
+   ],
+   [
+    "MATSim",
+    4
+   ],
+   [
+    "SUMO",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a sampling method used in statistics or machine learning",
+  "hint": "Give the name of a method for drawing samples from a probability distribution or approximating expectations.",
+  "a": [
+   [
+    "Rejection sampling",
+    1
+   ],
+   [
+    "Importance sampling",
+    1
+   ],
+   [
+    "Gibbs sampling",
+    1
+   ],
+   [
+    "Metropolis–Hastings",
+    1
+   ],
+   [
+    "Monte Carlo sampling",
+    1
+   ],
+   [
+    "Stratified sampling",
+    1
+   ],
+   [
+    "Reservoir sampling",
+    1
+   ],
+   [
+    "Latin hypercube sampling",
+    1
+   ],
+   [
+    "Hamiltonian Monte Carlo",
+    2
+   ],
+   [
+    "Sequential Monte Carlo",
+    2
+   ],
+   [
+    "Slice sampling",
+    2
+   ],
+   [
+    "Adaptive rejection sampling",
+    2
+   ],
+   [
+    "Langevin Monte Carlo",
+    2
+   ],
+   [
+    "Inverse transform sampling",
+    2
+   ],
+   [
+    "Markov chain Monte Carlo",
+    2
+   ],
+   [
+    "Bootstrap sampling",
+    2
+   ],
+   [
+    "Elliptical slice sampling",
+    3
+   ],
+   [
+    "No-U-Turn sampler",
+    3
+   ],
+   [
+    "Particle filter",
+    3
+   ],
+   [
+    "Quasi-Monte Carlo",
+    3
+   ],
+   [
+    "Sobol sequence",
+    3
+   ],
+   [
+    "Hit-and-run sampling",
+    3
+   ],
+   [
+    "Metropolis-adjusted Langevin algorithm",
+    3
+   ],
+   [
+    "Annealed importance sampling",
+    3
+   ],
+   [
+    "Bouncy particle sampler",
+    4
+   ],
+   [
+    "Zig-zag sampler",
+    4
+   ],
+   [
+    "Multilevel Monte Carlo",
+    4
+   ],
+   [
+    "Poisson disk sampling",
+    4
+   ],
+   [
+    "Blue-noise sampling",
+    4
+   ],
+   [
+    "Hamiltonian importance sampling",
+    4
+   ],
+   [
+    "Coupled Markov chain sampling",
+    4
+   ],
+   [
+    "Riemannian manifold Hamiltonian Monte Carlo",
+    4
+   ]
+  ]
+ }
+]

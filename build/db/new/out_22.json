@@ -1,0 +1,3778 @@
+[
+  {
+    "q": "Name a cryptocurrency",
+    "hint": "",
+    "g": 1,
+    "person": false,
+    "a": [
+      [
+        "Bitcoin|BTC",
+        1
+      ],
+      [
+        "Ethereum|ETH",
+        1
+      ],
+      [
+        "Dogecoin|DOGE",
+        1
+      ],
+      [
+        "Solana|SOL",
+        1
+      ],
+      [
+        "XRP",
+        1
+      ],
+      [
+        "Litecoin|LTC",
+        1
+      ],
+      [
+        "Monero|XMR",
+        1
+      ],
+      [
+        "Cardano|ADA",
+        1
+      ],
+      [
+        "Tether|USDT",
+        1
+      ],
+      [
+        "USD Coin|USDC",
+        1
+      ],
+      [
+        "Bitcoin Cash|BCH",
+        2
+      ],
+      [
+        "Shiba Inu|SHIB",
+        2
+      ],
+      [
+        "BNB|Binance Coin",
+        2
+      ],
+      [
+        "TRON|TRX",
+        2
+      ],
+      [
+        "Polkadot|DOT",
+        2
+      ],
+      [
+        "Avalanche|AVAX",
+        2
+      ],
+      [
+        "Stellar Lumens|XLM",
+        2
+      ],
+      [
+        "Chainlink|LINK",
+        2
+      ],
+      [
+        "Polygon Ecosystem Token|POL",
+        2
+      ],
+      [
+        "Dai",
+        2
+      ],
+      [
+        "Ethereum Classic|ETC",
+        2
+      ],
+      [
+        "Zcash|ZEC",
+        2
+      ],
+      [
+        "Dash",
+        2
+      ],
+      [
+        "Sui",
+        2
+      ],
+      [
+        "Hedera|HBAR",
+        2
+      ],
+      [
+        "Tezos|XTZ",
+        3
+      ],
+      [
+        "Algorand|ALGO",
+        3
+      ],
+      [
+        "Uniswap|UNI",
+        3
+      ],
+      [
+        "Aave",
+        3
+      ],
+      [
+        "Cosmos Hub|ATOM",
+        3
+      ],
+      [
+        "NEAR Protocol|NEAR",
+        3
+      ],
+      [
+        "Aptos|APT",
+        3
+      ],
+      [
+        "Toncoin|TON",
+        3
+      ],
+      [
+        "Filecoin|FIL",
+        3
+      ],
+      [
+        "Internet Computer|ICP",
+        3
+      ],
+      [
+        "The Graph|GRT",
+        3
+      ],
+      [
+        "Arbitrum|ARB",
+        3
+      ],
+      [
+        "Optimism|OP",
+        3
+      ],
+      [
+        "Lido DAO|LDO",
+        3
+      ],
+      [
+        "PancakeSwap|CAKE",
+        3
+      ],
+      [
+        "Cronos|CRO",
+        3
+      ],
+      [
+        "Celestia|TIA",
+        3
+      ],
+      [
+        "VeChain|VET",
+        3
+      ],
+      [
+        "Decentraland|MANA",
+        3
+      ],
+      [
+        "The Sandbox|SAND",
+        3
+      ],
+      [
+        "Axie Infinity Shards|AXS",
+        3
+      ],
+      [
+        "Curve DAO Token|CRV",
+        3
+      ],
+      [
+        "Maker|MKR",
+        3
+      ],
+      [
+        "NEM|XEM",
+        4
+      ],
+      [
+        "Symbol|XYM",
+        4
+      ],
+      [
+        "Nano|XNO|RaiBlocks",
+        4
+      ],
+      [
+        "IOTA|MIOTA",
+        4
+      ],
+      [
+        "Decred|DCR",
+        4
+      ],
+      [
+        "Ravencoin|RVN",
+        4
+      ],
+      [
+        "Waves",
+        4
+      ],
+      [
+        "Nervos Network|CKB",
+        4
+      ],
+      [
+        "Basic Attention Token|BAT",
+        4
+      ],
+      [
+        "Compound|COMP",
+        4
+      ],
+      [
+        "SushiSwap|SUSHI",
+        4
+      ],
+      [
+        "Livepeer|LPT",
+        4
+      ],
+      [
+        "Helium|HNT",
+        4
+      ],
+      [
+        "Flow",
+        4
+      ],
+      [
+        "Stacks|STX",
+        4
+      ],
+      [
+        "Kava",
+        4
+      ],
+      [
+        "Quant|QNT",
+        4
+      ],
+      [
+        "Theta Network|THETA",
+        4
+      ],
+      [
+        "Theta Fuel|TFUEL",
+        4
+      ],
+      [
+        "EOS",
+        4
+      ],
+      [
+        "Zilliqa|ZIL",
+        4
+      ],
+      [
+        "Kusama|KSM",
+        4
+      ],
+      [
+        "Osmosis|OSMO",
+        4
+      ],
+      [
+        "Sei",
+        4
+      ],
+      [
+        "Gnosis|GNO",
+        4
+      ],
+      [
+        "Loom Network|LOOM",
+        4
+      ],
+      [
+        "Enjin Coin|ENJ",
+        4
+      ],
+      [
+        "Loopring|LRC",
+        4
+      ],
+      [
+        "Namecoin|NMC",
+        5
+      ],
+      [
+        "Peercoin|PPC",
+        5
+      ],
+      [
+        "Primecoin|XPM",
+        5
+      ],
+      [
+        "BlackCoin|BLK",
+        5
+      ],
+      [
+        "Vertcoin|VTC",
+        5
+      ],
+      [
+        "Groestlcoin|GRS",
+        5
+      ],
+      [
+        "Feathercoin|FTC",
+        5
+      ],
+      [
+        "Digibyte|DGB",
+        5
+      ],
+      [
+        "Syscoin|SYS",
+        5
+      ],
+      [
+        "Pivx",
+        5
+      ],
+      [
+        "Pirate Chain|ARRR",
+        5
+      ],
+      [
+        "Firo|Zcoin",
+        5
+      ],
+      [
+        "Grin",
+        5
+      ],
+      [
+        "Beam",
+        5
+      ],
+      [
+        "Komodo|KMD",
+        5
+      ],
+      [
+        "Horizen|ZEN",
+        5
+      ],
+      [
+        "Siacoin|SC",
+        5
+      ],
+      [
+        "Storj",
+        5
+      ],
+      [
+        "Arweave|AR",
+        5
+      ],
+      [
+        "Golem|GLM",
+        5
+      ],
+      [
+        "LBRY Credits|LBC",
+        5
+      ],
+      [
+        "MaidSafeCoin|MAID",
+        5
+      ],
+      [
+        "Factom|FCT",
+        5
+      ],
+      [
+        "Counterparty|XCP",
+        5
+      ],
+      [
+        "Omni|Mastercoin",
+        5
+      ],
+      [
+        "BitShares|BTS",
+        5
+      ],
+      [
+        "Steem",
+        5
+      ],
+      [
+        "Hive",
+        5
+      ],
+      [
+        "Emercoin|EMC",
+        5
+      ],
+      [
+        "Bytecoin|BCN",
+        5
+      ],
+      [
+        "NavCoin|NAV",
+        5
+      ],
+      [
+        "Bitcoin Gold|BTG",
+        5
+      ],
+      [
+        "Bitcoin SV|BSV",
+        5
+      ],
+      [
+        "Nxt",
+        5
+      ],
+      [
+        "Ardor|ARDR",
+        5
+      ],
+      [
+        "Ubiq|UBQ",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a tech company",
+    "hint": "",
+    "g": 1,
+    "person": false,
+    "a": [
+      [
+        "Apple",
+        1
+      ],
+      [
+        "Microsoft",
+        1
+      ],
+      [
+        "Google",
+        1
+      ],
+      [
+        "Amazon",
+        1
+      ],
+      [
+        "Meta|Facebook",
+        1
+      ],
+      [
+        "Nvidia",
+        1
+      ],
+      [
+        "Intel",
+        1
+      ],
+      [
+        "AMD|Advanced Micro Devices",
+        1
+      ],
+      [
+        "IBM",
+        1
+      ],
+      [
+        "OpenAI",
+        1
+      ],
+      [
+        "Samsung Electronics|Samsung",
+        1
+      ],
+      [
+        "Oracle",
+        1
+      ],
+      [
+        "Tesla",
+        1
+      ],
+      [
+        "Alphabet",
+        2
+      ],
+      [
+        "Dell Technologies|Dell",
+        2
+      ],
+      [
+        "HP Inc|HP",
+        2
+      ],
+      [
+        "Hewlett Packard Enterprise|HPE",
+        2
+      ],
+      [
+        "Cisco|Cisco Systems",
+        2
+      ],
+      [
+        "Adobe",
+        2
+      ],
+      [
+        "Salesforce",
+        2
+      ],
+      [
+        "Netflix",
+        2
+      ],
+      [
+        "Spotify",
+        2
+      ],
+      [
+        "Uber",
+        2
+      ],
+      [
+        "Airbnb",
+        2
+      ],
+      [
+        "Snap Inc|Snapchat",
+        2
+      ],
+      [
+        "X Corp|Twitter",
+        2
+      ],
+      [
+        "Qualcomm",
+        2
+      ],
+      [
+        "Sony",
+        2
+      ],
+      [
+        "Lenovo",
+        2
+      ],
+      [
+        "ASUS|ASUSTeK",
+        2
+      ],
+      [
+        "Acer",
+        2
+      ],
+      [
+        "TSMC|Taiwan Semiconductor Manufacturing Company",
+        2
+      ],
+      [
+        "Broadcom",
+        2
+      ],
+      [
+        "Cloudflare",
+        2
+      ],
+      [
+        "GitHub",
+        2
+      ],
+      [
+        "Anthropic",
+        2
+      ],
+      [
+        "ByteDance",
+        2
+      ],
+      [
+        "Tencent",
+        2
+      ],
+      [
+        "Alibaba",
+        2
+      ],
+      [
+        "SAP",
+        2
+      ],
+      [
+        "Shopify",
+        2
+      ],
+      [
+        "Red Hat",
+        3
+      ],
+      [
+        "Canonical",
+        3
+      ],
+      [
+        "SUSE",
+        3
+      ],
+      [
+        "VMware",
+        3
+      ],
+      [
+        "GitLab",
+        3
+      ],
+      [
+        "Atlassian",
+        3
+      ],
+      [
+        "Figma",
+        3
+      ],
+      [
+        "Canva",
+        3
+      ],
+      [
+        "Notion Labs|Notion",
+        3
+      ],
+      [
+        "Mozilla Corporation|Mozilla",
+        3
+      ],
+      [
+        "Automattic",
+        3
+      ],
+      [
+        "DigitalOcean",
+        3
+      ],
+      [
+        "Akamai",
+        3
+      ],
+      [
+        "Fastly",
+        3
+      ],
+      [
+        "Datadog",
+        3
+      ],
+      [
+        "Snowflake",
+        3
+      ],
+      [
+        "Databricks",
+        3
+      ],
+      [
+        "MongoDB",
+        3
+      ],
+      [
+        "Elastic",
+        3
+      ],
+      [
+        "Redis Ltd|Redis Labs",
+        3
+      ],
+      [
+        "Confluent",
+        3
+      ],
+      [
+        "Cockroach Labs",
+        3
+      ],
+      [
+        "HashiCorp",
+        3
+      ],
+      [
+        "Docker Inc|Docker",
+        3
+      ],
+      [
+        "Vercel",
+        3
+      ],
+      [
+        "Netlify",
+        3
+      ],
+      [
+        "Heroku",
+        3
+      ],
+      [
+        "Twilio",
+        3
+      ],
+      [
+        "Stripe",
+        3
+      ],
+      [
+        "PayPal",
+        3
+      ],
+      [
+        "Block Inc|Square",
+        3
+      ],
+      [
+        "Coinbase",
+        3
+      ],
+      [
+        "Intuit",
+        3
+      ],
+      [
+        "Workday",
+        3
+      ],
+      [
+        "ServiceNow",
+        3
+      ],
+      [
+        "Palantir",
+        3
+      ],
+      [
+        "Splunk",
+        3
+      ],
+      [
+        "CrowdStrike",
+        3
+      ],
+      [
+        "Palo Alto Networks",
+        3
+      ],
+      [
+        "Fortinet",
+        3
+      ],
+      [
+        "Zscaler",
+        3
+      ],
+      [
+        "Okta",
+        3
+      ],
+      [
+        "1Password",
+        3
+      ],
+      [
+        "Bitwarden",
+        3
+      ],
+      [
+        "Unity Technologies|Unity",
+        3
+      ],
+      [
+        "Epic Games",
+        3
+      ],
+      [
+        "Valve",
+        3
+      ],
+      [
+        "Electronic Arts|EA",
+        3
+      ],
+      [
+        "Roblox Corporation|Roblox",
+        3
+      ],
+      [
+        "Nintendo",
+        3
+      ],
+      [
+        "Discord",
+        3
+      ],
+      [
+        "Zoom",
+        3
+      ],
+      [
+        "Slack Technologies|Slack",
+        3
+      ],
+      [
+        "Micron Technology|Micron",
+        4
+      ],
+      [
+        "Western Digital",
+        4
+      ],
+      [
+        "Seagate Technology|Seagate",
+        4
+      ],
+      [
+        "SK Hynix",
+        4
+      ],
+      [
+        "Arm Holdings|Arm",
+        4
+      ],
+      [
+        "MediaTek",
+        4
+      ],
+      [
+        "Marvell Technology",
+        4
+      ],
+      [
+        "GlobalFoundries",
+        4
+      ],
+      [
+        "Texas Instruments|TI",
+        4
+      ],
+      [
+        "Analog Devices|ADI",
+        4
+      ],
+      [
+        "Microchip Technology",
+        4
+      ],
+      [
+        "STMicroelectronics|ST",
+        4
+      ],
+      [
+        "NXP Semiconductors|NXP",
+        4
+      ],
+      [
+        "Renesas Electronics|Renesas",
+        4
+      ],
+      [
+        "Infineon Technologies|Infineon",
+        4
+      ],
+      [
+        "onsemi",
+        4
+      ],
+      [
+        "Silicon Labs",
+        4
+      ],
+      [
+        "Nordic Semiconductor",
+        4
+      ],
+      [
+        "Raspberry Pi Ltd",
+        4
+      ],
+      [
+        "Framework Computer|Framework",
+        4
+      ],
+      [
+        "System76",
+        4
+      ],
+      [
+        "Supermicro",
+        4
+      ],
+      [
+        "Gigabyte Technology|Gigabyte",
+        4
+      ],
+      [
+        "Micro-Star International|MSI",
+        4
+      ],
+      [
+        "ASRock",
+        4
+      ],
+      [
+        "Synology",
+        4
+      ],
+      [
+        "QNAP",
+        4
+      ],
+      [
+        "Ubiquiti",
+        4
+      ],
+      [
+        "MikroTik",
+        4
+      ],
+      [
+        "Netgear",
+        4
+      ],
+      [
+        "TP-Link",
+        4
+      ],
+      [
+        "D-Link",
+        4
+      ],
+      [
+        "Arista Networks",
+        4
+      ],
+      [
+        "Juniper Networks",
+        4
+      ],
+      [
+        "F5 Inc|F5 Networks",
+        4
+      ],
+      [
+        "Riverbed Technology",
+        4
+      ],
+      [
+        "Pure Storage",
+        4
+      ],
+      [
+        "NetApp",
+        4
+      ],
+      [
+        "Nutanix",
+        4
+      ],
+      [
+        "Wasabi Technologies",
+        4
+      ],
+      [
+        "Backblaze",
+        4
+      ],
+      [
+        "OVHcloud",
+        4
+      ],
+      [
+        "Hetzner",
+        4
+      ],
+      [
+        "Linode",
+        4
+      ],
+      [
+        "Scaleway",
+        4
+      ],
+      [
+        "SiFive",
+        5
+      ],
+      [
+        "Ventana Micro Systems",
+        5
+      ],
+      [
+        "Ampere Computing",
+        5
+      ],
+      [
+        "Cerebras Systems",
+        5
+      ],
+      [
+        "Tenstorrent",
+        5
+      ],
+      [
+        "Groq",
+        5
+      ],
+      [
+        "Graphcore",
+        5
+      ],
+      [
+        "SambaNova Systems",
+        5
+      ],
+      [
+        "d-Matrix",
+        5
+      ],
+      [
+        "Lightmatter",
+        5
+      ],
+      [
+        "Lattice Semiconductor",
+        5
+      ],
+      [
+        "Altera",
+        5
+      ],
+      [
+        "Xilinx",
+        5
+      ],
+      [
+        "Achronix",
+        5
+      ],
+      [
+        "QuickLogic",
+        5
+      ],
+      [
+        "Cadence Design Systems|Cadence",
+        5
+      ],
+      [
+        "Synopsys",
+        5
+      ],
+      [
+        "Ansys",
+        5
+      ],
+      [
+        "ASML",
+        5
+      ],
+      [
+        "Applied Materials",
+        5
+      ],
+      [
+        "Lam Research",
+        5
+      ],
+      [
+        "KLA Corporation",
+        5
+      ],
+      [
+        "Tokyo Electron",
+        5
+      ],
+      [
+        "Teradyne",
+        5
+      ],
+      [
+        "Advantest",
+        5
+      ],
+      [
+        "Entegris",
+        5
+      ],
+      [
+        "Wolfspeed",
+        5
+      ],
+      [
+        "Skyworks Solutions",
+        5
+      ],
+      [
+        "Qorvo",
+        5
+      ],
+      [
+        "Cirrus Logic",
+        5
+      ],
+      [
+        "Ambarella",
+        5
+      ],
+      [
+        "Lumentum",
+        5
+      ],
+      [
+        "Coherent Corp",
+        5
+      ],
+      [
+        "Ciena",
+        5
+      ],
+      [
+        "Infinera",
+        5
+      ],
+      [
+        "Fujitsu",
+        5
+      ],
+      [
+        "NEC",
+        5
+      ],
+      [
+        "Hitachi",
+        5
+      ],
+      [
+        "Panasonic",
+        5
+      ],
+      [
+        "Sharp Corporation",
+        5
+      ],
+      [
+        "Toshiba",
+        5
+      ],
+      [
+        "Kioxia",
+        5
+      ],
+      [
+        "YMTC|Yangtze Memory Technologies",
+        5
+      ],
+      [
+        "SMIC|Semiconductor Manufacturing International Corporation",
+        5
+      ],
+      [
+        "Aiven",
+        5
+      ],
+      [
+        "Neon",
+        5
+      ],
+      [
+        "Supabase",
+        5
+      ],
+      [
+        "PlanetScale",
+        5
+      ],
+      [
+        "Turso",
+        5
+      ],
+      [
+        "MotherDuck",
+        5
+      ],
+      [
+        "DuckDB Labs",
+        5
+      ],
+      [
+        "ClickHouse Inc",
+        5
+      ],
+      [
+        "Timescale|Tiger Data",
+        5
+      ],
+      [
+        "Percona",
+        5
+      ],
+      [
+        "EDB|EnterpriseDB",
+        5
+      ],
+      [
+        "Crunchy Data",
+        5
+      ],
+      [
+        "SingleStore|MemSQL",
+        5
+      ],
+      [
+        "ScyllaDB",
+        5
+      ],
+      [
+        "Couchbase",
+        5
+      ],
+      [
+        "Dgraph Labs",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a programming competition",
+    "hint": "",
+    "g": 1,
+    "person": false,
+    "a": [
+      [
+        "International Collegiate Programming Contest|ICPC|ACM ICPC",
+        1
+      ],
+      [
+        "International Olympiad in Informatics|IOI",
+        1
+      ],
+      [
+        "Google Code Jam|Code Jam",
+        1
+      ],
+      [
+        "Meta Hacker Cup|Facebook Hacker Cup|Hacker Cup",
+        1
+      ],
+      [
+        "Advent of Code|AoC",
+        1
+      ],
+      [
+        "USACO|USA Computing Olympiad",
+        1
+      ],
+      [
+        "LeetCode Weekly Contest",
+        1
+      ],
+      [
+        "Codeforces Round",
+        1
+      ],
+      [
+        "Google Kick Start|Kick Start",
+        2
+      ],
+      [
+        "AtCoder Beginner Contest|ABC",
+        2
+      ],
+      [
+        "AtCoder Regular Contest|ARC",
+        2
+      ],
+      [
+        "AtCoder Grand Contest|AGC",
+        2
+      ],
+      [
+        "Topcoder Open|TCO",
+        2
+      ],
+      [
+        "Google Hash Code|Hash Code",
+        2
+      ],
+      [
+        "Reply Code Challenge",
+        2
+      ],
+      [
+        "CodeChef Starters",
+        2
+      ],
+      [
+        "CodeChef Long Challenge",
+        2
+      ],
+      [
+        "CodeChef Cook-Off",
+        2
+      ],
+      [
+        "CodeChef Lunchtime",
+        2
+      ],
+      [
+        "TCS CodeVita|CodeVita",
+        2
+      ],
+      [
+        "LeetCode Biweekly Contest",
+        2
+      ],
+      [
+        "European Girls' Olympiad in Informatics|EGOI",
+        3
+      ],
+      [
+        "Central European Olympiad in Informatics|CEOI",
+        3
+      ],
+      [
+        "Baltic Olympiad in Informatics|BOI",
+        3
+      ],
+      [
+        "Balkan Olympiad in Informatics",
+        3
+      ],
+      [
+        "Asia-Pacific Informatics Olympiad|APIO",
+        3
+      ],
+      [
+        "International Zhautykov Olympiad|IZhO",
+        3
+      ],
+      [
+        "Romanian Master of Informatics|RMI",
+        3
+      ],
+      [
+        "British Informatics Olympiad|BIO",
+        3
+      ],
+      [
+        "Canadian Computing Competition|CCC",
+        3
+      ],
+      [
+        "Australian Informatics Olympiad|AIO",
+        3
+      ],
+      [
+        "Japanese Olympiad in Informatics|JOI",
+        3
+      ],
+      [
+        "Indian National Olympiad in Informatics|INOI",
+        3
+      ],
+      [
+        "Singapore National Olympiad in Informatics|NOI Singapore",
+        3
+      ],
+      [
+        "Hong Kong Olympiad in Informatics|HKOI",
+        3
+      ],
+      [
+        "Croatian Olympiad in Informatics|COI",
+        3
+      ],
+      [
+        "Brazilian Informatics Olympiad|OBI",
+        3
+      ],
+      [
+        "Olimpiada Informatyczna|Polish Olympiad in Informatics",
+        3
+      ],
+      [
+        "Swedish Olympiad in Informatics|Programmeringsolympiaden",
+        3
+      ],
+      [
+        "Northwestern Europe Regional Contest|NWERC",
+        4
+      ],
+      [
+        "Southwestern Europe Regional Contest|SWERC",
+        4
+      ],
+      [
+        "Central Europe Regional Contest|CERC",
+        4
+      ],
+      [
+        "Northeastern European Regional Contest|NEERC",
+        4
+      ],
+      [
+        "North America Championship|ICPC NAC",
+        4
+      ],
+      [
+        "Latin America Regional Contest|ICPC Latin America",
+        4
+      ],
+      [
+        "UK and Ireland Programming Contest|UKIEPC",
+        4
+      ],
+      [
+        "Benelux Algorithm Programming Contest|BAPC",
+        4
+      ],
+      [
+        "German Collegiate Programming Contest|GCPC",
+        4
+      ],
+      [
+        "Nordic Collegiate Programming Contest|NCPC",
+        4
+      ],
+      [
+        "Vietnamese National Olympiad in Informatics",
+        4
+      ],
+      [
+        "Ukrainian Olympiad in Informatics",
+        4
+      ],
+      [
+        "All-Russian School Olympiad in Informatics",
+        4
+      ],
+      [
+        "National Olympiad in Informatics China|CCF NOI",
+        4
+      ],
+      [
+        "NOIP|National Olympiad in Informatics in Provinces",
+        4
+      ],
+      [
+        "Taiwan Olympiad in Informatics|TOI",
+        4
+      ],
+      [
+        "Korean Olympiad in Informatics|KOI",
+        4
+      ],
+      [
+        "Olimpiada Mexicana de Informática|OMI",
+        4
+      ],
+      [
+        "Olimpíada Argentina de Informática|OIA",
+        4
+      ],
+      [
+        "Junior Balkan Olympiad in Informatics|JBOI",
+        4
+      ],
+      [
+        "European Junior Olympiad in Informatics|EJOI",
+        4
+      ],
+      [
+        "AtCoder Heuristic Contest|AHC",
+        5
+      ],
+      [
+        "Topcoder Marathon Match",
+        5
+      ],
+      [
+        "Topcoder Single Round Match|SRM",
+        5
+      ],
+      [
+        "CodinGame Spring Challenge",
+        5
+      ],
+      [
+        "CodinGame Fall Challenge",
+        5
+      ],
+      [
+        "ICFP Programming Contest|ICFPC",
+        5
+      ],
+      [
+        "International Obfuscated C Code Contest|IOCCC",
+        5
+      ],
+      [
+        "Underhanded C Contest",
+        5
+      ],
+      [
+        "Obfuscated Perl Contest",
+        5
+      ],
+      [
+        "Halite AI Programming Challenge|Halite",
+        5
+      ],
+      [
+        "Battlecode|MIT Battlecode",
+        5
+      ],
+      [
+        "Prologin",
+        5
+      ],
+      [
+        "IEEEXtreme",
+        5
+      ],
+      [
+        "Perse Coding Team Challenge|PCTC",
+        5
+      ],
+      [
+        "HP CodeWars",
+        5
+      ],
+      [
+        "Berkeley Programming Contest",
+        5
+      ],
+      [
+        "Codeforces Global Round",
+        5
+      ],
+      [
+        "Codeforces Educational Round",
+        5
+      ],
+      [
+        "Codeforces Div. 1 Round",
+        5
+      ],
+      [
+        "Codeforces Div. 2 Round",
+        5
+      ],
+      [
+        "Universal Cup|UCup",
+        5
+      ],
+      [
+        "Meta Hacker Cup Practice Round",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name an online judge or coding practice site",
+    "hint": "",
+    "g": 1,
+    "person": false,
+    "a": [
+      [
+        "LeetCode",
+        1
+      ],
+      [
+        "Codeforces|CF",
+        1
+      ],
+      [
+        "HackerRank",
+        1
+      ],
+      [
+        "CodeChef",
+        1
+      ],
+      [
+        "AtCoder",
+        1
+      ],
+      [
+        "Project Euler",
+        1
+      ],
+      [
+        "Kattis|Open Kattis",
+        1
+      ],
+      [
+        "Codewars",
+        1
+      ],
+      [
+        "Exercism",
+        1
+      ],
+      [
+        "HackerEarth",
+        1
+      ],
+      [
+        "Topcoder",
+        2
+      ],
+      [
+        "SPOJ|Sphere Online Judge",
+        2
+      ],
+      [
+        "UVa Online Judge|UVa",
+        2
+      ],
+      [
+        "CSES Problem Set|CSES",
+        2
+      ],
+      [
+        "USACO Training Gateway|USACO Training",
+        2
+      ],
+      [
+        "CodinGame",
+        2
+      ],
+      [
+        "CodeSignal|CodeFights",
+        2
+      ],
+      [
+        "Coderbyte",
+        2
+      ],
+      [
+        "GeeksforGeeks Practice|GFG Practice",
+        2
+      ],
+      [
+        "Rosalind",
+        2
+      ],
+      [
+        "Advent of Code|AoC",
+        2
+      ],
+      [
+        "NeetCode",
+        2
+      ],
+      [
+        "InterviewBit",
+        2
+      ],
+      [
+        "Edabit",
+        2
+      ],
+      [
+        "CodingBat",
+        2
+      ],
+      [
+        "Aizu Online Judge|AOJ",
+        3
+      ],
+      [
+        "Library Checker|Yosupo Judge",
+        3
+      ],
+      [
+        "DMOJ|Don Mills Online Judge",
+        3
+      ],
+      [
+        "PEG Judge|WCIPEG",
+        3
+      ],
+      [
+        "Timus Online Judge|Timus",
+        3
+      ],
+      [
+        "acmp.ru|ACMP",
+        3
+      ],
+      [
+        "Eolymp",
+        3
+      ],
+      [
+        "beecrowd|URI Online Judge",
+        3
+      ],
+      [
+        "Baekjoon Online Judge|BOJ|acmicpc.net",
+        3
+      ],
+      [
+        "Luogu",
+        3
+      ],
+      [
+        "LibreOJ|LOJ",
+        3
+      ],
+      [
+        "HydroOJ",
+        3
+      ],
+      [
+        "QingdaoU Online Judge|QDUOJ",
+        3
+      ],
+      [
+        "POJ|Peking University Online Judge",
+        3
+      ],
+      [
+        "HDU Online Judge|HDOJ",
+        3
+      ],
+      [
+        "ZOJ|Zhejiang University Online Judge",
+        3
+      ],
+      [
+        "UOJ|Universal Online Judge",
+        3
+      ],
+      [
+        "VNOI Online Judge|VNOJ",
+        3
+      ],
+      [
+        "TLX|TOKI Learning Center",
+        3
+      ],
+      [
+        "SIO2",
+        3
+      ],
+      [
+        "SZKOPUŁ|Szkopul",
+        3
+      ],
+      [
+        "MENDO",
+        3
+      ],
+      [
+        "Kilonova",
+        3
+      ],
+      [
+        "OmegaUp",
+        3
+      ],
+      [
+        "OJ.UZ",
+        4
+      ],
+      [
+        "AtCoder Problems",
+        4
+      ],
+      [
+        "Codeforces Gym",
+        4
+      ],
+      [
+        "CS Academy",
+        4
+      ],
+      [
+        "Yukicoder",
+        4
+      ],
+      [
+        "Paiza",
+        4
+      ],
+      [
+        "Programmers|programmers.co.kr",
+        4
+      ],
+      [
+        "AlgoExpert",
+        4
+      ],
+      [
+        "Pramp",
+        4
+      ],
+      [
+        "Frontend Mentor",
+        4
+      ],
+      [
+        "CSSBattle",
+        4
+      ],
+      [
+        "Flexbox Froggy",
+        4
+      ],
+      [
+        "Grid Garden",
+        4
+      ],
+      [
+        "SQLZoo",
+        4
+      ],
+      [
+        "SQLBolt",
+        4
+      ],
+      [
+        "PGExercises",
+        4
+      ],
+      [
+        "Select Star SQL",
+        4
+      ],
+      [
+        "CheckiO",
+        4
+      ],
+      [
+        "CodeAbbey",
+        4
+      ],
+      [
+        "Sphere Engine",
+        4
+      ],
+      [
+        "Judge0",
+        4
+      ],
+      [
+        "DOMjudge",
+        4
+      ],
+      [
+        "PC2|PC Squared",
+        4
+      ],
+      [
+        "CMS|Contest Management System",
+        4
+      ],
+      [
+        "Mooshak",
+        4
+      ],
+      [
+        "Boca Online Judge|BOCA",
+        4
+      ],
+      [
+        "CodeHS",
+        5
+      ],
+      [
+        "Tour of Go",
+        5
+      ],
+      [
+        "The Rust Playground|Rust Playground",
+        5
+      ],
+      [
+        "4Clojure",
+        5
+      ],
+      [
+        "Scala Exercises",
+        5
+      ],
+      [
+        "CodeCombat",
+        5
+      ],
+      [
+        "CodeMonkey",
+        5
+      ],
+      [
+        "Blockly Games",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a famous hacker",
+    "hint": "Real name or handle.",
+    "g": 1,
+    "person": true,
+    "a": [
+      [
+        "Kevin Mitnick",
+        1
+      ],
+      [
+        "Anonymous",
+        1
+      ],
+      [
+        "Linus Torvalds",
+        1
+      ],
+      [
+        "Richard Stallman|RMS",
+        1
+      ],
+      [
+        "Steve Wozniak|Woz",
+        1
+      ],
+      [
+        "Edward Snowden",
+        1
+      ],
+      [
+        "Julian Assange|Mendax",
+        1
+      ],
+      [
+        "George Hotz|geohot",
+        1
+      ],
+      [
+        "Aaron Swartz",
+        1
+      ],
+      [
+        "Kevin Poulsen|Dark Dante",
+        2
+      ],
+      [
+        "Adrian Lamo",
+        2
+      ],
+      [
+        "Robert Tappan Morris|Robert Morris Jr",
+        2
+      ],
+      [
+        "John Draper|Captain Crunch",
+        2
+      ],
+      [
+        "Mark Abene|Phiber Optik",
+        2
+      ],
+      [
+        "Tsutomu Shimomura",
+        2
+      ],
+      [
+        "Gary McKinnon|Solo",
+        2
+      ],
+      [
+        "Jonathan James|c0mrade",
+        2
+      ],
+      [
+        "Albert Gonzalez|soupnazi",
+        2
+      ],
+      [
+        "Loyd Blankenship|The Mentor",
+        2
+      ],
+      [
+        "Dan Kaminsky",
+        2
+      ],
+      [
+        "Joanna Rutkowska",
+        2
+      ],
+      [
+        "Marcus Hutchins|MalwareTech",
+        2
+      ],
+      [
+        "Samy Kamkar",
+        2
+      ],
+      [
+        "Charlie Miller",
+        3
+      ],
+      [
+        "Chris Valasek",
+        3
+      ],
+      [
+        "Natalie Silvanovich",
+        3
+      ],
+      [
+        "Tavis Ormandy",
+        3
+      ],
+      [
+        "Katie Moussouris",
+        3
+      ],
+      [
+        "Chris Wysopal|Weld Pond",
+        3
+      ],
+      [
+        "Peiter Zatko|Mudge",
+        3
+      ],
+      [
+        "Cris Thomas|Space Rogue",
+        3
+      ],
+      [
+        "Joe Grand|Kingpin",
+        3
+      ],
+      [
+        "Kevin Finisterre",
+        3
+      ],
+      [
+        "HD Moore",
+        3
+      ],
+      [
+        "Fyodor Vaskovich|Gordon Lyon|Fyodor",
+        3
+      ],
+      [
+        "Michal Zalewski|lcamtuf",
+        3
+      ],
+      [
+        "Matthew Garrett",
+        3
+      ],
+      [
+        "Theo de Raadt",
+        3
+      ],
+      [
+        "Jacob Appelbaum|ioerror",
+        3
+      ],
+      [
+        "Peter Sunde|brokep",
+        3
+      ],
+      [
+        "Gottfrid Svartholm|anakata",
+        3
+      ],
+      [
+        "Raphael Gray",
+        3
+      ],
+      [
+        "Michael Calce|Mafiaboy",
+        3
+      ],
+      [
+        "Ehud Tenenbaum|The Analyzer",
+        3
+      ],
+      [
+        "Mathew Bevan|Kuji",
+        3
+      ],
+      [
+        "Richard Pryce|Datastream Cowboy",
+        3
+      ],
+      [
+        "Jeremy Hammond|Anarchaos",
+        3
+      ],
+      [
+        "Hector Monsegur|Sabu",
+        3
+      ],
+      [
+        "Marc Rogers",
+        4
+      ],
+      [
+        "Dino Dai Zovi",
+        4
+      ],
+      [
+        "Alex Stamos",
+        4
+      ],
+      [
+        "Jeff Moss|Dark Tangent",
+        4
+      ],
+      [
+        "Matt Blaze",
+        4
+      ],
+      [
+        "Adam Back",
+        4
+      ],
+      [
+        "Hal Finney",
+        4
+      ],
+      [
+        "Tim May|Timothy C May",
+        4
+      ],
+      [
+        "Eric Hughes",
+        4
+      ],
+      [
+        "Rop Gonggrijp",
+        4
+      ],
+      [
+        "Frank Rieger",
+        4
+      ],
+      [
+        "Andy Müller-Maguhn",
+        4
+      ],
+      [
+        "Wau Holland",
+        4
+      ],
+      [
+        "Karl Koch|Hagbard Celine",
+        4
+      ],
+      [
+        "Markus Hess",
+        4
+      ],
+      [
+        "Hans Hübner|Pengo",
+        4
+      ],
+      [
+        "David L Smith",
+        4
+      ],
+      [
+        "Onel de Guzman",
+        4
+      ],
+      [
+        "Sven Jaschan",
+        4
+      ],
+      [
+        "Jan de Wit",
+        4
+      ],
+      [
+        "Paul Vixie",
+        4
+      ],
+      [
+        "Andrew Tridgell|tridge",
+        4
+      ],
+      [
+        "Jamie Zawinski|jwz",
+        4
+      ],
+      [
+        "Ruben Santamarta",
+        5
+      ],
+      [
+        "James Kettle|albinowax",
+        5
+      ],
+      [
+        "Orange Tsai",
+        5
+      ],
+      [
+        "Jann Horn",
+        5
+      ],
+      [
+        "Ian Beer",
+        5
+      ],
+      [
+        "Samuel Groß|saelo",
+        5
+      ],
+      [
+        "Ben Hawkes",
+        5
+      ],
+      [
+        "Gal Beniamini",
+        5
+      ],
+      [
+        "Ivan Fratric",
+        5
+      ],
+      [
+        "Mateusz Jurczyk|j00ru",
+        5
+      ],
+      [
+        "Mark Dowd",
+        5
+      ],
+      [
+        "Thomas Dullien|Halvar Flake",
+        5
+      ],
+      [
+        "Felix Wilhelm",
+        5
+      ],
+      [
+        "Julien Vanegue",
+        5
+      ],
+      [
+        "Silvio Cesare",
+        5
+      ],
+      [
+        "Paul Kocher",
+        5
+      ],
+      [
+        "Nadia Heninger",
+        5
+      ],
+      [
+        "Kristin Paget|Chris Paget",
+        5
+      ],
+      [
+        "Hugo Teso",
+        5
+      ],
+      [
+        "Billy Rios",
+        5
+      ],
+      [
+        "Dmitry Sklyarov",
+        5
+      ],
+      [
+        "Jayson Street",
+        5
+      ],
+      [
+        "Jason Scott|SketchCow",
+        5
+      ],
+      [
+        "John McAfee",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a famous programmer",
+    "hint": "Surname is enough.",
+    "g": 1,
+    "person": true,
+    "a": [
+      [
+        "Linus Torvalds",
+        1
+      ],
+      [
+        "Dennis Ritchie|dmr",
+        1
+      ],
+      [
+        "Ken Thompson|ken",
+        1
+      ],
+      [
+        "Grace Hopper",
+        1
+      ],
+      [
+        "Ada Lovelace",
+        1
+      ],
+      [
+        "Donald Knuth",
+        1
+      ],
+      [
+        "Guido van Rossum|GvR",
+        1
+      ],
+      [
+        "James Gosling",
+        1
+      ],
+      [
+        "Bjarne Stroustrup",
+        1
+      ],
+      [
+        "Brendan Eich",
+        1
+      ],
+      [
+        "John Carmack",
+        1
+      ],
+      [
+        "Bill Gates",
+        1
+      ],
+      [
+        "Richard Stallman|RMS",
+        1
+      ],
+      [
+        "Tim Berners-Lee|TimBL",
+        1
+      ],
+      [
+        "Margaret Hamilton",
+        1
+      ],
+      [
+        "Brian Kernighan|bwk",
+        2
+      ],
+      [
+        "Rob Pike",
+        2
+      ],
+      [
+        "Steve Wozniak|Woz",
+        2
+      ],
+      [
+        "John Backus",
+        2
+      ],
+      [
+        "Edsger Dijkstra",
+        2
+      ],
+      [
+        "Niklaus Wirth",
+        2
+      ],
+      [
+        "Larry Wall",
+        2
+      ],
+      [
+        "Yukihiro Matsumoto|Matz",
+        2
+      ],
+      [
+        "Anders Hejlsberg",
+        2
+      ],
+      [
+        "Alan Kay",
+        2
+      ],
+      [
+        "Alan Turing",
+        2
+      ],
+      [
+        "John McCarthy",
+        2
+      ],
+      [
+        "Barbara Liskov",
+        2
+      ],
+      [
+        "Tony Hoare|C A R Hoare",
+        2
+      ],
+      [
+        "Philip Wadler",
+        2
+      ],
+      [
+        "Simon Peyton Jones|SPJ",
+        2
+      ],
+      [
+        "Leslie Lamport",
+        2
+      ],
+      [
+        "John von Neumann",
+        2
+      ],
+      [
+        "Radia Perlman",
+        2
+      ],
+      [
+        "John Romero",
+        2
+      ],
+      [
+        "Mark Zuckerberg",
+        2
+      ],
+      [
+        "Gabe Newell",
+        2
+      ],
+      [
+        "Rasmus Lerdorf",
+        3
+      ],
+      [
+        "Zeev Suraski",
+        3
+      ],
+      [
+        "Andi Gutmans",
+        3
+      ],
+      [
+        "Ryan Dahl",
+        3
+      ],
+      [
+        "Evan You",
+        3
+      ],
+      [
+        "Jordan Walke",
+        3
+      ],
+      [
+        "DHH|David Heinemeier Hansson",
+        3
+      ],
+      [
+        "Adrian Holovaty",
+        3
+      ],
+      [
+        "Simon Willison",
+        3
+      ],
+      [
+        "Jacob Kaplan-Moss",
+        3
+      ],
+      [
+        "Armin Ronacher",
+        3
+      ],
+      [
+        "Kenneth Reitz",
+        3
+      ],
+      [
+        "David Beazley",
+        3
+      ],
+      [
+        "Raymond Hettinger",
+        3
+      ],
+      [
+        "Tim Peters",
+        3
+      ],
+      [
+        "Brett Cannon",
+        3
+      ],
+      [
+        "Łukasz Langa",
+        3
+      ],
+      [
+        "Travis Oliphant",
+        3
+      ],
+      [
+        "Wes McKinney",
+        3
+      ],
+      [
+        "Fernando Pérez",
+        3
+      ],
+      [
+        "John Hunter",
+        3
+      ],
+      [
+        "Charles Severance|Dr Chuck",
+        3
+      ],
+      [
+        "Jeff Atwood|Coding Horror",
+        3
+      ],
+      [
+        "Joel Spolsky",
+        3
+      ],
+      [
+        "Martin Fowler",
+        3
+      ],
+      [
+        "Robert C Martin|Uncle Bob",
+        3
+      ],
+      [
+        "Kent Beck",
+        3
+      ],
+      [
+        "Ward Cunningham",
+        3
+      ],
+      [
+        "Dave Thomas",
+        3
+      ],
+      [
+        "Andrew Hunt",
+        3
+      ],
+      [
+        "Sandi Metz",
+        3
+      ],
+      [
+        "Michael Feathers",
+        3
+      ],
+      [
+        "Erich Gamma",
+        3
+      ],
+      [
+        "Richard Helm",
+        3
+      ],
+      [
+        "Ralph Johnson",
+        3
+      ],
+      [
+        "John Vlissides",
+        3
+      ],
+      [
+        "Grady Booch",
+        3
+      ],
+      [
+        "Ivar Jacobson",
+        3
+      ],
+      [
+        "James Rumbaugh",
+        3
+      ],
+      [
+        "Graydon Hoare",
+        4
+      ],
+      [
+        "Steve Klabnik",
+        4
+      ],
+      [
+        "Niko Matsakis",
+        4
+      ],
+      [
+        "Aaron Turon",
+        4
+      ],
+      [
+        "Andrew Kelley",
+        4
+      ],
+      [
+        "Jonathan Blow",
+        4
+      ],
+      [
+        "Casey Muratori",
+        4
+      ],
+      [
+        "Terry Davis|Terry A Davis",
+        4
+      ],
+      [
+        "Rich Hickey",
+        4
+      ],
+      [
+        "José Valim",
+        4
+      ],
+      [
+        "Joe Armstrong",
+        4
+      ],
+      [
+        "Robert Virding",
+        4
+      ],
+      [
+        "Mike Williams",
+        4
+      ],
+      [
+        "Chris Lattner",
+        4
+      ],
+      [
+        "Ted Kremenek",
+        4
+      ],
+      [
+        "Don Syme",
+        4
+      ],
+      [
+        "Martin Odersky",
+        4
+      ],
+      [
+        "Andrey Breslav",
+        4
+      ],
+      [
+        "Fabrice Bellard",
+        4
+      ],
+      [
+        "Michael Niedermayer",
+        4
+      ],
+      [
+        "Jean-Baptiste Kempf",
+        4
+      ],
+      [
+        "Daniel Stenberg",
+        4
+      ],
+      [
+        "Wietse Venema",
+        4
+      ],
+      [
+        "Eric Allman",
+        4
+      ],
+      [
+        "Paul Vixie",
+        4
+      ],
+      [
+        "Theo de Raadt",
+        4
+      ],
+      [
+        "Poul-Henning Kamp|phk",
+        4
+      ],
+      [
+        "Kirk McKusick",
+        4
+      ],
+      [
+        "Bill Joy",
+        4
+      ],
+      [
+        "Eric S Raymond|ESR",
+        4
+      ],
+      [
+        "Jamie Zawinski|jwz",
+        4
+      ],
+      [
+        "Marc Andreessen",
+        4
+      ],
+      [
+        "Eric Bina",
+        4
+      ],
+      [
+        "Dave Hyatt",
+        4
+      ],
+      [
+        "Blake Ross",
+        4
+      ],
+      [
+        "Mitchell Baker",
+        4
+      ],
+      [
+        "Nat Friedman",
+        4
+      ],
+      [
+        "Miguel de Icaza",
+        4
+      ],
+      [
+        "Martin Woodward",
+        4
+      ],
+      [
+        "Chris Wanstrath",
+        4
+      ],
+      [
+        "Tom Preston-Werner",
+        4
+      ],
+      [
+        "Scott Chacon",
+        4
+      ],
+      [
+        "Ole-Johan Dahl",
+        5
+      ],
+      [
+        "Kristen Nygaard",
+        5
+      ],
+      [
+        "Jean Ichbiah",
+        5
+      ],
+      [
+        "Tucker Taft",
+        5
+      ],
+      [
+        "Jean Sammet",
+        5
+      ],
+      [
+        "Frances Allen|Fran Allen",
+        5
+      ],
+      [
+        "Jean Bartik",
+        5
+      ],
+      [
+        "Betty Holberton",
+        5
+      ],
+      [
+        "Kathleen Antonelli|Kay McNulty",
+        5
+      ],
+      [
+        "Marlyn Meltzer",
+        5
+      ],
+      [
+        "Frances Spence",
+        5
+      ],
+      [
+        "Ruth Teitelbaum",
+        5
+      ],
+      [
+        "Adele Goldberg",
+        5
+      ],
+      [
+        "Dan Ingalls",
+        5
+      ],
+      [
+        "Ted Nelson",
+        5
+      ],
+      [
+        "Douglas Engelbart|Doug Engelbart",
+        5
+      ],
+      [
+        "Ivan Sutherland",
+        5
+      ],
+      [
+        "Jim Blinn",
+        5
+      ],
+      [
+        "Jim Clark",
+        5
+      ],
+      [
+        "Ed Catmull",
+        5
+      ],
+      [
+        "Alvy Ray Smith",
+        5
+      ],
+      [
+        "Pat Hanrahan",
+        5
+      ],
+      [
+        "Loren Carpenter",
+        5
+      ],
+      [
+        "Ken Perlin",
+        5
+      ],
+      [
+        "Michael Abrash",
+        5
+      ],
+      [
+        "Tim Sweeney",
+        5
+      ],
+      [
+        "Richard Garriott|Lord British",
+        5
+      ],
+      [
+        "Sid Meier",
+        5
+      ],
+      [
+        "Chris Sawyer",
+        5
+      ],
+      [
+        "Jeff Minter",
+        5
+      ],
+      [
+        "David Braben",
+        5
+      ],
+      [
+        "Ian Bell",
+        5
+      ],
+      [
+        "Andrew Braybrook",
+        5
+      ],
+      [
+        "Rebecca Heineman",
+        5
+      ],
+      [
+        "Dona Bailey",
+        5
+      ],
+      [
+        "Carol Shaw",
+        5
+      ],
+      [
+        "Roberta Williams",
+        5
+      ],
+      [
+        "Ken Williams",
+        5
+      ],
+      [
+        "Satoru Iwata",
+        5
+      ],
+      [
+        "Yuji Naka",
+        5
+      ],
+      [
+        "Alexey Pajitnov|Alexey Pazhitnov",
+        5
+      ],
+      [
+        "Dan Bricklin",
+        5
+      ],
+      [
+        "Bob Frankston",
+        5
+      ],
+      [
+        "Mitch Kapor",
+        5
+      ],
+      [
+        "Jaron Lanier",
+        5
+      ],
+      [
+        "Ted Hoff",
+        5
+      ],
+      [
+        "Gary Kildall",
+        5
+      ],
+      [
+        "Tim Paterson",
+        5
+      ],
+      [
+        "Dave Cutler",
+        5
+      ],
+      [
+        "Helen Custer",
+        5
+      ],
+      [
+        "Raymond Chen",
+        5
+      ],
+      [
+        "Larry Osterman",
+        5
+      ],
+      [
+        "Charles Simonyi",
+        5
+      ],
+      [
+        "Butler Lampson",
+        5
+      ],
+      [
+        "Chuck Thacker",
+        5
+      ],
+      [
+        "David Boggs",
+        5
+      ],
+      [
+        "Robert Metcalfe",
+        5
+      ],
+      [
+        "John Ousterhout",
+        5
+      ],
+      [
+        "Brendan Gregg",
+        5
+      ],
+      [
+        "Valerie Aurora",
+        5
+      ],
+      [
+        "Sarah Sharp",
+        5
+      ],
+      [
+        "Greg Kroah-Hartman|gregkh",
+        5
+      ],
+      [
+        "Alan Cox",
+        5
+      ],
+      [
+        "Andrew Morton",
+        5
+      ],
+      [
+        "Ted Ts'o|Theodore Ts'o",
+        5
+      ],
+      [
+        "Ingo Molnar",
+        5
+      ],
+      [
+        "Al Viro",
+        5
+      ],
+      [
+        "Jens Axboe",
+        5
+      ],
+      [
+        "David S Miller",
+        5
+      ],
+      [
+        "Matthew Wilcox",
+        5
+      ],
+      [
+        "Russ Cox",
+        5
+      ],
+      [
+        "Brad Fitzpatrick",
+        5
+      ],
+      [
+        "Robert Griesemer",
+        5
+      ],
+      [
+        "Ian Lance Taylor",
+        5
+      ],
+      [
+        "Ken Silverman",
+        5
+      ],
+      [
+        "John Resig",
+        5
+      ],
+      [
+        "TJ Holowaychuk",
+        5
+      ],
+      [
+        "Isaac Schlueter",
+        5
+      ],
+      [
+        "Misko Hevery",
+        5
+      ],
+      [
+        "Jeremy Ashkenas",
+        5
+      ],
+      [
+        "Rich Harris",
+        5
+      ],
+      [
+        "Guillermo Rauch",
+        5
+      ],
+      [
+        "Sebastian McKenzie",
+        5
+      ],
+      [
+        "Sindre Sorhus",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a fictional computer or AI",
+    "hint": "",
+    "g": 1,
+    "person": false,
+    "a": [
+      [
+        "HAL 9000|HAL",
+        1
+      ],
+      [
+        "Skynet",
+        1
+      ],
+      [
+        "GLaDOS",
+        1
+      ],
+      [
+        "R2-D2|Artoo",
+        1
+      ],
+      [
+        "C-3PO|Threepio",
+        1
+      ],
+      [
+        "JARVIS",
+        1
+      ],
+      [
+        "Samantha from Her|Samantha",
+        1
+      ],
+      [
+        "WALL-E",
+        1
+      ],
+      [
+        "Ultron",
+        1
+      ],
+      [
+        "Data from Star Trek|Data",
+        1
+      ],
+      [
+        "The Matrix",
+        1
+      ],
+      [
+        "TARS",
+        2
+      ],
+      [
+        "CASE",
+        2
+      ],
+      [
+        "K-2SO",
+        2
+      ],
+      [
+        "BB-8",
+        2
+      ],
+      [
+        "IG-88",
+        2
+      ],
+      [
+        "HK-47",
+        2
+      ],
+      [
+        "Cortana",
+        2
+      ],
+      [
+        "Wheatley",
+        2
+      ],
+      [
+        "SHODAN",
+        2
+      ],
+      [
+        "AM|Allied Mastercomputer",
+        2
+      ],
+      [
+        "Deep Thought",
+        2
+      ],
+      [
+        "Marvin the Paranoid Android|Marvin",
+        2
+      ],
+      [
+        "Mother from Alien|MU-TH-UR 6000|Mother",
+        2
+      ],
+      [
+        "David 8|David",
+        2
+      ],
+      [
+        "Ash from Alien",
+        2
+      ],
+      [
+        "Bishop from Aliens",
+        2
+      ],
+      [
+        "The Machine from Person of Interest|The Machine",
+        2
+      ],
+      [
+        "Samaritan",
+        2
+      ],
+      [
+        "KITT|Knight Industries Two Thousand",
+        2
+      ],
+      [
+        "AUTO",
+        2
+      ],
+      [
+        "Baymax",
+        2
+      ],
+      [
+        "Chappie",
+        2
+      ],
+      [
+        "Johnny 5|Number Five",
+        2
+      ],
+      [
+        "Bender",
+        2
+      ],
+      [
+        "Vision",
+        2
+      ],
+      [
+        "FRIDAY",
+        2
+      ],
+      [
+        "Holly from Red Dwarf|Holly",
+        3
+      ],
+      [
+        "Kryten",
+        3
+      ],
+      [
+        "Zen from Blake's 7|Zen",
+        3
+      ],
+      [
+        "Orac",
+        3
+      ],
+      [
+        "Slave from Blake's 7",
+        3
+      ],
+      [
+        "Max Headroom",
+        3
+      ],
+      [
+        "MCP|Master Control Program",
+        3
+      ],
+      [
+        "CLU",
+        3
+      ],
+      [
+        "Tron",
+        3
+      ],
+      [
+        "Sark",
+        3
+      ],
+      [
+        "Quorra",
+        3
+      ],
+      [
+        "M3GAN",
+        3
+      ],
+      [
+        "Ava from Ex Machina|Ava",
+        3
+      ],
+      [
+        "Kyoko",
+        3
+      ],
+      [
+        "Rachael from Blade Runner|Rachael",
+        3
+      ],
+      [
+        "Roy Batty",
+        3
+      ],
+      [
+        "Pris",
+        3
+      ],
+      [
+        "Joi",
+        3
+      ],
+      [
+        "Sonny from I Robot|Sonny",
+        3
+      ],
+      [
+        "VIKI",
+        3
+      ],
+      [
+        "NS-5",
+        3
+      ],
+      [
+        "EVE from WALL-E|EVE",
+        3
+      ],
+      [
+        "Ethan from Extant",
+        3
+      ],
+      [
+        "Dolores Abernathy",
+        3
+      ],
+      [
+        "Maeve Millay",
+        3
+      ],
+      [
+        "Bernard Lowe",
+        3
+      ],
+      [
+        "Rehoboam",
+        3
+      ],
+      [
+        "Solomon from Westworld",
+        3
+      ],
+      [
+        "WOPR|War Operation Plan Response|Joshua",
+        3
+      ],
+      [
+        "Colossus from The Forbin Project|Colossus",
+        3
+      ],
+      [
+        "Guardian from The Forbin Project|Guardian",
+        3
+      ],
+      [
+        "M-5 multitronic unit|M-5",
+        4
+      ],
+      [
+        "Nomad from Star Trek|Nomad",
+        4
+      ],
+      [
+        "V'Ger",
+        4
+      ],
+      [
+        "Lore",
+        4
+      ],
+      [
+        "B-4",
+        4
+      ],
+      [
+        "Soji Asha",
+        4
+      ],
+      [
+        "Dahj Asha",
+        4
+      ],
+      [
+        "The Doctor from Voyager|Emergency Medical Hologram|EMH",
+        4
+      ],
+      [
+        "Vic Fontaine",
+        4
+      ],
+      [
+        "Zora from Star Trek|Zora",
+        4
+      ],
+      [
+        "Control from Star Trek|Control",
+        4
+      ],
+      [
+        "Peanut Hamper",
+        4
+      ],
+      [
+        "AGIMUS",
+        4
+      ],
+      [
+        "Landru",
+        4
+      ],
+      [
+        "Vaal",
+        4
+      ],
+      [
+        "Beta 5 computer|Beta 5",
+        4
+      ],
+      [
+        "Mr. Smith from The Sarah Jane Adventures|Mr Smith",
+        4
+      ],
+      [
+        "K-9 from Doctor Who|K-9",
+        4
+      ],
+      [
+        "Kamelion",
+        4
+      ],
+      [
+        "The TARDIS|TARDIS",
+        4
+      ],
+      [
+        "WOTAN",
+        4
+      ],
+      [
+        "The Great Intelligence",
+        4
+      ],
+      [
+        "The Dalek Pathweb|Dalek Pathweb",
+        4
+      ],
+      [
+        "Handles",
+        4
+      ],
+      [
+        "The Gunslinger from Westworld|Gunslinger",
+        4
+      ],
+      [
+        "Dorian from Almost Human|Dorian",
+        4
+      ],
+      [
+        "Walter One|Walter from Alien Covenant",
+        4
+      ],
+      [
+        "Call from Alien Resurrection|Annalee Call",
+        4
+      ],
+      [
+        "Andy from Alien Romulus|Andy",
+        4
+      ],
+      [
+        "Robby the Robot|Robby",
+        4
+      ],
+      [
+        "Robot B-9|B-9",
+        4
+      ],
+      [
+        "Omnius",
+        4
+      ],
+      [
+        "Erasmus from Dune|Erasmus",
+        4
+      ],
+      [
+        "Wintermute",
+        5
+      ],
+      [
+        "Neuromancer",
+        5
+      ],
+      [
+        "Jane from Ender's Game|Jane",
+        5
+      ],
+      [
+        "Mike from The Moon Is a Harsh Mistress|Mycroft Holmes|Mike",
+        5
+      ],
+      [
+        "Multivac",
+        5
+      ],
+      [
+        "AC from The Last Question|Cosmic AC|Universal AC|Galactic AC",
+        5
+      ],
+      [
+        "R. Daneel Olivaw|Daneel Olivaw",
+        5
+      ],
+      [
+        "R. Giskard Reventlov|Giskard Reventlov",
+        5
+      ],
+      [
+        "Andrew Martin from Bicentennial Man|Andrew Martin",
+        5
+      ],
+      [
+        "Culture Minds|Minds",
+        5
+      ],
+      [
+        "Mistake Not",
+        5
+      ],
+      [
+        "Sleeper Service",
+        5
+      ],
+      [
+        "GCU Grey Area|Meatfucker",
+        5
+      ],
+      [
+        "GSV Quietly Confident",
+        5
+      ],
+      [
+        "GSV Empiricist",
+        5
+      ],
+      [
+        "Murderbot",
+        5
+      ],
+      [
+        "ART from The Murderbot Diaries|Asshole Research Transport|Perihelion",
+        5
+      ],
+      [
+        "AIDAN from Illuminae|AIDAN",
+        5
+      ],
+      [
+        "Mima from Aniara|Mima",
+        5
+      ],
+      [
+        "Hactar",
+        5
+      ],
+      [
+        "Eddie the Shipboard Computer|Eddie",
+        5
+      ],
+      [
+        "Earth from The Hitchhiker's Guide to the Galaxy|Earth",
+        5
+      ],
+      [
+        "The Guide Mark II",
+        5
+      ],
+      [
+        "The Red Queen from Resident Evil|Red Queen",
+        5
+      ],
+      [
+        "EDI from Mass Effect|EDI",
+        5
+      ],
+      [
+        "Legion from Mass Effect|Legion",
+        5
+      ],
+      [
+        "Sovereign from Mass Effect|Sovereign",
+        5
+      ],
+      [
+        "Harbinger from Mass Effect|Harbinger",
+        5
+      ],
+      [
+        "343 Guilty Spark|Guilty Spark",
+        5
+      ],
+      [
+        "2401 Penitent Tangent|Penitent Tangent",
+        5
+      ],
+      [
+        "Mendicant Bias",
+        5
+      ],
+      [
+        "Offensive Bias",
+        5
+      ],
+      [
+        "Serina from Halo|Serina",
+        5
+      ],
+      [
+        "Isabel from Halo|Isabel",
+        5
+      ],
+      [
+        "Roland from Halo|Roland",
+        5
+      ],
+      [
+        "The Weapon from Halo|The Weapon",
+        5
+      ],
+      [
+        "Durandal from Marathon|Durandal",
+        5
+      ],
+      [
+        "Leela from Marathon|Leela",
+        5
+      ],
+      [
+        "Tycho from Marathon|Tycho",
+        5
+      ],
+      [
+        "Atlas from Portal|Atlas",
+        5
+      ],
+      [
+        "P-body",
+        5
+      ],
+      [
+        "The Announcer from Portal 2|Announcer",
+        5
+      ],
+      [
+        "FL4K",
+        5
+      ],
+      [
+        "Claptrap",
+        5
+      ],
+      [
+        "Loader Bot",
+        5
+      ],
+      [
+        "Gort",
+        5
+      ],
+      [
+        "Maria from Metropolis|Maschinenmensch",
+        5
+      ],
+      [
+        "Astro Boy|Atom",
+        5
+      ],
+      [
+        "Tachikoma",
+        5
+      ],
+      [
+        "The Puppet Master from Ghost in the Shell|Puppet Master|Project 2501",
+        5
+      ],
+      [
+        "Fuchikoma",
+        5
+      ],
+      [
+        "BMO",
+        5
+      ],
+      [
+        "Karen Plankton|Karen",
+        5
+      ],
+      [
+        "Robot Jones",
+        5
+      ],
+      [
+        "Gir",
+        5
+      ],
+      [
+        "ZIM's Computer",
+        5
+      ]
+    ]
+  }
+]

@@ -1,0 +1,1264 @@
+[
+  {
+    "q": "Name a named algorithm from CS research",
+    "hint": "Give the name, acronym, or usual author shorthand for an algorithm from a research paper.",
+    "a": [
+      [
+        "Goemans–Williamson MAX-CUT algorithm|Goemans Williamson",
+        1
+      ],
+      [
+        "Karger randomized min-cut|Karger's contraction algorithm",
+        1
+      ],
+      [
+        "Grover search|Grover's algorithm",
+        1
+      ],
+      [
+        "Shor factoring|Shor's algorithm",
+        1
+      ],
+      [
+        "Strassen matrix multiplication|Strassen's algorithm",
+        1
+      ],
+      [
+        "Aho–Corasick algorithm",
+        1
+      ],
+      [
+        "PageRank",
+        1
+      ],
+      [
+        "HyperLogLog|HLL",
+        1
+      ],
+      [
+        "Gillespie stochastic simulation algorithm|Gillespie SSA",
+        1
+      ],
+      [
+        "Metropolis–Hastings",
+        1
+      ],
+      [
+        "AlphaZero",
+        1
+      ],
+      [
+        "FlashAttention",
+        1
+      ],
+      [
+        "Lempel–Ziv–Welch|LZW",
+        1
+      ],
+      [
+        "Smith–Waterman alignment",
+        1
+      ],
+      [
+        "Hopcroft–Karp matching",
+        1
+      ],
+      [
+        "Tarjan strongly connected components|Tarjan SCC",
+        1
+      ],
+      [
+        "Boykov–Kolmogorov max-flow|Boykov Kolmogorov",
+        1
+      ],
+      [
+        "Goldreich–Levin algorithm",
+        1
+      ],
+      [
+        "Kannan–Bachem algorithm",
+        1
+      ],
+      [
+        "Lagarias–Odlyzko subset-sum algorithm",
+        1
+      ],
+      [
+        "Karger–Stein min-cut",
+        2
+      ],
+      [
+        "Edmonds–Karp algorithm",
+        2
+      ],
+      [
+        "Dinic's algorithm|Dinitz algorithm",
+        2
+      ],
+      [
+        "Christofides TSP algorithm|Christofides–Serdyukov",
+        2
+      ],
+      [
+        "Hirschberg alignment",
+        2
+      ],
+      [
+        "Papadimitriou randomized 2-SAT algorithm|Papadimitriou 2SAT",
+        2
+      ],
+      [
+        "Schöning's SAT algorithm|Schoening's algorithm",
+        2
+      ],
+      [
+        "Paturi–Pudlák–Saks–Zane algorithm|PPSZ",
+        2
+      ],
+      [
+        "Paturi–Pudlák–Zane algorithm|PPZ",
+        2
+      ],
+      [
+        "Karmarkar's algorithm",
+        2
+      ],
+      [
+        "Lenstra integer programming algorithm",
+        2
+      ],
+      [
+        "Lovász lattice reduction|Lenstra–Lenstra–Lovász|LLL",
+        2
+      ],
+      [
+        "Coppersmith–Winograd matrix multiplication",
+        2
+      ],
+      [
+        "Davis–Putnam–Logemann–Loveland|DPLL",
+        2
+      ],
+      [
+        "Babai's nearest-plane algorithm",
+        2
+      ],
+      [
+        "Knuth–Bendix completion",
+        2
+      ],
+      [
+        "Baum–Welch algorithm",
+        2
+      ],
+      [
+        "HNSW|Hierarchical Navigable Small World",
+        2
+      ],
+      [
+        "Count–Min Sketch|CMS",
+        2
+      ],
+      [
+        "CountSketch",
+        2
+      ],
+      [
+        "Misra–Gries frequent items|Misra Gries",
+        2
+      ],
+      [
+        "Space-Saving frequent items",
+        2
+      ],
+      [
+        "Flajolet–Martin cardinality estimation",
+        2
+      ],
+      [
+        "Holt–Winters forecasting",
+        2
+      ],
+      [
+        "Gilbert–Johnson–Keerthi algorithm|GJK",
+        2
+      ],
+      [
+        "RRT*|RRT star",
+        2
+      ],
+      [
+        "QUIC congestion control BBR|BBR",
+        2
+      ],
+      [
+        "RAFT consensus|Raft",
+        2
+      ],
+      [
+        "PBFT|Practical Byzantine Fault Tolerance",
+        2
+      ],
+      [
+        "HotStuff",
+        2
+      ],
+      [
+        "Jacobi–Davidson method",
+        2
+      ],
+      [
+        "Bernstein–Vazirani algorithm",
+        2
+      ],
+      [
+        "Quantum approximate optimization algorithm|QAOA",
+        2
+      ],
+      [
+        "Karger–Klein–Tarjan MST|KKT minimum spanning tree",
+        3
+      ],
+      [
+        "Fredman–Tarjan MST",
+        3
+      ],
+      [
+        "Chazelle minimum spanning tree",
+        3
+      ],
+      [
+        "Pettie–Ramachandran minimum spanning tree",
+        3
+      ],
+      [
+        "Gabow–Tarjan weighted matching",
+        3
+      ],
+      [
+        "Micali–Vazirani matching",
+        3
+      ],
+      [
+        "Goldberg–Tarjan push–relabel",
+        3
+      ],
+      [
+        "Orlin max flow",
+        3
+      ],
+      [
+        "King–Rao–Tarjan max flow",
+        3
+      ],
+      [
+        "Karzanov preflow algorithm",
+        3
+      ],
+      [
+        "Gabow scaling algorithm for network flow",
+        3
+      ],
+      [
+        "Gomory–Hu tree algorithm",
+        3
+      ],
+      [
+        "Nagamochi–Ibaraki minimum cut",
+        3
+      ],
+      [
+        "Stoer–Wagner minimum cut",
+        3
+      ],
+      [
+        "Gusfield cut tree algorithm",
+        3
+      ],
+      [
+        "Padberg–Rinaldi minimum cut",
+        3
+      ],
+      [
+        "Sleator–Tarjan link–cut trees",
+        3
+      ],
+      [
+        "Holm–de Lichtenberg–Thorup dynamic connectivity|HDT dynamic connectivity",
+        3
+      ],
+      [
+        "Henzinger–King dynamic connectivity",
+        3
+      ],
+      [
+        "Thorup undirected shortest paths",
+        3
+      ],
+      [
+        "Thorup–Zwick distance oracle",
+        3
+      ],
+      [
+        "Yuster–Zwick shortest paths",
+        3
+      ],
+      [
+        "Zwick bridging sets",
+        3
+      ],
+      [
+        "Chan's convex hull algorithm",
+        3
+      ],
+      [
+        "Kirkpatrick–Seidel convex hull",
+        3
+      ],
+      [
+        "Bentley–Ottmann sweep",
+        3
+      ],
+      [
+        "Fortune's Voronoi sweep",
+        3
+      ],
+      [
+        "Guibas–Stolfi Delaunay triangulation",
+        3
+      ],
+      [
+        "Bowyer–Watson algorithm",
+        3
+      ],
+      [
+        "Seidel linear programming",
+        3
+      ],
+      [
+        "Megiddo linear programming",
+        3
+      ],
+      [
+        "Clarkson's linear programming algorithm",
+        3
+      ],
+      [
+        "Welzl minimum enclosing ball",
+        3
+      ],
+      [
+        "Gärtner miniball",
+        3
+      ],
+      [
+        "Dobkin–Kirkpatrick hierarchy",
+        3
+      ],
+      [
+        "Toussaint rotating calipers",
+        3
+      ],
+      [
+        "Tsakalidis dynamic closest pair",
+        3
+      ],
+      [
+        "Arora Euclidean TSP PTAS",
+        4
+      ],
+      [
+        "Mitchell guillotine subdivision PTAS",
+        4
+      ],
+      [
+        "Talwar doubling metric TSP approximation",
+        4
+      ],
+      [
+        "Karlin–Klein–Oveis Gharan TSP approximation",
+        4
+      ],
+      [
+        "Held–Karp dynamic programming",
+        4
+      ],
+      [
+        "Karp patching algorithm",
+        4
+      ],
+      [
+        "Lin–Kernighan heuristic|LK heuristic",
+        4
+      ],
+      [
+        "Lin–Kernighan–Helsgaun algorithm|LKH",
+        4
+      ],
+      [
+        "Jain iterative rounding",
+        4
+      ],
+      [
+        "Byrka–Grandoni–Rothvoß–Sanità Steiner tree approximation",
+        4
+      ],
+      [
+        "Robins–Zelikovsky Steiner tree approximation",
+        4
+      ],
+      [
+        "Goemans–Williamson primal-dual forest algorithm",
+        4
+      ],
+      [
+        "Fakcharoenphol–Rao–Talwar tree embedding|FRT tree embedding",
+        4
+      ],
+      [
+        "Bartal probabilistic tree embedding",
+        4
+      ],
+      [
+        "Garg–Könemann multicommodity flow",
+        4
+      ],
+      [
+        "Arora–Kale SDP solver",
+        4
+      ],
+      [
+        "Bansal discrepancy minimization",
+        4
+      ],
+      [
+        "Lovett–Meka constructive discrepancy algorithm",
+        4
+      ],
+      [
+        "Gram–Schmidt walk",
+        4
+      ],
+      [
+        "Moser–Tardos resampling",
+        4
+      ],
+      [
+        "Kolmogorov blossom V|Blossom V",
+        4
+      ],
+      [
+        "Color coding|Alon–Yuster–Zwick color coding",
+        4
+      ],
+      [
+        "Koutis–Williams algebraic sieving",
+        4
+      ],
+      [
+        "Björklund determinant sums for Hamiltonicity",
+        4
+      ],
+      [
+        "Cygan–Pilipczuk–Pilipczuk–Wojtaszczyk Cut and Count|Cut and Count",
+        4
+      ],
+      [
+        "Rank-based treewidth dynamic programming",
+        4
+      ],
+      [
+        "Williams APSP algorithm using circuit complexity",
+        4
+      ],
+      [
+        "Duan–Pettie approximate weighted matching",
+        4
+      ],
+      [
+        "Duan–Mao–Mao–Shu–Yin shortest paths|Breaking the Sorting Barrier shortest paths",
+        4
+      ],
+      [
+        "Goldwasser–Sipser set lower bound protocol",
+        4
+      ],
+      [
+        "Goldreich–Micali–Wigderson graph isomorphism protocol|GMW graph isomorphism",
+        4
+      ],
+      [
+        "Babai graph isomorphism algorithm",
+        4
+      ],
+      [
+        "Luks bounded-degree graph isomorphism",
+        4
+      ],
+      [
+        "Weisfeiler–Leman refinement|WL refinement",
+        4
+      ],
+      [
+        "McKay's nauty algorithm|nauty",
+        4
+      ],
+      [
+        "Shamir IP equals PSPACE protocol",
+        4
+      ],
+      [
+        "Lund–Fortnow–Karloff–Nisan sum-check|Sum-check protocol",
+        4
+      ],
+      [
+        "Fiat–Shamir transform",
+        4
+      ],
+      [
+        "Blum–Luby–Rubinfeld linearity test|BLR test",
+        4
+      ],
+      [
+        "Goldreich–Goldwasser–Ron graph bipartiteness testing",
+        4
+      ],
+      [
+        "Rubinfeld–Sudan low-degree test",
+        4
+      ],
+      [
+        "Raz–Safra low-degree test",
+        4
+      ],
+      [
+        "Goldreich–Ron bounded-degree bipartiteness tester",
+        4
+      ],
+      [
+        "Elek–Lippner local matching algorithm",
+        4
+      ],
+      [
+        "Leighton–Maggs–Rao packet routing",
+        4
+      ],
+      [
+        "Luby maximal independent set|Luby's MIS algorithm",
+        4
+      ],
+      [
+        "Cole–Vishkin deterministic symmetry breaking",
+        4
+      ],
+      [
+        "Ghaffari distributed MIS",
+        4
+      ],
+      [
+        "Barenboim–Elkin distributed coloring",
+        4
+      ],
+      [
+        "Awerbuch synchronizer",
+        4
+      ],
+      [
+        "Gallager–Humblet–Spira distributed MST|GHS MST",
+        4
+      ],
+      [
+        "Chandy–Lamport snapshot",
+        4
+      ],
+      [
+        "Mattern distributed snapshot",
+        4
+      ],
+      [
+        "Ricart–Agrawala mutual exclusion",
+        4
+      ],
+      [
+        "Maekawa mutual exclusion",
+        4
+      ],
+      [
+        "Suzuki–Kasami broadcast mutual exclusion",
+        4
+      ],
+      [
+        "Ben-Or randomized consensus",
+        4
+      ],
+      [
+        "Bracha reliable broadcast",
+        4
+      ],
+      [
+        "HoneyBadgerBFT",
+        4
+      ],
+      [
+        "Dolev–Strong authenticated broadcast",
+        4
+      ],
+      [
+        "Fast Paxos",
+        4
+      ],
+      [
+        "EPaxos|Egalitarian Paxos",
+        4
+      ],
+      [
+        "Flexible Paxos",
+        4
+      ],
+      [
+        "WPaxos",
+        4
+      ],
+      [
+        "Viewstamped Replication",
+        4
+      ],
+      [
+        "Chain replication",
+        4
+      ],
+      [
+        "CRUSH placement|Controlled Replication Under Scalable Hashing",
+        4
+      ],
+      [
+        "Ceph RADOS object placement",
+        4
+      ],
+      [
+        "Jump consistent hash",
+        4
+      ],
+      [
+        "Maglev consistent hashing",
+        4
+      ],
+      [
+        "Rendezvous hashing|Highest random weight hashing",
+        4
+      ],
+      [
+        "Blum–Floyd–Pratt–Rivest–Tarjan selection|BFPRT|Median of medians",
+        4
+      ],
+      [
+        "Floyd–Rivest selection",
+        4
+      ],
+      [
+        "Barbay–Chen–Navarro adaptive mergesort",
+        4
+      ],
+      [
+        "Fredman–Willard fusion tree",
+        4
+      ],
+      [
+        "Andersson exponential search tree",
+        4
+      ],
+      [
+        "Bender–Demaine–Farach-Colton cache-oblivious B-tree",
+        4
+      ],
+      [
+        "Brodal priority queue",
+        4
+      ],
+      [
+        "Brodal–Fagerberg external memory priority queue",
+        4
+      ],
+      [
+        "Frigo–Leiserson–Prokop–Ramachandran cache-oblivious matrix transpose",
+        4
+      ],
+      [
+        "Aggarwal–Vitter external sort",
+        4
+      ],
+      [
+        "Munro–Raman succinct balanced parentheses",
+        4
+      ],
+      [
+        "Jacobson succinct tree representation",
+        4
+      ],
+      [
+        "Raman–Raman–Rao succinct dictionary|RRR bitvector",
+        4
+      ],
+      [
+        "Navarro–Mäkinen succinct suffix array",
+        4
+      ],
+      [
+        "Ferragina–Manzini index|FM index",
+        4
+      ],
+      [
+        "Kärkkäinen–Sanders DC3 suffix array|Skew suffix array algorithm|DC3",
+        4
+      ],
+      [
+        "SA-IS suffix array|Induced sorting suffix array",
+        4
+      ],
+      [
+        "Ko–Aluru suffix array",
+        4
+      ],
+      [
+        "Ukkonen suffix tree",
+        4
+      ],
+      [
+        "McCreight suffix tree",
+        4
+      ],
+      [
+        "Crochemore factor oracle",
+        4
+      ],
+      [
+        "Apostolico–Giancarlo string matching",
+        4
+      ],
+      [
+        "Galil–Seiferas string searching",
+        4
+      ],
+      [
+        "Wu–Manber approximate string matching",
+        4
+      ],
+      [
+        "Landau–Vishkin approximate matching",
+        4
+      ],
+      [
+        "Myers bit-vector edit distance",
+        4
+      ],
+      [
+        "Wagner–Fischer edit distance",
+        4
+      ],
+      [
+        "Cole–Hariharan approximate string matching",
+        4
+      ],
+      [
+        "Four Russians edit distance|Masek–Paterson edit distance",
+        4
+      ],
+      [
+        "Ukkonen banded edit distance",
+        4
+      ],
+      [
+        "Gusfield Z algorithm|Z algorithm",
+        4
+      ],
+      [
+        "Alon–Matias–Szegedy frequency-moment sketch|AMS sketch",
+        4
+      ],
+      [
+        "Indyk stable distribution sketch",
+        4
+      ],
+      [
+        "Kane–Nelson–Woodruff distinct elements",
+        4
+      ],
+      [
+        "Ganguly–Woodruff frequency moments",
+        4
+      ],
+      [
+        "Błasiok distinct elements algorithm",
+        4
+      ],
+      [
+        "Charikar–Chen–Farach-Colton CountSketch",
+        4
+      ],
+      [
+        "Cormode–Hadjieleftheriou Frequent algorithm",
+        4
+      ],
+      [
+        "Cormode–Muthukrishnan Count–Min",
+        4
+      ],
+      [
+        "Datar–Gionis–Indyk–Motwani exponential histogram|DGIM",
+        4
+      ],
+      [
+        "Greenwald–Khanna quantile summary|GK summary",
+        4
+      ],
+      [
+        "Karnin–Lang–Liberty quantile sketch|KLL",
+        4
+      ],
+      [
+        "Munro–Paterson selection in limited storage",
+        4
+      ],
+      [
+        "Ben–Haim–Tom-Tov streaming decision trees",
+        4
+      ],
+      [
+        "Domingos–Hulten VFDT|Hoeffding tree",
+        4
+      ],
+      [
+        "Babcock–Datar–Motwani sliding-window sampling",
+        4
+      ],
+      [
+        "Ahn–Guha–McGregor graph sketching|AGM graph sketch",
+        4
+      ],
+      [
+        "Kapralov dynamic graph streaming",
+        4
+      ],
+      [
+        "Kelner–Levin spectral sparsification",
+        4
+      ],
+      [
+        "Spielman–Srivastava effective-resistance sparsification",
+        4
+      ],
+      [
+        "Batson–Spielman–Srivastava sparsification|BSS sparsification",
+        4
+      ],
+      [
+        "Spielman–Teng Laplacian solver",
+        4
+      ],
+      [
+        "Koutis–Miller–Peng Laplacian solver|KMP Laplacian solver",
+        4
+      ],
+      [
+        "Peng–Spielman parallel SDD solver",
+        4
+      ],
+      [
+        "Kyng–Sachdeva approximate Cholesky",
+        4
+      ],
+      [
+        "Wiedemann algorithm",
+        4
+      ],
+      [
+        "Block Wiedemann algorithm",
+        4
+      ],
+      [
+        "Lanczos iteration",
+        4
+      ],
+      [
+        "Golub–Kahan bidiagonalization",
+        4
+      ],
+      [
+        "Implicitly restarted Arnoldi|IRAM",
+        4
+      ],
+      [
+        "Golub–Reinsch SVD",
+        4
+      ],
+      [
+        "Demmel–Kahan bidiagonal SVD",
+        4
+      ],
+      [
+        "Bunch–Kaufman factorization",
+        4
+      ],
+      [
+        "Halko–Martinsson–Tropp randomized SVD",
+        4
+      ],
+      [
+        "Tropp randomized range finder",
+        4
+      ],
+      [
+        "Woodruff input-sparsity-time regression",
+        4
+      ],
+      [
+        "Clarkson–Woodruff sketch",
+        4
+      ],
+      [
+        "Le–Sarlós–Smola Fastfood transform|Fastfood transform",
+        4
+      ],
+      [
+        "Iwen sparse Fourier transform",
+        4
+      ],
+      [
+        "Hassanieh–Indyk–Katabi–Price sparse FFT",
+        4
+      ],
+      [
+        "Frigo–Johnson FFTW|FFTW planner",
+        4
+      ],
+      [
+        "Bluestein chirp z-transform|Bluestein's algorithm",
+        4
+      ],
+      [
+        "Rader prime-length FFT|Rader's algorithm",
+        4
+      ],
+      [
+        "Nussbaumer convolution",
+        4
+      ],
+      [
+        "Schönhage–Strassen multiplication",
+        4
+      ],
+      [
+        "Fürer integer multiplication",
+        4
+      ],
+      [
+        "Harvey–van der Hoeven integer multiplication",
+        4
+      ],
+      [
+        "Karatsuba multiplication",
+        4
+      ],
+      [
+        "Toom–Cook multiplication",
+        4
+      ],
+      [
+        "Cantor–Kaltofen multiplication",
+        4
+      ],
+      [
+        "Bostan–Mori algorithm",
+        4
+      ],
+      [
+        "Berlekamp–Massey algorithm",
+        4
+      ],
+      [
+        "Gao Reed–Solomon decoding",
+        4
+      ],
+      [
+        "Guruswami–Sudan list decoding",
+        4
+      ],
+      [
+        "Welch–Berlekamp decoder",
+        4
+      ],
+      [
+        "Koetter–Vardy soft decoding",
+        4
+      ],
+      [
+        "Arıkan successive cancellation decoding",
+        4
+      ],
+      [
+        "Tal–Vardy polar list decoding",
+        4
+      ],
+      [
+        "Gallager bit flipping decoder",
+        4
+      ],
+      [
+        "Richardson–Urbanke density evolution",
+        4
+      ],
+      [
+        "Hinton contrastive divergence|Contrastive divergence",
+        4
+      ],
+      [
+        "Kingma–Ba Adam|Adam optimizer",
+        4
+      ],
+      [
+        "Loshchilov–Hutter AdamW|AdamW",
+        4
+      ],
+      [
+        "Duchi–Hazan–Singer AdaGrad|AdaGrad",
+        4
+      ],
+      [
+        "Zeiler AdaDelta|AdaDelta",
+        4
+      ],
+      [
+        "Reddi–Kale–Kumar AMSGrad|AMSGrad",
+        4
+      ],
+      [
+        "Foret sharpness-aware minimization|SAM optimizer",
+        4
+      ],
+      [
+        "Nemirovski Mirror-Prox|Mirror-Prox",
+        4
+      ],
+      [
+        "Korpelevich extragradient method",
+        4
+      ],
+      [
+        "Nesterov accelerated gradient",
+        4
+      ],
+      [
+        "Nesterov–Todd scaling",
+        4
+      ],
+      [
+        "Spielman–Wang–Wright dictionary learning",
+        4
+      ],
+      [
+        "Friedman gradient boosting",
+        4
+      ],
+      [
+        "Freund–Schapire AdaBoost|AdaBoost",
+        4
+      ],
+      [
+        "Cortes–Vapnik soft-margin SVM",
+        4
+      ],
+      [
+        "Platt sequential minimal optimization|SMO",
+        4
+      ],
+      [
+        "Tipping relevance vector machine|RVM",
+        4
+      ],
+      [
+        "Lowe SIFT|Scale Invariant Feature Transform",
+        4
+      ],
+      [
+        "Felzenszwalb–Huttenlocher graph-based segmentation",
+        4
+      ],
+      [
+        "Felzenszwalb distance transform",
+        4
+      ],
+      [
+        "Shi–Malik normalized cuts",
+        4
+      ],
+      [
+        "Boykov–Veksler–Zabih alpha expansion|Alpha expansion",
+        4
+      ],
+      [
+        "Kolmogorov–Zabih graph cut energy minimization",
+        4
+      ],
+      [
+        "Kschischang–Frey–Loeliger sum-product|Sum-product algorithm",
+        4
+      ],
+      [
+        "Pearlmutter Hessian-vector product",
+        4
+      ],
+      [
+        "Williams REINFORCE|REINFORCE",
+        4
+      ],
+      [
+        "Schulman trust region policy optimization|TRPO",
+        4
+      ],
+      [
+        "Schulman proximal policy optimization|PPO",
+        4
+      ],
+      [
+        "Haarnoja soft actor-critic|SAC",
+        4
+      ],
+      [
+        "Fujimoto twin delayed DDPG|TD3",
+        4
+      ],
+      [
+        "Van Hasselt Double Q-learning",
+        4
+      ],
+      [
+        "Hessel Rainbow DQN|Rainbow",
+        4
+      ],
+      [
+        "Coppersmith small roots",
+        5
+      ],
+      [
+        "Boneh–Durfee algorithm",
+        5
+      ],
+      [
+        "Wagner generalized birthday algorithm",
+        5
+      ],
+      [
+        "Kaltofen polynomial factoring",
+        5
+      ],
+      [
+        "Cantor–Zassenhaus factorization",
+        5
+      ],
+      [
+        "Shoup irreducible polynomial construction",
+        5
+      ],
+      [
+        "Kedlaya point counting",
+        5
+      ],
+      [
+        "Schoof–Elkies–Atkin algorithm|SEA point counting",
+        5
+      ],
+      [
+        "Pollard rho integer factorization",
+        5
+      ],
+      [
+        "Pollard p minus one",
+        5
+      ],
+      [
+        "Williams p plus one",
+        5
+      ],
+      [
+        "Lenstra elliptic curve factorization|ECM factorization",
+        5
+      ],
+      [
+        "Dixon factorization",
+        5
+      ],
+      [
+        "Brent cycle detection",
+        5
+      ],
+      [
+        "Hafner–McCurley class group algorithm",
+        5
+      ],
+      [
+        "Adleman–Pomerance–Rumely primality test|APR primality test",
+        5
+      ],
+      [
+        "Agrawal–Kayal–Saxena primality test|AKS primality test",
+        5
+      ],
+      [
+        "ECPP|Elliptic curve primality proving",
+        5
+      ],
+      [
+        "Couveignes isogeny algorithm",
+        5
+      ],
+      [
+        "Amplitude estimation|Brassard–Høyer–Mosca–Tapp amplitude estimation",
+        5
+      ],
+      [
+        "Ambainis element distinctness algorithm",
+        5
+      ],
+      [
+        "Harrow–Hassidim–Lloyd algorithm|HHL",
+        5
+      ],
+      [
+        "Childs–Kothari–Somma linear systems algorithm",
+        5
+      ],
+      [
+        "Berry–Childs–Cleve–Kothari–Somma Hamiltonian simulation|Truncated Taylor series simulation",
+        5
+      ],
+      [
+        "Low–Chuang quantum signal processing|QSP",
+        5
+      ],
+      [
+        "Gilyén–Su–Low–Wiebe quantum singular value transformation|QSVT",
+        5
+      ],
+      [
+        "Szegedy quantum walk search",
+        5
+      ],
+      [
+        "Magniez–Nayak–Roland–Santha quantum walk search|MNRS",
+        5
+      ],
+      [
+        "Kitaev phase estimation",
+        5
+      ],
+      [
+        "Kuperberg dihedral hidden subgroup algorithm",
+        5
+      ],
+      [
+        "Regev dihedral hidden subgroup algorithm",
+        5
+      ]
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+ {
+  "q": "Name an NP-complete problem",
+  "hint": "Decision versions count.",
+  "person": false
+ },
+ {
+  "q": "Name a data structure",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name an undecidable problem",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a famous computer scientist",
+  "hint": "Anyone, living or dead. Surname is enough.",
+  "person": true
+ }
+]

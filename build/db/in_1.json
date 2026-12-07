@@ -1,0 +1,526 @@
+[
+ {
+  "q": "Name a complexity class",
+  "hint": "From the Complexity Zoo. Symbols like #P or ⊕P are fine.",
+  "t": [
+   [
+    "P",
+    "NP",
+    "PSPACE",
+    "EXP|exptime",
+    "BPP",
+    "coNP|co-np"
+   ],
+   [
+    "L|logspace",
+    "NL",
+    "PH|polynomial hierarchy",
+    "BQP",
+    "RP",
+    "ZPP",
+    "#P|sharp p|sharpp",
+    "NEXP|nexptime"
+   ],
+   [
+    "AC0|ac^0",
+    "NC",
+    "IP",
+    "MA",
+    "AM",
+    "PP",
+    "P/poly|ppoly",
+    "TC0|tc^0",
+    "EXPSPACE",
+    "MIP",
+    "Sigma2P|sigma2|σ2p|sigma_2^p",
+    "coRP|co-rp"
+   ],
+   [
+    "SZK",
+    "QMA",
+    "⊕P|parity p|parityp",
+    "UP",
+    "SL",
+    "MIP*|mipstar|mip star",
+    "RE",
+    "ACC0|acc^0",
+    "PPAD",
+    "QIP",
+    "NC1|nc^1",
+    "FP",
+    "FNP",
+    "TFNP",
+    "APX",
+    "PTAS|ptas",
+    "DTIME",
+    "NTIME"
+   ],
+   [
+    "PLS",
+    "PPA",
+    "PPP",
+    "CLS",
+    "SPP",
+    "AWPP",
+    "C=P|ceqp",
+    "NISZK",
+    "QCMA",
+    "PostBQP",
+    "BPL",
+    "RL",
+    "ModkP|mod k p",
+    "PCP|pcp(log n, 1)",
+    "coRE|co-re",
+    "ELEMENTARY",
+    "PR|primitive recursive",
+    "ALL",
+    "PPADS",
+    "CH|counting hierarchy"
+   ]
+  ]
+ },
+ {
+  "q": "Name an open problem in TCS",
+  "hint": "Must still be open.",
+  "t": [
+   [
+    "P vs NP|p=np|p versus np|p != np",
+    "Unique Games Conjecture|ugc|unique games",
+    "NP vs coNP|np=conp"
+   ],
+   [
+    "L vs P|l=p",
+    "P vs PSPACE|p=pspace",
+    "P vs BPP|bpp=p|p=bpp|derandomization",
+    "Exponential Time Hypothesis|eth",
+    "Strong Exponential Time Hypothesis|seth",
+    "Graph isomorphism|graph isomorphism in p|gi in p",
+    "Factoring in P|integer factoring|factoring"
+   ],
+   [
+    "Matrix multiplication exponent|omega = 2|ω=2|is omega 2",
+    "Log-rank conjecture|log rank",
+    "Dynamic optimality|dynamic optimality conjecture",
+    "3SUM|3sum conjecture",
+    "NC vs P|nc=p",
+    "Sunflower conjecture|sunflower",
+    "BQP vs NP|bqp vs np",
+    "NL vs L|l=nl"
+   ],
+   [
+    "Aanderaa–Karp–Rosenberg|evasiveness conjecture|evasiveness|akr conjecture",
+    "Small set expansion|sse|small set expansion hypothesis",
+    "Orthogonal vectors|ov conjecture|orthogonal vectors conjecture",
+    "APSP conjecture|apsp hypothesis",
+    "Planted clique",
+    "VP vs VNP|vp=vnp|permanent vs determinant",
+    "Matrix rigidity|rigidity",
+    "Circuit lower bounds|superlinear circuit lower bounds"
+   ],
+   [
+    "Polynomial Hirsch conjecture|polynomial hirsch",
+    "Strongly polynomial linear programming|strongly polynomial lp",
+    "Tree evaluation|tree evaluation problem",
+    "Range avoidance|avoid",
+    "Berman–Hartmanis|isomorphism conjecture|berman hartmanis conjecture",
+    "Polynomial identity testing derandomization|pit|derandomize pit",
+    "Simplex pivot rule|polynomial pivot rule",
+    "Stable matching in NC",
+    "Rotation distance"
+   ]
+  ]
+ },
+ {
+  "q": "Name a quantum algorithm",
+  "hint": "",
+  "t": [
+   [
+    "Shor|shor's algorithm",
+    "Grover|grover's algorithm|grover search"
+   ],
+   [
+    "Deutsch-Jozsa|deutsch jozsa|deutsch",
+    "Simon|simon's algorithm",
+    "Quantum Fourier transform|qft",
+    "Bernstein-Vazirani",
+    "Quantum phase estimation|phase estimation|qpe"
+   ],
+   [
+    "HHL|harrow-hassidim-lloyd",
+    "QAOA",
+    "VQE|variational quantum eigensolver",
+    "Amplitude amplification",
+    "Quantum walk|quantum walks",
+    "Quantum annealing",
+    "Amplitude estimation"
+   ],
+   [
+    "Quantum counting",
+    "Element distinctness|ambainis",
+    "Hidden subgroup|hidden subgroup problem|hsp",
+    "Hamiltonian simulation|trotterization|trotter",
+    "Kuperberg|kuperberg's algorithm",
+    "Quantum teleportation|teleportation",
+    "BB84",
+    "Swap test"
+   ],
+   [
+    "Quantum singular value transformation|qsvt",
+    "Regev|regev's algorithm|regev factoring",
+    "Yamakawa-Zhandry",
+    "Glued trees|childs glued trees",
+    "Hallgren|pell's equation|hallgren's algorithm",
+    "Decoded quantum interferometry|dqi",
+    "Linear combination of unitaries|lcu",
+    "Qubitization",
+    "Quantum Metropolis|quantum metropolis sampling",
+    "Forrelation"
+   ]
+  ]
+ },
+ {
+  "q": "Name a machine learning model or algorithm",
+  "hint": "Learning theory counts double in spirit, if not in points.",
+  "g": 1,
+  "t": [
+   [
+    "Neural network|neural net|nn",
+    "Transformer",
+    "Linear regression",
+    "Decision tree",
+    "Random forest",
+    "Gradient descent|sgd",
+    "Logistic regression",
+    "k-means|kmeans"
+   ],
+   [
+    "Support vector machine|svm",
+    "k-nearest neighbors|knn|nearest neighbors",
+    "CNN|convolutional neural network",
+    "RNN|recurrent neural network",
+    "LSTM",
+    "Naive Bayes",
+    "Backpropagation|backprop",
+    "GAN|generative adversarial network",
+    "PCA|principal component analysis",
+    "XGBoost|gradient boosting"
+   ],
+   [
+    "Perceptron",
+    "AdaBoost|boosting",
+    "Diffusion model|diffusion",
+    "VAE|variational autoencoder",
+    "Autoencoder",
+    "Expectation maximization|em",
+    "Hidden Markov model|hmm",
+    "Q-learning",
+    "Adam",
+    "Bayesian network",
+    "Gaussian process|gp",
+    "Word2vec"
+   ],
+   [
+    "PAC learning|pac",
+    "Multiplicative weights|hedge|weighted majority",
+    "Winnow",
+    "Kernel trick|kernel methods",
+    "Boltzmann machine|rbm",
+    "Hopfield network|hopfield",
+    "Belief propagation",
+    "Mixture of experts|moe",
+    "Policy gradient|reinforce",
+    "Online gradient descent",
+    "Graph neural network|gnn"
+   ],
+   [
+    "Statistical query|sq learning",
+    "Littlestone dimension|standard optimal algorithm|soa",
+    "Kearns-Valiant",
+    "Halving algorithm|halving",
+    "Occam's razor bound|occam algorithm",
+    "Exp3",
+    "Follow the regularized leader|ftrl",
+    "Mirror descent",
+    "Kernel ridge regression|krr",
+    "Neural tangent kernel|ntk",
+    "Bandit|ucb|upper confidence bound",
+    "Sum of squares|sos|sum-of-squares",
+    "Kalai's agnostic learning"
+   ]
+  ]
+ },
+ {
+  "q": "Name a famous integer sequence",
+  "hint": "Counting, recursion, number theory.",
+  "t": [
+   [
+    "Fibonacci|fibonacci numbers",
+    "Primes|prime numbers",
+    "Powers of two|powers of 2",
+    "Factorials|factorial",
+    "Square numbers|squares",
+    "Triangular numbers|triangle numbers",
+    "Natural numbers|integers"
+   ],
+   [
+    "Catalan numbers|catalan",
+    "Binomial coefficients|pascal's triangle|pascal",
+    "Collatz|hailstone|collatz sequence",
+    "Harmonic numbers|harmonic",
+    "Lucas numbers|lucas",
+    "Perfect numbers",
+    "Bell numbers|bell",
+    "Tribonacci"
+   ],
+   [
+    "Stirling numbers|stirling",
+    "Ackermann|ackermann function",
+    "Thue–Morse|thue morse|prouhet-thue-morse",
+    "de Bruijn sequence|de bruijn",
+    "Look-and-say|look and say|conway sequence",
+    "Gray code",
+    "Busy beaver",
+    "Derangements|subfactorial",
+    "Partition numbers|integer partitions|partitions",
+    "Mersenne primes|mersenne numbers|mersenne"
+   ],
+   [
+    "Motzkin numbers|motzkin",
+    "Schröder numbers|schroder|schroeder",
+    "Narayana numbers|narayana",
+    "Hamming numbers|regular numbers|5-smooth numbers",
+    "Josephus|josephus problem",
+    "Kolakoski",
+    "Sylvester's sequence|sylvester",
+    "Stern's diatomic|fusc|stern-brocot|stern brocot",
+    "Euler zigzag|alternating permutations|up/down numbers",
+    "Inverse Ackermann",
+    "Recamán|recaman",
+    "Van Eck|van eck's sequence"
+   ],
+   [
+    "Golomb's sequence|golomb",
+    "Hofstadter Q|hofstadter",
+    "Ramsey numbers|ramsey",
+    "Dedekind numbers|dedekind",
+    "Somos sequence|somos",
+    "Lazy caterer|lazy caterer's sequence",
+    "EKG sequence",
+    "Gijswijt's sequence|gijswijt",
+    "Calkin-Wilf|calkin wilf",
+    "Sorting network sizes|optimal sorting networks",
+    "Davenport-Schinzel|davenport schinzel",
+    "Ulam numbers|ulam",
+    "Wythoff|wythoff array|beatty sequence"
+   ]
+  ]
+ },
+ {
+  "q": "Name a web development framework",
+  "hint": "Frontend or backend.",
+  "g": 1,
+  "t": [
+   [
+    "React",
+    "Angular",
+    "Vue|vue.js|vuejs",
+    "Django",
+    "Node.js|node|nodejs",
+    "Next.js|nextjs|next",
+    "Express|express.js"
+   ],
+   [
+    "Flask",
+    "Ruby on Rails|rails",
+    "Spring|spring boot",
+    "Laravel",
+    "Svelte",
+    "ASP.NET|asp net",
+    "jQuery",
+    "FastAPI",
+    "Bootstrap",
+    "Tailwind|tailwind css"
+   ],
+   [
+    "SvelteKit",
+    "Nuxt|nuxt.js",
+    "Remix",
+    "Astro",
+    "Gatsby",
+    "Ember|ember.js",
+    "Backbone|backbone.js",
+    "Phoenix",
+    "Symfony",
+    "NestJS|nest",
+    "Solid|solidjs",
+    "Preact",
+    "Hono",
+    "Fastify",
+    "Koa",
+    "Sinatra",
+    "Gin",
+    "Echo"
+   ],
+   [
+    "htmx",
+    "Alpine.js|alpine",
+    "Qwik",
+    "Elm",
+    "Yew",
+    "Leptos",
+    "Actix|actix web",
+    "Rocket",
+    "Axum",
+    "Play|play framework",
+    "Meteor",
+    "Phoenix LiveView|liveview",
+    "CodeIgniter",
+    "CakePHP",
+    "Struts",
+    "Blazor",
+    "Mithril",
+    "Lit"
+   ],
+   [
+    "Seaside",
+    "Yesod",
+    "Servant",
+    "IHP",
+    "Ocsigen|eliom",
+    "Dream",
+    "Lift",
+    "Ur/Web|urweb",
+    "Opa",
+    "Hyperapp",
+    "Knockout|knockout.js",
+    "Dojo",
+    "GWT|google web toolkit",
+    "Wicket",
+    "Vaadin",
+    "Tapestry",
+    "Catalyst",
+    "Mojolicious",
+    "Weblocks"
+   ]
+  ]
+ },
+ {
+  "q": "Name a probabilistic tool or inequality",
+  "hint": "The things in every randomized-algorithms lecture.",
+  "t": [
+   [
+    "Chernoff bound|chernoff",
+    "Markov's inequality|markov",
+    "Union bound|boole's inequality",
+    "Linearity of expectation"
+   ],
+   [
+    "Chebyshev|chebyshev's inequality",
+    "Hoeffding|hoeffding's inequality",
+    "Birthday paradox|birthday problem|birthday bound",
+    "Coupon collector"
+   ],
+   [
+    "Lovász Local Lemma|lll|local lemma|lovasz local lemma",
+    "Azuma|azuma-hoeffding|azuma's inequality",
+    "Jensen's inequality|jensen",
+    "Probabilistic method",
+    "Pairwise independence",
+    "Balls into bins"
+   ],
+   [
+    "McDiarmid|bounded differences|mcdiarmid's inequality",
+    "Bernstein's inequality|bernstein",
+    "Johnson-Lindenstrauss|jl lemma|johnson lindenstrauss",
+    "Second moment method|paley-zygmund",
+    "Cauchy-Schwarz|cauchy schwarz",
+    "Power of two choices|two choices",
+    "Yao's principle|yao's minimax"
+   ],
+   [
+    "Janson's inequality|janson",
+    "FKG inequality|fkg|harris inequality",
+    "Talagrand|talagrand's inequality",
+    "Hypercontractivity|bonami-beckner|bonami",
+    "Matrix Chernoff|ahlswede-winter|matrix bernstein",
+    "Kahn-Kalai-Linial|kkl",
+    "Freedman's inequality|freedman",
+    "Efron-Stein",
+    "Dvoretzky–Kiefer–Wolfowitz|dkw",
+    "Sauer-Shelah|vc dimension",
+    "Stein's method"
+   ]
+  ]
+ },
+ {
+  "q": "Name a famous computer or early computing machine",
+  "hint": "",
+  "g": 1,
+  "t": [
+   [
+    "ENIAC",
+    "IBM PC",
+    "Apple II",
+    "Commodore 64|C64",
+    "Macintosh",
+    "Cray-1",
+    "ZX Spectrum"
+   ],
+   [
+    "Colossus",
+    "UNIVAC|UNIVAC I",
+    "Analytical Engine",
+    "Difference Engine",
+    "EDVAC",
+    "Harvard Mark I|Mark I",
+    "Deep Blue",
+    "Atari 2600",
+    "Altair 8800",
+    "Sinclair ZX81|ZX81",
+    "Commodore PET|PET",
+    "Commodore Amiga|Amiga"
+   ],
+   [
+    "Manchester Baby|SSEM",
+    "Z3",
+    "EDSAC",
+    "Ferranti Mark 1",
+    "BINAC",
+    "ILLIAC IV",
+    "Cray X-MP",
+    "CSIRAC",
+    "Osborne 1",
+    "Kenbak-1",
+    "Xerox Alto",
+    "Apple I",
+    "Sinclair ZX80",
+    "Acorn Archimedes"
+   ],
+   [
+    "Whirlwind",
+    "LEO I|LEO",
+    "SEAC",
+    "MANIAC",
+    "IAS machine|IAS",
+    "ORDVAC",
+    "JOHNNIAC",
+    "Pilot ACE|ACE",
+    "Elliott 803",
+    "Ferranti Pegasus",
+    "PDP-1",
+    "Atlas computer|Atlas"
+   ],
+   [
+    "Zuse Z1",
+    "Zuse Z4",
+    "Harwell CADET",
+    "IBM 701",
+    "Sharp MZ-80K",
+    "Sinclair QL",
+    "Apple Lisa",
+    "TRS-80",
+    "Xerox Star"
+   ]
+  ]
+ }
+]

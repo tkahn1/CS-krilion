@@ -1,0 +1,32 @@
+[
+ {
+  "q": "Name a computer hardware component",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a programming paradigm",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a type of software testing",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a software development methodology or practice",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a famous AI program or system",
+  "hint": "",
+  "g": 1,
+  "person": false
+ }
+]

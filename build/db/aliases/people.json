@@ -1,0 +1,1024 @@
+[
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Alan Turing",
+    "aliases": [
+      "A. M. Turing",
+      "Alan Mathison Turing"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Ada Lovelace",
+    "aliases": [
+      "Augusta Ada King",
+      "Ada King, Countess of Lovelace"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Donald Knuth",
+    "aliases": [
+      "D. E. Knuth",
+      "Donald E. Knuth",
+      "Donald Ervin Knuth"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "John von Neumann",
+    "aliases": [
+      "John von Neumann",
+      "János von Neumann",
+      "Johann von Neumann"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Grace Hopper",
+    "aliases": [
+      "Grace Murray Hopper",
+      "Rear Admiral Grace Hopper"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Edsger Dijkstra",
+    "aliases": [
+      "E. W. Dijkstra",
+      "Edsger W. Dijkstra"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Claude Shannon",
+    "aliases": [
+      "C. E. Shannon",
+      "Claude E. Shannon",
+      "Claude Elwood Shannon"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Alonzo Church",
+    "aliases": [
+      "Alonzo Church"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Kurt Gödel",
+    "aliases": [
+      "Kurt Goedel",
+      "Kurt Friedrich Gödel"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Dennis Ritchie",
+    "aliases": [
+      "Dennis M. Ritchie",
+      "Dennis MacAlistair Ritchie"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Ken Thompson",
+    "aliases": [
+      "Kenneth Thompson",
+      "K. Thompson"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Tim Berners-Lee",
+    "aliases": [
+      "TimBL",
+      "Timothy Berners-Lee"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Stephen Cook",
+    "aliases": [
+      "Stephen A. Cook",
+      "S. A. Cook"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Richard Karp",
+    "aliases": [
+      "Richard M. Karp",
+      "R. M. Karp"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Geoffrey Hinton",
+    "aliases": [
+      "Geoffrey E. Hinton",
+      "Geoff Hinton"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Barbara Liskov",
+    "aliases": [
+      "Barbara Liskov",
+      "Barbara J. Liskov"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Tony Hoare",
+    "aliases": [
+      "C. A. R. Hoare",
+      "Charles Antony Richard Hoare"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Niklaus Wirth",
+    "aliases": [
+      "Niklaus Emil Wirth"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "John Backus",
+    "aliases": [
+      "John W. Backus",
+      "John Warner Backus"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Richard Hamming",
+    "aliases": [
+      "Richard W. Hamming"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Robert Floyd",
+    "aliases": [
+      "Robert W. Floyd"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Brian Kernighan",
+    "aliases": [
+      "Brian W. Kernighan"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Bjarne Stroustrup",
+    "aliases": [
+      "Bjarne Stroustrup"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Vint Cerf",
+    "aliases": [
+      "Vinton Cerf"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Jeffrey Ullman",
+    "aliases": [
+      "Jeff Ullman",
+      "Jeffrey D. Ullman"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Alfred Aho",
+    "aliases": [
+      "Alfred V. Aho",
+      "Al Aho"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Ron Rivest",
+    "aliases": [
+      "Ronald L. Rivest",
+      "Ronald Rivest"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Adi Shamir",
+    "aliases": [
+      "Adi Shamir"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Leonard Adleman",
+    "aliases": [
+      "Leonard M. Adleman",
+      "Len Adleman"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Whitfield Diffie",
+    "aliases": [
+      "Whitfield Diffie"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Martin Hellman",
+    "aliases": [
+      "Martin E. Hellman"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Yoshua Bengio",
+    "aliases": [
+      "Y. Bengio"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Yann LeCun",
+    "aliases": [
+      "Yann Le Cun",
+      "Yann André LeCun"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Andrew Ng",
+    "aliases": [
+      "Andrew Y. Ng"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Paul Erdős",
+    "aliases": [
+      "Paul Erdos"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Leslie Lamport",
+    "aliases": [
+      "Leslie B. Lamport"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Avi Wigderson",
+    "aliases": [
+      "Avi Wigderson"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Scott Aaronson",
+    "aliases": [
+      "Scott Joel Aaronson"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Christos Papadimitriou",
+    "aliases": [
+      "Christos H. Papadimitriou"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Michael Sipser",
+    "aliases": [
+      "Michael F. Sipser"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Leslie Valiant",
+    "aliases": [
+      "Leslie G. Valiant"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Peter Shor",
+    "aliases": [
+      "Peter W. Shor"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Robert Tarjan",
+    "aliases": [
+      "Robert E. Tarjan"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Leonid Levin",
+    "aliases": [
+      "Leonid A. Levin"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Shafi Goldwasser",
+    "aliases": [
+      "Shafrira Goldwasser"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Silvio Micali",
+    "aliases": [
+      "Silvio Micali"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "John McCarthy",
+    "aliases": [
+      "John McCarthy"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Richard Stallman",
+    "aliases": [
+      "RMS",
+      "Richard M. Stallman"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Guido van Rossum",
+    "aliases": [
+      "Guido Van Rossum"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Robin Milner",
+    "aliases": [
+      "Arthur John Robin Gorell Milner"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Peter Naur",
+    "aliases": [
+      "Peter Naur"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "James Gosling",
+    "aliases": [
+      "James A. Gosling"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Bob Kahn",
+    "aliases": [
+      "Robert E. Kahn"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Jack Edmonds",
+    "aliases": [
+      "Jack R. Edmonds"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Ralph Merkle",
+    "aliases": [
+      "Ralph C. Merkle"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Edmund Clarke",
+    "aliases": [
+      "Edmund M. Clarke"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Fei-Fei Li",
+    "aliases": [
+      "Fei Fei Li"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Jürgen Schmidhuber",
+    "aliases": [
+      "Jurgen Schmidhuber"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Ivan Sutherland",
+    "aliases": [
+      "Ivan E. Sutherland"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Seymour Papert",
+    "aliases": [
+      "Seymour A. Papert"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Allen Newell",
+    "aliases": [
+      "Allen Newell"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Edgar Codd",
+    "aliases": [
+      "E. F. Codd",
+      "Edgar F. Codd"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Cynthia Dwork",
+    "aliases": [
+      "Cynthia Dwork"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "John Conway",
+    "aliases": [
+      "John Horton Conway"
+    ]
+  },
+  {
+    "q": "Name a famous computer scientist",
+    "name": "Robert C. Martin",
+    "aliases": [
+      "Uncle Bob",
+      "Robert Martin"
+    ]
+  },
+  {
+    "q": "Name a quantum computing researcher",
+    "name": "Peter Shor",
+    "aliases": [
+      "Peter W. Shor"
+    ]
+  },
+  {
+    "q": "Name a quantum computing researcher",
+    "name": "Lov Grover",
+    "aliases": [
+      "L. K. Grover",
+      "Lov K. Grover"
+    ]
+  },
+  {
+    "q": "Name a quantum computing researcher",
+    "name": "Richard Feynman",
+    "aliases": [
+      "Richard P. Feynman"
+    ]
+  },
+  {
+    "q": "Name a quantum computing researcher",
+    "name": "David Deutsch",
+    "aliases": [
+      "David Deutsch"
+    ]
+  },
+  {
+    "q": "Name a quantum computing researcher",
+    "name": "Charles Bennett",
+    "aliases": [
+      "Charles H. Bennett"
+    ]
+  },
+  {
+    "q": "Name a quantum computing researcher",
+    "name": "Artur Ekert",
+    "aliases": [
+      "Artur K. Ekert"
+    ]
+  },
+  {
+    "q": "Name a quantum computing researcher",
+    "name": "John Preskill",
+    "aliases": [
+      "John P. Preskill"
+    ]
+  },
+  {
+    "q": "Name a quantum computing researcher",
+    "name": "Scott Aaronson",
+    "aliases": [
+      "Scott Joel Aaronson"
+    ]
+  },
+  {
+    "q": "Name a quantum computing researcher",
+    "name": "Seth Lloyd",
+    "aliases": [
+      "Seth Lloyd"
+    ]
+  },
+  {
+    "q": "Name a quantum computing researcher",
+    "name": "Umesh Vazirani",
+    "aliases": [
+      "Umesh V. Vazirani"
+    ]
+  },
+  {
+    "q": "Name a quantum computing researcher",
+    "name": "Aram Harrow",
+    "aliases": [
+      "Aram W. Harrow"
+    ]
+  },
+  {
+    "q": "Name a quantum computing researcher",
+    "name": "Andrew Childs",
+    "aliases": [
+      "Andrew M. Childs"
+    ]
+  },
+  {
+    "q": "Name a quantum computing researcher",
+    "name": "Alexei Kitaev",
+    "aliases": [
+      "A. Yu. Kitaev",
+      "Alexei Yu. Kitaev"
+    ]
+  },
+  {
+    "q": "Name a quantum computing researcher",
+    "name": "David DiVincenzo",
+    "aliases": [
+      "David P. DiVincenzo"
+    ]
+  },
+  {
+    "q": "Name a quantum computing researcher",
+    "name": "Isaac Chuang",
+    "aliases": [
+      "Isaac L. Chuang"
+    ]
+  },
+  {
+    "q": "Name a quantum computing researcher",
+    "name": "Michael Nielsen",
+    "aliases": [
+      "Michael A. Nielsen"
+    ]
+  },
+  {
+    "q": "Name a machine learning researcher",
+    "name": "Geoffrey Hinton",
+    "aliases": [
+      "Geoffrey E. Hinton",
+      "Geoff Hinton"
+    ]
+  },
+  {
+    "q": "Name a machine learning researcher",
+    "name": "Yann LeCun",
+    "aliases": [
+      "Yann Le Cun"
+    ]
+  },
+  {
+    "q": "Name a machine learning researcher",
+    "name": "Yoshua Bengio",
+    "aliases": [
+      "Y. Bengio"
+    ]
+  },
+  {
+    "q": "Name a machine learning researcher",
+    "name": "Andrew Ng",
+    "aliases": [
+      "Andrew Y. Ng"
+    ]
+  },
+  {
+    "q": "Name a machine learning researcher",
+    "name": "Ian Goodfellow",
+    "aliases": [
+      "Ian J. Goodfellow"
+    ]
+  },
+  {
+    "q": "Name a machine learning researcher",
+    "name": "Andrej Karpathy",
+    "aliases": [
+      "Andrej Karpathy"
+    ]
+  },
+  {
+    "q": "Name a machine learning researcher",
+    "name": "Fei-Fei Li",
+    "aliases": [
+      "Fei Fei Li"
+    ]
+  },
+  {
+    "q": "Name a machine learning researcher",
+    "name": "Ilya Sutskever",
+    "aliases": [
+      "Ilya Sutskever"
+    ]
+  },
+  {
+    "q": "Name a machine learning researcher",
+    "name": "Michael Jordan",
+    "aliases": [
+      "Michael I. Jordan"
+    ]
+  },
+  {
+    "q": "Name a machine learning researcher",
+    "name": "Richard Sutton",
+    "aliases": [
+      "Richard S. Sutton"
+    ]
+  },
+  {
+    "q": "Name a machine learning researcher",
+    "name": "Vladimir Vapnik",
+    "aliases": [
+      "V. N. Vapnik"
+    ]
+  },
+  {
+    "q": "Name a machine learning researcher",
+    "name": "Corinna Cortes",
+    "aliases": [
+      "Corinna Cortes"
+    ]
+  },
+  {
+    "q": "Name a machine learning researcher",
+    "name": "Jurgen Schmidhuber",
+    "aliases": [
+      "Jürgen Schmidhuber"
+    ]
+  },
+  {
+    "q": "Name a machine learning researcher",
+    "name": "Sepp Hochreiter",
+    "aliases": [
+      "Josef Sepp Hochreiter"
+    ]
+  },
+  {
+    "q": "Name a machine learning researcher",
+    "name": "Andrew Barto",
+    "aliases": [
+      "Andrew G. Barto"
+    ]
+  },
+  {
+    "q": "Name a machine learning researcher",
+    "name": "Alex Krizhevsky",
+    "aliases": [
+      "Alex Krizhevsky"
+    ]
+  },
+  {
+    "q": "Name a machine learning researcher",
+    "name": "Kaiming He",
+    "aliases": [
+      "Kaiming He"
+    ]
+  },
+  {
+    "q": "Name a machine learning researcher",
+    "name": "David Silver",
+    "aliases": [
+      "David A. Silver"
+    ]
+  },
+  {
+    "q": "Name a machine learning researcher",
+    "name": "John Hopfield",
+    "aliases": [
+      "John J. Hopfield"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "Computing Machinery and Intelligence",
+    "aliases": [
+      "The Turing Test paper",
+      "Can machines think?"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "On Computable Numbers, with an Application to the Entscheidungsproblem",
+    "aliases": [
+      "On Computable Numbers",
+      "Turing 1936 paper"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "A Mathematical Theory of Communication",
+    "aliases": [
+      "The Mathematical Theory of Communication",
+      "Shannon 1948"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "Go To Statement Considered Harmful",
+    "aliases": [
+      "Dijkstra’s letter",
+      "Dijkstra 1968"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "A Relational Model of Data for Large Shared Data Banks",
+    "aliases": [
+      "Codd 1970",
+      "The relational model paper"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "A Method for Obtaining Digital Signatures and Public-Key Cryptosystems",
+    "aliases": [
+      "RSA paper",
+      "Rivest–Shamir–Adleman paper"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "New Directions in Cryptography",
+    "aliases": [
+      "Diffie–Hellman paper",
+      "Diffie and Hellman 1976"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "The Complexity of Theorem-Proving Procedures",
+    "aliases": [
+      "Cook 1971 paper",
+      "Cook’s theorem paper"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "Reducibility Among Combinatorial Problems",
+    "aliases": [
+      "Karp’s 21 problems paper",
+      "Karp 1972"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "Probabilistic Checkable Proofs: A New Characterization of NP",
+    "aliases": [
+      "The PCP theorem paper",
+      "PCP paper"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "Proof Verification and the Hardness of Approximation",
+    "aliases": [
+      "PCP theorem paper by Arora et al."
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "Natural Proofs",
+    "aliases": [
+      "Natural Proofs barrier paper",
+      "Razborov–Rudich paper"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "Relativizations of the P =? NP Question",
+    "aliases": [
+      "Baker–Gill–Solovay paper",
+      "Oracles and the P versus NP question"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "IP = PSPACE",
+    "aliases": [
+      "Shamir’s IP equals PSPACE paper"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "The Knowledge Complexity of Interactive Proof Systems",
+    "aliases": [
+      "Goldwasser–Micali–Rackoff paper",
+      "Zero knowledge paper"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "How to Play Any Mental Game",
+    "aliases": [
+      "The MIP equals NEXP paper"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "The Byzantine Generals Problem",
+    "aliases": [
+      "Lamport–Shostak–Pease paper"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "Impossibility of Distributed Consensus with One Faulty Process",
+    "aliases": [
+      "FLP impossibility paper",
+      "Fischer–Lynch–Paterson paper"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "The Part-Time Parliament",
+    "aliases": [
+      "Paxos paper"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "In Search of an Understandable Consensus Algorithm",
+    "aliases": [
+      "Raft paper"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "End-to-End Arguments in System Design",
+    "aliases": [
+      "End-to-end principle paper"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "The PageRank Citation Ranking: Bringing Order to the Web",
+    "aliases": [
+      "PageRank paper"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "The Anatomy of a Large-Scale Hypertextual Web Search Engine",
+    "aliases": [
+      "The Google paper",
+      "Page and Brin 1998"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "MapReduce: Simplified Data Processing on Large Clusters",
+    "aliases": [
+      "MapReduce paper"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "Attention Is All You Need",
+    "aliases": [
+      "The Transformer paper",
+      "Transformer paper"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "ImageNet Classification with Deep Convolutional Neural Networks",
+    "aliases": [
+      "AlexNet paper",
+      "Krizhevsky et al. 2012"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "Deep Residual Learning for Image Recognition",
+    "aliases": [
+      "ResNet paper"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "Generative Adversarial Nets",
+    "aliases": [
+      "GAN paper",
+      "Goodfellow GAN paper"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "Auto-Encoding Variational Bayes",
+    "aliases": [
+      "VAE paper",
+      "Variational autoencoder paper"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+    "aliases": [
+      "BERT paper"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "Language Models are Few-Shot Learners",
+    "aliases": [
+      "GPT-3 paper"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "Learning Representations by Back-Propagating Errors",
+    "aliases": [
+      "Backpropagation paper",
+      "Rumelhart–Hinton–Williams 1986"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "Long Short-Term Memory",
+    "aliases": [
+      "LSTM paper",
+      "Hochreiter–Schmidhuber 1997"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "Support-Vector Networks",
+    "aliases": [
+      "SVM paper",
+      "Cortes–Vapnik 1995"
+    ]
+  },
+  {
+    "q": "Name a famous computer science paper",
+    "name": "Random Forests",
+    "aliases": [
+      "Random Forest paper",
+      "Breiman 2001"
+    ]
+  },
+  {
+    "q": "Name a research paper on algorithms or computational complexity",
+    "name": "A fast quantum mechanical algorithm for database search",
+    "aliases": [
+      "Grover’s search paper",
+      "Grover 1996"
+    ]
+  },
+  {
+    "q": "Name a research paper on algorithms or computational complexity",
+    "name": "The complexity of theorem-proving procedures",
+    "aliases": [
+      "Cook’s theorem paper",
+      "Cook 1971"
+    ]
+  },
+  {
+    "q": "Name a research paper on algorithms or computational complexity",
+    "name": "Lower bounds by probabilistic arguments",
+    "aliases": [
+      "Probabilistic method lower bounds paper"
+    ]
+  }
+]

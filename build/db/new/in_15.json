@@ -1,0 +1,37 @@
+[
+ {
+  "q": "Name an NP-hard optimization problem",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a game or puzzle proven computationally hard",
+  "hint": "NP-hard, PSPACE-hard or worse.",
+  "person": false
+ },
+ {
+  "q": "Name a complete problem for a class other than NP",
+  "hint": "P-complete, PSPACE-complete, #P-complete, PPAD-complete...",
+  "person": false
+ },
+ {
+  "q": "Name a probability distribution",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a concept from linear algebra",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a cryptographic security notion",
+  "hint": "IND-CPA, semantic security...",
+  "person": false
+ },
+ {
+  "q": "Name a theory research institute or lab",
+  "hint": "Simons, IAS, DIMACS...",
+  "person": false
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "q": "Name a file format or file extension",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a famous computer virus, worm or piece of malware",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a famous software bug, outage or disaster",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a security vulnerability or attack",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a git command",
+  "hint": "",
+  "g": 1,
+  "person": false
+ }
+]

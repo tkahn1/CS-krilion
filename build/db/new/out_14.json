@@ -1,0 +1,1063 @@
+[
+ {
+  "q": "Name a shortest-path algorithm",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Dijkstra's algorithm|Dijkstra",
+    1
+   ],
+   [
+    "Bellman-Ford|BF|Bellman-Ford-Moore",
+    1
+   ],
+   [
+    "Floyd-Warshall|Floyd|Warshall|FW",
+    1
+   ],
+   [
+    "A*|A star|A* search",
+    1
+   ],
+   [
+    "Breadth-first search|BFS",
+    1
+   ],
+   [
+    "Uniform-cost search|UCS",
+    3
+   ],
+   [
+    "Johnson's algorithm|Johnson",
+    4
+   ],
+   [
+    "Yen's algorithm|Yen's k-shortest paths|Yen",
+    4
+   ],
+   [
+    "Delta-stepping|Meyer-Sanders",
+    4
+   ],
+   [
+    "Bidirectional Dijkstra|Bidirectional search|Bi-Dijkstra",
+    3
+   ],
+   [
+    "Contraction hierarchies|CH",
+    4
+   ],
+   [
+    "Dial's algorithm|Dial",
+    5
+   ],
+   [
+    "SPFA|Shortest Path Faster Algorithm|Shortest Path Faster",
+    4
+   ],
+   [
+    "Lee's algorithm|Lee maze router|Lee router",
+    5
+   ],
+   [
+    "Gabow's algorithm|Gabow",
+    5
+   ],
+   [
+    "Thorup's algorithm|Thorup",
+    5
+   ],
+   [
+    "Hub labeling|Hub-label oracle",
+    4
+   ],
+   [
+    "ALT algorithm|ALT|A* landmarks",
+    4
+   ],
+   [
+    "Iterative deepening A*|IDA*|IDA",
+    4
+   ],
+   [
+    "Jump point search|JPS",
+    4
+   ],
+   [
+    "Eppstein's algorithm|Eppstein k-shortest paths",
+    5
+   ],
+   [
+    "Hoffman-Pavley algorithm|Hoffman-Pavley|Hoffman and Pavley",
+    5
+   ],
+   [
+    "Knuth's generalization of Dijkstra|Knuth superior functions|Knuth's algorithm",
+    5
+   ],
+   [
+    "Topological-sort shortest path|DAG shortest path",
+    3
+   ],
+   [
+    "Ford's algorithm|Ford",
+    4
+   ],
+   [
+    "Theta*|Theta star",
+    4
+   ],
+   [
+    "D* Lite|D-star Lite|Koenig-Likhachev",
+    4
+   ],
+   [
+    "D*|D-star|Dynamic A*",
+    4
+   ],
+   [
+    "Lifelong Planning A*|LPA*|LPA",
+    4
+   ],
+   [
+    "Anytime Repairing A*|ARA*|ARA",
+    5
+   ],
+   [
+    "Weighted A*|WA*",
+    4
+   ],
+   [
+    "Bidirectional A*|Bi-A*",
+    4
+   ],
+   [
+    "Greedy best-first search|GBFS|Best-first search",
+    3
+   ],
+   [
+    "Customizable Route Planning|CRP",
+    5
+   ],
+   [
+    "Transit node routing|TNR",
+    5
+   ],
+   [
+    "Multi-level Dijkstra|MLD",
+    5
+   ],
+   [
+    "Pruned landmark labeling|PLL|Pruned highway labeling",
+    5
+   ],
+   [
+    "Min-plus matrix multiplication|Tropical matrix product|Min-plus product",
+    4
+   ],
+   [
+    "Seidel's algorithm|Seidel APSP",
+    5
+   ],
+   [
+    "Goldberg's scaling algorithm|Goldberg scaling",
+    5
+   ],
+   [
+    "Gabow-Tarjan scaling|Gabow-Tarjan",
+    5
+   ],
+   [
+    "Pettie's algorithm|Pettie",
+    5
+   ],
+   [
+    "Duan et al. SSSP|Duan SSSP|Duan",
+    5
+   ],
+   [
+    "Repeated squaring APSP|Repeated squaring",
+    5
+   ],
+   [
+    "Dijkstra with Fibonacci heaps|Fibonacci-heap Dijkstra",
+    5
+   ],
+   [
+    "Lawler's algorithm|Lawler",
+    5
+   ],
+   [
+    "Hershberger-Suri algorithm|Hershberger-Suri replacement paths",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a max-flow or matching algorithm",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Ford-Fulkerson|FF|Ford and Fulkerson",
+    1
+   ],
+   [
+    "Edmonds-Karp|EK",
+    1
+   ],
+   [
+    "Dinic's algorithm|Dinic|Dinitz's algorithm",
+    2
+   ],
+   [
+    "Push-relabel|Goldberg-Tarjan|Preflow-push",
+    3
+   ],
+   [
+    "Hopcroft-Karp|HK",
+    3
+   ],
+   [
+    "Hungarian algorithm|Kuhn-Munkres|Munkres|Hungarian method",
+    2
+   ],
+   [
+    "Blossom algorithm|Edmonds blossom|Edmonds' blossom algorithm|Edmonds' matching",
+    3
+   ],
+   [
+    "Gale-Shapley|Deferred acceptance|Stable marriage algorithm|Stable matching",
+    2
+   ],
+   [
+    "Capacity scaling|Scaling max-flow",
+    4
+   ],
+   [
+    "Boykov-Kolmogorov|BK|BK algorithm",
+    4
+   ],
+   [
+    "Successive shortest path|SSP",
+    4
+   ],
+   [
+    "Cycle-canceling algorithm|Klein's cycle canceling|Klein",
+    4
+   ],
+   [
+    "Network simplex|Network simplex method",
+    4
+   ],
+   [
+    "Maximum bipartite matching|Bipartite matching|Augmenting path matching",
+    2
+   ],
+   [
+    "Augmenting path algorithm|Augmenting paths",
+    3
+   ],
+   [
+    "Kuhn's algorithm|Kuhn",
+    4
+   ],
+   [
+    "Micali-Vazirani|MV algorithm|MV",
+    5
+   ],
+   [
+    "Orlin's algorithm|Orlin",
+    5
+   ],
+   [
+    "King-Rao-Tarjan|KRT",
+    5
+   ],
+   [
+    "Blocking flow|Blocking flow algorithm",
+    4
+   ],
+   [
+    "Jonker-Volgenant|JV algorithm|LAPJV",
+    4
+   ],
+   [
+    "Auction algorithm|Bertsekas auction|Bertsekas",
+    4
+   ],
+   [
+    "Maximum cardinality matching|Maximum matching|Max matching",
+    2
+   ],
+   [
+    "Maximum weight matching|Weighted matching|MWM",
+    3
+   ],
+   [
+    "Pseudoflow|Hochbaum pseudoflow|Hochbaum",
+    5
+   ],
+   [
+    "Relabel-to-front|Cherkassky-Goldberg",
+    5
+   ],
+   [
+    "Electrical flow method|Christiano et al. max flow|CKMST",
+    5
+   ],
+   [
+    "Madry's algorithm|Madry",
+    5
+   ],
+   [
+    "Maximal matching|Greedy matching",
+    3
+   ],
+   [
+    "Mulmuley-Vazirani-Vazirani|MVV",
+    5
+   ],
+   [
+    "Karp-Sipser heuristic|Karp-Sipser|KS",
+    5
+   ],
+   [
+    "Minimum cost flow|Min-cost flow|MCF",
+    3
+   ],
+   [
+    "Cost-scaling push-relabel|Goldberg cost scaling",
+    4
+   ],
+   [
+    "Out-of-kilter algorithm|Fulkerson out-of-kilter",
+    5
+   ],
+   [
+    "Primal-dual min-cost flow|Primal-dual",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a self-balancing search tree",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "AVL tree|AVL|Adelson-Velsky-Landis tree|Adelson-Velskii-Landis",
+    1
+   ],
+   [
+    "Red-black tree|RB tree|RBT",
+    1
+   ],
+   [
+    "B-tree|B tree|Bayer-McCreight|Bayer McCreight tree",
+    1
+   ],
+   [
+    "B+ tree|B-plus tree|BPT",
+    1
+   ],
+   [
+    "Splay tree|Splay|Self-adjusting BST",
+    2
+   ],
+   [
+    "Treap|Randomized treap|Seidel-Aragon treap",
+    3
+   ],
+   [
+    "Scapegoat tree|Scapegoat",
+    4
+   ],
+   [
+    "Weight-balanced tree|BB[alpha] tree|Weight balanced BST",
+    4
+   ],
+   [
+    "2-3 tree|Two-three tree",
+    2
+   ],
+   [
+    "2-3-4 tree|Two-three-four tree",
+    3
+   ],
+   [
+    "AA tree|Andersson tree",
+    4
+   ],
+   [
+    "Left-leaning red-black tree|LLRB|LLRB tree",
+    4
+   ],
+   [
+    "T-tree|T tree",
+    5
+   ],
+   [
+    "Finger tree|Finger search tree|Hinze-Paterson finger tree",
+    4
+   ],
+   [
+    "Tango tree|Tango",
+    5
+   ],
+   [
+    "Zip tree|Zip",
+    5
+   ],
+   [
+    "Rank-balanced tree|Rank-balanced",
+    5
+   ],
+   [
+    "R-tree|R tree",
+    3
+   ],
+   [
+    "B*-tree|B* tree|B-star tree",
+    4
+   ],
+   [
+    "Balanced binary tree|Height-balanced tree|HB tree",
+    2
+   ],
+   [
+    "Cache-oblivious B-tree|COB-tree|van Emde Boas layout",
+    5
+   ],
+   [
+    "Randomized binary search tree|RBST|Random binary search tree",
+    4
+   ],
+   [
+    "Weak AVL tree|WAVL|Weak AVL",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a heap or priority queue",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Binary heap|Heap",
+    1
+   ],
+   [
+    "Priority queue|PQ",
+    1
+   ],
+   [
+    "Fibonacci heap|Fib heap|Fibonacci",
+    3
+   ],
+   [
+    "Binomial heap|Binomial queue",
+    3
+   ],
+   [
+    "Pairing heap|Pairing",
+    3
+   ],
+   [
+    "Leftist heap|Leftist tree|Leftist",
+    4
+   ],
+   [
+    "Skew heap|Self-adjusting heap|Skew",
+    4
+   ],
+   [
+    "D-ary heap|d-heap|Multiway heap",
+    4
+   ],
+   [
+    "Soft heap|Chazelle soft heap|Chazelle heap",
+    5
+   ],
+   [
+    "Radix heap|Radix priority queue",
+    4
+   ],
+   [
+    "Brodal queue|Brodal's heap|Brodal heap",
+    5
+   ],
+   [
+    "Bucket queue|Bucket priority queue",
+    4
+   ],
+   [
+    "Calendar queue|Brown calendar queue|Calendar priority queue",
+    5
+   ],
+   [
+    "Tournament tree|Tournament heap|Loser tree",
+    4
+   ],
+   [
+    "Min-max heap|Min-max priority queue|Double-ended heap",
+    5
+   ],
+   [
+    "Double-ended priority queue|DEPQ",
+    5
+   ],
+   [
+    "Hollow heap|Hollow",
+    5
+   ],
+   [
+    "Weak heap|Weak heap structure",
+    5
+   ],
+   [
+    "Rank-pairing heap|RP heap",
+    5
+   ],
+   [
+    "Kinetic tournament|Kinetic heap",
+    5
+   ],
+   [
+    "Ternary heap|3-ary heap",
+    5
+   ],
+   [
+    "Monotone queue|Monotone priority queue|Sliding-window max deque",
+    4
+   ],
+   [
+    "Priority search tree|PST|McCreight PST",
+    5
+   ],
+   [
+    "Relaxed heap|Driscoll relaxed heap|Relaxed weak queue",
+    5
+   ],
+   [
+    "Violation heap|Violation",
+    5
+   ],
+   [
+    "Meldable heap|Meldable priority queue",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a classic dynamic programming problem",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Fibonacci numbers|Fibonacci|Fib",
+    1
+   ],
+   [
+    "0/1 knapsack problem|0-1 knapsack|Knapsack",
+    1
+   ],
+   [
+    "Longest common subsequence|LCS",
+    1
+   ],
+   [
+    "Longest increasing subsequence|LIS",
+    1
+   ],
+   [
+    "Edit distance|Levenshtein distance|Levenshtein",
+    1
+   ],
+   [
+    "Coin change problem|Coin change",
+    1
+   ],
+   [
+    "Matrix chain multiplication|MCM|Matrix chain order",
+    2
+   ],
+   [
+    "Rod cutting problem|Rod cutting",
+    2
+   ],
+   [
+    "Subset sum problem|Subset sum",
+    2
+   ],
+   [
+    "Longest palindromic subsequence|LPS",
+    3
+   ],
+   [
+    "Longest common substring|Longest common substr",
+    3
+   ],
+   [
+    "Maximum subarray problem|Kadane's algorithm|Kadane",
+    2
+   ],
+   [
+    "Traveling salesman problem|TSP|Held-Karp",
+    2
+   ],
+   [
+    "Optimal binary search tree|OBST|Optimal BST",
+    3
+   ],
+   [
+    "Viterbi algorithm|Viterbi decoding",
+    3
+   ],
+   [
+    "Egg drop problem|Egg dropping|Egg drop",
+    2
+   ],
+   [
+    "Word break problem|Word break",
+    3
+   ],
+   [
+    "Weighted interval scheduling|Weighted job scheduling|WIS",
+    3
+   ],
+   [
+    "Catalan numbers|Catalan",
+    4
+   ],
+   [
+    "Pascal's triangle|Binomial coefficients|Pascal triangle",
+    2
+   ],
+   [
+    "Climbing stairs problem|Climbing stairs|Stairs",
+    2
+   ],
+   [
+    "Partition problem|Equal sum partition|Set partition",
+    3
+   ],
+   [
+    "Unbounded knapsack problem|Unbounded knapsack",
+    3
+   ],
+   [
+    "Bounded knapsack problem|Multiple knapsack problem",
+    4
+   ],
+   [
+    "Longest bitonic subsequence|LBS",
+    4
+   ],
+   [
+    "Maximum sum rectangle|Maximum sum submatrix|2D Kadane",
+    4
+   ],
+   [
+    "Maximal square|Largest square of 1s",
+    4
+   ],
+   [
+    "Largest rectangle in histogram|Largest rectangle",
+    4
+   ],
+   [
+    "Minimum path sum|Grid path DP",
+    3
+   ],
+   [
+    "Unique paths|Lattice paths|Grid paths",
+    3
+   ],
+   [
+    "Needleman-Wunsch|NW|Global sequence alignment",
+    3
+   ],
+   [
+    "Smith-Waterman|Local alignment|SW|Local sequence alignment",
+    3
+   ],
+   [
+    "Shortest common supersequence|SCS",
+    4
+   ],
+   [
+    "Hirschberg's algorithm|Hirschberg|Linear-space alignment",
+    5
+   ],
+   [
+    "Jump game problem|Jump game",
+    4
+   ],
+   [
+    "Palindrome partitioning|Min cut palindrome|Palindrome partition",
+    3
+   ],
+   [
+    "Wildcard matching|Wildcard pattern matching",
+    4
+   ],
+   [
+    "Regular expression matching|Regex matching|Regex DP",
+    4
+   ],
+   [
+    "Interleaving string problem|Interleaving strings",
+    5
+   ],
+   [
+    "Distinct subsequences|Distinct subsequences count",
+    5
+   ],
+   [
+    "Box stacking problem|Box stacking|Russian doll envelopes",
+    4
+   ],
+   [
+    "Maximum length chain of pairs|Longest chain of pairs",
+    4
+   ],
+   [
+    "Boolean parenthesization|Parenthesization count",
+    5
+   ],
+   [
+    "Maximum product subarray|Max product subarray",
+    4
+   ],
+   [
+    "Maximum sum increasing subsequence|MSIS",
+    5
+   ],
+   [
+    "Ugly number problem|Ugly numbers",
+    4
+   ],
+   [
+    "Longest valid parentheses|Longest matching parentheses",
+    4
+   ],
+   [
+    "Forward algorithm|Forward-backward algorithm|Forward backward",
+    4
+   ],
+   [
+    "CYK algorithm|Cocke-Younger-Kasami|CKY",
+    3
+   ],
+   [
+    "Longest increasing path in a matrix|LIP matrix",
+    5
+   ],
+   [
+    "Dynamic time warping|DTW",
+    3
+   ],
+   [
+    "Damerau-Levenshtein distance|Optimal string alignment",
+    4
+   ],
+   [
+    "Triangle minimum path sum|Triangle problem",
+    3
+   ],
+   [
+    "Best time to buy and sell stock|Stock trading DP",
+    3
+   ],
+   [
+    "Maximum independent set on trees|Tree independent set",
+    3
+   ],
+   [
+    "Decode ways|Ways to decode",
+    3
+   ],
+   [
+    "Paint house problem|Paint fence",
+    4
+   ],
+   [
+    "Minimum cost to merge stones|Stone merging problem|Merge stones",
+    4
+   ],
+   [
+    "Stone game|Optimal game strategy",
+    4
+   ],
+   [
+    "House robber problem|House robber|Robber problem",
+    2
+   ],
+   [
+    "Frog jump problem|Frog jump",
+    4
+   ],
+   [
+    "Minimum falling path sum|Falling path sum",
+    4
+   ],
+   [
+    "Longest arithmetic subsequence|LAS",
+    5
+   ],
+   [
+    "Integer partitions|Partition of integer|Partitions of n",
+    4
+   ],
+   [
+    "Stone game variants|Coin game",
+    5
+   ],
+   [
+    "Bitmask TSP|TSP bitmask DP|Subset TSP",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a greedy algorithm",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Huffman coding|Huffman|Huffman algorithm",
+    1
+   ],
+   [
+    "Kruskal's algorithm|Kruskal|Kruskal MST",
+    1
+   ],
+   [
+    "Prim's algorithm|Prim|Jarnik",
+    2
+   ],
+   [
+    "Activity selection problem|Interval scheduling|Activity selection",
+    1
+   ],
+   [
+    "Fractional knapsack problem|Fractional knapsack",
+    2
+   ],
+   [
+    "Greedy coin change|Change-making greedy",
+    2
+   ],
+   [
+    "Dijkstra's algorithm|Dijkstra",
+    2
+   ],
+   [
+    "Boruvka's algorithm|Boruvka|Sollin's algorithm",
+    3
+   ],
+   [
+    "Sollin",
+    4
+   ],
+   [
+    "Shortest job first|SJF|Shortest job next",
+    2
+   ],
+   [
+    "Earliest deadline first|EDF",
+    3
+   ],
+   [
+    "Least slack time|LST scheduling",
+    5
+   ],
+   [
+    "Rate-monotonic scheduling|RMS",
+    3
+   ],
+   [
+    "Gale-Shapley algorithm|Deferred acceptance",
+    3
+   ],
+   [
+    "Interval partitioning|Interval coloring",
+    4
+   ],
+   [
+    "Greedy set cover|Set cover greedy",
+    3
+   ],
+   [
+    "Farthest-first traversal|Gonzalez's algorithm|Gonzalez k-center",
+    5
+   ],
+   [
+    "Nearest neighbor heuristic|NN heuristic",
+    3
+   ],
+   [
+    "Clarke-Wright savings algorithm|Savings algorithm|CW savings",
+    5
+   ],
+   [
+    "Shortest remaining time first|SRTF|Shortest remaining time",
+    3
+   ],
+   [
+    "Highest response ratio next|HRRN",
+    5
+   ],
+   [
+    "Reverse-delete algorithm|Reverse delete",
+    5
+   ],
+   [
+    "Welsh-Powell algorithm|Welsh-Powell",
+    4
+   ],
+   [
+    "DSatur|Degree of saturation|Brelaz heuristic",
+    4
+   ],
+   [
+    "Maximal matching|Greedy matching",
+    4
+   ],
+   [
+    "Greedy independent set|Min-degree greedy independent set",
+    4
+   ],
+   [
+    "Jarvis march|Gift wrapping|Gift-wrapping algorithm",
+    4
+   ],
+   [
+    "First-fit bin packing|First fit|FFD",
+    3
+   ],
+   [
+    "Best-fit bin packing|Best fit",
+    3
+   ],
+   [
+    "Shannon-Fano coding|SF coding",
+    4
+   ],
+   [
+    "Job sequencing with deadlines|Job sequencing",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Name a divide-and-conquer algorithm",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Merge sort|Top-down merge sort|Mergesort",
+    1
+   ],
+   [
+    "Quicksort|Hoare's quicksort|Hoare partition sort",
+    1
+   ],
+   [
+    "Binary search|Binary chop|Half-interval search",
+    2
+   ],
+   [
+    "Karatsuba algorithm|Karatsuba|Karatsuba multiplication",
+    2
+   ],
+   [
+    "Strassen's algorithm|Strassen|Strassen matrix multiplication",
+    2
+   ],
+   [
+    "Closest pair of points|Closest pair",
+    2
+   ],
+   [
+    "Fast Fourier transform|FFT|Cooley-Tukey",
+    1
+   ],
+   [
+    "Number-theoretic transform|NTT",
+    3
+   ],
+   [
+    "Quickselect|Hoare's selection algorithm",
+    3
+   ],
+   [
+    "Median of medians|BFPRT|Blum-Floyd-Pratt-Rivest-Tarjan",
+    3
+   ],
+   [
+    "Tower of Hanoi|Hanoi|Towers of Hanoi",
+    2
+   ],
+   [
+    "Merge hull|Divide-and-conquer convex hull|Hull merge",
+    4
+   ],
+   [
+    "Counting inversions|Inversion count|Merge inversion count",
+    4
+   ],
+   [
+    "Toom-Cook multiplication|Toom-3|Toom",
+    4
+   ],
+   [
+    "Schonhage-Strassen algorithm|SSA|Schonhage-Strassen multiplication",
+    4
+   ],
+   [
+    "Bitonic sort|Batcher's bitonic sort|Bitonic merge sort",
+    4
+   ],
+   [
+    "Odd-even merge sort|Batcher's odd-even merge",
+    5
+   ],
+   [
+    "Recursive matrix multiplication|Block matrix multiplication",
+    4
+   ],
+   [
+    "Exponentiation by squaring|Binary exponentiation|Repeated squaring",
+    2
+   ],
+   [
+    "Quickhull|Quickhull convex hull",
+    3
+   ],
+   [
+    "Ternary search|Ternary search algorithm",
+    4
+   ],
+   [
+    "Meet-in-the-middle|MITM",
+    3
+   ],
+   [
+    "Fast Walsh-Hadamard transform|FWHT|Hadamard transform",
+    5
+   ],
+   [
+    "Divide-and-conquer maximum subarray|Max subarray D&C",
+    4
+   ],
+   [
+    "Euclidean minimum spanning tree (divide and conquer)|Euclidean MST D&C",
+    5
+   ]
+  ]
+ }
+]

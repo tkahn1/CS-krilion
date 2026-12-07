@@ -1,0 +1,3800 @@
+[
+ {
+  "q": "Name a non-cryptographic hash function",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "CRC32|cyclic redundancy check",
+    1
+   ],
+   [
+    "MurmurHash|Murmur|MurmurHash3|Murmur3",
+    2
+   ],
+   [
+    "xxHash|XXH64|XXH32|XXH3",
+    2
+   ],
+   [
+    "FNV-1a|FNV|Fowler-Noll-Vo",
+    2
+   ],
+   [
+    "FNV-1",
+    4
+   ],
+   [
+    "Adler-32|Adler",
+    3
+   ],
+   [
+    "Jenkins one-at-a-time hash|one-at-a-time|OAAT|Bob Jenkins hash",
+    3
+   ],
+   [
+    "Jenkins lookup3|lookup3|hashlittle",
+    5
+   ],
+   [
+    "SipHash|SipHash-2-4|SipHash-1-3",
+    3
+   ],
+   [
+    "djb2|Bernstein hash|Dan Bernstein hash",
+    3
+   ],
+   [
+    "sdbm|SDBM hash",
+    4
+   ],
+   [
+    "Fletcher checksum|Fletcher|Fletcher-16|Fletcher-32",
+    4
+   ],
+   [
+    "CRC-16",
+    4
+   ],
+   [
+    "CRC-64",
+    5
+   ],
+   [
+    "Internet checksum|ones' complement checksum|IP checksum",
+    4
+   ],
+   [
+    "Rabin fingerprint|Rabin hash|Rabin fingerprinting",
+    4
+   ],
+   [
+    "Rabin-Karp hash|rolling hash Rabin-Karp",
+    3
+   ],
+   [
+    "polynomial rolling hash|rolling hash|polynomial hash",
+    3
+   ],
+   [
+    "Zobrist hashing|Zobrist hash|Zobrist",
+    4
+   ],
+   [
+    "Pearson hashing|Pearson hash",
+    5
+   ],
+   [
+    "CityHash|CityHash64",
+    3
+   ],
+   [
+    "FarmHash",
+    4
+   ],
+   [
+    "HighwayHash",
+    4
+   ],
+   [
+    "SpookyHash|Spooky",
+    4
+   ],
+   [
+    "MetroHash",
+    5
+   ],
+   [
+    "wyhash",
+    4
+   ],
+   [
+    "GxHash",
+    5
+   ],
+   [
+    "t1ha|t1ha hash",
+    5
+   ],
+   [
+    "Multiplicative hashing|Knuth multiplicative hash|Fibonacci hashing",
+    3
+   ],
+   [
+    "Universal hashing|universal hash family|Carter-Wegman hashing|Carter-Wegman",
+    4
+   ],
+   [
+    "Tabulation hashing|simple tabulation hashing|tabulation hash",
+    5
+   ],
+   [
+    "Division method|modular hashing|division hashing",
+    2
+   ],
+   [
+    "Toeplitz hash|Toeplitz hashing",
+    5
+   ],
+   [
+    "Java hashCode|String.hashCode|hashCode",
+    3
+   ],
+   [
+    "SimHash|Charikar hash",
+    4
+   ],
+   [
+    "MinHash|minwise hashing",
+    4
+   ],
+   [
+    "Lookup2|Jenkins lookup2",
+    5
+   ],
+   [
+    "Buzhash|cyclic polynomial hash",
+    4
+   ],
+   [
+    "CRC-8",
+    4
+   ],
+   [
+    "CRC-32C|Castagnoli CRC|iSCSI CRC",
+    4
+   ],
+   [
+    "Hsieh's SuperFastHash|SuperFastHash|Paul Hsieh hash|Hsieh hash",
+    4
+   ],
+   [
+    "ELF hash|PJW hash|PJW",
+    4
+   ],
+   [
+    "BKDR hash",
+    4
+   ],
+   [
+    "AP hash|Arash Partow hash",
+    5
+   ],
+   [
+    "RS hash|Robert Sedgwick hash",
+    5
+   ],
+   [
+    "JS hash|Justin Sobel hash",
+    5
+   ],
+   [
+    "DEK hash|Knuth's hash|Donald Knuth hash",
+    5
+   ],
+   [
+    "Rotating hash|rotating hash function",
+    5
+   ],
+   [
+    "FNV-0",
+    5
+   ],
+   [
+    "Ketama hash|ketama",
+    5
+   ],
+   [
+    "SplitMix64|SplitMix",
+    4
+   ],
+   [
+    "MurmurHash1|Murmur1",
+    5
+   ],
+   [
+    "Komihash",
+    5
+   ],
+   [
+    "mum-hash",
+    5
+   ],
+   [
+    "MeowHash",
+    5
+   ],
+   [
+    "Lookup8",
+    5
+   ],
+   [
+    "Mid-square method|middle square method|mid-square hash",
+    4
+   ],
+   [
+    "Multiply-shift hashing|multiply-shift|Dietzfelbinger multiply-shift",
+    4
+   ],
+   [
+    "FastHash",
+    5
+   ],
+   [
+    "Python hash|CPython string hash",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Name a block or stream cipher",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "AES|Rijndael|Advanced Encryption Standard",
+    1
+   ],
+   [
+    "DES|Data Encryption Standard",
+    1
+   ],
+   [
+    "3DES|Triple DES|TDEA",
+    2
+   ],
+   [
+    "Blowfish|Bruce Schneier Blowfish",
+    2
+   ],
+   [
+    "Twofish",
+    3
+   ],
+   [
+    "Serpent",
+    4
+   ],
+   [
+    "Camellia",
+    4
+   ],
+   [
+    "Threefish",
+    4
+   ],
+   [
+    "IDEA|International Data Encryption Algorithm",
+    3
+   ],
+   [
+    "RC5|Rivest Cipher 5",
+    4
+   ],
+   [
+    "RC6|Rivest Cipher 6",
+    4
+   ],
+   [
+    "RC2|Rivest Cipher 2|ARC2",
+    5
+   ],
+   [
+    "Skipjack",
+    4
+   ],
+   [
+    "CAST-128|CAST5|CAST",
+    4
+   ],
+   [
+    "CAST-256|CAST6",
+    5
+   ],
+   [
+    "SM4|SMS4",
+    4
+   ],
+   [
+    "ARIA",
+    4
+   ],
+   [
+    "SEED|SEED cipher",
+    5
+   ],
+   [
+    "Kuznyechik|Kuznechik|Grasshopper",
+    4
+   ],
+   [
+    "Magma|GOST 28147-89|GOST block cipher|GOST",
+    4
+   ],
+   [
+    "LOKI97|LOKI",
+    5
+   ],
+   [
+    "MARS",
+    5
+   ],
+   [
+    "Lucifer",
+    5
+   ],
+   [
+    "FEAL|FEAL-N",
+    5
+   ],
+   [
+    "Khufu",
+    5
+   ],
+   [
+    "Khafre",
+    5
+   ],
+   [
+    "Anubis",
+    5
+   ],
+   [
+    "Noekeon",
+    5
+   ],
+   [
+    "PRESENT|Present cipher",
+    4
+   ],
+   [
+    "SIMON|Simon cipher",
+    4
+   ],
+   [
+    "SPECK|Speck cipher",
+    4
+   ],
+   [
+    "Piccolo",
+    5
+   ],
+   [
+    "HIGHT|Hight cipher",
+    5
+   ],
+   [
+    "CLEFIA",
+    4
+   ],
+   [
+    "KASUMI",
+    4
+   ],
+   [
+    "MISTY1|MISTY",
+    5
+   ],
+   [
+    "XTEA|eXtended TEA",
+    4
+   ],
+   [
+    "TEA|Tiny Encryption Algorithm|Tiny Encryption",
+    3
+   ],
+   [
+    "Crypton",
+    5
+   ],
+   [
+    "SAFER|SAFER K-64",
+    5
+   ],
+   [
+    "SHACAL|SHACAL-2",
+    5
+   ],
+   [
+    "Square cipher|Square block cipher",
+    5
+   ],
+   [
+    "Ascon|Ascon-128",
+    4
+   ],
+   [
+    "ChaCha20|ChaCha|ChaCha stream cipher",
+    2
+   ],
+   [
+    "Salsa20|Salsa",
+    3
+   ],
+   [
+    "XSalsa20|XSalsa",
+    4
+   ],
+   [
+    "RC4|ARC4|Rivest Cipher 4|Arcfour",
+    2
+   ],
+   [
+    "Trivium",
+    4
+   ],
+   [
+    "Rabbit",
+    5
+   ],
+   [
+    "Grain|Grain cipher",
+    5
+   ],
+   [
+    "A5/1",
+    4
+   ],
+   [
+    "A5/2",
+    5
+   ],
+   [
+    "SEAL|SEAL stream cipher",
+    5
+   ],
+   [
+    "Panama stream cipher|Panama",
+    5
+   ],
+   [
+    "SNOW 3G|SNOW",
+    4
+   ],
+   [
+    "SNOW 2.0|SNOW2",
+    5
+   ],
+   [
+    "ZUC|ZUC-128|Zu Chongzhi cipher|ZUC-256",
+    4
+   ],
+   [
+    "MICKEY|MICKEY cipher",
+    5
+   ],
+   [
+    "Sosemanuk",
+    5
+   ],
+   [
+    "HC-128|HC-256",
+    5
+   ],
+   [
+    "Helix",
+    5
+   ],
+   [
+    "E0 cipher|Bluetooth E0",
+    5
+   ],
+   [
+    "Phelix",
+    5
+   ],
+   [
+    "Pike stream cipher|Pike",
+    5
+   ],
+   [
+    "Edon80",
+    5
+   ],
+   [
+    "Hermes stream cipher|Hermes8",
+    5
+   ],
+   [
+    "Lizard",
+    5
+   ],
+   [
+    "Achterbahn",
+    5
+   ],
+   [
+    "Enocoro|Enocoro-128v2",
+    5
+   ],
+   [
+    "DESX",
+    5
+   ],
+   [
+    "Khazad",
+    5
+   ],
+   [
+    "Kalyna|Kalyna block cipher",
+    5
+   ],
+   [
+    "Hasty Pudding cipher|Hasty Pudding",
+    5
+   ],
+   [
+    "MAGENTA",
+    5
+   ],
+   [
+    "Madryga",
+    5
+   ],
+   [
+    "NewDES",
+    5
+   ],
+   [
+    "REDOC|REDOC II",
+    5
+   ],
+   [
+    "MERCY|Mercy cipher",
+    5
+   ],
+   [
+    "COBRA|Cobra cipher",
+    5
+   ],
+   [
+    "Nimbus block cipher|Nimbus",
+    5
+   ],
+   [
+    "Hierocrypt",
+    5
+   ],
+   [
+    "LOKI89",
+    5
+   ],
+   [
+    "LOKI91",
+    5
+   ],
+   [
+    "Q block cipher|Q cipher",
+    5
+   ],
+   [
+    "LEA block cipher|LEA",
+    5
+   ],
+   [
+    "Lilliput",
+    5
+   ],
+   [
+    "Midori",
+    5
+   ],
+   [
+    "QARMA",
+    5
+   ],
+   [
+    "GIFT block cipher|GIFT",
+    5
+   ],
+   [
+    "Rectangle cipher|RECTANGLE",
+    5
+   ],
+   [
+    "Mantis cipher|MANTIS",
+    5
+   ],
+   [
+    "SPARX",
+    5
+   ],
+   [
+    "Simeck",
+    5
+   ],
+   [
+    "TWINE|Twine cipher",
+    5
+   ],
+   [
+    "KLEIN cipher|KLEIN",
+    5
+   ],
+   [
+    "LED block cipher|LED cipher",
+    5
+   ],
+   [
+    "PRINCE|Prince cipher",
+    5
+   ],
+   [
+    "Hummingbird-2|Hummingbird",
+    5
+   ],
+   [
+    "KTANTAN",
+    5
+   ],
+   [
+    "KATAN",
+    5
+   ],
+   [
+    "Iceberg cipher|ICEBERG",
+    5
+   ],
+   [
+    "SC2000",
+    5
+   ],
+   [
+    "Akelarre",
+    5
+   ],
+   [
+    "BaseKing",
+    5
+   ],
+   [
+    "Jambu",
+    5
+   ],
+   [
+    "Crypto-1",
+    5
+   ],
+   [
+    "Scream stream cipher|Scream",
+    5
+   ],
+   [
+    "F-FCSR",
+    5
+   ],
+   [
+    "Fruit stream cipher|Fruit",
+    5
+   ],
+   [
+    "Plantlet",
+    5
+   ],
+   [
+    "Dragon stream cipher|Dragon",
+    5
+   ],
+   [
+    "Quavium",
+    5
+   ],
+   [
+    "Sprout cipher|Sprout",
+    5
+   ],
+   [
+    "Mosquito stream cipher|Mosquito",
+    5
+   ],
+   [
+    "Pomaranch",
+    5
+   ],
+   [
+    "Kreyvium",
+    5
+   ],
+   [
+    "ChaCha12",
+    5
+   ],
+   [
+    "Salsa20/12",
+    5
+   ],
+   [
+    "Salsa20/8",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a classical cipher",
+  "hint": "Caesar, Vigenère, Enigma...",
+  "person": false,
+  "a": [
+   [
+    "Caesar cipher|Caesar|Caesar shift|shift cipher|Caesar's cipher",
+    1
+   ],
+   [
+    "ROT13",
+    1
+   ],
+   [
+    "ROT47",
+    4
+   ],
+   [
+    "Vigenere cipher|Vigenere|Vigenere square",
+    1
+   ],
+   [
+    "Enigma machine|Enigma|Enigma cipher",
+    1
+   ],
+   [
+    "Atbash cipher|Atbash",
+    2
+   ],
+   [
+    "Affine cipher|Affine",
+    3
+   ],
+   [
+    "Playfair cipher|Playfair",
+    2
+   ],
+   [
+    "Hill cipher|Hill",
+    3
+   ],
+   [
+    "Monoalphabetic substitution|simple substitution cipher|substitution cipher",
+    2
+   ],
+   [
+    "Polyalphabetic cipher|polyalphabetic substitution|polyalphabetic",
+    3
+   ],
+   [
+    "Autokey cipher|Autokey|autokey Vigenere",
+    4
+   ],
+   [
+    "Beaufort cipher|Beaufort",
+    4
+   ],
+   [
+    "Porta cipher|Porta",
+    5
+   ],
+   [
+    "Gronsfeld cipher|Gronsfeld",
+    5
+   ],
+   [
+    "Trithemius cipher|Tabula recta|Trithemius tableau",
+    4
+   ],
+   [
+    "Alberti cipher|Alberti disk|Alberti",
+    4
+   ],
+   [
+    "Bifid cipher|Bifid",
+    4
+   ],
+   [
+    "Trifid cipher|Trifid",
+    5
+   ],
+   [
+    "ADFGVX cipher|ADFGVX",
+    4
+   ],
+   [
+    "ADFGX cipher|ADFGX",
+    5
+   ],
+   [
+    "Four-square cipher|four square",
+    4
+   ],
+   [
+    "Two-square cipher",
+    5
+   ],
+   [
+    "Columnar transposition cipher|columnar transposition|columnar cipher",
+    3
+   ],
+   [
+    "Rail fence cipher|rail fence|zigzag cipher",
+    3
+   ],
+   [
+    "Scytale|scytale cipher",
+    2
+   ],
+   [
+    "Transposition cipher|transposition|route transposition cipher",
+    2
+   ],
+   [
+    "Pigpen cipher|Pigpen|Freemason cipher|Masonic cipher",
+    3
+   ],
+   [
+    "Homophonic cipher|homophonic substitution|homophonic",
+    4
+   ],
+   [
+    "Nomenclator|nomenclator cipher",
+    4
+   ],
+   [
+    "Running key cipher|running key",
+    4
+   ],
+   [
+    "Vernam cipher|Vernam|one-time pad|OTP",
+    2
+   ],
+   [
+    "Beale ciphers|Beale cipher",
+    5
+   ],
+   [
+    "Hebern machine|Hebern rotor machine|Hebern",
+    4
+   ],
+   [
+    "Jefferson disk|Jefferson cylinder",
+    4
+   ],
+   [
+    "Cipher disk|cipher wheel|cipher disc",
+    3
+   ],
+   [
+    "Lorenz cipher|Lorenz SZ40|Lorenz machine|Tunny",
+    4
+   ],
+   [
+    "Hagelin M-209|M-209|Hagelin cipher machine",
+    5
+   ],
+   [
+    "Purple cipher|Purple machine|Angooki Taipu B",
+    5
+   ],
+   [
+    "Typex|Typex machine",
+    5
+   ],
+   [
+    "Fialka|Fialka machine",
+    5
+   ],
+   [
+    "SIGABA|ECM Mark II",
+    4
+   ],
+   [
+    "Keyword cipher|keyword substitution cipher",
+    4
+   ],
+   [
+    "Mixed alphabet cipher|mixed alphabet",
+    5
+   ],
+   [
+    "XOR cipher|simple XOR cipher|XOR",
+    3
+   ],
+   [
+    "Polybius square|Polybius cipher|Polybius",
+    3
+   ],
+   [
+    "Straddling checkerboard|straddle checkerboard",
+    4
+   ],
+   [
+    "VIC cipher",
+    5
+   ],
+   [
+    "Baconian cipher|Bacon cipher|Bacon's cipher",
+    4
+   ],
+   [
+    "Bazeries cipher|Bazeries",
+    5
+   ],
+   [
+    "Gromark cipher|Gromark",
+    5
+   ],
+   [
+    "Nihilist cipher|Nihilist",
+    5
+   ],
+   [
+    "Solitaire cipher|Pontifex|Solitaire",
+    5
+   ],
+   [
+    "Chaocipher",
+    5
+   ],
+   [
+    "Bellaso cipher|Bellaso",
+    5
+   ],
+   [
+    "Kryha machine|Kryha",
+    5
+   ],
+   [
+    "Cadenus",
+    5
+   ],
+   [
+    "Myszkowski transposition|Myszkowski",
+    5
+   ],
+   [
+    "Pollux cipher|Pollux",
+    5
+   ],
+   [
+    "Ottendorf cipher|Ottendorf",
+    5
+   ],
+   [
+    "Tap code|tap cipher",
+    4
+   ],
+   [
+    "Fractionated Morse cipher|fractionated Morse|Morse fractionation",
+    5
+   ],
+   [
+    "Grille cipher|Cardan grille|Cardan grille cipher",
+    4
+   ],
+   [
+    "Turning grille cipher|turning grille",
+    5
+   ],
+   [
+    "Ave Maria cipher|Ave Maria",
+    5
+   ],
+   [
+    "Shuffled alphabet|shuffled alphabet cipher",
+    5
+   ],
+   [
+    "Ubchi cipher|Ubchi",
+    5
+   ],
+   [
+    "Keyed Caesar cipher|keyed Caesar",
+    5
+   ],
+   [
+    "Dorabella cipher|Dorabella",
+    5
+   ],
+   [
+    "Zodiac 340 cipher|Zodiac Z340|Z340",
+    5
+   ],
+   [
+    "Dancing Men cipher|Dancing Men",
+    5
+   ],
+   [
+    "Gold-Bug cipher|Gold-Bug",
+    5
+   ],
+   [
+    "ROT5",
+    5
+   ],
+   [
+    "ROT18",
+    5
+   ],
+   [
+    "M-94 cipher|M-94",
+    5
+   ],
+   [
+    "M-138 cipher|M-138",
+    5
+   ],
+   [
+    "Wheatstone cryptograph|Wheatstone cipher|Wheatstone",
+    4
+   ],
+   [
+    "Progressive key cipher|progressive key",
+    5
+   ],
+   [
+    "Quagmire cipher|Quagmire I|Quagmire II|Quagmire III|Quagmire",
+    5
+   ],
+   [
+    "Ciphertext autokey|ciphertext autokey cipher",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a special kind of matrix",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Identity matrix|identity|unit matrix|I_n",
+    1
+   ],
+   [
+    "Zero matrix|null matrix|zero",
+    1
+   ],
+   [
+    "Diagonal matrix|diagonal",
+    1
+   ],
+   [
+    "Symmetric matrix|symmetric",
+    1
+   ],
+   [
+    "Skew-symmetric matrix|antisymmetric matrix|antisymmetric",
+    2
+   ],
+   [
+    "Triangular matrix|triangular",
+    2
+   ],
+   [
+    "Upper triangular matrix|upper triangular",
+    2
+   ],
+   [
+    "Lower triangular matrix|lower triangular",
+    2
+   ],
+   [
+    "Orthogonal matrix|orthogonal",
+    2
+   ],
+   [
+    "Unitary matrix|unitary",
+    2
+   ],
+   [
+    "Hermitian matrix|Hermitian|self-adjoint matrix",
+    2
+   ],
+   [
+    "Skew-Hermitian matrix",
+    4
+   ],
+   [
+    "Normal matrix|normal",
+    3
+   ],
+   [
+    "Idempotent matrix|idempotent|projection matrix",
+    3
+   ],
+   [
+    "Nilpotent matrix|nilpotent",
+    3
+   ],
+   [
+    "Involutory matrix|involutory|involution matrix",
+    4
+   ],
+   [
+    "Sparse matrix|sparse",
+    2
+   ],
+   [
+    "Dense matrix|dense",
+    4
+   ],
+   [
+    "Band matrix|banded matrix|banded",
+    3
+   ],
+   [
+    "Tridiagonal matrix|tridiagonal",
+    3
+   ],
+   [
+    "Bidiagonal matrix|bidiagonal",
+    4
+   ],
+   [
+    "Hessenberg matrix|upper Hessenberg matrix|Hessenberg",
+    4
+   ],
+   [
+    "Toeplitz matrix|Toeplitz",
+    3
+   ],
+   [
+    "Hankel matrix|Hankel",
+    4
+   ],
+   [
+    "Circulant matrix|circulant",
+    4
+   ],
+   [
+    "Vandermonde matrix|Vandermonde",
+    3
+   ],
+   [
+    "Hilbert matrix|Hilbert",
+    3
+   ],
+   [
+    "Cauchy matrix|Cauchy",
+    4
+   ],
+   [
+    "Companion matrix|companion",
+    4
+   ],
+   [
+    "Permutation matrix|permutation",
+    2
+   ],
+   [
+    "Stochastic matrix|row-stochastic matrix|stochastic",
+    3
+   ],
+   [
+    "Doubly stochastic matrix|doubly stochastic",
+    4
+   ],
+   [
+    "Markov matrix|transition matrix|Markov transition matrix",
+    3
+   ],
+   [
+    "Adjacency matrix|adjacency",
+    2
+   ],
+   [
+    "Incidence matrix|incidence",
+    3
+   ],
+   [
+    "Laplacian matrix|graph Laplacian|Kirchhoff matrix|Laplacian",
+    3
+   ],
+   [
+    "Distance matrix|distance",
+    4
+   ],
+   [
+    "Hadamard matrix|Hadamard",
+    3
+   ],
+   [
+    "Jacobian matrix|Jacobian",
+    2
+   ],
+   [
+    "Hessian matrix|Hessian",
+    2
+   ],
+   [
+    "Gram matrix|Gramian|Gram",
+    4
+   ],
+   [
+    "Covariance matrix|covariance",
+    2
+   ],
+   [
+    "Correlation matrix|correlation",
+    3
+   ],
+   [
+    "Positive definite matrix|positive-definite|PD matrix",
+    3
+   ],
+   [
+    "Positive semidefinite matrix|PSD matrix",
+    3
+   ],
+   [
+    "Negative definite matrix|negative-definite",
+    4
+   ],
+   [
+    "Invertible matrix|nonsingular matrix|regular matrix",
+    3
+   ],
+   [
+    "Singular matrix|singular",
+    3
+   ],
+   [
+    "Defective matrix|defective",
+    5
+   ],
+   [
+    "Diagonalizable matrix|diagonalizable",
+    4
+   ],
+   [
+    "Jordan matrix|Jordan block|Jordan normal form|Jordan",
+    4
+   ],
+   [
+    "Rotation matrix|rotation",
+    2
+   ],
+   [
+    "Reflection matrix|Householder matrix|Householder reflector|Householder",
+    3
+   ],
+   [
+    "Givens rotation matrix|Givens rotation|Givens",
+    4
+   ],
+   [
+    "Elementary matrix|elementary",
+    4
+   ],
+   [
+    "Sylvester matrix|Sylvester",
+    5
+   ],
+   [
+    "Pascal matrix|Pascal",
+    5
+   ],
+   [
+    "Fourier matrix|DFT matrix|discrete Fourier transform matrix",
+    3
+   ],
+   [
+    "Walsh matrix|Walsh-Hadamard matrix|Walsh",
+    4
+   ],
+   [
+    "Block matrix|block diagonal matrix|block-diagonal",
+    3
+   ],
+   [
+    "Random matrix|random",
+    4
+   ],
+   [
+    "Wishart matrix|Wishart",
+    5
+   ],
+   [
+    "Wigner matrix|Wigner",
+    5
+   ],
+   [
+    "Sign matrix",
+    5
+   ],
+   [
+    "Totally positive matrix|totally positive",
+    5
+   ],
+   [
+    "M-matrix",
+    5
+   ],
+   [
+    "Z-matrix",
+    5
+   ],
+   [
+    "Positive matrix|positive",
+    4
+   ],
+   [
+    "Nonnegative matrix|nonnegative",
+    4
+   ],
+   [
+    "Irreducible matrix|irreducible",
+    5
+   ],
+   [
+    "Primitive matrix|primitive",
+    5
+   ],
+   [
+    "Boolean matrix|boolean",
+    4
+   ],
+   [
+    "Binary matrix|binary",
+    3
+   ],
+   [
+    "Generator matrix|generator",
+    3
+   ],
+   [
+    "Parity-check matrix|parity matrix",
+    3
+   ],
+   [
+    "Pauli matrices|Pauli matrix|Pauli",
+    3
+   ],
+   [
+    "Gell-Mann matrices|Gell-Mann",
+    5
+   ],
+   [
+    "Shift matrix|shift",
+    4
+   ],
+   [
+    "Stieltjes matrix|Stieltjes",
+    5
+   ],
+   [
+    "Monomial matrix|monomial",
+    5
+   ],
+   [
+    "Generalized permutation matrix|signed permutation matrix",
+    5
+   ],
+   [
+    "Rotation matrix (SO(3))|SO(3)|rotation matrix 3D",
+    4
+   ],
+   [
+    "Quaternion matrix|quaternionic matrix",
+    5
+   ],
+   [
+    "Doubly nonnegative matrix|doubly non-negative",
+    5
+   ],
+   [
+    "Totally unimodular matrix|totally unimodular|TU matrix",
+    5
+   ],
+   [
+    "Sparse Hermitian matrix",
+    5
+   ],
+   [
+    "Partitioned matrix|partitioned",
+    5
+   ],
+   [
+    "Totally nonnegative matrix|totally nonnegative",
+    5
+   ],
+   [
+    "Krylov matrix|Krylov",
+    5
+   ],
+   [
+    "Bezout matrix",
+    5
+   ],
+   [
+    "Frobenius companion matrix|Frobenius matrix|Frobenius",
+    5
+   ],
+   [
+    "Jacobi matrix|Jacobi",
+    4
+   ],
+   [
+    "Lehmer matrix",
+    5
+   ],
+   [
+    "Kac-Murdock-Szegő matrix|Kac-Murdock-Szegő",
+    5
+   ],
+   [
+    "Redheffer matrix|Redheffer",
+    5
+   ],
+   [
+    "Frank matrix|Frank",
+    5
+   ],
+   [
+    "Moler matrix|Moler",
+    5
+   ],
+   [
+    "Kahan matrix|Kahan",
+    5
+   ],
+   [
+    "Wilkinson matrix|Wilkinson",
+    5
+   ],
+   [
+    "Rosser matrix|Rosser",
+    5
+   ],
+   [
+    "Paley matrix|Paley",
+    5
+   ],
+   [
+    "Conference matrix",
+    4
+   ],
+   [
+    "Lower Hessenberg matrix|lower Hessenberg",
+    5
+   ],
+   [
+    "Quasi-triangular matrix|quasi-triangular",
+    5
+   ],
+   [
+    "Quasi-diagonal matrix|quasi-diagonal",
+    5
+   ],
+   [
+    "Orthonormal matrix|orthonormal",
+    4
+   ],
+   [
+    "Bistochastic matrix|bistochastic",
+    4
+   ],
+   [
+    "Rate matrix|Q-matrix|generator of a Markov chain",
+    5
+   ],
+   [
+    "Fundamental matrix|fundamental",
+    5
+   ],
+   [
+    "State transition matrix",
+    4
+   ],
+   [
+    "Anti-identity matrix|counter-identity matrix|reversal matrix|exchange matrix",
+    4
+   ],
+   [
+    "Anti-diagonal matrix|anti-diagonal",
+    4
+   ],
+   [
+    "Stiefel matrix|Stiefel",
+    5
+   ],
+   [
+    "Symplectic matrix|symplectic",
+    4
+   ],
+   [
+    "Hamiltonian matrix|Hamiltonian",
+    4
+   ],
+   [
+    "Unipotent matrix|unipotent",
+    4
+   ],
+   [
+    "Centrosymmetric matrix|centrosymmetric",
+    5
+   ],
+   [
+    "Persymmetric matrix|persymmetric",
+    5
+   ],
+   [
+    "Bisymmetric matrix|bisymmetric",
+    5
+   ],
+   [
+    "Hermitian positive definite matrix|HPD matrix|Hermitian positive-definite",
+    4
+   ],
+   [
+    "Diagonally dominant matrix|diagonally dominant|strictly diagonally dominant matrix",
+    3
+   ],
+   [
+    "Metzler matrix|Metzler",
+    5
+   ],
+   [
+    "Essentially nonnegative matrix|essentially nonnegative",
+    5
+   ],
+   [
+    "Sign-pattern matrix",
+    5
+   ],
+   [
+    "Rank-one matrix|outer product matrix",
+    4
+   ],
+   [
+    "Low-rank matrix",
+    3
+   ],
+   [
+    "Rank-deficient matrix",
+    4
+   ],
+   [
+    "Full-rank matrix",
+    4
+   ],
+   [
+    "Tall matrix|tall",
+    5
+   ],
+   [
+    "Wide matrix|wide",
+    5
+   ],
+   [
+    "Augmented matrix|augmented",
+    4
+   ],
+   [
+    "Coefficient matrix|coefficient",
+    4
+   ],
+   [
+    "Mass matrix|mass",
+    4
+   ],
+   [
+    "Stiffness matrix|stiffness",
+    4
+   ],
+   [
+    "Transfer matrix|transfer",
+    4
+   ],
+   [
+    "Scattering matrix|S-matrix",
+    4
+   ],
+   [
+    "Density matrix|density operator matrix",
+    3
+   ],
+   [
+    "Gamma matrices|Dirac matrices",
+    4
+   ],
+   [
+    "Wigner D-matrix",
+    5
+   ],
+   [
+    "Jones matrix|Jones calculus matrix",
+    5
+   ],
+   [
+    "Mueller matrix|Mueller",
+    5
+   ],
+   [
+    "Confusion matrix|contingency matrix",
+    2
+   ],
+   [
+    "Cost matrix",
+    4
+   ],
+   [
+    "Payoff matrix|payoff",
+    3
+   ],
+   [
+    "Transition probability matrix",
+    4
+   ],
+   [
+    "Similarity matrix|similarity",
+    4
+   ],
+   [
+    "Kernel matrix|Gram kernel matrix",
+    3
+   ],
+   [
+    "Design matrix|design",
+    3
+   ],
+   [
+    "Hat matrix|hat",
+    4
+   ],
+   [
+    "Scatter matrix|scatter",
+    4
+   ],
+   [
+    "Biadjacency matrix|biadjacency",
+    4
+   ],
+   [
+    "Degree matrix|degree",
+    3
+   ],
+   [
+    "Symmetric Toeplitz matrix|symmetric Toeplitz",
+    5
+   ],
+   [
+    "Sylvester-Hadamard matrix",
+    5
+   ],
+   [
+    "Zero-one matrix|0-1 matrix",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name an algebraic structure",
+  "hint": "Group, ring, monoid, lattice...",
+  "person": false,
+  "a": [
+   [
+    "Group",
+    1
+   ],
+   [
+    "Ring",
+    1
+   ],
+   [
+    "Field",
+    1
+   ],
+   [
+    "Vector space|linear space",
+    1
+   ],
+   [
+    "Monoid",
+    2
+   ],
+   [
+    "Semigroup",
+    2
+   ],
+   [
+    "Magma",
+    3
+   ],
+   [
+    "Lattice",
+    2
+   ],
+   [
+    "Boolean algebra|Boolean lattice",
+    2
+   ],
+   [
+    "Module",
+    2
+   ],
+   [
+    "Abelian group|commutative group|abelian",
+    2
+   ],
+   [
+    "Cyclic group|cyclic",
+    2
+   ],
+   [
+    "Symmetric group|S_n",
+    2
+   ],
+   [
+    "Alternating group|A_n",
+    3
+   ],
+   [
+    "Dihedral group|dihedral|D_n",
+    3
+   ],
+   [
+    "Quaternion group|Q8|dicyclic group",
+    4
+   ],
+   [
+    "Klein four-group|Klein group|V4|Vierergruppe",
+    3
+   ],
+   [
+    "Free group|free",
+    4
+   ],
+   [
+    "Galois field|finite field|GF(q)|GF(p^n)|Fp",
+    2
+   ],
+   [
+    "Integral domain|domain",
+    3
+   ],
+   [
+    "Principal ideal domain|PID",
+    3
+   ],
+   [
+    "Euclidean domain|Euclidean ring",
+    4
+   ],
+   [
+    "Unique factorization domain|UFD|factorial ring",
+    4
+   ],
+   [
+    "Division ring|skew field",
+    4
+   ],
+   [
+    "Quaternions|quaternion algebra|Hamilton quaternions",
+    3
+   ],
+   [
+    "Group ring|group algebra",
+    4
+   ],
+   [
+    "Lie algebra|Lie",
+    3
+   ],
+   [
+    "Lie group",
+    4
+   ],
+   [
+    "Algebra|associative algebra|algebra over a field",
+    2
+   ],
+   [
+    "Hopf algebra|Hopf",
+    5
+   ],
+   [
+    "Boolean ring",
+    4
+   ],
+   [
+    "Heyting algebra|Heyting",
+    5
+   ],
+   [
+    "Kleene algebra|Kleene",
+    5
+   ],
+   [
+    "Semiring|rig|half-ring",
+    3
+   ],
+   [
+    "Tropical semiring|max-plus semiring|min-plus semiring|tropical algebra",
+    4
+   ],
+   [
+    "Idempotent semiring",
+    5
+   ],
+   [
+    "Groupoid",
+    3
+   ],
+   [
+    "Loop|Moufang loop",
+    4
+   ],
+   [
+    "Poset|partially ordered set|partial order",
+    3
+   ],
+   [
+    "Total order|totally ordered set|linear order",
+    3
+   ],
+   [
+    "Well-ordered set|well order",
+    4
+   ],
+   [
+    "Semilattice|join-semilattice|meet-semilattice",
+    4
+   ],
+   [
+    "Complete lattice",
+    4
+   ],
+   [
+    "Distributive lattice",
+    4
+   ],
+   [
+    "Modular lattice",
+    5
+   ],
+   [
+    "Commutative ring|commutative ring with unity",
+    3
+   ],
+   [
+    "Noetherian ring|Noetherian",
+    4
+   ],
+   [
+    "Artinian ring|Artinian",
+    5
+   ],
+   [
+    "Local ring",
+    5
+   ],
+   [
+    "Polynomial ring|polynomial ring over a field",
+    4
+   ],
+   [
+    "Matrix ring|matrix algebra|matrix ring M_n(R)",
+    4
+   ],
+   [
+    "Coxeter group|Coxeter",
+    4
+   ],
+   [
+    "Braid group|Artin braid group",
+    4
+   ],
+   [
+    "Mapping class group",
+    5
+   ],
+   [
+    "Free abelian group|free abelian",
+    4
+   ],
+   [
+    "Torsion group|torsion abelian group",
+    5
+   ],
+   [
+    "Nilpotent group|nilpotent",
+    4
+   ],
+   [
+    "Solvable group|soluble group|solvable",
+    4
+   ],
+   [
+    "Simple group|simple",
+    3
+   ],
+   [
+    "Monster group|Monster",
+    4
+   ],
+   [
+    "Mathieu group|Mathieu",
+    5
+   ],
+   [
+    "Lorentz group|Lorentz",
+    4
+   ],
+   [
+    "Poincaré group|Poincare",
+    5
+   ],
+   [
+    "Galois group|Galois",
+    3
+   ],
+   [
+    "Automorphism group",
+    4
+   ],
+   [
+    "Permutation group",
+    3
+   ],
+   [
+    "General linear group|GL(n)",
+    3
+   ],
+   [
+    "Special linear group|SL(n)",
+    4
+   ],
+   [
+    "Orthogonal group|O(n)",
+    4
+   ],
+   [
+    "Unitary group|U(n)",
+    4
+   ],
+   [
+    "Special unitary group|SU(n)|SU(2)",
+    4
+   ],
+   [
+    "Symplectic group|Sp(n)",
+    4
+   ],
+   [
+    "Modular group|PSL(2,Z)|SL(2,Z)",
+    5
+   ],
+   [
+    "Heisenberg group|Heisenberg",
+    5
+   ],
+   [
+    "Pauli group",
+    5
+   ],
+   [
+    "Clifford group",
+    5
+   ],
+   [
+    "Clifford algebra|Clifford",
+    4
+   ],
+   [
+    "Exterior algebra|Grassmann algebra|Grassmann",
+    4
+   ],
+   [
+    "Tensor algebra",
+    4
+   ],
+   [
+    "Jordan algebra",
+    5
+   ],
+   [
+    "C*-algebra|C star algebra|Banach algebra",
+    5
+   ],
+   [
+    "Von Neumann algebra|W*-algebra|von Neumann",
+    4
+   ],
+   [
+    "Operator algebra",
+    5
+   ],
+   [
+    "Quantum group|Drinfeld-Jimbo quantum group",
+    5
+   ],
+   [
+    "Free monoid",
+    4
+   ],
+   [
+    "Commutative monoid",
+    4
+   ],
+   [
+    "Trace monoid|partially commutative monoid",
+    5
+   ],
+   [
+    "Syntactic monoid",
+    5
+   ],
+   [
+    "Transformation monoid|full transformation monoid",
+    5
+   ],
+   [
+    "Inverse semigroup",
+    5
+   ],
+   [
+    "Ordered field|real closed field",
+    5
+   ],
+   [
+    "Rational numbers|rationals|Q|field of rationals",
+    3
+   ],
+   [
+    "Real numbers|reals|R|real field",
+    3
+   ],
+   [
+    "Complex numbers|complex field|C",
+    3
+   ],
+   [
+    "Integers|ring of integers|Z",
+    2
+   ],
+   [
+    "Vertex operator algebra|vertex algebra",
+    5
+   ],
+   [
+    "Bialgebra",
+    5
+   ],
+   [
+    "Coalgebra",
+    5
+   ],
+   [
+    "Integers modulo n|Z/nZ|Z_n",
+    3
+   ],
+   [
+    "Quasigroup|latin square",
+    3
+   ],
+   [
+    "Unital magma|unital",
+    5
+   ],
+   [
+    "Band|band semigroup",
+    4
+   ],
+   [
+    "Rectangular band",
+    5
+   ],
+   [
+    "Null semigroup|zero semigroup",
+    5
+   ],
+   [
+    "Ring with unity|unital ring|ring with identity",
+    3
+   ],
+   [
+    "Rng|non-unital ring",
+    4
+   ],
+   [
+    "Ore extension|Ore ring|skew polynomial ring",
+    5
+   ],
+   [
+    "Gorenstein ring|Gorenstein",
+    5
+   ],
+   [
+    "Cohen-Macaulay ring|Cohen-Macaulay",
+    5
+   ],
+   [
+    "Von Neumann regular ring|regular ring",
+    5
+   ],
+   [
+    "Principal ideal ring|PIR",
+    4
+   ],
+   [
+    "Bezout domain",
+    5
+   ],
+   [
+    "Prufer domain",
+    5
+   ],
+   [
+    "Dedekind domain|Dedekind",
+    4
+   ],
+   [
+    "Valuation ring",
+    5
+   ],
+   [
+    "Henselian ring|Henselian",
+    5
+   ],
+   [
+    "Field extension|extension field",
+    4
+   ],
+   [
+    "Algebraic closure|algebraically closed field",
+    4
+   ],
+   [
+    "Splitting field|splitting field of a polynomial",
+    4
+   ],
+   [
+    "Function field|field of rational functions",
+    4
+   ],
+   [
+    "p-adic numbers|p-adic field|p-adics|Qp",
+    4
+   ],
+   [
+    "Local field",
+    5
+   ],
+   [
+    "Number field|algebraic number field",
+    4
+   ],
+   [
+    "Quadratic field|quadratic number field",
+    4
+   ],
+   [
+    "Cyclotomic field|cyclotomic field Q(zeta_n)",
+    5
+   ],
+   [
+    "Hilbert class field",
+    5
+   ],
+   [
+    "Fraction field|field of fractions|quotient field",
+    4
+   ],
+   [
+    "Ideal|ideals",
+    3
+   ],
+   [
+    "Quotient ring|factor ring",
+    3
+   ],
+   [
+    "Prime ideal",
+    4
+   ],
+   [
+    "Maximal ideal",
+    4
+   ],
+   [
+    "Radical ideal",
+    5
+   ],
+   [
+    "Formal power series ring|power series ring",
+    4
+   ],
+   [
+    "Laurent series field|Laurent series",
+    4
+   ],
+   [
+    "Group of units|unit group|units",
+    3
+   ],
+   [
+    "Ideal class group|class group",
+    4
+   ],
+   [
+    "Picard group",
+    5
+   ],
+   [
+    "Brauer group",
+    5
+   ],
+   [
+    "Cohomology group",
+    5
+   ],
+   [
+    "Homology group",
+    5
+   ],
+   [
+    "Fundamental group|pi_1|π1",
+    4
+   ],
+   [
+    "Homotopy group|higher homotopy group",
+    5
+   ],
+   [
+    "Lie superalgebra",
+    5
+   ],
+   [
+    "Kac-Moody algebra|Kac-Moody",
+    5
+   ],
+   [
+    "Affine Lie algebra",
+    5
+   ],
+   [
+    "Virasoro algebra|Virasoro",
+    5
+   ],
+   [
+    "Heisenberg Lie algebra",
+    5
+   ],
+   [
+    "Witt algebra",
+    5
+   ],
+   [
+    "Cartan subalgebra|Cartan algebra",
+    5
+   ],
+   [
+    "Universal enveloping algebra|enveloping algebra",
+    5
+   ],
+   [
+    "Weyl algebra|Weyl",
+    5
+   ],
+   [
+    "Octonions|octonion algebra|Cayley numbers",
+    3
+   ],
+   [
+    "Split-quaternions",
+    5
+   ],
+   [
+    "Dual numbers|dual number ring",
+    5
+   ],
+   [
+    "Hyperbolic numbers|split-complex numbers",
+    5
+   ],
+   [
+    "Gaussian rationals|Q(i)",
+    5
+   ],
+   [
+    "Eisenstein integers|Eisenstein",
+    5
+   ],
+   [
+    "Residuated lattice|residuated",
+    5
+   ],
+   [
+    "MV-algebra",
+    5
+   ],
+   [
+    "Orthomodular lattice|ortholattice|orthomodular",
+    5
+   ],
+   [
+    "Frame|locale",
+    5
+   ],
+   [
+    "Quantale",
+    5
+   ],
+   [
+    "Hilbert algebra",
+    5
+   ],
+   [
+    "BL-algebra",
+    5
+   ],
+   [
+    "G-set|group action",
+    4
+   ],
+   [
+    "Operad",
+    5
+   ],
+   [
+    "Symmetric function ring|ring of symmetric functions|Lambda ring",
+    5
+   ],
+   [
+    "Hecke algebra|Iwahori-Hecke algebra",
+    5
+   ],
+   [
+    "Temperley-Lieb algebra",
+    5
+   ],
+   [
+    "Brauer algebra",
+    5
+   ],
+   [
+    "Schur algebra",
+    5
+   ],
+   [
+    "Incidence algebra",
+    5
+   ],
+   [
+    "Path algebra",
+    5
+   ],
+   [
+    "Cluster algebra",
+    5
+   ],
+   [
+    "Lie ring",
+    5
+   ],
+   [
+    "Poisson algebra|Poisson",
+    5
+   ],
+   [
+    "Gerstenhaber algebra",
+    5
+   ],
+   [
+    "Frobenius algebra",
+    5
+   ],
+   [
+    "Azumaya algebra",
+    5
+   ],
+   [
+    "Central simple algebra|simple algebra",
+    5
+   ],
+   [
+    "Division algebra",
+    4
+   ],
+   [
+    "Hurwitz algebra",
+    5
+   ],
+   [
+    "Composition algebra",
+    5
+   ],
+   [
+    "Ring of polynomials over a ring|polynomial ring over a ring",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a number-theory concept used in CS",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Prime number|prime|primes",
+    1
+   ],
+   [
+    "Modular arithmetic|modulo|mod",
+    1
+   ],
+   [
+    "Greatest common divisor|GCD|greatest common factor|highest common factor|HCF",
+    1
+   ],
+   [
+    "Euclidean algorithm|Euclid's algorithm|Euclid",
+    1
+   ],
+   [
+    "Extended Euclidean algorithm|extended GCD|EEA|Bezout coefficients",
+    2
+   ],
+   [
+    "Sieve of Eratosthenes|Eratosthenes sieve|prime sieve|Eratosthenes",
+    2
+   ],
+   [
+    "Chinese remainder theorem|CRT",
+    2
+   ],
+   [
+    "Fermat's little theorem|Fermat's theorem",
+    3
+   ],
+   [
+    "Euler's theorem|Euler totient theorem",
+    3
+   ],
+   [
+    "Euler's totient function|totient|phi function|Euler phi",
+    3
+   ],
+   [
+    "Modular inverse|multiplicative inverse|inverse mod",
+    2
+   ],
+   [
+    "Modular exponentiation|fast exponentiation|exponentiation by squaring|binary exponentiation|square and multiply",
+    2
+   ],
+   [
+    "Primality test|primality testing|prime test",
+    2
+   ],
+   [
+    "Miller-Rabin test|Miller-Rabin|Rabin-Miller test",
+    2
+   ],
+   [
+    "Solovay-Strassen test|Solovay Strassen primality test",
+    4
+   ],
+   [
+    "AKS primality test|AKS|Agrawal-Kayal-Saxena",
+    3
+   ],
+   [
+    "Prime factorization|integer factorization|factorization",
+    2
+   ],
+   [
+    "Pollard's rho|Pollard rho|rho algorithm",
+    3
+   ],
+   [
+    "Pollard's p-1|Pollard p-1|p-1 method",
+    4
+   ],
+   [
+    "Quadratic sieve|QS",
+    4
+   ],
+   [
+    "General number field sieve|number field sieve|NFS|GNFS",
+    3
+   ],
+   [
+    "Elliptic curve factorization|ECM|Lenstra elliptic curve factorization",
+    4
+   ],
+   [
+    "Shor's algorithm|Shor",
+    2
+   ],
+   [
+    "Trial division",
+    2
+   ],
+   [
+    "Coprime|relatively prime",
+    2
+   ],
+   [
+    "Modulus",
+    3
+   ],
+   [
+    "Discrete logarithm|DLP|discrete log",
+    2
+   ],
+   [
+    "Index calculus|index calculus method",
+    5
+   ],
+   [
+    "Baby-step giant-step|BSGS|Shanks' algorithm",
+    4
+   ],
+   [
+    "Pohlig-Hellman|Pohlig Hellman algorithm",
+    5
+   ],
+   [
+    "Pollard's kangaroo|kangaroo algorithm",
+    5
+   ],
+   [
+    "RSA|Rivest Shamir Adleman|RSA cryptosystem",
+    1
+   ],
+   [
+    "Euler's criterion|Euler criterion",
+    4
+   ],
+   [
+    "Legendre symbol|Legendre",
+    3
+   ],
+   [
+    "Jacobi symbol|Jacobi",
+    4
+   ],
+   [
+    "Quadratic residue|quadratic residues|QR|quadratic reciprocity",
+    4
+   ],
+   [
+    "Primitive root|primitive roots|primitive root of unity",
+    3
+   ],
+   [
+    "Multiplicative order|order of an element|multiplicative order mod n",
+    4
+   ],
+   [
+    "Carmichael function|Carmichael lambda",
+    4
+   ],
+   [
+    "Carmichael number|Carmichael numbers|Carmichael",
+    4
+   ],
+   [
+    "Mersenne prime|Mersenne primes|Mersenne",
+    3
+   ],
+   [
+    "Fermat prime|Fermat primes|Fermat number",
+    4
+   ],
+   [
+    "Sophie Germain prime|Sophie Germain",
+    5
+   ],
+   [
+    "Safe prime|safe primes",
+    4
+   ],
+   [
+    "Twin primes|twin prime",
+    4
+   ],
+   [
+    "Prime number theorem|PNT",
+    4
+   ],
+   [
+    "Pseudoprime|Fermat pseudoprime|pseudoprimes",
+    4
+   ],
+   [
+    "Strong pseudoprime|strong probable prime|SPSP",
+    5
+   ],
+   [
+    "Probable prime",
+    5
+   ],
+   [
+    "Diophantine equation|Diophantine",
+    3
+   ],
+   [
+    "Pell's equation|Pell equation|Pell",
+    5
+   ],
+   [
+    "Bezout's identity|Bezout identity|Bezout",
+    3
+   ],
+   [
+    "Lucas-Lehmer test|Lucas-Lehmer",
+    4
+   ],
+   [
+    "Lucas primality test|Lucas probable prime|Lucas test",
+    5
+   ],
+   [
+    "Wilson's theorem|Wilson theorem",
+    5
+   ],
+   [
+    "Tonelli-Shanks algorithm|Tonelli-Shanks|Tonelli",
+    4
+   ],
+   [
+    "Cipolla's algorithm|Cipolla",
+    5
+   ],
+   [
+    "Gaussian integers|Gaussian integer|Gaussian",
+    4
+   ],
+   [
+    "LLL algorithm|LLL|Lenstra-Lenstra-Lovasz|lattice basis reduction",
+    3
+   ],
+   [
+    "Continued fractions|continued fraction",
+    3
+   ],
+   [
+    "Stern-Brocot tree|Stern Brocot",
+    5
+   ],
+   [
+    "Farey sequence|Farey",
+    5
+   ],
+   [
+    "Mobius function|Mobius",
+    4
+   ],
+   [
+    "Mobius inversion",
+    4
+   ],
+   [
+    "Divisor function|sigma function|sum of divisors",
+    5
+   ],
+   [
+    "Perfect number|perfect numbers",
+    4
+   ],
+   [
+    "Amicable numbers|amicable",
+    5
+   ],
+   [
+    "Abundant number|abundant",
+    5
+   ],
+   [
+    "Fibonacci number|Fibonacci|Fibonacci numbers",
+    2
+   ],
+   [
+    "Lucas number|Lucas numbers",
+    5
+   ],
+   [
+    "Catalan number|Catalan numbers|Catalan",
+    3
+   ],
+   [
+    "LCM|least common multiple",
+    2
+   ],
+   [
+    "Montgomery multiplication|Montgomery reduction|Montgomery form|Montgomery",
+    4
+   ],
+   [
+    "Barrett reduction|Barrett",
+    4
+   ],
+   [
+    "Binary GCD|Stein's algorithm|binary Euclidean algorithm",
+    4
+   ],
+   [
+    "Lehmer's GCD|Lehmer GCD",
+    5
+   ],
+   [
+    "Garner's algorithm|Garner algorithm|Garner's formula",
+    5
+   ],
+   [
+    "Hensel lifting|Hensel's lemma|Hensel",
+    5
+   ],
+   [
+    "Wheel factorization",
+    5
+   ],
+   [
+    "Sieve of Atkin|Atkin sieve",
+    4
+   ],
+   [
+    "Segmented sieve|segmented sieve of Eratosthenes",
+    4
+   ],
+   [
+    "Prime counting function|pi(x)",
+    5
+   ],
+   [
+    "Smooth number|smooth numbers|B-smooth",
+    4
+   ],
+   [
+    "Linear congruential generator|LCG|linear congruential",
+    3
+   ],
+   [
+    "Blum Blum Shub|BBS",
+    5
+   ],
+   [
+    "Rabin cryptosystem",
+    5
+   ],
+   [
+    "Elgamal",
+    3
+   ],
+   [
+    "Ramanujan prime|Ramanujan primes",
+    5
+   ],
+   [
+    "Lehmer's totient problem|Lehmer totient",
+    5
+   ],
+   [
+    "Sum of two squares|Fermat's two-square theorem|two squares theorem",
+    4
+   ],
+   [
+    "Lagrange's four-square theorem|four squares theorem|Lagrange four squares",
+    4
+   ],
+   [
+    "Fermat's last theorem|FLT",
+    2
+   ],
+   [
+    "Goldbach conjecture|Goldbach's conjecture|Goldbach",
+    2
+   ],
+   [
+    "Riemann hypothesis|Riemann zeta function",
+    3
+   ],
+   [
+    "Dirichlet's theorem|Dirichlet theorem|Dirichlet's theorem on arithmetic progressions",
+    4
+   ],
+   [
+    "Dirichlet convolution|Dirichlet product",
+    5
+   ],
+   [
+    "Prime gap|prime gaps",
+    4
+   ],
+   [
+    "Bertrand's postulate|Bertrand postulate|Chebyshev's theorem",
+    5
+   ],
+   [
+    "Mertens function|Mertens' theorems|Mertens",
+    5
+   ],
+   [
+    "Hardy-Littlewood conjecture",
+    5
+   ],
+   [
+    "Brocard's problem|Brocard",
+    5
+   ],
+   [
+    "Collatz conjecture|Collatz problem|3n+1 problem|hailstone sequence",
+    2
+   ],
+   [
+    "Perfect power|perfect powers",
+    4
+   ],
+   [
+    "Square-free number|square-free integer|square-free",
+    4
+   ],
+   [
+    "Powerful number|powerful numbers",
+    5
+   ],
+   [
+    "Triangular number|triangular numbers",
+    4
+   ],
+   [
+    "Pentagonal number|pentagonal numbers",
+    5
+   ],
+   [
+    "Polygonal number|figurate number",
+    5
+   ],
+   [
+    "Palindromic number|palindrome numbers",
+    4
+   ],
+   [
+    "Armstrong number|narcissistic number",
+    4
+   ],
+   [
+    "Kaprekar number|Kaprekar",
+    5
+   ],
+   [
+    "Happy number|happy numbers",
+    4
+   ],
+   [
+    "Harshad number|Niven number|Harshad",
+    4
+   ],
+   [
+    "Lychrel number|Lychrel",
+    5
+   ],
+   [
+    "Ulam number|Ulam",
+    5
+   ],
+   [
+    "Deficient number|deficient",
+    5
+   ],
+   [
+    "Highly composite number|highly composite",
+    5
+   ],
+   [
+    "Smith number|Smith numbers",
+    5
+   ],
+   [
+    "Practical number|practical numbers",
+    5
+   ],
+   [
+    "Pythagorean triple|Pythagorean triples",
+    3
+   ],
+   [
+    "Wieferich prime|Wieferich primes",
+    5
+   ],
+   [
+    "Wilson prime|Wilson primes",
+    5
+   ],
+   [
+    "Wall-Sun-Sun prime",
+    5
+   ],
+   [
+    "Proth prime|Proth number|Pierpont prime",
+    5
+   ],
+   [
+    "Cullen number|Woodall number",
+    5
+   ],
+   [
+    "Repunit|repunits",
+    5
+   ],
+   [
+    "Prime k-tuple|prime tuples|prime k-tuples",
+    5
+   ],
+   [
+    "Ulam spiral",
+    5
+   ],
+   [
+    "Sieve of Sundaram|Sundaram sieve",
+    5
+   ],
+   [
+    "Baillie-PSW test|BPSW|Baillie-Pomerance-Selfridge-Wagstaff test",
+    4
+   ],
+   [
+    "Fermat primality test|Fermat test",
+    3
+   ],
+   [
+    "Lehmer's primality test|Pocklington test|Pocklington primality test",
+    5
+   ],
+   [
+    "Proth's theorem|Proth test",
+    5
+   ],
+   [
+    "ECPP|elliptic curve primality proving|Atkin-Morain",
+    4
+   ],
+   [
+    "Integer partitions|partition number|partitions of n|partition function",
+    4
+   ],
+   [
+    "Bernoulli numbers|Bernoulli",
+    4
+   ],
+   [
+    "Euler numbers|Euler number",
+    5
+   ],
+   [
+    "Harmonic number|harmonic numbers",
+    5
+   ],
+   [
+    "Pisano period|Pisano",
+    5
+   ],
+   [
+    "Zeckendorf representation|Zeckendorf",
+    5
+   ],
+   [
+    "Divisor|divisors|divisibility",
+    2
+   ],
+   [
+    "Divisibility rule|divisibility test",
+    3
+   ],
+   [
+    "Euclid's lemma|Euclid lemma|Euclid's first theorem",
+    4
+   ],
+   [
+    "Fundamental theorem of arithmetic|unique prime factorization|FTA",
+    3
+   ],
+   [
+    "Digit sum|digital root|digital sum",
+    4
+   ],
+   [
+    "Congruence|congruences|congruence relation",
+    3
+   ],
+   [
+    "Quadratic congruence|quadratic congruences",
+    4
+   ],
+   [
+    "Linear congruence|linear congruential equation",
+    4
+   ],
+   [
+    "Fermat's factorization method|Fermat factorization",
+    4
+   ],
+   [
+    "Euler's factorization method|Euler factorization",
+    5
+   ],
+   [
+    "Williams p+1 method",
+    5
+   ],
+   [
+    "SQUFOF|square forms factorization|Shanks SQUFOF",
+    5
+   ],
+   [
+    "Dixon's factorization|Dixon's method",
+    5
+   ],
+   [
+    "Special number field sieve|SNFS",
+    5
+   ],
+   [
+    "Multiple polynomial quadratic sieve|MPQS",
+    5
+   ],
+   [
+    "Continued fraction factorization|CFRAC",
+    5
+   ],
+   [
+    "Binary representation|binary expansion|bit representation",
+    3
+   ],
+   [
+    "Base conversion|radix conversion",
+    3
+   ],
+   [
+    "Integer square root|isqrt",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Name a classic coding interview problem",
+  "hint": "",
+  "g": 1,
+  "person": false,
+  "a": [
+   [
+    "Two Sum|2Sum",
+    1
+   ],
+   [
+    "Three Sum|3Sum",
+    1
+   ],
+   [
+    "Four Sum|4Sum",
+    2
+   ],
+   [
+    "Reverse a linked list|reverse linked list|linked list reversal",
+    1
+   ],
+   [
+    "Detect cycle in linked list|linked list cycle|cycle detection|Floyd's cycle detection|tortoise and hare",
+    2
+   ],
+   [
+    "Merge two sorted lists|merge sorted lists|merge two sorted linked lists",
+    1
+   ],
+   [
+    "Valid parentheses|balanced parentheses|parentheses matching|valid brackets",
+    1
+   ],
+   [
+    "Longest substring without repeating characters|longest unique substring",
+    1
+   ],
+   [
+    "Longest palindromic substring|palindrome substring|longest palindrome substring",
+    1
+   ],
+   [
+    "Palindrome check|valid palindrome|is palindrome",
+    1
+   ],
+   [
+    "Reverse a string|string reversal",
+    1
+   ],
+   [
+    "FizzBuzz",
+    1
+   ],
+   [
+    "Fibonacci sequence|nth Fibonacci|Fibonacci number",
+    1
+   ],
+   [
+    "Factorial",
+    1
+   ],
+   [
+    "Binary search|binary search algorithm",
+    1
+   ],
+   [
+    "Merge sort",
+    1
+   ],
+   [
+    "Quicksort|Hoare partition",
+    1
+   ],
+   [
+    "Heap sort",
+    2
+   ],
+   [
+    "Bubble sort|bubble",
+    1
+   ],
+   [
+    "Insertion sort|insertion",
+    1
+   ],
+   [
+    "Selection sort|selection",
+    1
+   ],
+   [
+    "Counting sort",
+    2
+   ],
+   [
+    "Radix sort|radix",
+    3
+   ],
+   [
+    "Bucket sort|bucket",
+    3
+   ],
+   [
+    "Kth largest element|Kth largest",
+    1
+   ],
+   [
+    "Top k frequent elements|top K frequent|k most frequent elements",
+    2
+   ],
+   [
+    "Valid anagram|anagram check|anagrams",
+    1
+   ],
+   [
+    "Group anagrams|grouping anagrams",
+    2
+   ],
+   [
+    "Container with most water|max area|maximum water container",
+    2
+   ],
+   [
+    "Trapping rain water|rain water trapping",
+    1
+   ],
+   [
+    "Best time to buy and sell stock|stock buy sell|max profit stock",
+    1
+   ],
+   [
+    "Maximum subarray|max subarray|Kadane's algorithm|Kadane|maximum subarray sum",
+    1
+   ],
+   [
+    "Climbing stairs|stair climbing|climbing stairs problem",
+    1
+   ],
+   [
+    "House robber|rob houses",
+    2
+   ],
+   [
+    "Coin change|coin change problem",
+    1
+   ],
+   [
+    "0/1 knapsack|knapsack problem|knapsack",
+    1
+   ],
+   [
+    "Longest common subsequence|LCS|longest common subsequence problem",
+    1
+   ],
+   [
+    "Longest increasing subsequence|LIS|longest increasing subsequence problem",
+    2
+   ],
+   [
+    "Edit distance|Levenshtein distance|Levenshtein",
+    1
+   ],
+   [
+    "Word break|word break problem",
+    2
+   ],
+   [
+    "Number of islands|count islands|island counting",
+    1
+   ],
+   [
+    "Clone graph|graph cloning",
+    3
+   ],
+   [
+    "Course schedule|course schedule problem",
+    2
+   ],
+   [
+    "Topological sort|topological ordering|topsort",
+    2
+   ],
+   [
+    "Breadth-first search|BFS",
+    1
+   ],
+   [
+    "Depth-first search|DFS",
+    1
+   ],
+   [
+    "Dijkstra's algorithm|Dijkstra|shortest path Dijkstra",
+    1
+   ],
+   [
+    "Bellman-Ford",
+    2
+   ],
+   [
+    "Floyd-Warshall",
+    3
+   ],
+   [
+    "Kruskal's algorithm|Kruskal|MST Kruskal",
+    2
+   ],
+   [
+    "Prim's algorithm|Prim|MST Prim",
+    2
+   ],
+   [
+    "Minimum spanning tree|MST",
+    2
+   ],
+   [
+    "Union-find|disjoint set|disjoint set union|DSU",
+    2
+   ],
+   [
+    "Lowest common ancestor|LCA|lowest common ancestor problem",
+    2
+   ],
+   [
+    "Validate binary search tree|valid BST|validate BST",
+    2
+   ],
+   [
+    "Invert binary tree|invert a binary tree|mirror binary tree",
+    1
+   ],
+   [
+    "Binary tree level order traversal|level order traversal|BFS on tree",
+    2
+   ],
+   [
+    "Binary tree inorder traversal|inorder traversal",
+    2
+   ],
+   [
+    "Serialize and deserialize binary tree|serialize binary tree",
+    2
+   ],
+   [
+    "Diameter of binary tree|tree diameter",
+    3
+   ],
+   [
+    "Balanced binary tree|height balanced tree",
+    3
+   ],
+   [
+    "Maximum depth of binary tree|maximum depth|tree height",
+    2
+   ],
+   [
+    "Path sum|binary tree path sum",
+    2
+   ],
+   [
+    "Sum of root to leaf numbers",
+    4
+   ],
+   [
+    "Kth smallest element in BST|kth smallest in BST",
+    3
+   ],
+   [
+    "Insert into BST|BST insert",
+    3
+   ],
+   [
+    "Delete node from BST|BST delete",
+    3
+   ],
+   [
+    "Merge intervals|interval merging",
+    1
+   ],
+   [
+    "Insert interval",
+    2
+   ],
+   [
+    "Non-overlapping intervals",
+    3
+   ],
+   [
+    "Meeting rooms II|meeting rooms|minimum meeting rooms|meeting room scheduling",
+    2
+   ],
+   [
+    "Rotate array|array rotation",
+    2
+   ],
+   [
+    "Rotate image|rotate matrix|rotate 2D matrix",
+    2
+   ],
+   [
+    "Spiral matrix|spiral order|spiral traversal",
+    2
+   ],
+   [
+    "Set matrix zeroes|set matrix zeros",
+    3
+   ],
+   [
+    "Search in rotated sorted array|rotated sorted array search",
+    2
+   ],
+   [
+    "Find minimum in rotated sorted array",
+    3
+   ],
+   [
+    "Median of two sorted arrays|median of two sorted arrays problem",
+    2
+   ],
+   [
+    "Search a 2D matrix|2D matrix search",
+    3
+   ],
+   [
+    "Find peak element|peak element",
+    3
+   ],
+   [
+    "First missing positive|missing positive",
+    3
+   ],
+   [
+    "Single number|single non-duplicate",
+    2
+   ],
+   [
+    "Majority element|Boyer-Moore majority vote|majority vote",
+    2
+   ],
+   [
+    "Missing number|find missing number",
+    2
+   ],
+   [
+    "Contains duplicate|duplicate detection|find duplicate",
+    1
+   ],
+   [
+    "Find the duplicate number|duplicate number",
+    3
+   ],
+   [
+    "Move zeroes|move zeros to end",
+    2
+   ],
+   [
+    "Sort colors|Dutch national flag|Dutch national flag problem",
+    2
+   ],
+   [
+    "Product of array except self|product except self",
+    2
+   ],
+   [
+    "Subsets|power set|generate subsets",
+    2
+   ],
+   [
+    "Permutations|generate permutations",
+    1
+   ],
+   [
+    "Combinations|combination generation",
+    2
+   ],
+   [
+    "N-Queens|eight queens|8 queens",
+    1
+   ],
+   [
+    "Sudoku solver|solve sudoku",
+    2
+   ],
+   [
+    "Word search|word search in grid",
+    2
+   ],
+   [
+    "Letter combinations of a phone number|phone keypad letter combinations",
+    2
+   ],
+   [
+    "Generate parentheses|generate balanced parentheses",
+    2
+   ],
+   [
+    "Palindrome partitioning|palindrome partition",
+    3
+   ],
+   [
+    "Longest valid parentheses",
+    3
+   ],
+   [
+    "Implement stack using queues|stack using queues",
+    2
+   ],
+   [
+    "Implement queue using stacks|queue using stacks",
+    2
+   ],
+   [
+    "LRU cache|least recently used cache|LRU",
+    1
+   ],
+   [
+    "LFU cache|least frequently used cache",
+    3
+   ],
+   [
+    "Min stack|minimum stack",
+    2
+   ],
+   [
+    "Design a hit counter|hit counter",
+    3
+   ],
+   [
+    "Trie|implement trie|prefix tree",
+    2
+   ],
+   [
+    "Word ladder|word ladder problem",
+    2
+   ],
+   [
+    "Reverse integer|integer reversal",
+    2
+   ],
+   [
+    "Pow(x, n)|power function|implement pow",
+    2
+   ],
+   [
+    "Sqrt(x)|integer square root|sqrt without library",
+    2
+   ],
+   [
+    "String to integer|atoi|string to int",
+    2
+   ],
+   [
+    "Roman to integer|integer to roman|roman numerals|roman numeral conversion",
+    2
+   ],
+   [
+    "Excel column title|excel sheet column number",
+    3
+   ],
+   [
+    "Count and say",
+    3
+   ],
+   [
+    "Zigzag conversion",
+    3
+   ],
+   [
+    "Longest common prefix|common prefix",
+    2
+   ],
+   [
+    "Valid number",
+    3
+   ],
+   [
+    "Multiply strings|string multiplication",
+    2
+   ],
+   [
+    "Add binary|binary addition",
+    2
+   ],
+   [
+    "Add two numbers|add two numbers linked list",
+    2
+   ],
+   [
+    "Remove nth node from end of list|remove nth from end",
+    2
+   ],
+   [
+    "Intersection of two linked lists|linked list intersection",
+    2
+   ],
+   [
+    "Palindrome linked list|linked list palindrome",
+    2
+   ],
+   [
+    "Copy list with random pointer|clone linked list with random pointer",
+    2
+   ],
+   [
+    "Reorder list",
+    3
+   ],
+   [
+    "Sort list|sort a linked list",
+    2
+   ],
+   [
+    "Flatten binary tree to linked list",
+    4
+   ],
+   [
+    "Symmetric tree|check symmetric tree",
+    2
+   ],
+   [
+    "Same tree|identical trees",
+    3
+   ],
+   [
+    "Subtree of another tree",
+    3
+   ],
+   [
+    "Binary tree maximum path sum|maximum path sum",
+    3
+   ],
+   [
+    "Binary tree zigzag traversal",
+    4
+   ],
+   [
+    "Binary tree right side view|right side view",
+    3
+   ],
+   [
+    "Sliding window maximum|max sliding window",
+    2
+   ],
+   [
+    "Longest substring with k distinct characters",
+    3
+   ],
+   [
+    "Minimum window substring|min window substring",
+    2
+   ],
+   [
+    "Subarray sum equals k|subarray sum k",
+    2
+   ],
+   [
+    "Prefix sum|range sum query|range sum",
+    2
+   ],
+   [
+    "Gas station|gas station problem",
+    3
+   ],
+   [
+    "Jump game|jump game problem",
+    2
+   ],
+   [
+    "Jump game II|minimum jumps to reach end",
+    3
+   ],
+   [
+    "Partition equal subset sum|partition equal subset",
+    3
+   ],
+   [
+    "Unique paths|unique paths grid",
+    2
+   ],
+   [
+    "Minimum path sum|min path sum",
+    2
+   ],
+   [
+    "Maximal square|largest square of 1s",
+    3
+   ],
+   [
+    "Dungeon game",
+    5
+   ],
+   [
+    "Egg drop|egg dropping problem|super egg drop",
+    3
+   ],
+   [
+    "Matrix chain multiplication|matrix chain order",
+    3
+   ],
+   [
+    "Rod cutting|cutting rod",
+    3
+   ],
+   [
+    "Tower of Hanoi|towers of hanoi|Hanoi",
+    1
+   ],
+   [
+    "Josephus problem|Josephus",
+    3
+   ],
+   [
+    "Reverse words in a string|reverse words",
+    2
+   ],
+   [
+    "Valid sudoku|sudoku validation",
+    2
+   ],
+   [
+    "Game of life|Conway's game of life",
+    2
+   ],
+   [
+    "Kth permutation sequence|kth permutation",
+    4
+   ],
+   [
+    "Find all anagrams in a string",
+    3
+   ],
+   [
+    "Longest consecutive sequence|longest consecutive elements",
+    2
+   ],
+   [
+    "Sort characters by frequency",
+    3
+   ],
+   [
+    "Random pick with weight",
+    4
+   ],
+   [
+    "Shuffle an array|Fisher-Yates shuffle|Fisher Yates",
+    2
+   ],
+   [
+    "Linked list cycle II|find cycle start",
+    4
+   ],
+   [
+    "Counting bits|number of 1 bits|hamming weight",
+    2
+   ],
+   [
+    "Reverse bits",
+    3
+   ],
+   [
+    "Power of two|is power of two",
+    2
+   ],
+   [
+    "Sum of two integers without plus",
+    3
+   ],
+   [
+    "Gray code|gray code generation",
+    3
+   ],
+   [
+    "Integer to English words",
+    4
+   ],
+   [
+    "Water jug problem|die hard water jug",
+    3
+   ],
+   [
+    "Bulls and cows",
+    4
+   ],
+   [
+    "Max consecutive ones",
+    2
+   ],
+   [
+    "Find all duplicates in an array",
+    4
+   ],
+   [
+    "Longest increasing path in matrix",
+    4
+   ],
+   [
+    "Surrounded regions",
+    3
+   ],
+   [
+    "Pacific Atlantic water flow",
+    3
+   ],
+   [
+    "Redundant connection",
+    4
+   ],
+   [
+    "Accounts merge",
+    4
+   ],
+   [
+    "Alien dictionary",
+    3
+   ],
+   [
+    "Word break II",
+    3
+   ],
+   [
+    "Decode ways|decode ways problem",
+    2
+   ],
+   [
+    "Unique binary search trees|number of unique BSTs",
+    3
+   ]
+  ]
+ }
+]

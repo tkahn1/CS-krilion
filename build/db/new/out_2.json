@@ -1,0 +1,2517 @@
+[
+ {
+  "q": "Name a distributed computing problem or impossibility result",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Consensus|consensus problem|agreement problem",
+    1
+   ],
+   [
+    "Byzantine Generals Problem|Byzantine generals|Byzantine agreement|BGP|Lamport Shostak Pease",
+    2
+   ],
+   [
+    "Byzantine Fault Tolerance|BFT|Byzantine fault|byzantine tolerance",
+    2
+   ],
+   [
+    "FLP impossibility|FLP|FLP theorem|FLP result|Fischer-Lynch-Paterson",
+    3
+   ],
+   [
+    "CAP theorem|CAP|CAP principle|Brewer's conjecture",
+    1
+   ],
+   [
+    "PACELC theorem|PACELC",
+    4
+   ],
+   [
+    "Two Generals Problem|Two generals",
+    2
+   ],
+   [
+    "Coordinated attack problem|coordinated attack",
+    4
+   ],
+   [
+    "Dining philosophers problem|dining philosophers",
+    2
+   ],
+   [
+    "Leader election|election problem|leader election problem",
+    2
+   ],
+   [
+    "Ring leader election|ring election",
+    3
+   ],
+   [
+    "Mutual exclusion|mutex|mutex problem|critical section problem|critical section",
+    2
+   ],
+   [
+    "Distributed mutual exclusion|distributed mutex",
+    4
+   ],
+   [
+    "Atomic broadcast|total order broadcast|TOB|atomic multicast",
+    3
+   ],
+   [
+    "Reliable broadcast|reliable multicast|reliable delivery",
+    3
+   ],
+   [
+    "Causal broadcast|causal order broadcast",
+    4
+   ],
+   [
+    "FIFO broadcast|FIFO order broadcast|FIFO multicast",
+    4
+   ],
+   [
+    "Byzantine broadcast|Byzantine reliable broadcast|BRB",
+    4
+   ],
+   [
+    "Broadcast|broadcast problem",
+    2
+   ],
+   [
+    "Multicast|multicast problem",
+    2
+   ],
+   [
+    "Atomic commit|atomic commitment|atomic commitment problem|atomic commitment protocol",
+    3
+   ],
+   [
+    "Non-blocking atomic commitment|NBAC|non blocking atomic commit",
+    4
+   ],
+   [
+    "Two-phase commit|2PC|2-phase commit",
+    3
+   ],
+   [
+    "Three-phase commit|3PC|3-phase commit",
+    4
+   ],
+   [
+    "Distributed snapshot|global snapshot|Chandy-Lamport|Chandy Lamport snapshot|snapshot problem",
+    3
+   ],
+   [
+    "Atomic snapshot|atomic snapshots|snapshot object",
+    4
+   ],
+   [
+    "Distributed termination detection|termination detection|distributed termination",
+    4
+   ],
+   [
+    "Distributed deadlock detection|deadlock detection|distributed deadlock",
+    4
+   ],
+   [
+    "Clock synchronization|clock sync|time synchronization|distributed clock synchronization",
+    3
+   ],
+   [
+    "Clock skew|clock drift",
+    3
+   ],
+   [
+    "Interactive consistency|interactive consistency problem",
+    5
+   ],
+   [
+    "Approximate agreement|approximate consensus|epsilon agreement",
+    5
+   ],
+   [
+    "Set agreement|k-set agreement|set consensus",
+    5
+   ],
+   [
+    "Renaming|renaming problem|distributed renaming",
+    5
+   ],
+   [
+    "Wait-free consensus|wait-free agreement",
+    4
+   ],
+   [
+    "Randomized consensus|randomized agreement|Ben-Or problem|randomized Byzantine agreement",
+    4
+   ],
+   [
+    "Anonymous consensus|anonymous agreement",
+    5
+   ],
+   [
+    "Gossip|gossip protocol|gossip problem|rumor spreading|rumor mongering|epidemic dissemination|epidemic broadcast",
+    3
+   ],
+   [
+    "Failure detection|failure detector|failure detectors|failure detection problem",
+    3
+   ],
+   [
+    "Unreliable failure detectors|Chandra-Toueg failure detectors|eventually perfect failure detector",
+    4
+   ],
+   [
+    "Group membership|membership problem|membership protocol|cluster membership",
+    4
+   ],
+   [
+    "Replicated state machine|replicated state machines|state machine replication|SMR|RSM|replicated log",
+    3
+   ],
+   [
+    "Replication|data replication|replica consistency",
+    2
+   ],
+   [
+    "Sharding|data sharding|partitioning|horizontal partitioning",
+    2
+   ],
+   [
+    "Network partition|network partitions|partition problem|partitions",
+    2
+   ],
+   [
+    "Split brain",
+    3
+   ],
+   [
+    "Sybil attack|Sybil problem|Sybil",
+    3
+   ],
+   [
+    "Eclipse attack|eclipse problem",
+    5
+   ],
+   [
+    "Load balancing|load balancing problem|distributed load balancing",
+    2
+   ],
+   [
+    "Distributed hash table lookup|DHT lookup|lookup problem|DHT",
+    3
+   ],
+   [
+    "Distributed transactions|distributed transaction|distributed transaction processing",
+    2
+   ],
+   [
+    "Distributed concurrency control|distributed concurrency",
+    3
+   ],
+   [
+    "Distributed shared memory|DSM|shared memory emulation",
+    3
+   ],
+   [
+    "Cache coherence|cache coherency|coherence problem",
+    3
+   ],
+   [
+    "Distributed garbage collection|distributed GC|distributed garbage collector",
+    4
+   ],
+   [
+    "Thundering herd|thundering herd problem",
+    4
+   ],
+   [
+    "Fair exchange|fair exchange problem",
+    4
+   ],
+   [
+    "Minimum spanning tree|distributed MST|distributed minimum spanning tree|MST",
+    4
+   ],
+   [
+    "Distributed shortest paths|distributed shortest path|distributed Bellman-Ford problem",
+    4
+   ],
+   [
+    "Distributed breadth-first search|distributed BFS|BFS in distributed networks",
+    4
+   ],
+   [
+    "Distributed graph coloring|distributed coloring|graph coloring in distributed networks",
+    4
+   ],
+   [
+    "Distributed edge coloring|edge coloring in distributed networks",
+    4
+   ],
+   [
+    "Maximal independent set|distributed MIS|MIS|independent set in distributed networks",
+    4
+   ],
+   [
+    "Maximal matching|distributed maximal matching|matching in distributed networks",
+    5
+   ],
+   [
+    "Distributed vertex cover|vertex cover in distributed networks",
+    4
+   ],
+   [
+    "Distributed dominating set|minimum dominating set|distributed domination",
+    4
+   ],
+   [
+    "Distributed set cover|distributed set cover problem",
+    5
+   ],
+   [
+    "Distributed spanner|spanner construction|sparse spanner",
+    5
+   ],
+   [
+    "Network decomposition|distributed network decomposition",
+    5
+   ],
+   [
+    "Local symmetry breaking|symmetry breaking in distributed networks",
+    5
+   ],
+   [
+    "Distributed Lovasz local lemma|distributed LLL|Lovasz local lemma in distributed networks",
+    5
+   ],
+   [
+    "Distributed sorting|sorting in distributed networks|parallel sorting",
+    4
+   ],
+   [
+    "Distributed matrix multiplication|distributed matrix product",
+    4
+   ],
+   [
+    "Distributed triangle enumeration|triangle detection in distributed networks",
+    5
+   ],
+   [
+    "Distributed approximate counting|approximate counting in distributed networks",
+    5
+   ],
+   [
+    "Rendezvous|rendezvous problem|mobile agent rendezvous",
+    3
+   ],
+   [
+    "Gathering|gathering problem|robot gathering|point formation",
+    4
+   ],
+   [
+    "Scattering|scattering problem|robot scattering",
+    5
+   ],
+   [
+    "Pattern formation|geometric pattern formation|swarm pattern formation",
+    5
+   ],
+   [
+    "Naming problem|anonymous naming|naming in anonymous networks",
+    4
+   ],
+   [
+    "Byzantine agreement n greater than 3f bound|n > 3f bound|Byzantine agreement impossibility with one third faulty|n greater than 3f",
+    5
+   ],
+   [
+    "Consensus with f crash failures lower bound|f plus one round lower bound|f+1 round lower bound|f+1 rounds lower bound",
+    5
+   ],
+   [
+    "Herlihy consensus hierarchy|consensus hierarchy|consensus number|Herlihy hierarchy",
+    4
+   ],
+   [
+    "Santoro-Widmayer impossibility|Santoro Widmayer impossibility result|Santoro-Widmayer result",
+    5
+   ],
+   [
+    "Gilbert-Lynch impossibility|Gilbert Lynch|Gilbert-Lynch theorem",
+    4
+   ],
+   [
+    "Readers-writers problem|readers-writers",
+    3
+   ],
+   [
+    "Cigarette smokers problem|cigarette smokers|smokers problem",
+    5
+   ],
+   [
+    "Santa Claus problem|Santa Claus",
+    5
+   ],
+   [
+    "Sleeping barber problem|sleeping barber|barber problem",
+    4
+   ],
+   [
+    "Producer-consumer problem|bounded buffer problem|bounded buffer",
+    2
+   ],
+   [
+    "Byzantine clock synchronization|Byzantine clock sync",
+    5
+   ],
+   [
+    "Distributed selection|distributed median finding",
+    5
+   ],
+   [
+    "Dynamic graph problems|dynamic distributed graph problems",
+    5
+   ],
+   [
+    "Asynchronous Byzantine agreement|asynchronous consensus with Byzantine faults",
+    4
+   ],
+   [
+    "Distributed agreement|agreement",
+    2
+   ],
+   [
+    "Leader-based consensus|leader consensus",
+    4
+   ],
+   [
+    "Quorum systems|quorum|quorum consensus",
+    3
+   ],
+   [
+    "Byzantine quorum systems|Byzantine quorums",
+    4
+   ],
+   [
+    "Sequencing|distributed sequencing",
+    4
+   ],
+   [
+    "Causal consistency problem|causal consistency",
+    4
+   ],
+   [
+    "Linearizability|linearisability|linearizability problem",
+    3
+   ],
+   [
+    "Sequential consistency|sequential consistency problem",
+    3
+   ],
+   [
+    "Serializability|serializable isolation",
+    3
+   ],
+   [
+    "Eventual consistency|eventually consistent|eventual consistency problem",
+    2
+   ],
+   [
+    "Strong consistency|strong consistency problem",
+    2
+   ],
+   [
+    "Snapshot isolation|SI|snapshot isolation problem",
+    3
+   ],
+   [
+    "Distributed commit|distributed commit protocol",
+    3
+   ],
+   [
+    "Termination|distributed termination problem",
+    4
+   ],
+   [
+    "Scheduling in distributed systems|distributed scheduling|distributed task scheduling",
+    3
+   ],
+   [
+    "Task allocation|distributed task allocation|task assignment",
+    4
+   ],
+   [
+    "Bulk synchronous parallel|BSP model|BSP",
+    5
+   ],
+   [
+    "MapReduce",
+    2
+   ],
+   [
+    "Parallel prefix|prefix sums|scan problem",
+    5
+   ],
+   [
+    "Reduction|all-reduce|collective reduction",
+    3
+   ],
+   [
+    "Broadcast in hypercubes|hypercube broadcast",
+    5
+   ],
+   [
+    "All-to-all communication|all to all|all-to-all exchange",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a concept from algorithmic game theory",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Nash equilibrium|Nash|NE|Nash eq|Nash equilibria",
+    1
+   ],
+   [
+    "Prisoner's dilemma|PD",
+    1
+   ],
+   [
+    "Price of anarchy|PoA",
+    2
+   ],
+   [
+    "Price of stability|PoS",
+    3
+   ],
+   [
+    "Mechanism design|mechanism",
+    2
+   ],
+   [
+    "Vickrey-Clarke-Groves|VCG|VCG mechanism|Clarke-Groves|VCG auction",
+    3
+   ],
+   [
+    "Myerson's optimal auction|Myerson auction|Myerson optimal auction|optimal auction",
+    4
+   ],
+   [
+    "Revelation principle|revelation",
+    4
+   ],
+   [
+    "Incentive compatibility|IC|incentive compatible|truthfulness|truthful",
+    2
+   ],
+   [
+    "Dominant strategy incentive compatibility|DSIC|dominant strategy IC",
+    4
+   ],
+   [
+    "Bayesian incentive compatibility|BIC|Bayesian IC",
+    4
+   ],
+   [
+    "Individual rationality|IR|participation constraint|ex post individual rationality",
+    4
+   ],
+   [
+    "Second-price auction|Vickrey auction|Vickrey|second-price sealed-bid auction",
+    2
+   ],
+   [
+    "First-price auction|first-price sealed-bid auction|FPSB",
+    2
+   ],
+   [
+    "Generalized second-price auction|GSP|generalised second price|GSP auction",
+    3
+   ],
+   [
+    "Combinatorial auction|combinatorial auctions|CA",
+    3
+   ],
+   [
+    "Sponsored search auction|sponsored search|keyword auction",
+    3
+   ],
+   [
+    "English auction|ascending auction|open ascending auction",
+    2
+   ],
+   [
+    "Dutch auction|descending auction|descending-price auction",
+    2
+   ],
+   [
+    "Japanese auction|Japanese clock auction",
+    5
+   ],
+   [
+    "All-pay auction|all-pay contest",
+    4
+   ],
+   [
+    "Double auction|double-sided auction|continuous double auction|CDA",
+    3
+   ],
+   [
+    "Myerson-Satterthwaite theorem|Myerson Satterthwaite|Myerson-Satterthwaite impossibility",
+    4
+   ],
+   [
+    "Gibbard-Satterthwaite theorem|Gibbard Satterthwaite|GS theorem|Gibbard theorem",
+    4
+   ],
+   [
+    "Arrow's impossibility theorem|Arrow's theorem|Arrow theorem|Arrow impossibility|Arrow",
+    3
+   ],
+   [
+    "Fair division|fair allocation|fair division problem",
+    3
+   ],
+   [
+    "Envy-freeness|envy free|EF",
+    3
+   ],
+   [
+    "Proportionality|proportional fairness|proportionality in fair division",
+    4
+   ],
+   [
+    "Maximin share|max-min fair share|MMS|maximin share guarantee",
+    4
+   ],
+   [
+    "Max-min fairness|maximin fairness",
+    4
+   ],
+   [
+    "Competitive equilibrium|Walrasian equilibrium|Walras equilibrium|Walrasian equilibria",
+    3
+   ],
+   [
+    "Fisher market|Fisher market equilibrium|Fisher's market",
+    4
+   ],
+   [
+    "Nash bargaining solution|Nash bargaining|Nash bargaining problem",
+    4
+   ],
+   [
+    "Kalai-Smorodinsky bargaining solution|Kalai-Smorodinsky|KS bargaining",
+    5
+   ],
+   [
+    "Shapley value|Shapley|Shapley allocation",
+    3
+   ],
+   [
+    "Core|the core|core of a cooperative game|cooperative game core",
+    4
+   ],
+   [
+    "Nucleolus|the nucleolus",
+    5
+   ],
+   [
+    "Banzhaf index|Banzhaf value|Banzhaf power index",
+    5
+   ],
+   [
+    "Stackelberg equilibrium|Stackelberg game|Stackelberg competition|Stackelberg",
+    3
+   ],
+   [
+    "Correlated equilibrium|correlated equilibria|correlated eq",
+    4
+   ],
+   [
+    "Coarse correlated equilibrium|CCE|coarse correlated equilibria",
+    5
+   ],
+   [
+    "Evolutionarily stable strategy|ESS|evolutionary stable strategy",
+    4
+   ],
+   [
+    "Minimax theorem|von Neumann minimax theorem|minimax|von Neumann's minimax theorem",
+    2
+   ],
+   [
+    "Mixed strategy|mixed strategies|mixed Nash",
+    2
+   ],
+   [
+    "Pure strategy|pure strategies|pure strategy Nash",
+    3
+   ],
+   [
+    "Zero-sum game|constant-sum game",
+    2
+   ],
+   [
+    "Battle of the sexes|battle of sexes|bach or stravinsky",
+    3
+   ],
+   [
+    "Chicken|game of chicken|Hawk-dove|snowdrift game",
+    3
+   ],
+   [
+    "Stag hunt|stag hunt game",
+    3
+   ],
+   [
+    "Coordination game|coordination games",
+    3
+   ],
+   [
+    "Matching pennies|matching pennies game",
+    3
+   ],
+   [
+    "Public goods game|public goods|public goods problem",
+    3
+   ],
+   [
+    "Ultimatum game|ultimatum bargaining",
+    2
+   ],
+   [
+    "Dictator game|dictator",
+    3
+   ],
+   [
+    "Trust game|investment game",
+    4
+   ],
+   [
+    "Centipede game|centipede",
+    4
+   ],
+   [
+    "Bertrand competition|Bertrand game|Bertrand model|Bertrand",
+    3
+   ],
+   [
+    "Cournot competition|Cournot model|Cournot game|Cournot",
+    3
+   ],
+   [
+    "Hotelling model|Hotelling game|Hotelling's law|Hotelling",
+    4
+   ],
+   [
+    "Stable matching|stable marriage|stable marriage problem|stable matchings",
+    2
+   ],
+   [
+    "Gale-Shapley algorithm|Gale-Shapley|deferred acceptance|DA algorithm|Gale-Shapley deferred acceptance",
+    3
+   ],
+   [
+    "Top trading cycles|TTC|top trading cycle",
+    4
+   ],
+   [
+    "Serial dictatorship|serial dictatorship mechanism",
+    4
+   ],
+   [
+    "Random serial dictatorship|RSD|random serial dictatorship mechanism",
+    4
+   ],
+   [
+    "Two-sided matching|bipartite matching markets",
+    4
+   ],
+   [
+    "Matching markets|matching market",
+    3
+   ],
+   [
+    "Kidney exchange|kidney exchange problem|paired kidney exchange",
+    4
+   ],
+   [
+    "Strategyproofness|strategy proof|strategyproof mechanism",
+    3
+   ],
+   [
+    "Revenue equivalence theorem|revenue equivalence|revenue equivalence principle",
+    4
+   ],
+   [
+    "Myerson's lemma|Myerson lemma",
+    5
+   ],
+   [
+    "Ex post incentive compatibility|EPIC|ex post IC",
+    5
+   ],
+   [
+    "Random priority mechanism|random priority|RP mechanism",
+    4
+   ],
+   [
+    "Pareto efficiency|Pareto optimality|Pareto optimal|Pareto efficient|Pareto",
+    2
+   ],
+   [
+    "Social welfare|welfare maximization|social welfare maximization",
+    2
+   ],
+   [
+    "Utilitarian welfare|utilitarian social welfare",
+    4
+   ],
+   [
+    "Egalitarian welfare|egalitarian social welfare|egalitarian",
+    5
+   ],
+   [
+    "Nash social welfare|NSW|Nash welfare",
+    4
+   ],
+   [
+    "Price of fairness|fairness price",
+    5
+   ],
+   [
+    "PPAD|PPAD-completeness|PPAD complete|PPAD class",
+    4
+   ],
+   [
+    "Smooth games|smoothness framework|smoothness",
+    5
+   ],
+   [
+    "Bayesian persuasion|persuasion|information design",
+    3
+   ],
+   [
+    "Signaling game|signaling games|signalling game",
+    3
+   ],
+   [
+    "Cheap talk|cheap talk games|Crawford-Sobel cheap talk",
+    4
+   ],
+   [
+    "Mechanism design without money|money-free mechanism design",
+    4
+   ],
+   [
+    "Facility location games|facility location game|facility location",
+    3
+   ],
+   [
+    "Contest theory|Tullock contest|contest",
+    4
+   ],
+   [
+    "Budget-feasible mechanism|budget-feasible auction",
+    5
+   ],
+   [
+    "Cake cutting|cake cutting problem",
+    3
+   ],
+   [
+    "Consensus halving|consensus halving problem",
+    5
+   ],
+   [
+    "Hedonic games|hedonic game|hedonic coalition formation",
+    5
+   ],
+   [
+    "Coalition formation|coalition formation games",
+    4
+   ],
+   [
+    "Network formation game|network creation game|network creation games",
+    4
+   ],
+   [
+    "Voting|voting rule|social choice",
+    2
+   ],
+   [
+    "Condorcet winner|Condorcet method|Condorcet criterion|Condorcet",
+    3
+   ],
+   [
+    "Borda count|Borda rule|Borda",
+    3
+   ],
+   [
+    "Plurality voting|plurality rule|plurality",
+    2
+   ],
+   [
+    "Instant-runoff voting|IRV|ranked choice voting|RCV|alternative vote",
+    3
+   ],
+   [
+    "Approval voting|approval-based voting|approval",
+    3
+   ],
+   [
+    "Kemeny rule|Kemeny method|Kemeny-Young|Kemeny",
+    5
+   ],
+   [
+    "Schulze method|Schulze voting|Schulze",
+    5
+   ],
+   [
+    "Copeland method|Copeland",
+    5
+   ],
+   [
+    "Single transferable vote|STV|single transferable voting",
+    4
+   ],
+   [
+    "Dodgson's rule|Dodgson rule|Dodgson",
+    5
+   ],
+   [
+    "Maximal lottery|maximal lotteries",
+    5
+   ],
+   [
+    "Online learning in games|learning in games|no-regret learning in games",
+    4
+   ],
+   [
+    "Regret minimization|no-regret learning|no regret|regret",
+    3
+   ],
+   [
+    "Multiplicative weights update|multiplicative weights|MWU|Hedge algorithm|Hedge",
+    4
+   ],
+   [
+    "Fictitious play|fictitious play dynamics",
+    4
+   ],
+   [
+    "Best response dynamics|best response",
+    4
+   ],
+   [
+    "Congestion game|Rosenthal congestion game|congestion games",
+    4
+   ],
+   [
+    "Potential game|potential games",
+    4
+   ],
+   [
+    "Selfish routing|routing game|selfish routing game",
+    4
+   ],
+   [
+    "Wardrop equilibrium|Wardrop|user equilibrium|Wardrop principles",
+    5
+   ],
+   [
+    "Blotto game|Colonel Blotto|Colonel Blotto game|Blotto",
+    4
+   ],
+   [
+    "Repeated games|repeated game",
+    3
+   ],
+   [
+    "Folk theorem|folk theorems|folk theorem of repeated games",
+    4
+   ],
+   [
+    "Subgame perfect equilibrium|SPE|subgame perfection|subgame perfect",
+    3
+   ],
+   [
+    "Backward induction|backwards induction",
+    3
+   ],
+   [
+    "Perfect Bayesian equilibrium|PBE|perfect Bayesian",
+    4
+   ],
+   [
+    "Sequential equilibrium|sequential equilibria",
+    5
+   ],
+   [
+    "Trembling hand perfect equilibrium|trembling hand|trembling-hand perfect",
+    4
+   ],
+   [
+    "Iterated elimination of dominated strategies|iterated dominance|iterated elimination",
+    3
+   ],
+   [
+    "Dominant strategy|dominant strategy equilibrium|dominant strategies",
+    2
+   ],
+   [
+    "Minimax regret|minimax regret criterion",
+    5
+   ],
+   [
+    "Robust mechanism design|robust mechanism",
+    5
+   ],
+   [
+    "Collusion|cartel|collusion in games",
+    3
+   ],
+   [
+    "Learning dynamics|best response learning",
+    5
+   ],
+   [
+    "Price discrimination|first-degree price discrimination|third-degree price discrimination",
+    4
+   ],
+   [
+    "Dynamic pricing|dynamic price",
+    3
+   ],
+   [
+    "Posted price mechanism|posted prices|take-it-or-leave-it offer",
+    3
+   ],
+   [
+    "Prophet inequality|prophet inequalities",
+    4
+   ],
+   [
+    "Bulow-Klemperer theorem|Bulow Klemperer",
+    5
+   ],
+   [
+    "Group strategyproofness|group strategy proof",
+    5
+   ],
+   [
+    "Lottery mechanism|lottery",
+    5
+   ],
+   [
+    "Algorithmic mechanism design|AMD",
+    4
+   ],
+   [
+    "Bayes-Nash equilibrium|BNE|Bayesian Nash equilibrium",
+    4
+   ],
+   [
+    "Bayesian game|Bayesian games|incomplete information game",
+    3
+   ],
+   [
+    "Contract theory|principal-agent problem|principal agent|moral hazard",
+    3
+   ],
+   [
+    "Adverse selection|adverse selection problem",
+    3
+   ],
+   [
+    "Dynamic mechanism design|dynamic mechanisms",
+    5
+   ],
+   [
+    "Online mechanism design|online mechanisms",
+    5
+   ],
+   [
+    "Ad auction|online advertising auction|real-time bidding|RTB",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name an auction or mechanism",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Auction|auctions|auction mechanism",
+    1
+   ],
+   [
+    "English auction|ascending auction|open ascending auction|ascending-price auction|English",
+    1
+   ],
+   [
+    "Dutch auction|descending auction|descending-price auction|clock auction|Dutch",
+    2
+   ],
+   [
+    "First-price sealed-bid auction|first-price auction|FPSB|first price sealed bid",
+    2
+   ],
+   [
+    "Second-price sealed-bid auction|second-price auction|Vickrey auction|Vickrey|SPSB",
+    2
+   ],
+   [
+    "Vickrey-Clarke-Groves|VCG auction|VCG mechanism|VCG|Clarke mechanism|Groves mechanism",
+    3
+   ],
+   [
+    "Generalized second-price auction|GSP|generalised second price|GSP auction",
+    3
+   ],
+   [
+    "Generalized first-price auction|GFP|generalised first price",
+    4
+   ],
+   [
+    "Combinatorial auction|combinatorial auctions|combinatorial",
+    3
+   ],
+   [
+    "Simultaneous ascending auction|SAA|simultaneous ascending",
+    4
+   ],
+   [
+    "Simultaneous multiple-round auction|SMR auction",
+    5
+   ],
+   [
+    "Clock-proxy auction",
+    5
+   ],
+   [
+    "Ascending proxy auction",
+    5
+   ],
+   [
+    "Ausubel auction|Ausubel clock-proxy auction",
+    5
+   ],
+   [
+    "Sealed-bid auction|sealed-bid",
+    2
+   ],
+   [
+    "Open-outcry auction|open outcry",
+    3
+   ],
+   [
+    "Continuous double auction|CDA|double auction|double-sided auction",
+    3
+   ],
+   [
+    "Batch auction|frequent batch auction|call market",
+    3
+   ],
+   [
+    "All-pay auction|all-pay",
+    4
+   ],
+   [
+    "Japanese auction|Japanese clock auction",
+    5
+   ],
+   [
+    "Penny auction|penny auctions",
+    2
+   ],
+   [
+    "Reverse auction|procurement auction|buyer auction|reverse procurement auction",
+    2
+   ],
+   [
+    "Spectrum auction|FCC spectrum auction|spectrum license auction",
+    3
+   ],
+   [
+    "Multi-unit auction",
+    4
+   ],
+   [
+    "Uniform-price auction|uniform pricing auction",
+    4
+   ],
+   [
+    "Discriminatory auction|pay-as-bid auction|pay as bid",
+    4
+   ],
+   [
+    "Multi-round auction|multi-round",
+    4
+   ],
+   [
+    "Keyword auction|keyword advertising auction|sponsored search auction|sponsored search",
+    3
+   ],
+   [
+    "Ad auction|online ad auction|advertising auction",
+    3
+   ],
+   [
+    "Real-time bidding|RTB|programmatic auction",
+    4
+   ],
+   [
+    "Header bidding|header bidding auction",
+    4
+   ],
+   [
+    "Position auction|position auctions",
+    5
+   ],
+   [
+    "Unit-demand auction",
+    5
+   ],
+   [
+    "Walrasian auction|Walrasian price auction",
+    5
+   ],
+   [
+    "Myerson optimal auction|Myerson auction|optimal auction|Myerson's optimal auction|revenue-optimal auction",
+    4
+   ],
+   [
+    "Revenue-maximizing auction",
+    5
+   ],
+   [
+    "Anglo-Dutch auction|Dutch-English auction",
+    5
+   ],
+   [
+    "Candle auction|candle auction format",
+    5
+   ],
+   [
+    "Silent auction|silent-bid auction|silent bidding",
+    3
+   ],
+   [
+    "Forward auction|forward auctions",
+    3
+   ],
+   [
+    "Bundled auction|bundle auction|package auction",
+    4
+   ],
+   [
+    "Mechanism design|mechanism|mechanisms",
+    2
+   ],
+   [
+    "Revelation mechanism|direct mechanism|direct revelation mechanism",
+    4
+   ],
+   [
+    "Indirect mechanism|indirect mechanisms",
+    5
+   ],
+   [
+    "Incentive-compatible mechanism|IC mechanism|truthful mechanism|truthful",
+    4
+   ],
+   [
+    "Dominant strategy mechanism|DSIC mechanism",
+    4
+   ],
+   [
+    "Clarke pivot mechanism|Clarke pivot|pivot mechanism|Clarke tax",
+    4
+   ],
+   [
+    "Matching mechanism|matching mechanisms",
+    3
+   ],
+   [
+    "Deferred acceptance|Gale-Shapley|GS mechanism|Gale-Shapley mechanism",
+    3
+   ],
+   [
+    "Top trading cycles|TTC|top trading cycle|TTC mechanism",
+    4
+   ],
+   [
+    "Serial dictatorship|serial dictatorship mechanism",
+    4
+   ],
+   [
+    "Random serial dictatorship|RSD|random serial dictatorship mechanism",
+    4
+   ],
+   [
+    "Probabilistic serial|PS mechanism|probabilistic serial mechanism",
+    5
+   ],
+   [
+    "Boston mechanism|immediate acceptance|Boston school mechanism",
+    4
+   ],
+   [
+    "Random priority|random priority mechanism|RP mechanism",
+    4
+   ],
+   [
+    "Random dictatorship|random dictator|random dictatorship mechanism|random ballot",
+    4
+   ],
+   [
+    "Median voter mechanism|median mechanism|median voter",
+    4
+   ],
+   [
+    "Posted price mechanism|posted price|take-it-or-leave-it offer",
+    3
+   ],
+   [
+    "Bilateral trade mechanism|Myerson-Satterthwaite bilateral trade|bilateral trade",
+    4
+   ],
+   [
+    "McAfee mechanism|McAfee double auction|McAfee",
+    4
+   ],
+   [
+    "Trade reduction mechanism|trade reduction",
+    5
+   ],
+   [
+    "Moulin mechanism|Shapley cost-sharing|Shapley mechanism|cost-sharing mechanism",
+    5
+   ],
+   [
+    "Coordination mechanism|coordination mechanisms",
+    5
+   ],
+   [
+    "Proper scoring rule|scoring rule|strictly proper scoring rule|scoring rules",
+    4
+   ],
+   [
+    "Brier score|Brier scoring rule",
+    4
+   ],
+   [
+    "Logarithmic scoring rule|log scoring rule|log score|logarithmic score",
+    5
+   ],
+   [
+    "Peer prediction|peer prediction mechanism",
+    5
+   ],
+   [
+    "Information design|Bayesian persuasion|persuasion mechanism",
+    4
+   ],
+   [
+    "Sortition|sortition mechanism|citizens assembly",
+    4
+   ],
+   [
+    "Liquid democracy|delegative democracy|delegated voting",
+    4
+   ],
+   [
+    "Plurality voting|first-past-the-post|FPTP|plurality rule|plurality",
+    1
+   ],
+   [
+    "Ranked-choice voting|instant-runoff voting|IRV|RCV|alternative vote|AV|instant runoff",
+    2
+   ],
+   [
+    "Borda count|Borda rule|Borda voting|Borda",
+    2
+   ],
+   [
+    "Approval voting|approval ballot|approval",
+    3
+   ],
+   [
+    "Condorcet method|Condorcet voting|Condorcet",
+    3
+   ],
+   [
+    "Copeland method|Copeland",
+    4
+   ],
+   [
+    "Score voting|range voting|cardinal voting|STAR voting|STAR",
+    4
+   ],
+   [
+    "Quadratic voting|QV|quadratic voting mechanism",
+    4
+   ],
+   [
+    "Single transferable vote|STV|single transferable voting",
+    3
+   ],
+   [
+    "Majority judgment|majority judgement",
+    5
+   ],
+   [
+    "Kemeny-Young|Kemeny method|Kemeny rule|Kemeny",
+    5
+   ],
+   [
+    "Schulze method|Schulze voting|Schulze",
+    5
+   ],
+   [
+    "Dodgson's method|Dodgson rule|Dodgson",
+    5
+   ],
+   [
+    "Maximal lottery|maximal lotteries",
+    5
+   ],
+   [
+    "D'Hondt method|D'Hondt|D'Hondt rule",
+    5
+   ],
+   [
+    "Sainte-Lague method|Sainte-Laguë method|Webster method|Sainte Lague",
+    5
+   ],
+   [
+    "Hare quota|largest remainder method|Hare method",
+    5
+   ],
+   [
+    "Lottery|lotteries",
+    3
+   ],
+   [
+    "Reputation system|reputation mechanism",
+    4
+   ],
+   [
+    "Contract design|contract mechanism",
+    5
+   ],
+   [
+    "Auction theory|auction design",
+    3
+   ],
+   [
+    "Bid-shading auction|first-price bid shading",
+    5
+   ],
+   [
+    "Pay-your-bid auction|pay your bid",
+    4
+   ],
+   [
+    "Sequential auction|sequential auctions",
+    4
+   ],
+   [
+    "Multi-item auction|multi-item auctions|multiple item auction",
+    4
+   ],
+   [
+    "Multi-attribute auction",
+    5
+   ],
+   [
+    "Scoring auction|scoring auctions|multi-attribute scoring auction",
+    5
+   ],
+   [
+    "Fixed-price offer|fixed price sale|buy-it-now",
+    3
+   ],
+   [
+    "Common-value auction|winner's curse auction",
+    4
+   ],
+   [
+    "Private-value auction|independent private values auction|IPV auction",
+    4
+   ],
+   [
+    "Affiliated values auction|affiliated value auction",
+    5
+   ],
+   [
+    "Electricity market auction|day-ahead auction|power auction",
+    4
+   ],
+   [
+    "Treasury auction|treasury bill auction|Treasury bond auction|Treasury auctions",
+    3
+   ],
+   [
+    "Carbon auction|emissions allowance auction|cap-and-trade auction",
+    4
+   ],
+   [
+    "Radio spectrum auction|FCC auction",
+    3
+   ],
+   [
+    "Google ad auction|Google AdWords auction|AdWords auction",
+    4
+   ],
+   [
+    "Facebook ad auction|Facebook ads auction",
+    5
+   ],
+   [
+    "Yankee auction|Yankee-style auction|Yankee",
+    5
+   ],
+   [
+    "Bid-ask auction|double call auction|call auction",
+    4
+   ],
+   [
+    "Opening call auction|closing auction|stock exchange auction",
+    4
+   ],
+   [
+    "Dutch-style tender|tender offer|tender auction",
+    4
+   ],
+   [
+    "Tender|tendering|public tender",
+    3
+   ],
+   [
+    "Vickrey-Dutch auction|Vickrey Dutch",
+    5
+   ],
+   [
+    "Smart contract auction|on-chain auction",
+    5
+   ],
+   [
+    "Penny-bid auction|bid-to-play auction",
+    4
+   ],
+   [
+    "Ascending clock auction|clock auction format",
+    5
+   ],
+   [
+    "Combinatorial clock auction|CCA",
+    5
+   ],
+   [
+    "Package bidding|package bids",
+    4
+   ],
+   [
+    "Mechanism for resource allocation|resource allocation mechanism|allocation mechanism",
+    4
+   ],
+   [
+    "Mechanism for public goods|public goods mechanism",
+    4
+   ],
+   [
+    "Matching mechanism for schools|school choice mechanism|school choice",
+    3
+   ],
+   [
+    "Student-proposing deferred acceptance|student optimal stable matching|student proposing DA",
+    5
+   ],
+   [
+    "Hospital-proposing deferred acceptance|hospital optimal stable matching",
+    5
+   ],
+   [
+    "Efficiency-adjusted deferred acceptance|EADA",
+    5
+   ],
+   [
+    "Top-trading cycles and chains|TTCC",
+    5
+   ],
+   [
+    "Pricing mechanism|price mechanism",
+    3
+   ],
+   [
+    "Market-clearing mechanism",
+    4
+   ],
+   [
+    "Reserve price|reserve price mechanism",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Name a numerical linear algebra algorithm",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Gaussian elimination|Gauss elimination|row reduction|Gaussian",
+    1
+   ],
+   [
+    "LU decomposition|LU factorization|LU factorisation|LU",
+    1
+   ],
+   [
+    "Cholesky decomposition|Cholesky factorization|Cholesky factorisation|Cholesky",
+    1
+   ],
+   [
+    "QR decomposition|QR factorization|QR factorisation|QR",
+    1
+   ],
+   [
+    "Householder QR|Householder reflections|Householder transformations|Householder",
+    3
+   ],
+   [
+    "Gram-Schmidt process|Gram-Schmidt",
+    2
+   ],
+   [
+    "Classical Gram-Schmidt|CGS Gram-Schmidt",
+    5
+   ],
+   [
+    "Modified Gram-Schmidt|MGS",
+    4
+   ],
+   [
+    "Givens rotations|Givens QR|Givens transformations|Givens",
+    3
+   ],
+   [
+    "Singular value decomposition|SVD|singular values decomposition",
+    1
+   ],
+   [
+    "Eigendecomposition|eigenvalue decomposition|spectral decomposition",
+    2
+   ],
+   [
+    "Power iteration|power method|von Mises iteration|power",
+    2
+   ],
+   [
+    "Inverse iteration|inverse power method|inverse power iteration",
+    4
+   ],
+   [
+    "Rayleigh quotient iteration|RQI|Rayleigh iteration",
+    4
+   ],
+   [
+    "QR algorithm|QR iteration|QR method|QR eigenvalue algorithm",
+    3
+   ],
+   [
+    "Francis QR step|implicit QR|implicit QR algorithm|Francis double-shift QR|Francis QR",
+    4
+   ],
+   [
+    "Shifted QR algorithm|Wilkinson shift|shifted QR",
+    4
+   ],
+   [
+    "Jacobi eigenvalue algorithm|Jacobi eigenvalue method|Jacobi rotations|Jacobi eigenvalue",
+    3
+   ],
+   [
+    "Jacobi iteration|Jacobi method|Jacobi",
+    2
+   ],
+   [
+    "Gauss-Seidel method|Gauss-Seidel|Gauss-Seidel iteration",
+    2
+   ],
+   [
+    "Successive over-relaxation|SOR|SOR method",
+    3
+   ],
+   [
+    "Symmetric successive over-relaxation|SSOR|symmetric SOR",
+    5
+   ],
+   [
+    "Conjugate gradient method|conjugate gradient|CG method|conjugate gradients|CG",
+    2
+   ],
+   [
+    "Preconditioned conjugate gradient|PCG|preconditioned CG",
+    3
+   ],
+   [
+    "Minimal residual method|MINRES",
+    4
+   ],
+   [
+    "GMRES|generalized minimal residual method|generalised minimal residual|GMRES method",
+    3
+   ],
+   [
+    "BiCGSTAB|bi-conjugate gradient stabilized",
+    3
+   ],
+   [
+    "BiCG|biconjugate gradient|biconjugate gradient method",
+    4
+   ],
+   [
+    "Conjugate gradient squared|CGS method",
+    5
+   ],
+   [
+    "Quasi-minimal residual|QMR|quasi minimal residual method",
+    5
+   ],
+   [
+    "Transpose-free QMR|TFQMR",
+    5
+   ],
+   [
+    "Lanczos algorithm|Lanczos iteration|Lanczos method|Lanczos",
+    3
+   ],
+   [
+    "Arnoldi iteration|Arnoldi method|Arnoldi process|Arnoldi",
+    3
+   ],
+   [
+    "Krylov subspace method|Krylov methods|Krylov subspace methods|Krylov",
+    2
+   ],
+   [
+    "Implicitly restarted Arnoldi method|IRAM|ARPACK|implicitly restarted Arnoldi",
+    4
+   ],
+   [
+    "Implicitly restarted Lanczos method|IRLM|implicitly restarted Lanczos",
+    5
+   ],
+   [
+    "Jacobi-Davidson method|Jacobi-Davidson",
+    5
+   ],
+   [
+    "Davidson method|Davidson algorithm|Davidson's method",
+    5
+   ],
+   [
+    "LOBPCG|locally optimal block preconditioned conjugate gradient",
+    5
+   ],
+   [
+    "Multigrid method|multigrid|MG method|multigrid solver",
+    3
+   ],
+   [
+    "Geometric multigrid|geometric multigrid method",
+    4
+   ],
+   [
+    "Algebraic multigrid|AMG|algebraic multigrid method",
+    4
+   ],
+   [
+    "Multifrontal method|multifrontal solver|multifrontal",
+    5
+   ],
+   [
+    "Frontal method|frontal solver",
+    5
+   ],
+   [
+    "Sparse LU factorization|sparse LU|sparse LU decomposition",
+    4
+   ],
+   [
+    "Incomplete LU factorization|ILU|incomplete LU|ILU(0)",
+    4
+   ],
+   [
+    "Incomplete Cholesky factorization|incomplete Cholesky|IC(0)",
+    5
+   ],
+   [
+    "Strassen's algorithm|Strassen algorithm|Strassen|Strassen matrix multiplication",
+    3
+   ],
+   [
+    "Coppersmith-Winograd algorithm|Coppersmith Winograd|CW algorithm",
+    5
+   ],
+   [
+    "Winograd's algorithm|Winograd matrix multiplication|Winograd inner product",
+    5
+   ],
+   [
+    "Matrix multiplication|matmul|matrix product|GEMM",
+    1
+   ],
+   [
+    "Back substitution|backward substitution",
+    2
+   ],
+   [
+    "Forward substitution|forward elimination",
+    3
+   ],
+   [
+    "Triangular solve|triangular solver|triangular system solve",
+    4
+   ],
+   [
+    "Thomas algorithm|TDMA|tridiagonal matrix algorithm|Thomas method|tridiagonal solver",
+    3
+   ],
+   [
+    "Cyclic reduction|cyclic reduction algorithm",
+    5
+   ],
+   [
+    "Bunch-Kaufman factorization|Bunch-Kaufman pivoting|Bunch-Kaufman|Bunch-Parlett",
+    5
+   ],
+   [
+    "Partial pivoting|pivoting|partial pivot|row pivoting",
+    3
+   ],
+   [
+    "Complete pivoting|full pivoting|complete pivot",
+    4
+   ],
+   [
+    "Rook pivoting|rook's pivoting",
+    5
+   ],
+   [
+    "Crout's method|Crout decomposition|Crout factorization|Crout",
+    4
+   ],
+   [
+    "Doolittle algorithm|Doolittle method|Doolittle decomposition|Doolittle",
+    5
+   ],
+   [
+    "LDL decomposition|LDL^T|LDL factorization",
+    4
+   ],
+   [
+    "Schur decomposition|Schur form|Schur factorization|real Schur form|Schur",
+    4
+   ],
+   [
+    "Hessenberg reduction|Householder reduction to Hessenberg|Hessenberg form|Hessenberg",
+    4
+   ],
+   [
+    "Tridiagonalization|Householder tridiagonalization|tridiagonal reduction",
+    4
+   ],
+   [
+    "Bidiagonalization|Golub-Kahan bidiagonalization",
+    4
+   ],
+   [
+    "Golub-Kahan-Reinsch algorithm|Golub-Reinsch SVD|Golub-Reinsch algorithm|Golub Kahan Reinsch",
+    5
+   ],
+   [
+    "Divide-and-conquer eigenvalue algorithm|divide and conquer eigensolver|Cuppen's method|Cuppen method|divide-and-conquer SVD",
+    5
+   ],
+   [
+    "Bisection method for eigenvalues|eigenvalue bisection|bisection eigenvalue method",
+    4
+   ],
+   [
+    "Sturm sequence|Sturm sequences|Sturm chains|Sturm sequence method",
+    5
+   ],
+   [
+    "Rayleigh-Ritz method|Rayleigh-Ritz|Ritz method|Ritz",
+    4
+   ],
+   [
+    "Subspace iteration|simultaneous iteration|orthogonal iteration|subspace iteration method",
+    4
+   ],
+   [
+    "Block power method|block power iteration|block Lanczos method",
+    5
+   ],
+   [
+    "Randomized SVD|randomized singular value decomposition|randomized range finder",
+    5
+   ],
+   [
+    "Nystrom approximation|Nystrom method|Nyström approximation",
+    5
+   ],
+   [
+    "Tall-skinny QR|TSQR|tall and skinny QR",
+    5
+   ],
+   [
+    "Adaptive cross approximation|ACA|cross approximation",
+    5
+   ],
+   [
+    "Conjugate residual method|CR method|conjugate residual",
+    5
+   ],
+   [
+    "Chebyshev iteration|Chebyshev semi-iterative method|Chebyshev acceleration",
+    5
+   ],
+   [
+    "Richardson iteration|Richardson method|Richardson",
+    4
+   ],
+   [
+    "Iterative refinement|mixed-precision iterative refinement|iterative improvement",
+    4
+   ],
+   [
+    "Gauss-Jordan elimination|Gauss-Jordan|Gauss-Jordan method",
+    2
+   ],
+   [
+    "Cramer's rule|Cramer rule|Cramer's method",
+    3
+   ],
+   [
+    "Cofactor expansion|Laplace expansion|cofactor method",
+    3
+   ],
+   [
+    "Faddeev-LeVerrier algorithm|Faddeev LeVerrier method|Faddeev-Leverrier",
+    5
+   ],
+   [
+    "Danilevsky method|Danilevskii method|Danilevsky",
+    5
+   ],
+   [
+    "Denman-Beavers iteration|Denman Beavers|Denman-Beavers square root",
+    5
+   ],
+   [
+    "Nonnegative matrix factorization|NMF|Lee-Seung algorithm",
+    3
+   ],
+   [
+    "Principal component analysis|PCA|principal components analysis",
+    3
+   ],
+   [
+    "Kaczmarz method|Kaczmarz algorithm|Kaczmarz|algebraic reconstruction technique|ART",
+    4
+   ],
+   [
+    "Randomized Kaczmarz|randomized Kaczmarz method",
+    5
+   ],
+   [
+    "Cimmino method|Cimmino iteration|Cimmino",
+    5
+   ],
+   [
+    "Schwarz method|Schwarz alternating method|domain decomposition|Schwarz",
+    4
+   ],
+   [
+    "Levinson-Durbin recursion|Levinson recursion|Levinson algorithm|Levinson",
+    4
+   ],
+   [
+    "Bareiss algorithm|Bareiss|fraction-free Gaussian elimination",
+    5
+   ],
+   [
+    "LSQR|least squares QR|LSQR method",
+    4
+   ],
+   [
+    "LSMR|LSMR method",
+    5
+   ],
+   [
+    "Normal equations|normal equation method|normal equations method",
+    3
+   ],
+   [
+    "Newton-Schulz iteration|Newton-Schulz|Schulz iteration",
+    5
+   ],
+   [
+    "Scaling and squaring|scaling and squaring method|matrix exponential scaling and squaring",
+    4
+   ],
+   [
+    "Rank-revealing QR|RRQR|column pivoted QR|QR with column pivoting",
+    4
+   ],
+   [
+    "Pivoted Cholesky|pivoted Cholesky decomposition",
+    5
+   ],
+   [
+    "Hager's condition estimator|Hager's method|Hager condition estimator|Higham condition estimator",
+    5
+   ],
+   [
+    "Hestenes-Jacobi method|one-sided Jacobi|one-sided Jacobi SVD|Hestenes method",
+    5
+   ],
+   [
+    "Kogbetliantz method|Kogbetliantz algorithm",
+    5
+   ],
+   [
+    "Parlett-Reinsch balancing|matrix balancing|balancing",
+    5
+   ],
+   [
+    "Block LU factorization|blocked LU|block LU",
+    5
+   ],
+   [
+    "Polar decomposition|Newton polar iteration|polar iteration",
+    5
+   ],
+   [
+    "Pade approximation for matrix exponential|Pade approximant",
+    5
+   ],
+   [
+    "Gaussian elimination with partial pivoting|GEPP|GE with partial pivoting",
+    3
+   ],
+   [
+    "Cholesky with pivoting",
+    5
+   ],
+   [
+    "Fast Givens rotations|fast Givens",
+    5
+   ],
+   [
+    "Tridiagonal QR algorithm|tridiagonal QR iteration",
+    5
+   ],
+   [
+    "Lanczos bidiagonalization|Golub-Kahan Lanczos",
+    5
+   ],
+   [
+    "Krylov-Schur method|Krylov Schur",
+    5
+   ],
+   [
+    "Hessenberg QR algorithm|Hessenberg QR",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a continuous optimization algorithm",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Gradient descent|steepest descent|GD|batch gradient descent",
+    1
+   ],
+   [
+    "Stochastic gradient descent|SGD|stochastic gradient",
+    1
+   ],
+   [
+    "Mini-batch gradient descent|mini-batch SGD",
+    3
+   ],
+   [
+    "Momentum|Polyak momentum|heavy ball method|Polyak heavy ball",
+    3
+   ],
+   [
+    "Nesterov accelerated gradient|NAG|Nesterov momentum|Nesterov's accelerated gradient|Nesterov",
+    2
+   ],
+   [
+    "Accelerated gradient descent|AGD|accelerated gradient method",
+    4
+   ],
+   [
+    "Adam|Adaptive Moment Estimation|Kingma-Ba",
+    1
+   ],
+   [
+    "AdamW|decoupled weight decay Adam|Adam with decoupled weight decay",
+    2
+   ],
+   [
+    "AdaGrad|Adaptive Gradient",
+    2
+   ],
+   [
+    "RMSProp|Root Mean Square Propagation",
+    2
+   ],
+   [
+    "AdaDelta",
+    3
+   ],
+   [
+    "Adamax",
+    4
+   ],
+   [
+    "Nadam|Nesterov-accelerated Adam",
+    4
+   ],
+   [
+    "AMSGrad|AMSGrad optimizer",
+    4
+   ],
+   [
+    "AdaBound|adaptive bound methods",
+    5
+   ],
+   [
+    "LAMB|layer-wise adaptive moments",
+    4
+   ],
+   [
+    "Lion|EvoLved Sign Momentum|Lion optimizer",
+    5
+   ],
+   [
+    "Adafactor",
+    4
+   ],
+   [
+    "Shampoo|Shampoo optimizer|preconditioned Shampoo",
+    5
+   ],
+   [
+    "Sophia|Sophia optimizer",
+    5
+   ],
+   [
+    "L-BFGS|limited-memory BFGS",
+    2
+   ],
+   [
+    "BFGS|Broyden-Fletcher-Goldfarb-Shanno|BFGS method",
+    2
+   ],
+   [
+    "DFP|Davidon-Fletcher-Powell|DFP method",
+    4
+   ],
+   [
+    "Broyden's method|Broyden method|Broyden",
+    4
+   ],
+   [
+    "Newton's method|Newton|Newton-Raphson|Newton's optimization method",
+    1
+   ],
+   [
+    "Quasi-Newton method|quasi-Newton|quasi-Newton methods",
+    2
+   ],
+   [
+    "Gauss-Newton method|Gauss-Newton",
+    3
+   ],
+   [
+    "Levenberg-Marquardt algorithm|Levenberg-Marquardt|LM algorithm|LM method",
+    3
+   ],
+   [
+    "Trust region method|trust region|trust region algorithm",
+    3
+   ],
+   [
+    "Dogleg method|Powell's dogleg|dogleg",
+    4
+   ],
+   [
+    "Line search|line search method",
+    2
+   ],
+   [
+    "Backtracking line search|Armijo backtracking|backtracking",
+    3
+   ],
+   [
+    "Armijo rule|Armijo line search|Armijo condition",
+    4
+   ],
+   [
+    "Wolfe line search|Wolfe conditions|strong Wolfe conditions",
+    5
+   ],
+   [
+    "Golden-section search|golden section|golden-ratio search",
+    2
+   ],
+   [
+    "Ternary search|ternary search method",
+    4
+   ],
+   [
+    "Fibonacci search|Fibonacci search technique|Fibonacci search method",
+    5
+   ],
+   [
+    "Brent's method|Brent method|Brent's minimization|Brent minimization",
+    4
+   ],
+   [
+    "Nelder-Mead method|Nelder-Mead|downhill simplex|simplex method for optimization|amoeba method",
+    2
+   ],
+   [
+    "Simplex method|Dantzig simplex|simplex algorithm|simplex",
+    1
+   ],
+   [
+    "Revised simplex method|revised simplex|revised simplex algorithm",
+    4
+   ],
+   [
+    "Dual simplex method|dual simplex|dual simplex algorithm",
+    4
+   ],
+   [
+    "Interior point method|IPM|interior point|barrier method",
+    2
+   ],
+   [
+    "Primal-dual interior point method|primal dual interior point|primal-dual IPM",
+    4
+   ],
+   [
+    "Log barrier method|logarithmic barrier method|logarithmic barrier",
+    4
+   ],
+   [
+    "Ellipsoid method|ellipsoid algorithm|Khachiyan's ellipsoid method|Khachiyan",
+    4
+   ],
+   [
+    "Cutting plane method|cutting planes|cutting plane|Kelley's cutting plane|Kelley's method",
+    4
+   ],
+   [
+    "Bundle method|proximal bundle method|bundle methods|level bundle method",
+    5
+   ],
+   [
+    "Subgradient method|subgradient descent|subgradient",
+    3
+   ],
+   [
+    "Proximal gradient method|proximal gradient descent|proximal gradient",
+    3
+   ],
+   [
+    "ISTA|Iterative Shrinkage-Thresholding Algorithm|iterative shrinkage thresholding",
+    4
+   ],
+   [
+    "FISTA|Fast Iterative Shrinkage-Thresholding Algorithm|fast ISTA|fast iterative shrinkage thresholding",
+    4
+   ],
+   [
+    "Proximal point algorithm|proximal point method|PPA|proximal point",
+    4
+   ],
+   [
+    "ADMM|alternating direction method of multipliers|alternating direction multiplier method",
+    3
+   ],
+   [
+    "Augmented Lagrangian method|method of multipliers|ALM|augmented Lagrangian",
+    4
+   ],
+   [
+    "Dual ascent|dual decomposition|dual ascent method",
+    5
+   ],
+   [
+    "Frank-Wolfe algorithm|Frank-Wolfe|conditional gradient method|conditional gradient|FW",
+    3
+   ],
+   [
+    "Projected gradient descent|projected gradient method|projected gradient",
+    3
+   ],
+   [
+    "Mirror descent|mirror descent method|mirror descent algorithm",
+    4
+   ],
+   [
+    "Dual averaging|Nesterov dual averaging|lazy projection|regularized dual averaging",
+    5
+   ],
+   [
+    "Coordinate descent|coordinate ascent|block coordinate descent|BCD|cyclic coordinate descent",
+    3
+   ],
+   [
+    "Random coordinate descent|randomized coordinate descent|RCD",
+    5
+   ],
+   [
+    "Nonlinear conjugate gradient method|nonlinear conjugate gradient|Fletcher-Reeves|Polak-Ribiere|Polak-Ribière|nonlinear CG",
+    4
+   ],
+   [
+    "Powell's method|Powell's conjugate direction method|Powell method|Powell's conjugate directions",
+    4
+   ],
+   [
+    "Hooke-Jeeves method|Hooke-Jeeves|pattern search",
+    4
+   ],
+   [
+    "Generalized pattern search|GPS|Torczon's method|mesh adaptive direct search|MADS",
+    5
+   ],
+   [
+    "Simulated annealing|SA|simulated annealing algorithm",
+    2
+   ],
+   [
+    "Particle swarm optimization|PSO|particle swarm|particle swarm algorithm",
+    2
+   ],
+   [
+    "Genetic algorithm|GA|genetic algorithms|evolutionary algorithm",
+    2
+   ],
+   [
+    "Differential evolution|DE|differential evolution algorithm",
+    3
+   ],
+   [
+    "CMA-ES|covariance matrix adaptation evolution strategy|Covariance Matrix Adaptation|CMA",
+    3
+   ],
+   [
+    "Evolution strategy|evolution strategies|ES|(mu,lambda)-ES",
+    3
+   ],
+   [
+    "Random search|random search algorithm|pure random search",
+    3
+   ],
+   [
+    "Grid search|grid search algorithm|grid",
+    1
+   ],
+   [
+    "Bayesian optimization|Bayesian optimisation|BO|Gaussian process optimization|GP-UCB",
+    2
+   ],
+   [
+    "Efficient global optimization|EGO|Jones EGO",
+    5
+   ],
+   [
+    "Ant colony optimization|ACO|ant colony|ant colony algorithm",
+    3
+   ],
+   [
+    "Harmony search|harmony search algorithm",
+    5
+   ],
+   [
+    "Firefly algorithm|firefly optimization",
+    5
+   ],
+   [
+    "Cuckoo search|cuckoo search algorithm",
+    5
+   ],
+   [
+    "Bat algorithm|bat optimization",
+    5
+   ],
+   [
+    "Grey wolf optimizer|GWO|grey wolf optimization",
+    5
+   ],
+   [
+    "Whale optimization algorithm|WOA|whale optimization",
+    5
+   ],
+   [
+    "Artificial bee colony|ABC|artificial bee colony algorithm",
+    5
+   ],
+   [
+    "Tabu search|tabu|tabu search algorithm",
+    4
+   ],
+   [
+    "Scatter search|scatter search algorithm",
+    5
+   ],
+   [
+    "Basin hopping|basin hopping algorithm",
+    4
+   ],
+   [
+    "Multistart|multi-start method|multistart optimization",
+    4
+   ],
+   [
+    "DIRECT algorithm|DIRECT|DIviding RECTangles|DIRECT optimization",
+    5
+   ],
+   [
+    "Branch and bound|B&B|BnB|branch and bound algorithm",
+    3
+   ],
+   [
+    "Spatial branch and bound|alphaBB",
+    5
+   ],
+   [
+    "Cross-entropy method|CEM",
+    4
+   ],
+   [
+    "Estimation of distribution algorithm|EDA|estimation of distribution algorithms",
+    5
+   ],
+   [
+    "Hill climbing|steepest ascent|hill climb",
+    3
+   ],
+   [
+    "Sequential quadratic programming|SQP|successive quadratic programming|sequential quadratic programming method",
+    3
+   ],
+   [
+    "Penalty method|quadratic penalty method|penalty function method",
+    4
+   ],
+   [
+    "Active set method|active set",
+    4
+   ],
+   [
+    "Gradient projection method|Rosen's gradient projection|Rosen gradient projection",
+    5
+   ],
+   [
+    "Generalized reduced gradient|GRG|GRG algorithm|generalized reduced gradient method",
+    5
+   ],
+   [
+    "Barzilai-Borwein method|Barzilai-Borwein|BB method|spectral gradient method|BB step",
+    4
+   ],
+   [
+    "Polyak step size|Polyak step|Polyak step length",
+    5
+   ],
+   [
+    "Lookahead optimizer|Lookahead|Lookahead algorithm",
+    5
+   ],
+   [
+    "Stochastic average gradient|SAG|stochastic average gradient method",
+    4
+   ],
+   [
+    "SAGA|SAGA algorithm",
+    4
+   ],
+   [
+    "SVRG|stochastic variance reduced gradient|variance reduced gradient|SVRG method",
+    4
+   ],
+   [
+    "Resilient backpropagation|Rprop|resilient propagation|Rprop algorithm",
+    4
+   ],
+   [
+    "Hessian-free optimization|Hessian free|truncated Newton method|Newton-CG|truncated Newton",
+    4
+   ],
+   [
+    "Natural gradient descent|natural gradient|NGD|natural gradient method",
+    4
+   ],
+   [
+    "K-FAC|Kronecker-factored approximate curvature|Kronecker-factored",
+    5
+   ],
+   [
+    "Sign gradient descent|signSGD",
+    5
+   ],
+   [
+    "Mirror prox|mirror prox method",
+    5
+   ],
+   [
+    "Extragradient method|extragradient|Korpelevich method",
+    5
+   ],
+   [
+    "Optimistic gradient descent|optimistic gradient|OGD|optimistic gradient method",
+    5
+   ],
+   [
+    "Gradient ascent|gradient ascent method",
+    2
+   ],
+   [
+    "Linear programming|LP solver|linear program",
+    2
+   ],
+   [
+    "Semidefinite programming|SDP solver|semidefinite program",
+    4
+   ],
+   [
+    "Sequential linear programming|SLP|successive linear programming",
+    5
+   ]
+  ]
+ }
+]

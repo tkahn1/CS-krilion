@@ -1,0 +1,44 @@
+[
+ {
+  "q": "Name an esoteric programming language",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a keyboard layout",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a programming font",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a Linux distribution",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a terminal emulator",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a window manager or desktop environment",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a mobile app framework",
+  "hint": "",
+  "g": 1,
+  "person": false
+ }
+]

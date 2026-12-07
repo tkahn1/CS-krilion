@@ -1,0 +1,22 @@
+[
+ {
+  "q": "Name a complexity class",
+  "hint": "From the Complexity Zoo. Symbols like #P or ⊕P are fine.",
+  "person": false
+ },
+ {
+  "q": "Name an open problem in TCS",
+  "hint": "Must still be open.",
+  "person": false
+ },
+ {
+  "q": "Name a quantum algorithm",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a machine learning model or algorithm",
+  "hint": "Learning theory counts double in spirit, if not in points.",
+  "person": false
+ }
+]

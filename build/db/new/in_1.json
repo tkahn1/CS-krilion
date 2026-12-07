@@ -1,0 +1,27 @@
+[
+ {
+  "q": "Name a problem solvable in polynomial time",
+  "hint": "Anything provably in P.",
+  "person": false
+ },
+ {
+  "q": "Name a problem that is hard to approximate",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a concept from learning theory",
+  "hint": "PAC, VC, regret, and beyond.",
+  "person": false
+ },
+ {
+  "q": "Name an error-correcting code",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a pseudorandom object",
+  "hint": "Expanders, extractors, PRGs, hash families...",
+  "person": false
+ }
+]

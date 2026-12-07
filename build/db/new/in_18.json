@@ -1,0 +1,37 @@
+[
+ {
+  "q": "Name a proof technique",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a competitive programming technique",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a subfield of computer science",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a computer graphics algorithm",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a mathematical transform",
+  "hint": "FFT, DCT, wavelets...",
+  "person": false
+ },
+ {
+  "q": "Name a random number generator",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a checksum or error-detecting code",
+  "hint": "",
+  "person": false
+ }
+]

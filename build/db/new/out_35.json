@@ -1,0 +1,2002 @@
+[
+  {
+    "q": "Name a statistical estimator",
+    "hint": "Give a named estimator or standard estimation rule.",
+    "a": [
+      [
+        "Maximum likelihood estimator|MLE",
+        1
+      ],
+      [
+        "Method of moments estimator",
+        1
+      ],
+      [
+        "Bayes estimator|Bayesian estimator",
+        1
+      ],
+      [
+        "Maximum a posteriori estimator|MAP",
+        1
+      ],
+      [
+        "Least squares estimator|OLS estimator",
+        1
+      ],
+      [
+        "Sample mean",
+        1
+      ],
+      [
+        "Sample median",
+        1
+      ],
+      [
+        "Sample variance",
+        1
+      ],
+      [
+        "Theil–Sen estimator|Sen slope",
+        1
+      ],
+      [
+        "Kernel density estimator|KDE",
+        1
+      ],
+      [
+        "James–Stein estimator|James Stein",
+        2
+      ],
+      [
+        "Ridge estimator|Tikhonov estimator",
+        2
+      ],
+      [
+        "Lasso estimator|L1 estimator",
+        2
+      ],
+      [
+        "Huber estimator",
+        2
+      ],
+      [
+        "Kaplan–Meier estimator|product-limit estimator",
+        2
+      ],
+      [
+        "Horvitz–Thompson estimator",
+        2
+      ],
+      [
+        "Generalized method of moments|GMM",
+        2
+      ],
+      [
+        "Empirical Bayes estimator",
+        2
+      ],
+      [
+        "Best linear unbiased estimator|BLUE",
+        2
+      ],
+      [
+        "Hodges–Lehmann estimator",
+        2
+      ],
+      [
+        "Hájek estimator",
+        3
+      ],
+      [
+        "Yule–Walker estimator",
+        3
+      ],
+      [
+        "Minimum distance estimator",
+        3
+      ],
+      [
+        "Nadaraya–Watson estimator",
+        3
+      ],
+      [
+        "Hodges estimator",
+        3
+      ],
+      [
+        "M-estimator",
+        3
+      ]
+    ]
+  },
+  {
+    "q": "Name a statistical hypothesis test",
+    "hint": "Give a named test used to assess a statistical hypothesis.",
+    "a": [
+      [
+        "Student’s t-test|t-test",
+        1
+      ],
+      [
+        "Z-test",
+        1
+      ],
+      [
+        "Chi-squared test|chi-square test",
+        1
+      ],
+      [
+        "F-test",
+        1
+      ],
+      [
+        "Analysis of variance|ANOVA",
+        1
+      ],
+      [
+        "Mann–Whitney U test|Wilcoxon rank-sum test",
+        1
+      ],
+      [
+        "Wilcoxon signed-rank test",
+        1
+      ],
+      [
+        "Kolmogorov–Smirnov test|KS test",
+        1
+      ],
+      [
+        "Pearson correlation test",
+        1
+      ],
+      [
+        "Fisher exact test",
+        1
+      ],
+      [
+        "Likelihood-ratio test|G-test",
+        2
+      ],
+      [
+        "Wald test",
+        2
+      ],
+      [
+        "Score test|Lagrange multiplier test",
+        2
+      ],
+      [
+        "Shapiro–Wilk test",
+        2
+      ],
+      [
+        "Anderson–Darling test",
+        2
+      ],
+      [
+        "Levene test",
+        2
+      ],
+      [
+        "Bartlett test",
+        2
+      ],
+      [
+        "McNemar test",
+        2
+      ],
+      [
+        "Friedman test",
+        2
+      ],
+      [
+        "Kruskal–Wallis test",
+        2
+      ],
+      [
+        "Cramér–von Mises test",
+        3
+      ],
+      [
+        "Cochran’s Q test",
+        3
+      ],
+      [
+        "Cochran–Mantel–Haenszel test|CMH test",
+        3
+      ],
+      [
+        "Log-rank test|Mantel–Cox test",
+        3
+      ],
+      [
+        "Durbin–Watson test",
+        3
+      ],
+      [
+        "Breusch–Pagan test",
+        3
+      ],
+      [
+        "Jarque–Bera test",
+        3
+      ],
+      [
+        "Runs test|Wald–Wolfowitz runs test",
+        3
+      ],
+      [
+        "Permutation test",
+        3
+      ],
+      [
+        "Goldfeld–Quandt test",
+        3
+      ]
+    ]
+  },
+  {
+    "q": "Name a classical statistical model",
+    "hint": "Give a standard model from statistics, including regression and latent-variable models.",
+    "a": [
+      [
+        "Linear regression|ordinary least squares regression",
+        1
+      ],
+      [
+        "Logistic regression",
+        1
+      ],
+      [
+        "Poisson regression",
+        1
+      ],
+      [
+        "Generalized linear model|GLM",
+        1
+      ],
+      [
+        "Mixed-effects model|multilevel model",
+        1
+      ],
+      [
+        "Autoregressive model|AR model",
+        1
+      ],
+      [
+        "Moving-average model|MA model",
+        1
+      ],
+      [
+        "Hidden Markov model|HMM",
+        1
+      ],
+      [
+        "Gaussian mixture model|GMM",
+        1
+      ],
+      [
+        "Factor analysis",
+        1
+      ],
+      [
+        "Probit model",
+        2
+      ],
+      [
+        "Cox proportional hazards model|Cox model",
+        2
+      ],
+      [
+        "Generalized additive model|GAM",
+        2
+      ],
+      [
+        "ARIMA model",
+        2
+      ],
+      [
+        "Latent Dirichlet allocation|LDA",
+        2
+      ],
+      [
+        "Principal component analysis|PCA",
+        2
+      ],
+      [
+        "Structural equation model|SEM",
+        2
+      ],
+      [
+        "Item response theory model|IRT model",
+        2
+      ],
+      [
+        "State-space model",
+        2
+      ],
+      [
+        "Kalman filter model",
+        2
+      ],
+      [
+        "Rasch model",
+        3
+      ],
+      [
+        "Capture–recapture model",
+        3
+      ],
+      [
+        "Kingman coalescent",
+        3
+      ],
+      [
+        "Hawkes process model",
+        3
+      ],
+      [
+        "Generalized linear mixed model|GLMM",
+        3
+      ],
+      [
+        "Dirichlet process mixture model",
+        3
+      ],
+      [
+        "Beta-binomial model",
+        3
+      ],
+      [
+        "Ising model",
+        3
+      ],
+      [
+        "Bradley–Terry model",
+        3
+      ],
+      [
+        "Hidden semi-Markov model|HSMM",
+        3
+      ]
+    ]
+  },
+  {
+    "q": "Name a sampling method used in statistics",
+    "hint": "Give a probability sampling design or a standard resampling method.",
+    "a": [
+      [
+        "Simple random sampling",
+        1
+      ],
+      [
+        "Stratified sampling",
+        1
+      ],
+      [
+        "Cluster sampling",
+        1
+      ],
+      [
+        "Systematic sampling",
+        1
+      ],
+      [
+        "Multistage sampling",
+        1
+      ],
+      [
+        "Bootstrap",
+        1
+      ],
+      [
+        "Jackknife",
+        1
+      ],
+      [
+        "Cross-validation",
+        1
+      ],
+      [
+        "K-fold cross-validation",
+        1
+      ],
+      [
+        "Importance sampling",
+        1
+      ],
+      [
+        "Probability-proportional-to-size sampling|PPS sampling",
+        2
+      ],
+      [
+        "Parametric bootstrap",
+        2
+      ],
+      [
+        "Bayesian bootstrap",
+        2
+      ],
+      [
+        "Leave-one-out resampling|LOO",
+        2
+      ],
+      [
+        "Monte Carlo cross-validation|repeated random subsampling",
+        2
+      ],
+      [
+        "Rejection sampling",
+        2
+      ],
+      [
+        "Gibbs sampling",
+        2
+      ],
+      [
+        "Metropolis sampling",
+        2
+      ],
+      [
+        "Hamiltonian Monte Carlo|HMC",
+        2
+      ],
+      [
+        "Snowball sampling",
+        2
+      ],
+      [
+        "Slice sampling",
+        3
+      ],
+      [
+        "Poisson sampling",
+        3
+      ],
+      [
+        "Adaptive sampling",
+        3
+      ],
+      [
+        "Respondent-driven sampling",
+        3
+      ],
+      [
+        "Latin hypercube sampling",
+        3
+      ],
+      [
+        "Two-phase sampling",
+        3
+      ],
+      [
+        "Reservoir sampling",
+        3
+      ],
+      [
+        "Stratified resampling",
+        3
+      ],
+      [
+        "Case-control sampling",
+        3
+      ],
+      [
+        "Systematic random sampling",
+        3
+      ]
+    ]
+  },
+  {
+    "q": "Name a Markov chain Monte Carlo method",
+    "hint": "Give an MCMC algorithm or recognized variant.",
+    "a": [
+      [
+        "Metropolis–Hastings algorithm|Metropolis Hastings",
+        1
+      ],
+      [
+        "Gibbs sampling|Gibbs sampler",
+        1
+      ],
+      [
+        "Hamiltonian Monte Carlo|HMC",
+        1
+      ],
+      [
+        "No-U-Turn Sampler|NUTS",
+        1
+      ],
+      [
+        "Metropolis algorithm",
+        1
+      ],
+      [
+        "Slice sampling",
+        1
+      ],
+      [
+        "Sequential Monte Carlo|particle filter",
+        1
+      ],
+      [
+        "Random-walk Metropolis",
+        1
+      ],
+      [
+        "Replica exchange Monte Carlo|parallel tempering",
+        1
+      ],
+      [
+        "Reversible-jump MCMC|RJMCMC",
+        1
+      ],
+      [
+        "Hit-and-run sampler",
+        2
+      ],
+      [
+        "Elliptical slice sampling",
+        2
+      ],
+      [
+        "Langevin Monte Carlo|MALA",
+        2
+      ],
+      [
+        "Population Monte Carlo",
+        2
+      ],
+      [
+        "Particle Gibbs",
+        2
+      ],
+      [
+        "Delayed rejection",
+        2
+      ],
+      [
+        "Independence sampler",
+        2
+      ],
+      [
+        "Adaptive Metropolis",
+        2
+      ],
+      [
+        "Swendsen–Wang algorithm",
+        2
+      ],
+      [
+        "Wolff algorithm",
+        2
+      ],
+      [
+        "Preconditioned Crank–Nicolson",
+        3
+      ],
+      [
+        "Tempered transitions",
+        3
+      ],
+      [
+        "Particle marginal Metropolis–Hastings",
+        3
+      ],
+      [
+        "Multiple-try Metropolis",
+        3
+      ],
+      [
+        "Barker’s algorithm",
+        3
+      ],
+      [
+        "Bouncy particle sampler",
+        3
+      ],
+      [
+        "Zig-zag sampler",
+        3
+      ],
+      [
+        "Glauber dynamics",
+        3
+      ],
+      [
+        "Coupled MCMC",
+        3
+      ],
+      [
+        "Wang–Landau algorithm",
+        3
+      ]
+    ]
+  },
+  {
+    "q": "Name a named theorem in probability",
+    "hint": "Give a recognized theorem or lemma in probability theory.",
+    "a": [
+      [
+        "Law of large numbers|LLN",
+        1
+      ],
+      [
+        "Central limit theorem|CLT",
+        1
+      ],
+      [
+        "Bayes’ theorem",
+        1
+      ],
+      [
+        "Borel–Cantelli lemma",
+        1
+      ],
+      [
+        "Strong law of large numbers|SLLN",
+        1
+      ],
+      [
+        "Weak law of large numbers|WLLN",
+        1
+      ],
+      [
+        "Optional stopping theorem",
+        1
+      ],
+      [
+        "Kolmogorov zero–one law|Kolmogorov 0-1 law",
+        1
+      ],
+      [
+        "Lévy continuity theorem",
+        1
+      ],
+      [
+        "Slutsky’s theorem",
+        1
+      ],
+      [
+        "Doob’s martingale convergence theorem",
+        2
+      ],
+      [
+        "Prokhorov’s theorem",
+        2
+      ],
+      [
+        "Donsker’s invariance principle",
+        2
+      ],
+      [
+        "Skorokhod representation theorem",
+        2
+      ],
+      [
+        "de Finetti’s theorem",
+        2
+      ],
+      [
+        "Portmanteau theorem",
+        2
+      ],
+      [
+        "Cramér’s theorem",
+        2
+      ],
+      [
+        "Sanov’s theorem",
+        2
+      ],
+      [
+        "Gärtner–Ellis theorem",
+        2
+      ],
+      [
+        "Wiener–Khinchin theorem",
+        2
+      ],
+      [
+        "Kolmogorov three-series theorem",
+        3
+      ],
+      [
+        "Hewitt–Savage zero–one law",
+        3
+      ],
+      [
+        "Aldous–Hoover theorem",
+        3
+      ],
+      [
+        "Doob–Dynkin lemma",
+        3
+      ],
+      [
+        "Kac’s lemma",
+        3
+      ],
+      [
+        "Kac–Rice formula",
+        3
+      ],
+      [
+        "Lévy–Itô decomposition",
+        3
+      ],
+      [
+        "Donsker–Varadhan theorem",
+        3
+      ],
+      [
+        "Lévy upward theorem",
+        3
+      ],
+      [
+        "Dynkin’s formula",
+        3
+      ]
+    ]
+  },
+  {
+    "q": "Name a stochastic process",
+    "hint": "Give a named random process used in probability, statistics, or computing.",
+    "a": [
+      [
+        "Markov chain",
+        1
+      ],
+      [
+        "Poisson process",
+        1
+      ],
+      [
+        "Brownian motion",
+        1
+      ],
+      [
+        "Random walk",
+        1
+      ],
+      [
+        "Martingale",
+        1
+      ],
+      [
+        "Birth–death process",
+        1
+      ],
+      [
+        "Branching process",
+        1
+      ],
+      [
+        "Gaussian process",
+        1
+      ],
+      [
+        "Renewal process",
+        1
+      ],
+      [
+        "Queueing process",
+        1
+      ],
+      [
+        "Wiener process",
+        2
+      ],
+      [
+        "Ornstein–Uhlenbeck process",
+        2
+      ],
+      [
+        "Lévy process",
+        2
+      ],
+      [
+        "Hawkes process",
+        2
+      ],
+      [
+        "Fractional Brownian motion",
+        2
+      ],
+      [
+        "Geometric Brownian motion",
+        2
+      ],
+      [
+        "Cox process|doubly stochastic Poisson process",
+        2
+      ],
+      [
+        "Yule process|Yule–Furry process",
+        2
+      ],
+      [
+        "Bessel process",
+        2
+      ],
+      [
+        "Galton–Watson process",
+        2
+      ],
+      [
+        "Feller diffusion",
+        3
+      ],
+      [
+        "Telegraph process",
+        3
+      ],
+      [
+        "Ehrenfest model",
+        3
+      ],
+      [
+        "Coalescent process",
+        3
+      ],
+      [
+        "Interacting particle system",
+        3
+      ],
+      [
+        "Ising Glauber dynamics",
+        3
+      ],
+      [
+        "Random environment process",
+        3
+      ],
+      [
+        "Self-exciting point process",
+        3
+      ],
+      [
+        "Infinite-server queue process",
+        3
+      ],
+      [
+        "Hidden Markov process",
+        3
+      ]
+    ]
+  },
+  {
+    "q": "Name a combinatorial design",
+    "hint": "Give a standard finite design or incidence structure.",
+    "a": [
+      [
+        "Latin square",
+        1
+      ],
+      [
+        "Projective plane",
+        1
+      ],
+      [
+        "Steiner triple system|STS",
+        1
+      ],
+      [
+        "Block design",
+        1
+      ],
+      [
+        "Balanced incomplete block design|BIBD",
+        1
+      ],
+      [
+        "Finite geometry",
+        1
+      ],
+      [
+        "Mutually orthogonal Latin squares",
+        1
+      ],
+      [
+        "Hadamard design",
+        1
+      ],
+      [
+        "Difference set",
+        1
+      ],
+      [
+        "Orthogonal array",
+        1
+      ],
+      [
+        "Pairwise balanced design",
+        2
+      ],
+      [
+        "Affine plane",
+        2
+      ],
+      [
+        "Resolvable design",
+        2
+      ],
+      [
+        "Kirkman triple system",
+        2
+      ],
+      [
+        "Symmetric design",
+        2
+      ],
+      [
+        "Room square",
+        2
+      ],
+      [
+        "Transversal design",
+        2
+      ],
+      [
+        "Covering design",
+        2
+      ],
+      [
+        "Packing design",
+        2
+      ],
+      [
+        "Fano plane",
+        2
+      ],
+      [
+        "Tactical configuration",
+        3
+      ],
+      [
+        "Group divisible design",
+        3
+      ],
+      [
+        "Pairwise balanced block design",
+        3
+      ],
+      [
+        "Bose design",
+        3
+      ],
+      [
+        "Möbius plane",
+        3
+      ],
+      [
+        "Projective plane of order 2",
+        3
+      ],
+      [
+        "Resolvable Steiner triple system",
+        3
+      ],
+      [
+        "Hadamard matrix design",
+        3
+      ],
+      [
+        "Kirkman schoolgirl design",
+        3
+      ],
+      [
+        "Finite affine geometry",
+        3
+      ]
+    ]
+  },
+  {
+    "q": "Name a graph polynomial",
+    "hint": "Give a polynomial invariant associated with graphs.",
+    "a": [
+      [
+        "Chromatic polynomial",
+        1
+      ],
+      [
+        "Tutte polynomial",
+        1
+      ],
+      [
+        "Characteristic polynomial of a graph",
+        1
+      ],
+      [
+        "Matching polynomial",
+        1
+      ],
+      [
+        "Independence polynomial",
+        1
+      ],
+      [
+        "Reliability polynomial",
+        1
+      ],
+      [
+        "Interlace polynomial",
+        1
+      ],
+      [
+        "Domination polynomial",
+        1
+      ],
+      [
+        "Chromatic symmetric function",
+        1
+      ],
+      [
+        "Matching generating polynomial",
+        1
+      ],
+      [
+        "Circuit partition polynomial",
+        2
+      ],
+      [
+        "Ihara zeta function",
+        2
+      ],
+      [
+        "Rank polynomial",
+        2
+      ],
+      [
+        "Tutte–Grothendieck invariant",
+        2
+      ],
+      [
+        "Polychromate",
+        2
+      ],
+      [
+        "Symmetric chromatic polynomial",
+        2
+      ],
+      [
+        "Bipartite subgraph polynomial",
+        2
+      ],
+      [
+        "Ising polynomial",
+        2
+      ],
+      [
+        "Potts model partition function",
+        2
+      ],
+      [
+        "Graph zeta function",
+        2
+      ],
+      [
+        "A-polynomial of a graph",
+        3
+      ],
+      [
+        "Adjacency characteristic polynomial",
+        3
+      ],
+      [
+        "Laplacian characteristic polynomial",
+        3
+      ],
+      [
+        "Matching partition function",
+        3
+      ],
+      [
+        "Chromatic symmetric function of a graph",
+        3
+      ],
+      [
+        "Edge-coloring polynomial",
+        3
+      ],
+      [
+        "Circuit-nullity polynomial",
+        3
+      ],
+      [
+        "Martin polynomial",
+        3
+      ],
+      [
+        "Bivariate chromatic polynomial",
+        3
+      ],
+      [
+        "Reliability generating function",
+        3
+      ]
+    ]
+  },
+  {
+    "q": "Name a theorem in extremal combinatorics",
+    "hint": "Give a named result about maximum or minimum size in a discrete structure.",
+    "a": [
+      [
+        "Erdős–Ko–Rado theorem|EKR theorem",
+        1
+      ],
+      [
+        "Ramsey’s theorem",
+        1
+      ],
+      [
+        "Turán’s theorem",
+        1
+      ],
+      [
+        "Sperner’s theorem",
+        1
+      ],
+      [
+        "Dilworth’s theorem",
+        1
+      ],
+      [
+        "Erdős–Stone theorem",
+        1
+      ],
+      [
+        "Erdős–Szekeres theorem",
+        1
+      ],
+      [
+        "Van der Waerden theorem",
+        1
+      ],
+      [
+        "Szemerédi’s theorem",
+        1
+      ],
+      [
+        "Roth’s theorem",
+        1
+      ],
+      [
+        "Kővári–Sós–Turán theorem",
+        2
+      ],
+      [
+        "Erdős–Rado sunflower lemma",
+        2
+      ],
+      [
+        "Kruskal–Katona theorem",
+        2
+      ],
+      [
+        "Hales–Jewett theorem",
+        2
+      ],
+      [
+        "Erdős–Hajnal theorem",
+        2
+      ],
+      [
+        "Mantel’s theorem",
+        2
+      ],
+      [
+        "Zarankiewicz theorem",
+        2
+      ],
+      [
+        "Frankl–Wilson theorem",
+        2
+      ],
+      [
+        "Bollobás set-pairs inequality",
+        2
+      ],
+      [
+        "Lubell–Yamamoto–Meshalkin inequality",
+        2
+      ],
+      [
+        "Erdős–Simonovits stability theorem",
+        3
+      ],
+      [
+        "Füredi’s theorem",
+        3
+      ],
+      [
+        "Erdős–Moser theorem",
+        3
+      ],
+      [
+        "Borsuk’s theorem",
+        3
+      ],
+      [
+        "Erdős–Gallai theorem",
+        3
+      ],
+      [
+        "Pósa’s theorem",
+        3
+      ],
+      [
+        "Bondy–Chvátal theorem",
+        3
+      ],
+      [
+        "Kleitman’s theorem",
+        3
+      ],
+      [
+        "Jensen’s inequality for hypergraphs",
+        3
+      ],
+      [
+        "Erdős–Rado theorem",
+        3
+      ]
+    ]
+  },
+  {
+    "q": "Name a combinatorial counting technique",
+    "hint": "Give a standard method for counting or bounding discrete objects.",
+    "a": [
+      [
+        "Inclusion–exclusion principle",
+        1
+      ],
+      [
+        "Pigeonhole principle",
+        1
+      ],
+      [
+        "Generating functions",
+        1
+      ],
+      [
+        "Bijection",
+        1
+      ],
+      [
+        "Double counting",
+        1
+      ],
+      [
+        "Recurrence relation",
+        1
+      ],
+      [
+        "Exponential generating function",
+        1
+      ],
+      [
+        "Ordinary generating function",
+        1
+      ],
+      [
+        "Stars and bars",
+        1
+      ],
+      [
+        "First moment method",
+        1
+      ],
+      [
+        "Burnside’s lemma",
+        2
+      ],
+      [
+        "Pólya enumeration theorem",
+        2
+      ],
+      [
+        "Sieve method",
+        2
+      ],
+      [
+        "Cycle index",
+        2
+      ],
+      [
+        "Combinatorial species",
+        2
+      ],
+      [
+        "Lagrange inversion formula",
+        2
+      ],
+      [
+        "Reflection principle",
+        2
+      ],
+      [
+        "Ballot theorem",
+        2
+      ],
+      [
+        "Second moment method",
+        2
+      ],
+      [
+        "Lovász local lemma",
+        2
+      ],
+      [
+        "Entropy method",
+        3
+      ],
+      [
+        "Probabilistic method",
+        3
+      ],
+      [
+        "Saddle-point method",
+        3
+      ],
+      [
+        "Transfer-matrix method",
+        3
+      ],
+      [
+        "Kernel method",
+        3
+      ],
+      [
+        "Orbit-counting lemma",
+        3
+      ],
+      [
+        "Combinatorial proof",
+        3
+      ],
+      [
+        "Worpitzky identity",
+        3
+      ],
+      [
+        "Catalan convolution",
+        3
+      ],
+      [
+        "Snake oil method",
+        3
+      ]
+    ]
+  },
+  {
+    "q": "Name a numerical quadrature method",
+    "hint": "Give a method for approximating definite integrals.",
+    "a": [
+      [
+        "Trapezoidal rule",
+        1
+      ],
+      [
+        "Simpson’s rule",
+        1
+      ],
+      [
+        "Midpoint rule",
+        1
+      ],
+      [
+        "Gaussian quadrature",
+        1
+      ],
+      [
+        "Gauss–Legendre quadrature",
+        1
+      ],
+      [
+        "Monte Carlo integration",
+        1
+      ],
+      [
+        "Adaptive quadrature",
+        1
+      ],
+      [
+        "Cubature",
+        1
+      ],
+      [
+        "Adaptive Simpson’s method",
+        1
+      ],
+      [
+        "Newton–Cotes quadrature",
+        1
+      ],
+      [
+        "Gauss–Hermite quadrature",
+        2
+      ],
+      [
+        "Gauss–Laguerre quadrature",
+        2
+      ],
+      [
+        "Clenshaw–Curtis quadrature",
+        2
+      ],
+      [
+        "Romberg integration",
+        2
+      ],
+      [
+        "Quasi-Monte Carlo integration",
+        2
+      ],
+      [
+        "Gauss–Kronrod quadrature",
+        2
+      ],
+      [
+        "Tanh–sinh quadrature",
+        2
+      ],
+      [
+        "Boole’s rule",
+        2
+      ],
+      [
+        "Fejér quadrature",
+        2
+      ],
+      [
+        "Lobatto quadrature",
+        2
+      ],
+      [
+        "Ooura–Mori quadrature",
+        3
+      ],
+      [
+        "Filon quadrature",
+        3
+      ],
+      [
+        "Levin collocation method",
+        3
+      ],
+      [
+        "Sparse grid quadrature",
+        3
+      ],
+      [
+        "Open Newton–Cotes formula",
+        3
+      ],
+      [
+        "Closed Newton–Cotes formula",
+        3
+      ],
+      [
+        "Sinc quadrature",
+        3
+      ],
+      [
+        "Product integration method",
+        3
+      ],
+      [
+        "Kronrod quadrature",
+        3
+      ],
+      [
+        "Clenshaw–Curtis–Lobatto quadrature",
+        3
+      ]
+    ]
+  },
+  {
+    "q": "Name a numerical root-finding method",
+    "hint": "Give a named algorithm for solving equations or finding roots.",
+    "a": [
+      [
+        "Newton’s method|Newton–Raphson method",
+        1
+      ],
+      [
+        "Bisection method",
+        1
+      ],
+      [
+        "Secant method",
+        1
+      ],
+      [
+        "Fixed-point iteration",
+        1
+      ],
+      [
+        "Regula falsi|false position method",
+        1
+      ],
+      [
+        "Brent’s method",
+        1
+      ],
+      [
+        "Muller’s method",
+        1
+      ],
+      [
+        "Halley’s method",
+        1
+      ],
+      [
+        "Inverse quadratic interpolation",
+        1
+      ],
+      [
+        "Levenberg–Marquardt algorithm",
+        1
+      ],
+      [
+        "Householder method",
+        2
+      ],
+      [
+        "Ridder’s method",
+        2
+      ],
+      [
+        "Dekker’s method",
+        2
+      ],
+      [
+        "Illinois algorithm",
+        2
+      ],
+      [
+        "Steffensen’s method",
+        2
+      ],
+      [
+        "Bairstow’s method",
+        2
+      ],
+      [
+        "Durand–Kerner method",
+        2
+      ],
+      [
+        "Aberth method",
+        2
+      ],
+      [
+        "Laguerre’s method",
+        2
+      ],
+      [
+        "Broyden’s method",
+        2
+      ],
+      [
+        "Jenkins–Traub algorithm",
+        3
+      ],
+      [
+        "Broyden–Fletcher–Goldfarb–Shanno method",
+        3
+      ],
+      [
+        "Powell’s hybrid method",
+        3
+      ],
+      [
+        "Interval Newton method",
+        3
+      ],
+      [
+        "Krawczyk method",
+        3
+      ],
+      [
+        "Brent–Dekker method",
+        3
+      ],
+      [
+        "Companion matrix eigenvalue method",
+        3
+      ],
+      [
+        "Homotopy continuation method",
+        3
+      ],
+      [
+        "Müller’s method",
+        3
+      ],
+      [
+        "Broyden’s second method",
+        3
+      ]
+    ]
+  },
+  {
+    "q": "Name a matrix factorization",
+    "hint": "Give a named factorization or decomposition of a matrix.",
+    "a": [
+      [
+        "LU decomposition|LU factorization",
+        1
+      ],
+      [
+        "QR decomposition|QR factorization",
+        1
+      ],
+      [
+        "Cholesky decomposition",
+        1
+      ],
+      [
+        "Singular value decomposition|SVD",
+        1
+      ],
+      [
+        "Eigenvalue decomposition",
+        1
+      ],
+      [
+        "Jordan decomposition|Jordan normal form",
+        1
+      ],
+      [
+        "Polar decomposition",
+        1
+      ],
+      [
+        "Rank factorization",
+        1
+      ],
+      [
+        "Eigendecomposition",
+        1
+      ],
+      [
+        "Cholesky factorization",
+        1
+      ],
+      [
+        "Schur decomposition",
+        2
+      ],
+      [
+        "LDLᵀ decomposition",
+        2
+      ],
+      [
+        "LQ decomposition",
+        2
+      ],
+      [
+        "RQ decomposition",
+        2
+      ],
+      [
+        "Bidiagonalization",
+        2
+      ],
+      [
+        "Hessenberg decomposition",
+        2
+      ],
+      [
+        "Canonical polyadic decomposition",
+        2
+      ],
+      [
+        "Tucker decomposition",
+        2
+      ],
+      [
+        "Tensor train decomposition",
+        2
+      ],
+      [
+        "CUR decomposition",
+        2
+      ],
+      [
+        "Takagi factorization",
+        3
+      ],
+      [
+        "Nystrom approximation",
+        3
+      ],
+      [
+        "QR with column pivoting",
+        3
+      ],
+      [
+        "Complete orthogonal decomposition",
+        3
+      ],
+      [
+        "Cholesky–Banachiewicz algorithm",
+        3
+      ],
+      [
+        "Crout factorization",
+        3
+      ],
+      [
+        "Doolittle factorization",
+        3
+      ],
+      [
+        "Cyclic Jacobi decomposition",
+        3
+      ],
+      [
+        "Schur complement factorization",
+        3
+      ],
+      [
+        "Bunch–Kaufman factorization",
+        3
+      ]
+    ]
+  },
+  {
+    "q": "Name a polyhedral or convex-geometric concept",
+    "hint": "Give a standard object, theorem, or construction from polyhedral geometry.",
+    "a": [
+      [
+        "Convex hull",
+        1
+      ],
+      [
+        "Polytope",
+        1
+      ],
+      [
+        "Convex polytope",
+        1
+      ],
+      [
+        "Polyhedral cone",
+        1
+      ],
+      [
+        "Minkowski sum",
+        1
+      ],
+      [
+        "Polar polytope",
+        1
+      ],
+      [
+        "Tangent cone",
+        1
+      ],
+      [
+        "Farkas’ lemma",
+        1
+      ],
+      [
+        "Carathéodory’s theorem",
+        1
+      ],
+      [
+        "Helly’s theorem",
+        1
+      ],
+      [
+        "Half-space representation|H-representation",
+        2
+      ],
+      [
+        "Vertex representation|V-representation",
+        2
+      ],
+      [
+        "Face lattice",
+        2
+      ],
+      [
+        "Normal fan",
+        2
+      ],
+      [
+        "Minkowski–Weyl theorem",
+        2
+      ],
+      [
+        "Radon’s theorem",
+        2
+      ],
+      [
+        "Ehrhart polynomial",
+        2
+      ],
+      [
+        "Simplex",
+        2
+      ],
+      [
+        "Zonotope",
+        2
+      ],
+      [
+        "Simplicial polytope",
+        2
+      ],
+      [
+        "Neighborly polytope",
+        3
+      ],
+      [
+        "Simple polytope",
+        3
+      ],
+      [
+        "Birkhoff polytope",
+        3
+      ],
+      [
+        "Order polytope",
+        3
+      ],
+      [
+        "Stable set polytope",
+        3
+      ],
+      [
+        "Cut polytope",
+        3
+      ],
+      [
+        "Deformed cube",
+        3
+      ],
+      [
+        "Ehrhart’s theorem",
+        3
+      ],
+      [
+        "Polyhedral complex",
+        3
+      ],
+      [
+        "Convex cone",
+        3
+      ]
+    ]
+  },
+  {
+    "q": "Name a named theorem in statistics",
+    "hint": "Give a theorem or fundamental result commonly used in statistical inference.",
+    "a": [
+      [
+        "Gauss–Markov theorem",
+        1
+      ],
+      [
+        "Neyman–Pearson lemma",
+        1
+      ],
+      [
+        "Cramér–Rao bound",
+        1
+      ],
+      [
+        "Rao–Blackwell theorem",
+        1
+      ],
+      [
+        "Sufficiency factorization theorem",
+        1
+      ],
+      [
+        "Lehmann–Scheffé theorem",
+        1
+      ],
+      [
+        "Slutsky’s theorem",
+        1
+      ],
+      [
+        "Delta method",
+        1
+      ],
+      [
+        "Continuous mapping theorem",
+        1
+      ],
+      [
+        "Glivenko–Cantelli theorem",
+        1
+      ],
+      [
+        "Donsker theorem",
+        2
+      ],
+      [
+        "Bernstein–von Mises theorem",
+        2
+      ],
+      [
+        "Doob consistency theorem",
+        2
+      ],
+      [
+        "Wald’s consistency theorem",
+        2
+      ],
+      [
+        "Wald’s equation",
+        2
+      ],
+      [
+        "Wilks’ theorem",
+        2
+      ],
+      [
+        "Cochran’s theorem",
+        2
+      ],
+      [
+        "Lindeberg–Feller theorem",
+        2
+      ],
+      [
+        "Berry–Esseen theorem",
+        2
+      ],
+      [
+        "Lindeberg–Lévy central limit theorem",
+        2
+      ],
+      [
+        "Hájek–Le Cam convolution theorem",
+        3
+      ],
+      [
+        "Basu’s theorem",
+        3
+      ],
+      [
+        "Neyman structure theorem",
+        3
+      ],
+      [
+        "Chernoff’s theorem on likelihood ratios",
+        3
+      ],
+      [
+        "Fisher information inequality",
+        3
+      ],
+      [
+        "Blackwell–Rao theorem",
+        3
+      ],
+      [
+        "Hájek asymptotic representation theorem",
+        3
+      ],
+      [
+        "Le Cam’s third lemma",
+        3
+      ],
+      [
+        "Bahadur representation theorem",
+        3
+      ],
+      [
+        "Rao’s score test theorem",
+        3
+      ]
+    ]
+  }
+]

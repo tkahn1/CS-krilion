@@ -1,0 +1,3957 @@
+[
+ {
+  "q": "Name a computer science faculty member",
+  "hint": "Anyone listed by Stanford, MIT, Berkeley, Carnegie Mellon, UMass Amherst, Princeton, Cornell, Waterloo, Illinois, Washington, Michigan, UT Austin, Harvard, Georgia Tech, Oxford, Cambridge, or ETH Zürich counts. Surname is enough.",
+  "person": true,
+  "a": [
+   [
+    "Barbara Liskov",
+    1
+   ],
+   [
+    "Silvio Micali",
+    1
+   ],
+   [
+    "John Hennessy",
+    1
+   ],
+   [
+    "Fei-Fei Li",
+    1
+   ],
+   [
+    "Manuel Blum",
+    1
+   ],
+   [
+    "Dan Boneh",
+    1
+   ],
+   [
+    "Anant Agarwal",
+    1
+   ],
+   [
+    "Jitendra Malik",
+    1
+   ],
+   [
+    "Pieter Abbeel",
+    1
+   ],
+   [
+    "Michael Jordan",
+    1
+   ],
+   [
+    "Erik Demaine",
+    2
+   ],
+   [
+    "Ryan Williams",
+    2
+   ],
+   [
+    "Virginia Vassilevska Williams",
+    2
+   ],
+   [
+    "Hal Abelson",
+    2
+   ],
+   [
+    "Leonidas Guibas",
+    2
+   ],
+   [
+    "Dina Katabi",
+    2
+   ],
+   [
+    "Sergey Levine",
+    2
+   ],
+   [
+    "David Karger",
+    2
+   ],
+   [
+    "Nancy Lynch",
+    2
+   ],
+   [
+    "Robert Morris",
+    2
+   ],
+   [
+    "Gerald Sussman",
+    2
+   ],
+   [
+    "Guy Blelloch",
+    2
+   ],
+   [
+    "Robert Harper",
+    2
+   ],
+   [
+    "David Garlan",
+    2
+   ],
+   [
+    "Mingda Qiao",
+    2
+   ],
+   [
+    "Andrew Appel",
+    2
+   ],
+   [
+    "Sanjeev Arora",
+    2
+   ],
+   [
+    "Mark Braverman",
+    2
+   ],
+   [
+    "Bernard Chazelle",
+    2
+   ],
+   [
+    "Fred B. Schneider|Fred Schneider",
+    2
+   ],
+   [
+    "Kilian Weinberger",
+    2
+   ],
+   [
+    "Shai Ben-David",
+    2
+   ],
+   [
+    "Luke Zettlemoyer",
+    2
+   ],
+   [
+    "Nikhil Bansal",
+    2
+   ],
+   [
+    "Scott Aaronson",
+    2
+   ],
+   [
+    "Boaz Barak",
+    2
+   ],
+   [
+    "Barbara J. Grosz",
+    2
+   ],
+   [
+    "Michael D. Mitzenmacher|Michael Mitzenmacher",
+    2
+   ],
+   [
+    "Leslie G. Valiant|Leslie Valiant",
+    2
+   ],
+   [
+    "Jacob Abernethy",
+    2
+   ],
+   [
+    "Srinivas Aluru",
+    2
+   ],
+   [
+    "Nobuko Yoshida",
+    2
+   ],
+   [
+    "David Basin",
+    2
+   ],
+   [
+    "Karl Bringmann",
+    2
+   ],
+   [
+    "Aayush Jain",
+    4
+   ],
+   [
+    "Adam Belay",
+    4
+   ],
+   [
+    "Adam Bouland",
+    4
+   ],
+   [
+    "Adam Chlipala",
+    4
+   ],
+   [
+    "Adrien Gaidon",
+    4
+   ],
+   [
+    "Ahmed Alaa",
+    4
+   ],
+   [
+    "Alan Oppenheim",
+    4
+   ],
+   [
+    "Aleksander Mądry",
+    4
+   ],
+   [
+    "Alex Aiken",
+    4
+   ],
+   [
+    "Alexandre Bayen",
+    4
+   ],
+   [
+    "Alexei (Alyosha) Efros",
+    4
+   ],
+   [
+    "Alfred Spector",
+    4
+   ],
+   [
+    "Alvin Cheung",
+    4
+   ],
+   [
+    "Anand V Natarajan",
+    4
+   ],
+   [
+    "Anantha Chandrakasan",
+    4
+   ],
+   [
+    "Anca Dragan",
+    4
+   ],
+   [
+    "Andrew Lo",
+    4
+   ],
+   [
+    "Andrew Wang",
+    4
+   ],
+   [
+    "Angjoo Kanazawa",
+    4
+   ],
+   [
+    "Anil Ada",
+    4
+   ],
+   [
+    "Ankur Moitra",
+    4
+   ],
+   [
+    "Anshul Kundaje",
+    4
+   ],
+   [
+    "Anthony D. Joseph",
+    4
+   ],
+   [
+    "Armando Fox",
+    4
+   ],
+   [
+    "Armando Solar-Lezama",
+    4
+   ],
+   [
+    "Arvind Satyanarayan",
+    4
+   ],
+   [
+    "Asu Ozdaglar",
+    4
+   ],
+   [
+    "Babak Ayazifar",
+    4
+   ],
+   [
+    "Bailey Flanigan",
+    4
+   ],
+   [
+    "Beidi Chen",
+    4
+   ],
+   [
+    "Ben Lindquist",
+    4
+   ],
+   [
+    "Brynmor Chapman",
+    4
+   ],
+   [
+    "C. Karen Liu",
+    4
+   ],
+   [
+    "Carlos Ernesto Guestrin",
+    4
+   ],
+   [
+    "Charles Leiserson",
+    4
+   ],
+   [
+    "Chelsea Finn",
+    4
+   ],
+   [
+    "Chris Donahue",
+    4
+   ],
+   [
+    "Christian Borgs",
+    4
+   ],
+   [
+    "Christina Delimitrou",
+    4
+   ],
+   [
+    "Christoforos Kozyrakis",
+    4
+   ],
+   [
+    "Christopher Bogart",
+    4
+   ],
+   [
+    "Christopher Fletcher",
+    4
+   ],
+   [
+    "Christopher Gregg",
+    4
+   ],
+   [
+    "Christopher Hahn",
+    4
+   ],
+   [
+    "Christopher Hunn",
+    4
+   ],
+   [
+    "Christos Faloutsos",
+    4
+   ],
+   [
+    "Clark Barrett",
+    4
+   ],
+   [
+    "Constantinos Daskalakis",
+    4
+   ],
+   [
+    "Dan Garcia",
+    4
+   ],
+   [
+    "Dan Jurafsky",
+    4
+   ],
+   [
+    "Daniel Anderson",
+    4
+   ],
+   [
+    "Daniel Berger",
+    4
+   ],
+   [
+    "Daniel Ho",
+    4
+   ],
+   [
+    "Daniel Huttenlocher",
+    4
+   ],
+   [
+    "Daniel Jackson",
+    4
+   ],
+   [
+    "Daniel Sanchez",
+    4
+   ],
+   [
+    "Daniela Rus",
+    4
+   ],
+   [
+    "David Andersen",
+    4
+   ],
+   [
+    "David Brumley",
+    4
+   ],
+   [
+    "David Gifford",
+    4
+   ],
+   [
+    "David Mazieres",
+    4
+   ],
+   [
+    "Dawson Engler",
+    4
+   ],
+   [
+    "Dora Demszky",
+    4
+   ],
+   [
+    "Doug James",
+    4
+   ],
+   [
+    "Dylan Foster",
+    4
+   ],
+   [
+    "Edward Chang",
+    4
+   ],
+   [
+    "Edward Feigenbaum",
+    4
+   ],
+   [
+    "Ehsan Adeli",
+    4
+   ],
+   [
+    "Emily Fox",
+    4
+   ],
+   [
+    "Emma Brunskill",
+    4
+   ],
+   [
+    "Emma Dauterman",
+    4
+   ],
+   [
+    "Fadel Adib",
+    4
+   ],
+   [
+    "Farnam Jahanian",
+    4
+   ],
+   [
+    "Frederic Durand",
+    4
+   ],
+   [
+    "Fredrik Kjolstad",
+    4
+   ],
+   [
+    "George Amvrosiadis",
+    4
+   ],
+   [
+    "Gill Bejerano",
+    4
+   ],
+   [
+    "Hari Balakrishnan",
+    4
+   ],
+   [
+    "Henry Corrigan-Gibbs",
+    4
+   ],
+   [
+    "Iliano Cervesato",
+    4
+   ],
+   [
+    "Irene Chen",
+    4
+   ],
+   [
+    "Isaac Chuang",
+    4
+   ],
+   [
+    "Jack Gallant",
+    4
+   ],
+   [
+    "Jacobo Carrasquel",
+    4
+   ],
+   [
+    "James Demmel",
+    4
+   ],
+   [
+    "James Landay",
+    4
+   ],
+   [
+    "James O'Brien",
+    4
+   ],
+   [
+    "Jan Hoffmann",
+    4
+   ],
+   [
+    "Jas Brooks",
+    4
+   ],
+   [
+    "Jason Lee",
+    4
+   ],
+   [
+    "Jeannette Bohg",
+    4
+   ],
+   [
+    "Jelani Nelson",
+    4
+   ],
+   [
+    "Jennifer Chayes",
+    4
+   ],
+   [
+    "Jennifer Listgarten",
+    4
+   ],
+   [
+    "Jessica Hodgins",
+    4
+   ],
+   [
+    "Jiantao Jiao",
+    4
+   ],
+   [
+    "Joel Emer",
+    4
+   ],
+   [
+    "John DeNero",
+    4
+   ],
+   [
+    "John Guttag",
+    4
+   ],
+   [
+    "Jonathan Aldrich",
+    4
+   ],
+   [
+    "Jonathan Ragan-Kelley",
+    4
+   ],
+   [
+    "Joseph M. Hellerstein",
+    4
+   ],
+   [
+    "Joshua Hug",
+    4
+   ],
+   [
+    "Julian Shun",
+    4
+   ],
+   [
+    "Jure Leskovec",
+    4
+   ],
+   [
+    "Justin Solomon",
+    4
+   ],
+   [
+    "Karl Crary",
+    4
+   ],
+   [
+    "Kay Ousterhout",
+    4
+   ],
+   [
+    "Kayvon Fatahalian",
+    4
+   ],
+   [
+    "Keenan Crane",
+    4
+   ],
+   [
+    "Krste Asanović",
+    4
+   ],
+   [
+    "Kuikui Liu",
+    4
+   ],
+   [
+    "Kurt Keutzer",
+    4
+   ],
+   [
+    "Leman Akoglu",
+    4
+   ],
+   [
+    "Lijie Chen",
+    4
+   ],
+   [
+    "Lindsey Raymond",
+    4
+   ],
+   [
+    "M. Frans Kaashoek",
+    4
+   ],
+   [
+    "Maneesh Agrawala",
+    4
+   ],
+   [
+    "Manish Raghavan",
+    4
+   ],
+   [
+    "Manolis Kellis",
+    4
+   ],
+   [
+    "Manya Ghobadi",
+    4
+   ],
+   [
+    "Maria Balcan",
+    4
+   ],
+   [
+    "Marijn Heule",
+    4
+   ],
+   [
+    "Mark Horowitz",
+    4
+   ],
+   [
+    "Marti Hearst",
+    4
+   ],
+   [
+    "Martin Rinard",
+    4
+   ],
+   [
+    "Matt Fredrikson",
+    4
+   ],
+   [
+    "Mengjia Yan",
+    4
+   ],
+   [
+    "Michael Ball",
+    4
+   ],
+   [
+    "Michael Bernstein",
+    4
+   ],
+   [
+    "Michael Carbin",
+    4
+   ],
+   [
+    "Michael Genesereth",
+    4
+   ],
+   [
+    "Michael Lustig",
+    4
+   ],
+   [
+    "Mike Carbin",
+    4
+   ],
+   [
+    "Mitchell Gordon",
+    4
+   ],
+   [
+    "Mohammad Alizadeh",
+    4
+   ],
+   [
+    "Mohsen Ghaffari",
+    4
+   ],
+   [
+    "Monica Lam",
+    4
+   ],
+   [
+    "Mor Harchol-Balter",
+    4
+   ],
+   [
+    "Moses Charikar",
+    4
+   ],
+   [
+    "Muriel Médard",
+    4
+   ],
+   [
+    "Narges Norouzi",
+    4
+   ],
+   [
+    "Natacha Crooks",
+    4
+   ],
+   [
+    "Nathan Beckmann",
+    4
+   ],
+   [
+    "Nickolai Zeldovich",
+    4
+   ],
+   [
+    "Nilah Ioannidis",
+    4
+   ],
+   [
+    "Nima Anari",
+    4
+   ],
+   [
+    "Nir Shavit",
+    4
+   ],
+   [
+    "Nirav Atre",
+    4
+   ],
+   [
+    "Noah Goodman",
+    4
+   ],
+   [
+    "Omar Khattab",
+    4
+   ],
+   [
+    "Oussama Khatib",
+    4
+   ],
+   [
+    "Panos Chrysanthis",
+    4
+   ],
+   [
+    "Percy Liang",
+    4
+   ],
+   [
+    "Peter Bailis",
+    4
+   ],
+   [
+    "Peter Bartlett",
+    4
+   ],
+   [
+    "Peter Szolovits",
+    4
+   ],
+   [
+    "Peyrin Kao",
+    4
+   ],
+   [
+    "Philip Levis",
+    4
+   ],
+   [
+    "Phillip Gibbons",
+    4
+   ],
+   [
+    "Piotr Indyk",
+    4
+   ],
+   [
+    "Pulkit Agrawal",
+    4
+   ],
+   [
+    "Rachit Nigam",
+    4
+   ],
+   [
+    "Randal Bryant",
+    4
+   ],
+   [
+    "Ren Ng",
+    4
+   ],
+   [
+    "Rishabh Iyer",
+    4
+   ],
+   [
+    "Robert Berwick",
+    4
+   ],
+   [
+    "Robert Miller",
+    4
+   ],
+   [
+    "Ron Dror",
+    4
+   ],
+   [
+    "Ron Fedkiw",
+    4
+   ],
+   [
+    "Ronald Rivest",
+    4
+   ],
+   [
+    "Ronitt Rubinfeld",
+    4
+   ],
+   [
+    "Sachin Katti",
+    4
+   ],
+   [
+    "Sam Hopkins",
+    4
+   ],
+   [
+    "Saman Amarasinghe",
+    4
+   ],
+   [
+    "Samuel Madden",
+    4
+   ],
+   [
+    "Sanjam Garg",
+    4
+   ],
+   [
+    "Sanmi Koyejo",
+    4
+   ],
+   [
+    "Sara Achour",
+    4
+   ],
+   [
+    "Sarah Chasins",
+    4
+   ],
+   [
+    "Serina Chang",
+    4
+   ],
+   [
+    "Seth Goldstein",
+    4
+   ],
+   [
+    "Sewon Min",
+    4
+   ],
+   [
+    "Song Han",
+    4
+   ],
+   [
+    "Srini Devadas",
+    4
+   ],
+   [
+    "Srini Raghuraman",
+    4
+   ],
+   [
+    "Stefanie Mueller",
+    4
+   ],
+   [
+    "Stefano Ermon",
+    4
+   ],
+   [
+    "Stephanie Balzer",
+    4
+   ],
+   [
+    "Stephen B. Montgomery",
+    4
+   ],
+   [
+    "Stephen Brookes",
+    4
+   ],
+   [
+    "Steven Leeb",
+    4
+   ],
+   [
+    "Tatsunori Hashimoto",
+    4
+   ],
+   [
+    "Tengyu Ma",
+    4
+   ],
+   [
+    "Thomas Binford",
+    4
+   ],
+   [
+    "Thomas Cortina",
+    4
+   ],
+   [
+    "Tianqi Chen",
+    4
+   ],
+   [
+    "Tim Dettmers",
+    4
+   ],
+   [
+    "Tim Kraska",
+    4
+   ],
+   [
+    "Trevor Darrell",
+    4
+   ],
+   [
+    "Umut Acar",
+    4
+   ],
+   [
+    "Vincent Conitzer",
+    4
+   ],
+   [
+    "Vinod Vaikuntanathan",
+    4
+   ],
+   [
+    "Vivienne Sze",
+    4
+   ],
+   [
+    "W. Eric L Grimson",
+    4
+   ],
+   [
+    "William Dally",
+    4
+   ],
+   [
+    "Wojciech Matusik",
+    4
+   ],
+   [
+    "Yael Kalai",
+    4
+   ],
+   [
+    "Yejin Choi",
+    4
+   ],
+   [
+    "Zain Asgar",
+    4
+   ],
+   [
+    "Zakir Durumeric",
+    4
+   ],
+   [
+    "Zana Bucinca",
+    4
+   ],
+   [
+    "Zerina Kapetanovic",
+    4
+   ],
+   [
+    "Zhihao Jia",
+    4
+   ],
+   [
+    "Yuriy Brun",
+    4
+   ],
+   [
+    "Marvin Cable",
+    4
+   ],
+   [
+    "Bruno Castro da Silva|Castro da Silva",
+    4
+   ],
+   [
+    "Lori Clarke",
+    4
+   ],
+   [
+    "W. Bruce Croft",
+    4
+   ],
+   [
+    "Wenhan Dai",
+    4
+   ],
+   [
+    "Pubali Datta",
+    4
+   ],
+   [
+    "Yanlei Diao",
+    4
+   ],
+   [
+    "Justin Domke",
+    4
+   ],
+   [
+    "Xian Du",
+    4
+   ],
+   [
+    "Madeline Endres",
+    4
+   ],
+   [
+    "Ina Fiterau Brostean",
+    4
+   ],
+   [
+    "Patrick Flaherty",
+    4
+   ],
+   [
+    "Chuang Gan",
+    4
+   ],
+   [
+    "Deepak Ganesan",
+    4
+   ],
+   [
+    "Lixin Gao",
+    4
+   ],
+   [
+    "Phillipa Gill",
+    4
+   ],
+   [
+    "Weibo Gong",
+    4
+   ],
+   [
+    "Przemek Grabowicz",
+    4
+   ],
+   [
+    "Anna Green",
+    4
+   ],
+   [
+    "Lurene Grenier",
+    4
+   ],
+   [
+    "Roderic Grupen",
+    4
+   ],
+   [
+    "Hui Guan",
+    4
+   ],
+   [
+    "Jeremy Gummeson",
+    4
+   ],
+   [
+    "Laura Haas",
+    4
+   ],
+   [
+    "Peter Haas",
+    4
+   ],
+   [
+    "Mohammad Hajiesmaili",
+    4
+   ],
+   [
+    "Jeffrey Hamalainen",
+    4
+   ],
+   [
+    "Antony Hosking",
+    4
+   ],
+   [
+    "Amir Houmansadr",
+    4
+   ],
+   [
+    "Yicong Huang",
+    4
+   ],
+   [
+    "Meghan Huber",
+    4
+   ],
+   [
+    "Neil Immerman",
+    4
+   ],
+   [
+    "David Irwin",
+    4
+   ],
+   [
+    "Mohit Iyyer",
+    4
+   ],
+   [
+    "David Jensen",
+    4
+   ],
+   [
+    "Vangelis Kalogerakis",
+    4
+   ],
+   [
+    "Ravi Karkar",
+    4
+   ],
+   [
+    "Donghyun Kim",
+    4
+   ],
+   [
+    "Stefan Krastanov",
+    4
+   ],
+   [
+    "Akshay Krishnamurthy",
+    4
+   ],
+   [
+    "James Kurose",
+    4
+   ],
+   [
+    "Seth Landsman",
+    4
+   ],
+   [
+    "Wendy Lehnert",
+    4
+   ],
+   [
+    "Victor Lesser",
+    4
+   ],
+   [
+    "R. Manmatha",
+    4
+   ],
+   [
+    "Arya Mazumdar",
+    4
+   ],
+   [
+    "Andrew McGregor",
+    4
+   ],
+   [
+    "Alexandra Meliou",
+    4
+   ],
+   [
+    "Nick Merlino",
+    4
+   ],
+   [
+    "Gerome Miklau",
+    4
+   ],
+   [
+    "Robert Moll",
+    4
+   ],
+   [
+    "J. Eliot Moss",
+    4
+   ],
+   [
+    "Cameron Musco",
+    4
+   ],
+   [
+    "Rajveer Nehra",
+    4
+   ],
+   [
+    "VP Nguyen",
+    4
+   ],
+   [
+    "Scott Niekum",
+    4
+   ],
+   [
+    "Brendan O'Connor",
+    4
+   ],
+   [
+    "Adam O'Neill",
+    4
+   ],
+   [
+    "Leon Osterweil",
+    4
+   ],
+   [
+    "Trek Palmer",
+    4
+   ],
+   [
+    "Hossein Pishro-nik",
+    4
+   ],
+   [
+    "Heather Pon-Barry",
+    4
+   ],
+   [
+    "Tauhidur Rahman",
+    4
+   ],
+   [
+    "Debra Richardson",
+    4
+   ],
+   [
+    "Edwina Rissland",
+    4
+   ],
+   [
+    "Arnold Rosenberg",
+    4
+   ],
+   [
+    "Filip Rozpedek",
+    4
+   ],
+   [
+    "Rik Sengupta",
+    4
+   ],
+   [
+    "Dan Sheldon",
+    4
+   ],
+   [
+    "Prashant Shenoy",
+    4
+   ],
+   [
+    "Hava Siegelmann",
+    4
+   ],
+   [
+    "Ramesh Sitaraman",
+    4
+   ],
+   [
+    "Norman K. Sondheimer",
+    4
+   ],
+   [
+    "Lee Spector",
+    4
+   ],
+   [
+    "Bob Sproull",
+    4
+   ],
+   [
+    "David Stemple",
+    4
+   ],
+   [
+    "Andrew Stone",
+    4
+   ],
+   [
+    "Ileana Streinu",
+    4
+   ],
+   [
+    "Neeraj Suri",
+    4
+   ],
+   [
+    "Jay Taneja",
+    4
+   ],
+   [
+    "Gayane Vardoyan",
+    4
+   ],
+   [
+    "Arun Venkataramani",
+    4
+   ],
+   [
+    "Edward Walters",
+    4
+   ],
+   [
+    "Chip Weems",
+    4
+   ],
+   [
+    "Adam Woodbury",
+    4
+   ],
+   [
+    "Beverly Woolf",
+    4
+   ],
+   [
+    "Parastoo Abtahi",
+    4
+   ],
+   [
+    "Ryan Adams",
+    4
+   ],
+   [
+    "Arash Adel",
+    4
+   ],
+   [
+    "Amir Ali Ahmadi",
+    4
+   ],
+   [
+    "Christine Allen-Blanchette",
+    4
+   ],
+   [
+    "Maria Apostolaki",
+    4
+   ],
+   [
+    "David August",
+    4
+   ],
+   [
+    "Suma Bhat",
+    4
+   ],
+   [
+    "Abhishek Bhattacharjee",
+    4
+   ],
+   [
+    "Danqi Chen",
+    4
+   ],
+   [
+    "Douglas Clark",
+    4
+   ],
+   [
+    "Perry Cook",
+    4
+   ],
+   [
+    "Marcel Dall'Agnol",
+    4
+   ],
+   [
+    "Tri Dao",
+    4
+   ],
+   [
+    "Victoria Dean",
+    4
+   ],
+   [
+    "Jia Deng",
+    4
+   ],
+   [
+    "Adji Bousso Dieng",
+    4
+   ],
+   [
+    "Jialin Ding",
+    4
+   ],
+   [
+    "David Dobkin",
+    4
+   ],
+   [
+    "Robert Dondero",
+    4
+   ],
+   [
+    "Zeev Dvir",
+    4
+   ],
+   [
+    "Benjamin Eysenbach",
+    4
+   ],
+   [
+    "Jianqing Fan",
+    4
+   ],
+   [
+    "Christiane Fellbaum",
+    4
+   ],
+   [
+    "Edward Felten",
+    4
+   ],
+   [
+    "Jaime Fernández Fisac",
+    4
+   ],
+   [
+    "Adam Finkelstein",
+    4
+   ],
+   [
+    "Robert Fish",
+    4
+   ],
+   [
+    "Robert Constable",
+    4
+   ],
+   [
+    "Alex Conway",
+    4
+   ],
+   [
+    "Preston Culbertson",
+    4
+   ],
+   [
+    "Cristian Danescu-Niculescu-Mizil",
+    4
+   ],
+   [
+    "Abe Davis",
+    4
+   ],
+   [
+    "Christopher De Sa|De Sa",
+    4
+   ],
+   [
+    "Sarah Dean",
+    4
+   ],
+   [
+    "Saikat Dutta",
+    4
+   ],
+   [
+    "Matthew Eichhorn",
+    4
+   ],
+   [
+    "Ahmed El Alaoui|El Alaoui",
+    4
+   ],
+   [
+    "Kevin Ellis",
+    4
+   ],
+   [
+    "K.-Y. Daisy Fan",
+    4
+   ],
+   [
+    "Kuan Fang",
+    4
+   ],
+   [
+    "Nate Foster",
+    4
+   ],
+   [
+    "Sainyam Galhotra",
+    4
+   ],
+   [
+    "Sasha Golovnev",
+    4
+   ],
+   [
+    "Carla Gomes",
+    4
+   ],
+   [
+    "Tanya Goyal",
+    4
+   ],
+   [
+    "Donald Greenberg",
+    4
+   ],
+   [
+    "David Gries",
+    4
+   ],
+   [
+    "Giulia Guidi",
+    4
+   ],
+   [
+    "François Guimbretière",
+    4
+   ],
+   [
+    "Bharath Hariharan",
+    4
+   ],
+   [
+    "Haym Hirsh",
+    4
+   ],
+   [
+    "Malte F. Jung",
+    4
+   ],
+   [
+    "Robert Kleinberg",
+    4
+   ],
+   [
+    "Allison Koenecke",
+    4
+   ],
+   [
+    "Dexter Kozen",
+    4
+   ],
+   [
+    "Volodymyr Kuleshov",
+    4
+   ],
+   [
+    "Lillian Lee",
+    4
+   ],
+   [
+    "Wei-Chiu Ma",
+    4
+   ],
+   [
+    "Steve Marschner",
+    4
+   ],
+   [
+    "David S. Matteson",
+    4
+   ],
+   [
+    "David Mimno",
+    4
+   ],
+   [
+    "Kristina Monakhova",
+    4
+   ],
+   [
+    "Andrew Myers",
+    4
+   ],
+   [
+    "Rajalakshmi Nandakumar",
+    4
+   ],
+   [
+    "Andrew Owens",
+    4
+   ],
+   [
+    "Rafael Pass",
+    4
+   ],
+   [
+    "Leah Perlmutter",
+    4
+   ],
+   [
+    "Thijs Roumen",
+    4
+   ],
+   [
+    "Adrian Sampson",
+    4
+   ],
+   [
+    "Bart Selman",
+    4
+   ],
+   [
+    "Phoebe Sengers",
+    4
+   ],
+   [
+    "Vitaly Shmatikov",
+    4
+   ],
+   [
+    "David Shmoys",
+    4
+   ],
+   [
+    "Nicholas Spooner",
+    4
+   ],
+   [
+    "Karthik Sridharan",
+    4
+   ],
+   [
+    "Éva Tardos",
+    4
+   ],
+   [
+    "Angelique Taylor",
+    4
+   ],
+   [
+    "Charles F. Van Loan|Van Loan",
+    4
+   ],
+   [
+    "Robbert van Renesse|van Renesse",
+    4
+   ],
+   [
+    "Anke van Zuylen|van Zuylen",
+    4
+   ],
+   [
+    "Aditya Vashistha",
+    4
+   ],
+   [
+    "Hakim Weatherspoon",
+    4
+   ],
+   [
+    "Walker White",
+    4
+   ],
+   [
+    "N. Asokan",
+    4
+   ],
+   [
+    "Joanne Atlee",
+    4
+   ],
+   [
+    "Jeff Avery",
+    4
+   ],
+   [
+    "Christopher Batty",
+    4
+   ],
+   [
+    "Byron Weber Becker",
+    4
+   ],
+   [
+    "Shalev Ben-David",
+    4
+   ],
+   [
+    "Jamal Bentahar",
+    4
+   ],
+   [
+    "Daniel Berry",
+    4
+   ],
+   [
+    "Vijay Bhattiprolu",
+    4
+   ],
+   [
+    "Therese Biedl",
+    4
+   ],
+   [
+    "Eric Blais",
+    4
+   ],
+   [
+    "Angela Bonifati",
+    4
+   ],
+   [
+    "Raouf Boutaba",
+    4
+   ],
+   [
+    "Yuri Boykov",
+    4
+   ],
+   [
+    "Tim Brecht",
+    4
+   ],
+   [
+    "Matthew Brehmer",
+    4
+   ],
+   [
+    "Curtis Bright",
+    4
+   ],
+   [
+    "Dan Brown",
+    4
+   ],
+   [
+    "Trevor Brown",
+    4
+   ],
+   [
+    "Carmen Bruni",
+    4
+   ],
+   [
+    "Peter Buhr",
+    4
+   ],
+   [
+    "Tarek Abdelzaher",
+    4
+   ],
+   [
+    "Rachel Adler",
+    4
+   ],
+   [
+    "Sarita V Adve",
+    4
+   ],
+   [
+    "Vikram Adve",
+    4
+   ],
+   [
+    "Saksham Agarwal",
+    4
+   ],
+   [
+    "Gul A Agha",
+    4
+   ],
+   [
+    "Daniel Alabi",
+    4
+   ],
+   [
+    "Ram Alagappan",
+    4
+   ],
+   [
+    "Abdussalam Alawini",
+    4
+   ],
+   [
+    "Nancy M. Amato",
+    4
+   ],
+   [
+    "Mark Anastasio",
+    4
+   ],
+   [
+    "Lawrence Angrave",
+    4
+   ],
+   [
+    "Tal August",
+    4
+   ],
+   [
+    "Naomi Alterman",
+    4
+   ],
+   [
+    "Tim Althoff",
+    4
+   ],
+   [
+    "Ruth E. Anderson",
+    4
+   ],
+   [
+    "Tom Anderson",
+    4
+   ],
+   [
+    "Mitali Bafna",
+    4
+   ],
+   [
+    "Magdalena Balazinska",
+    4
+   ],
+   [
+    "Leilani Battle",
+    4
+   ],
+   [
+    "Paul Beame",
+    4
+   ],
+   [
+    "Gilbert Bernstein",
+    4
+   ],
+   [
+    "Lauren Bricker",
+    4
+   ],
+   [
+    "Nathan Brunelle",
+    4
+   ],
+   [
+    "Maya Cakmak",
+    4
+   ],
+   [
+    "Andrea Coladangelo",
+    4
+   ],
+   [
+    "Brian Curless",
+    4
+   ],
+   [
+    "Simon Shaolei Du",
+    4
+   ],
+   [
+    "Andres Erbsen",
+    4
+   ],
+   [
+    "Michael Ernst",
+    4
+   ],
+   [
+    "Ali Farhadi",
+    4
+   ],
+   [
+    "James Fogarty",
+    4
+   ],
+   [
+    "Dieter Fox",
+    4
+   ],
+   [
+    "Jon E. Froehlich",
+    4
+   ],
+   [
+    "Shyam Gollakota",
+    4
+   ],
+   [
+    "Matthew Golub",
+    4
+   ],
+   [
+    "Dan Grossman",
+    4
+   ],
+   [
+    "Hannaneh Hajishirzi",
+    4
+   ],
+   [
+    "Megan Hazen",
+    4
+   ],
+   [
+    "Jeffrey Heer",
+    4
+   ],
+   [
+    "Kurtis Heimerl",
+    4
+   ],
+   [
+    "Justin Hsia",
+    4
+   ],
+   [
+    "Vikram Iyer",
+    4
+   ],
+   [
+    "Kevin Jamieson",
+    4
+   ],
+   [
+    "Natasha Jaques",
+    4
+   ],
+   [
+    "René Just",
+    4
+   ],
+   [
+    "Anna R. Karlin",
+    4
+   ],
+   [
+    "Baris Kasikci",
+    4
+   ],
+   [
+    "Ira Kemelmacher-Shlizerman",
+    4
+   ],
+   [
+    "Taylor Kessler Faulkner",
+    4
+   ],
+   [
+    "Pang Wei Koh",
+    4
+   ],
+   [
+    "David Kohlbrenner",
+    4
+   ],
+   [
+    "Ranjay Krishna",
+    4
+   ],
+   [
+    "Arvind Krishnamurthy",
+    4
+   ],
+   [
+    "Su-In Lee",
+    4
+   ],
+   [
+    "Jerry Li",
+    4
+   ],
+   [
+    "Kevin Lin",
+    4
+   ],
+   [
+    "Ryan Maas",
+    4
+   ],
+   [
+    "Ratul Mahajan",
+    4
+   ],
+   [
+    "Jen Mankoff",
+    4
+   ],
+   [
+    "Barbara Mones",
+    4
+   ],
+   [
+    "Jamie Morgenstern",
+    4
+   ],
+   [
+    "Sara Mostafavi",
+    4
+   ],
+   [
+    "Miya Natsuhara",
+    4
+   ],
+   [
+    "Chinmay Nirkhe",
+    4
+   ],
+   [
+    "Jeff Nivala",
+    4
+   ],
+   [
+    "Sewoong Oh",
+    4
+   ],
+   [
+    "Mark Oskin",
+    4
+   ],
+   [
+    "Shayan Oveis Gharan",
+    4
+   ],
+   [
+    "Shwetak Patel",
+    4
+   ],
+   [
+    "Simon Peter",
+    4
+   ],
+   [
+    "Zoran Popović",
+    4
+   ],
+   [
+    "Anup Rao",
+    4
+   ],
+   [
+    "Rajesh P.N. Rao",
+    4
+   ],
+   [
+    "Stuart Reges",
+    4
+   ],
+   [
+    "Katharina Reinecke",
+    4
+   ],
+   [
+    "Franziska Roesner",
+    4
+   ],
+   [
+    "Thomas Rothvoss",
+    4
+   ],
+   [
+    "Adrian Salguero",
+    4
+   ],
+   [
+    "Georg Seelig",
+    4
+   ],
+   [
+    "Steven Seitz",
+    4
+   ],
+   [
+    "Linda Shapiro",
+    4
+   ],
+   [
+    "R. Benjamin Shapiro",
+    4
+   ],
+   [
+    "Nicholas Sharp",
+    4
+   ],
+   [
+    "Joshua Smith",
+    4
+   ],
+   [
+    "Noah A. Smith",
+    4
+   ],
+   [
+    "Dan Suciu",
+    4
+   ],
+   [
+    "Steve Tanimoto",
+    4
+   ],
+   [
+    "Zachary Tatlock",
+    4
+   ],
+   [
+    "Michael Bedford Taylor",
+    4
+   ],
+   [
+    "Stefano Tessaro",
+    4
+   ],
+   [
+    "Chris Thachuk",
+    4
+   ],
+   [
+    "Yulia Tsvetkov",
+    4
+   ],
+   [
+    "Nirvan Tyagi",
+    4
+   ],
+   [
+    "Matt Wang",
+    4
+   ],
+   [
+    "Sheng Wang",
+    4
+   ],
+   [
+    "Stephanie Wang",
+    4
+   ],
+   [
+    "Robbie Weber",
+    4
+   ],
+   [
+    "James Weichert",
+    4
+   ],
+   [
+    "James R. Wilcox",
+    4
+   ],
+   [
+    "Brett Wortzman",
+    4
+   ],
+   [
+    "Amy Zhang",
+    4
+   ],
+   [
+    "Mark S. Ackerman",
+    4
+   ],
+   [
+    "Eytan Adar",
+    4
+   ],
+   [
+    "Dan Adler",
+    4
+   ],
+   [
+    "Nikola Banovic",
+    4
+   ],
+   [
+    "Satinder Singh Baveja",
+    4
+   ],
+   [
+    "Mark Brehob",
+    4
+   ],
+   [
+    "Bernadette Bucher",
+    4
+   ],
+   [
+    "Yuri Gurevich",
+    4
+   ],
+   [
+    "Mark Guzdial",
+    4
+   ],
+   [
+    "Atul Prakash",
+    4
+   ],
+   [
+    "Majdi Radaideh",
+    4
+   ],
+   [
+    "Suraj Rampure",
+    4
+   ],
+   [
+    "Gokul Ravi",
+    4
+   ],
+   [
+    "Saquib Razak",
+    4
+   ],
+   [
+    "Jeffrey S. Ringenberg",
+    4
+   ],
+   [
+    "Sarah Abraham",
+    4
+   ],
+   [
+    "Aditya Akella",
+    4
+   ],
+   [
+    "Lorenzo Alvisi",
+    4
+   ],
+   [
+    "Venkat Arun",
+    4
+   ],
+   [
+    "Don Batory",
+    4
+   ],
+   [
+    "Angela Beasley",
+    4
+   ],
+   [
+    "Joydeep Biswas",
+    4
+   ],
+   [
+    "Robert Boyer",
+    4
+   ],
+   [
+    "William Bulko",
+    4
+   ],
+   [
+    "Siddhartha Chatterjee",
+    4
+   ],
+   [
+    "Swarat Chaudhuri",
+    4
+   ],
+   [
+    "Shuchi Chawla",
+    4
+   ],
+   [
+    "Vijay Chidambaram",
+    4
+   ],
+   [
+    "Alan Cline",
+    4
+   ],
+   [
+    "Shirley Cohen",
+    4
+   ],
+   [
+    "Inderjit Dhillon",
+    4
+   ],
+   [
+    "Işıl Dillig",
+    4
+   ],
+   [
+    "Glenn Downing",
+    4
+   ],
+   [
+    "Marc Eisenbarth",
+    4
+   ],
+   [
+    "Mootaz Elnozahy",
+    4
+   ],
+   [
+    "Morgan M. Fong",
+    4
+   ],
+   [
+    "Fares Fraij",
+    4
+   ],
+   [
+    "Anna Gal",
+    4
+   ],
+   [
+    "Ahmed Gheith",
+    4
+   ],
+   [
+    "Noah Golowich",
+    4
+   ],
+   [
+    "Kristen Grauman",
+    4
+   ],
+   [
+    "Justin Hart",
+    4
+   ],
+   [
+    "David Harwath",
+    4
+   ],
+   [
+    "Eric Hennenhoefer",
+    4
+   ],
+   [
+    "Yifan Hou",
+    4
+   ],
+   [
+    "Qixing Huang",
+    4
+   ],
+   [
+    "Warren Hunt Jr.",
+    4
+   ],
+   [
+    "Nick Hunter-Jones",
+    4
+   ],
+   [
+    "Volkan Isler",
+    4
+   ],
+   [
+    "Prashant D. Joshi",
+    4
+   ],
+   [
+    "Amrita Kaur",
+    4
+   ],
+   [
+    "Daehyeok Kim",
+    4
+   ],
+   [
+    "Adam Klivans",
+    4
+   ],
+   [
+    "Brad Knox",
+    4
+   ],
+   [
+    "Philipp Krähenbühl",
+    4
+   ],
+   [
+    "Benjamin Kuipers",
+    4
+   ],
+   [
+    "Devdatta Kulkarni",
+    4
+   ],
+   [
+    "Karen Landolt",
+    4
+   ],
+   [
+    "Vladimir Lifschitz",
+    4
+   ],
+   [
+    "Calvin Lin",
+    4
+   ],
+   [
+    "Qiang Liu",
+    4
+   ],
+   [
+    "Yuhan Liu",
+    4
+   ],
+   [
+    "Karthik Mahadevan",
+    4
+   ],
+   [
+    "Roberto Martin-Martin",
+    4
+   ],
+   [
+    "Ken McMillan",
+    4
+   ],
+   [
+    "Risto Miikkulainen",
+    4
+   ],
+   [
+    "Daniel P. Miranker",
+    4
+   ],
+   [
+    "Jayadev Misra",
+    4
+   ],
+   [
+    "Shyamal Mitra",
+    4
+   ],
+   [
+    "Aloysius K. Mok",
+    4
+   ],
+   [
+    "Anshul Moondra",
+    4
+   ],
+   [
+    "Raymond Mooney",
+    4
+   ],
+   [
+    "Dana Moshkovitz",
+    4
+   ],
+   [
+    "Margaret Myers",
+    4
+   ],
+   [
+    "Shravan Narayan",
+    4
+   ],
+   [
+    "Alison Norman",
+    4
+   ],
+   [
+    "Gordon Novak",
+    4
+   ],
+   [
+    "J Marcos Palacios",
+    4
+   ],
+   [
+    "Devangi Parikh",
+    4
+   ],
+   [
+    "Georgios Pavlakos",
+    4
+   ],
+   [
+    "Tina Peterson",
+    4
+   ],
+   [
+    "Keshav Pingali",
+    4
+   ],
+   [
+    "Greg Plaxton",
+    4
+   ],
+   [
+    "Bruce Porter",
+    4
+   ],
+   [
+    "Bill Press",
+    4
+   ],
+   [
+    "Eric Price",
+    4
+   ],
+   [
+    "Lili Qiu",
+    4
+   ],
+   [
+    "Michelann Quimby",
+    4
+   ],
+   [
+    "Vijaya Ramachandran",
+    4
+   ],
+   [
+    "Veena Ravishankar",
+    4
+   ],
+   [
+    "Sujay Sanghavi",
+    4
+   ],
+   [
+    "Michael Scott",
+    4
+   ],
+   [
+    "Sanjay Shakkottai",
+    4
+   ],
+   [
+    "Elias Stengel-Eskin",
+    4
+   ],
+   [
+    "Jovan Stojkovic",
+    4
+   ],
+   [
+    "Yudai Tanaka",
+    4
+   ],
+   [
+    "Dixin Tang",
+    4
+   ],
+   [
+    "Fatma Tarlaci",
+    4
+   ],
+   [
+    "Kia Teymourian",
+    4
+   ],
+   [
+    "Kevin Tian",
+    4
+   ],
+   [
+    "Paul Toprac",
+    4
+   ],
+   [
+    "Robert van de Geijn",
+    4
+   ],
+   [
+    "Etienne Vouga",
+    4
+   ],
+   [
+    "Andrew Wagenmaker",
+    4
+   ],
+   [
+    "Yizhong Wang",
+    4
+   ],
+   [
+    "Brent Waters",
+    4
+   ],
+   [
+    "Emmett Witchel",
+    4
+   ],
+   [
+    "David Wu",
+    4
+   ],
+   [
+    "Chenfeng Xu",
+    4
+   ],
+   [
+    "William Young",
+    4
+   ],
+   [
+    "Chen Yu",
+    4
+   ],
+   [
+    "David Alvarez-Melis",
+    4
+   ],
+   [
+    "Nada Amin",
+    4
+   ],
+   [
+    "Demba Ba",
+    4
+   ],
+   [
+    "Kianté Brantley",
+    4
+   ],
+   [
+    "Michael P. Brenner",
+    4
+   ],
+   [
+    "Flavio P. Calmon",
+    4
+   ],
+   [
+    "Sitan Chen",
+    4
+   ],
+   [
+    "Yiling Chen",
+    4
+   ],
+   [
+    "SueYeon Chung",
+    4
+   ],
+   [
+    "Cynthia Dwork",
+    4
+   ],
+   [
+    "Jonathan Frankle",
+    4
+   ],
+   [
+    "Krzysztof Z Gajos",
+    4
+   ],
+   [
+    "Stephanie Gil",
+    4
+   ],
+   [
+    "Elena Leah Glassman",
+    4
+   ],
+   [
+    "Yannai A. Gonczarowski",
+    4
+   ],
+   [
+    "Vijay Janapa Reddi|Janapa Reddi",
+    4
+   ],
+   [
+    "Sham Kakade",
+    4
+   ],
+   [
+    "Petros Koumoutsakos",
+    4
+   ],
+   [
+    "Boris Kozinsky",
+    4
+   ],
+   [
+    "Hima Lakkaraju",
+    4
+   ],
+   [
+    "Na Li",
+    4
+   ],
+   [
+    "Yue Lu",
+    4
+   ],
+   [
+    "L Mahadevan",
+    4
+   ],
+   [
+    "Susan A Murphy",
+    4
+   ],
+   [
+    "David Parkes",
+    4
+   ],
+   [
+    "Cengiz Pehlevan",
+    4
+   ],
+   [
+    "Hanspeter Pfister",
+    4
+   ],
+   [
+    "Ariel Procaccia",
+    4
+   ],
+   [
+    "Pavlos Protopapas",
+    4
+   ],
+   [
+    "Anna Seigal",
+    4
+   ],
+   [
+    "Stuart M. Shieber",
+    4
+   ],
+   [
+    "Patrick Slade",
+    4
+   ],
+   [
+    "Michael D. Smith",
+    4
+   ],
+   [
+    "Milind Tambe",
+    4
+   ],
+   [
+    "Fernanda Viegas",
+    4
+   ],
+   [
+    "Conor Walsh",
+    4
+   ],
+   [
+    "Qianqian Wang",
+    4
+   ],
+   [
+    "Melanie Weber",
+    4
+   ],
+   [
+    "Robert J. Wood",
+    4
+   ],
+   [
+    "Heng Yang",
+    4
+   ],
+   [
+    "Woodward Yang",
+    4
+   ],
+   [
+    "Todd Zickler",
+    4
+   ],
+   [
+    "Jonathan Zittrain",
+    4
+   ],
+   [
+    "Frank Doyle",
+    4
+   ],
+   [
+    "Sharad Ramanathan",
+    4
+   ],
+   [
+    "Maurice Smith",
+    4
+   ],
+   [
+    "Finale Doshi-Velez",
+    4
+   ],
+   [
+    "Yilun Du",
+    4
+   ],
+   [
+    "Stratos Idreos",
+    4
+   ],
+   [
+    "Efthimios Kaxiras",
+    4
+   ],
+   [
+    "Zhiming Kuang",
+    4
+   ],
+   [
+    "Kit Parker",
+    4
+   ],
+   [
+    "Alexander T Adams",
+    4
+   ],
+   [
+    "Willow Ahrens",
+    4
+   ],
+   [
+    "Mostafa Ammar",
+    4
+   ],
+   [
+    "Clio Andris",
+    4
+   ],
+   [
+    "Teodora Baluta",
+    4
+   ],
+   [
+    "Suguman Bansal",
+    4
+   ],
+   [
+    "Michael Best",
+    4
+   ],
+   [
+    "Alexandra Boldyreva",
+    4
+   ],
+   [
+    "Rodrigo Borela Valente",
+    4
+   ],
+   [
+    "Ümit V. Çatalyürek",
+    4
+   ],
+   [
+    "Peng Chen",
+    4
+   ],
+   [
+    "Sonia Chernova",
+    4
+   ],
+   [
+    "Elizabeth Cherry",
+    4
+   ],
+   [
+    "Edmond Chow",
+    4
+   ],
+   [
+    "Bo Dai",
+    4
+   ],
+   [
+    "Alberto Dainotti",
+    4
+   ],
+   [
+    "Munmun De Choudhury",
+    4
+   ],
+   [
+    "Frank Dellaert",
+    4
+   ],
+   [
+    "Richard DeMillo",
+    4
+   ],
+   [
+    "Ashutosh Dhekne",
+    4
+   ],
+   [
+    "Betsy DiSalvo",
+    4
+   ],
+   [
+    "Carl DiSalvo",
+    4
+   ],
+   [
+    "Alex Endert",
+    4
+   ],
+   [
+    "Pedro Guillermo Feijóo-García",
+    4
+   ],
+   [
+    "Kelly Ann Fitzpatrick",
+    4
+   ],
+   [
+    "James Foley",
+    4
+   ],
+   [
+    "Richard Fujimoto",
+    4
+   ],
+   [
+    "Vijay Ganesh",
+    4
+   ],
+   [
+    "Animesh Garg",
+    4
+   ],
+   [
+    "Ada Gavrilovska",
+    4
+   ],
+   [
+    "Daniel Genkin",
+    4
+   ],
+   [
+    "Ashok Goel",
+    4
+   ],
+   [
+    "Eric Gold",
+    4
+   ],
+   [
+    "Matthew Gombolay",
+    4
+   ],
+   [
+    "Aaron Hansen",
+    4
+   ],
+   [
+    "James Hays",
+    4
+   ],
+   [
+    "Larry Heck",
+    4
+   ],
+   [
+    "Richard Henneman",
+    4
+   ],
+   [
+    "Josiah Hester",
+    4
+   ],
+   [
+    "Aaron Hillegass",
+    4
+   ],
+   [
+    "Ronnie Howard",
+    4
+   ],
+   [
+    "Joseph Jaeger",
+    4
+   ],
+   [
+    "Siddharth Karamcheti",
+    4
+   ],
+   [
+    "Naveena Karusala",
+    4
+   ],
+   [
+    "Iretta Kearse",
+    4
+   ],
+   [
+    "Jennifer Kim",
+    4
+   ],
+   [
+    "Taesoo Kim",
+    4
+   ],
+   [
+    "Zsolt Kira",
+    4
+   ],
+   [
+    "Neha Kumar",
+    4
+   ],
+   [
+    "William Leahy",
+    4
+   ],
+   [
+    "Wenke Lee",
+    4
+   ],
+   [
+    "Frank Li",
+    4
+   ],
+   [
+    "Cindy Kaiying Lin",
+    4
+   ],
+   [
+    "Jon R. Lindsay",
+    4
+   ],
+   [
+    "Ling Liu",
+    4
+   ],
+   [
+    "Yunan Luo",
+    4
+   ],
+   [
+    "Christopher J. MacLellan",
+    4
+   ],
+   [
+    "Vijay Madisetti",
+    4
+   ],
+   [
+    "Brian Magerko",
+    4
+   ],
+   [
+    "Divya Mahajan",
+    4
+   ],
+   [
+    "Rose McCarty",
+    4
+   ],
+   [
+    "Melinda McDaniel",
+    4
+   ],
+   [
+    "Kuldeep S. Meel",
+    4
+   ],
+   [
+    "Santosh Pande",
+    4
+   ],
+   [
+    "Haesun Park",
+    4
+   ],
+   [
+    "Will Perkins",
+    4
+   ],
+   [
+    "Jerry Perullo",
+    4
+   ],
+   [
+    "Raphaël Pestourie",
+    4
+   ],
+   [
+    "Thomas Ploetz",
+    4
+   ],
+   [
+    "B. Aditya Prakash",
+    4
+   ],
+   [
+    "Umakishore Ramachandran",
+    4
+   ],
+   [
+    "Dana Randall",
+    4
+   ],
+   [
+    "Harish Ravichandar",
+    4
+   ],
+   [
+    "Mark Riedl",
+    4
+   ],
+   [
+    "Veronica Rivera",
+    4
+   ],
+   [
+    "Jessica Roberts",
+    4
+   ],
+   [
+    "Francisco Romero",
+    4
+   ],
+   [
+    "Kexin Rong",
+    4
+   ],
+   [
+    "Brendan Saltaformaggio",
+    4
+   ],
+   [
+    "Ryan Shandler",
+    4
+   ],
+   [
+    "Humphrey Shi",
+    4
+   ],
+   [
+    "Snehal Shirke",
+    4
+   ],
+   [
+    "Sahil Singla",
+    4
+   ],
+   [
+    "Cedric Stallworth",
+    4
+   ],
+   [
+    "Cecilia Testart",
+    4
+   ],
+   [
+    "Jesse Thomason",
+    4
+   ],
+   [
+    "Alexey Tumanov",
+    4
+   ],
+   [
+    "Kai Wang",
+    4
+   ],
+   [
+    "Chao Zhang",
+    4
+   ],
+   [
+    "Qirun Zhang",
+    4
+   ],
+   [
+    "Xiuwei Zhang",
+    4
+   ],
+   [
+    "Vassilis Zikas",
+    4
+   ],
+   [
+    "Alessandro Abate",
+    4
+   ],
+   [
+    "Mahmoud Abo Khamis|Abo Khamis",
+    4
+   ],
+   [
+    "Jonathan Barrett",
+    4
+   ],
+   [
+    "Michael Benedikt",
+    4
+   ],
+   [
+    "Sara Bernardini",
+    4
+   ],
+   [
+    "Reuben Binns",
+    4
+   ],
+   [
+    "Markus Brill",
+    4
+   ],
+   [
+    "Michael Bronstein",
+    4
+   ],
+   [
+    "Alfonso Bueno-Orovio",
+    4
+   ],
+   [
+    "Anisoara Calinescu",
+    4
+   ],
+   [
+    "Alessandra Cavarra",
+    4
+   ],
+   [
+    "Vincent Cheval",
+    4
+   ],
+   [
+    "Ronnie Clark",
+    4
+   ],
+   [
+    "Christian Coester",
+    4
+   ],
+   [
+    "Graham Cormode",
+    4
+   ],
+   [
+    "Sadie Creese",
+    4
+   ],
+   [
+    "Bernardo Cuenca Grau|Cuenca Grau",
+    4
+   ],
+   [
+    "Jim Davies",
+    4
+   ],
+   [
+    "Giuseppe De Giacomo|De Giacomo",
+    4
+   ],
+   [
+    "Ivan Flechais",
+    4
+   ],
+   [
+    "Yarin Gal",
+    4
+   ],
+   [
+    "Andreas Galanis",
+    4
+   ],
+   [
+    "Yicheng Gao",
+    4
+   ],
+   [
+    "David Gavaghan",
+    4
+   ],
+   [
+    "Jeremy Gibbons",
+    4
+   ],
+   [
+    "Stefano Gogioso",
+    4
+   ],
+   [
+    "Leslie Ann Goldberg",
+    4
+   ],
+   [
+    "Paul Goldberg",
+    4
+   ],
+   [
+    "Michael Goldsmith",
+    4
+   ],
+   [
+    "Christoph Haase",
+    4
+   ],
+   [
+    "Christopher Hargreaves",
+    4
+   ],
+   [
+    "Matty Hoban",
+    4
+   ],
+   [
+    "Ian Horrocks",
+    4
+   ],
+   [
+    "Marina Jirotka",
+    4
+   ],
+   [
+    "Varun Kanade",
+    4
+   ],
+   [
+    "David Kay",
+    4
+   ],
+   [
+    "Andrew D. Ker",
+    4
+   ],
+   [
+    "Sandra Kiefer",
+    4
+   ],
+   [
+    "Stefan Kiefer",
+    4
+   ],
+   [
+    "Aleks Kissinger",
+    4
+   ],
+   [
+    "Bartek Klin",
+    4
+   ],
+   [
+    "Elias Koutsoupias",
+    4
+   ],
+   [
+    "Shan Luo",
+    4
+   ],
+   [
+    "Jeffrey Mak",
+    4
+   ],
+   [
+    "Andrew Markham",
+    4
+   ],
+   [
+    "Andrew Martin",
+    4
+   ],
+   [
+    "Ivan Martinovic",
+    4
+   ],
+   [
+    "Tom Melham",
+    4
+   ],
+   [
+    "Peter Minary",
+    4
+   ],
+   [
+    "Boris Motik",
+    4
+   ],
+   [
+    "Andrzej Murawski",
+    4
+   ],
+   [
+    "Ana Namburete",
+    4
+   ],
+   [
+    "Hanno Nickau",
+    4
+   ],
+   [
+    "David Parker",
+    4
+   ],
+   [
+    "Thomas Pasquier",
+    4
+   ],
+   [
+    "Joe Pitt-Francis",
+    4
+   ],
+   [
+    "Christopher Pulte",
+    4
+   ],
+   [
+    "Kasper Rasmussen",
+    4
+   ],
+   [
+    "Blanca Rodriguez",
+    4
+   ],
+   [
+    "Alex Rogers",
+    4
+   ],
+   [
+    "Christian Rupprecht",
+    4
+   ],
+   [
+    "Rahul Santhanam",
+    4
+   ],
+   [
+    "Nigel Shadbolt",
+    4
+   ],
+   [
+    "Zev Shirazi",
+    4
+   ],
+   [
+    "Andrew Simpson",
+    4
+   ],
+   [
+    "Misha Sra",
+    4
+   ],
+   [
+    "Sam Staton",
+    4
+   ],
+   [
+    "Sergii Strelchuk",
+    4
+   ],
+   [
+    "Nicholas Teh",
+    4
+   ],
+   [
+    "Niki Trigoni",
+    4
+   ],
+   [
+    "Gareth Tyson",
+    4
+   ],
+   [
+    "Mark van der Wilk|van der Wilk",
+    4
+   ],
+   [
+    "Max Van Kleek|Van Kleek",
+    4
+   ],
+   [
+    "Irina Voiculescu",
+    4
+   ],
+   [
+    "Hongkai Wen",
+    4
+   ],
+   [
+    "Jonathan Whiteley",
+    4
+   ],
+   [
+    "Michael Wooldridge",
+    4
+   ],
+   [
+    "James Worrell",
+    4
+   ],
+   [
+    "Irwin Zaid",
+    4
+   ],
+   [
+    "Standa Živný",
+    4
+   ],
+   [
+    "Rika Antonova",
+    4
+   ],
+   [
+    "Alastair Beresford",
+    4
+   ],
+   [
+    "Alan Blackwell",
+    4
+   ],
+   [
+    "Paula Buttery",
+    4
+   ],
+   [
+    "Ann Copestake",
+    4
+   ],
+   [
+    "Jon Crowcroft",
+    4
+   ],
+   [
+    "Anuj Dawar",
+    4
+   ],
+   [
+    "Carl Henrik Ek",
+    4
+   ],
+   [
+    "Marcelo Fiore",
+    4
+   ],
+   [
+    "David Greaves",
+    4
+   ],
+   [
+    "Tobias Christian Grosser",
+    4
+   ],
+   [
+    "Hatice Gunes",
+    4
+   ],
+   [
+    "Tom Gur",
+    4
+   ],
+   [
+    "Robert Harle",
+    4
+   ],
+   [
+    "Sean Holden",
+    4
+   ],
+   [
+    "Ferenc Huszar",
+    4
+   ],
+   [
+    "Alice Hutchings",
+    4
+   ],
+   [
+    "Mateja Jamnik",
+    4
+   ],
+   [
+    "Timothy Jones",
+    4
+   ],
+   [
+    "Evangelia Kalyvianaki",
+    4
+   ],
+   [
+    "Srinivasan Keshav",
+    4
+   ],
+   [
+    "Martin Kleppmann",
+    4
+   ],
+   [
+    "Neel Krishnaswami",
+    4
+   ],
+   [
+    "Markus Kuhn",
+    4
+   ],
+   [
+    "Nicholas Lane",
+    4
+   ],
+   [
+    "Neil Lawrence",
+    4
+   ],
+   [
+    "Pietro Lio'",
+    4
+   ],
+   [
+    "Dong Ma",
+    4
+   ],
+   [
+    "Anil Madhavapeddy",
+    4
+   ],
+   [
+    "Rafal Mantiuk",
+    4
+   ],
+   [
+    "Cecilia Mascolo",
+    4
+   ],
+   [
+    "Andrew Moore",
+    4
+   ],
+   [
+    "Simon Moore",
+    4
+   ],
+   [
+    "Richard Mortier",
+    4
+   ],
+   [
+    "Fermin Moscoso del Prado Martin",
+    4
+   ],
+   [
+    "Robert Mullins",
+    4
+   ],
+   [
+    "Prakash Murali",
+    4
+   ],
+   [
+    "Cengiz Oztireli",
+    4
+   ],
+   [
+    "Amanda Prorok",
+    4
+   ],
+   [
+    "Thomas Sauerwald",
+    4
+   ],
+   [
+    "Katie Seaborn",
+    4
+   ],
+   [
+    "Peter Sewell",
+    4
+   ],
+   [
+    "Emily Shuckburgh",
+    4
+   ],
+   [
+    "Frank Stajano",
+    4
+   ],
+   [
+    "Jonathan Sterling",
+    4
+   ],
+   [
+    "Weiwei Sun",
+    4
+   ],
+   [
+    "Simone Teufel",
+    4
+   ],
+   [
+    "Jamie Vicary",
+    4
+   ],
+   [
+    "Andreas Vlachos",
+    4
+   ],
+   [
+    "Ian Wassell",
+    4
+   ],
+   [
+    "Robert Watson",
+    4
+   ],
+   [
+    "Damon Wischik",
+    4
+   ],
+   [
+    "Jeremy Yallop",
+    4
+   ],
+   [
+    "Gustavo Alonso",
+    4
+   ],
+   [
+    "Valentina Boeva",
+    4
+   ],
+   [
+    "Srdjan Čapkun",
+    4
+   ],
+   [
+    "Shawn Shuoshuo Chen",
+    4
+   ],
+   [
+    "Yannis Chronis",
+    4
+   ],
+   [
+    "Stelian Coros",
+    4
+   ],
+   [
+    "Ryan Cotterell",
+    4
+   ],
+   [
+    "Mennatallah El-Assady|El-Assady",
+    4
+   ],
+   [
+    "Michal Friedman",
+    4
+   ],
+   [
+    "Bernd Gärtner",
+    4
+   ],
+   [
+    "Markus Gross",
+    4
+   ],
+   [
+    "Niao He",
+    4
+   ],
+   [
+    "Torsten Hoefler",
+    4
+   ],
+   [
+    "Dennis Hofheinz",
+    4
+   ],
+   [
+    "Thomas Hofmann",
+    4
+   ],
+   [
+    "Christian Holz",
+    4
+   ],
+   [
+    "Jules Jacobs",
+    4
+   ],
+   [
+    "Ralf Jung",
+    4
+   ],
+   [
+    "Ana Klimovic",
+    4
+   ],
+   [
+    "Michalis Kokologiannakis",
+    4
+   ],
+   [
+    "Dennis Komm",
+    4
+   ],
+   [
+    "Andreas Krause",
+    4
+   ],
+   [
+    "Rasmus Kyng",
+    4
+   ],
+   [
+    "Johannes Lengler",
+    4
+   ],
+   [
+    "Celestine Mendler-Dünner",
+    4
+   ],
+   [
+    "Peter Müller",
+    4
+   ],
+   [
+    "Kenny Paterson",
+    4
+   ],
+   [
+    "Adrian Perrig",
+    4
+   ],
+   [
+    "Marc Pollefeys",
+    4
+   ],
+   [
+    "Markus Püschel",
+    4
+   ],
+   [
+    "Gunnar Rätsch",
+    4
+   ],
+   [
+    "Timothy Roscoe",
+    4
+   ],
+   [
+    "Mrinmaya Sachan",
+    4
+   ],
+   [
+    "Bernhard Schölkopf",
+    4
+   ],
+   [
+    "Shweta Shinde",
+    4
+   ],
+   [
+    "Barbara Solenthaler",
+    4
+   ],
+   [
+    "Olga Sorkine-Hornung",
+    4
+   ],
+   [
+    "David Steurer",
+    4
+   ],
+   [
+    "Zhendong Su",
+    4
+   ],
+   [
+    "Siyu Tang",
+    4
+   ],
+   [
+    "Florian Tramèr",
+    4
+   ],
+   [
+    "Vera Traub",
+    4
+   ],
+   [
+    "Martin Vechev",
+    4
+   ],
+   [
+    "Shivaram Venkataraman",
+    4
+   ],
+   [
+    "Julia Vogt",
+    4
+   ],
+   [
+    "April Yi Wang",
+    4
+   ],
+   [
+    "Fanny Yang",
+    4
+   ]
+  ]
+ }
+]

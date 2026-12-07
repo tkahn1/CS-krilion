@@ -1,0 +1,2394 @@
+[
+ {
+  "q": "Name a type of keyboard switch",
+  "a": [
+   [
+    "Cherry MX Blue|Cherry Blue|MX Blue",
+    1
+   ],
+   [
+    "Cherry MX Brown|Cherry Brown|MX Brown",
+    1
+   ],
+   [
+    "Cherry MX Black|Cherry Black|MX Black",
+    1
+   ],
+   [
+    "Cherry MX Red|Cherry Red|MX Red",
+    1
+   ],
+   [
+    "Cherry MX Clear|Cherry Clear|MX Clear",
+    2
+   ],
+   [
+    "Cherry MX Silver|Cherry Silver|MX Silver",
+    2
+   ],
+   [
+    "Cherry MX Speed Silver|MX Speed Silver|Speed Silver|Cherry Speed Silver",
+    2
+   ],
+   [
+    "Cherry MX Green|Cherry Green|MX Green",
+    2
+   ],
+   [
+    "Cherry MX White|Cherry White|MX White",
+    2
+   ],
+   [
+    "Cherry MX Grey|Cherry Grey|MX Grey",
+    3
+   ],
+   [
+    "Cherry MX Silent Red|MX Silent Red|Silent Red",
+    3
+   ],
+   [
+    "Cherry MX Silent Black|MX Silent Black|Silent Black",
+    3
+   ],
+   [
+    "Cherry MX Low Profile Speed Silver|MX Low Profile Speed Silver|Low Profile Speed Silver",
+    3
+   ],
+   [
+    "Cherry MX Ergo Clear|MX Ergo Clear|Ergo Clear",
+    3
+   ],
+   [
+    "Cherry ML",
+    4
+   ],
+   [
+    "Gateron Yellow",
+    2
+   ],
+   [
+    "Gateron Red",
+    2
+   ],
+   [
+    "Gateron Brown",
+    2
+   ],
+   [
+    "Gateron Blue",
+    2
+   ],
+   [
+    "Gateron Black",
+    2
+   ],
+   [
+    "Gateron Clear",
+    3
+   ],
+   [
+    "Gateron Milky Yellow|Milky Yellow|Gateron Milky",
+    3
+   ],
+   [
+    "Gateron Ink Black|Ink Black|Gateron Ink Black v2",
+    3
+   ],
+   [
+    "Gateron Ink Red|Ink Red|Gateron Ink Red v2",
+    3
+   ],
+   [
+    "Gateron Oil King|Oil King",
+    4
+   ],
+   [
+    "Gateron G Pro Red|G Pro Red|G Pro",
+    3
+   ],
+   [
+    "Gateron G Pro Brown|G Pro Brown",
+    3
+   ],
+   [
+    "Gateron G Pro Blue|G Pro Blue",
+    3
+   ],
+   [
+    "Gateron G Pro Yellow|G Pro Yellow",
+    3
+   ],
+   [
+    "Kailh Box White|Box White",
+    2
+   ],
+   [
+    "Kailh Box Jade|Box Jade|Kailh Jade",
+    3
+   ],
+   [
+    "Kailh Box Navy|Box Navy|Kailh Navy",
+    3
+   ],
+   [
+    "Kailh Box Brown|Box Brown|Kailh Brown",
+    3
+   ],
+   [
+    "Kailh Box Pink|Box Pink|Kailh Pink",
+    3
+   ],
+   [
+    "Kailh Box Burnt Orange|Burnt Orange|Kailh Burnt Orange",
+    4
+   ],
+   [
+    "Kailh Pro Purple|Pro Purple|Kailh Pro",
+    3
+   ],
+   [
+    "Kailh Speed Silver|Speed Silver Kailh|Kailh Speed",
+    3
+   ],
+   [
+    "Kailh Speed Copper|Speed Copper",
+    3
+   ],
+   [
+    "Kailh Choc Red|Choc Red|Kailh Choc V1 Red",
+    3
+   ],
+   [
+    "Kailh Choc Brown|Choc Brown|Kailh Choc V1 Brown",
+    3
+   ],
+   [
+    "Kailh Choc White|Choc White|Kailh Choc V1 White",
+    3
+   ],
+   [
+    "Kailh Choc Navy|Choc Navy|Kailh Choc V1 Navy",
+    3
+   ],
+   [
+    "Kailh Burnt Orange",
+    4
+   ],
+   [
+    "Outemu Blue",
+    3
+   ],
+   [
+    "Outemu Brown",
+    3
+   ],
+   [
+    "Outemu Red",
+    3
+   ],
+   [
+    "Razer Green",
+    2
+   ],
+   [
+    "Razer Orange",
+    3
+   ],
+   [
+    "Razer Yellow",
+    3
+   ],
+   [
+    "Logitech Romer-G|Romer-G|Romer G",
+    3
+   ],
+   [
+    "Logitech Romer-G Tactile|Romer-G Tactile|Romer G Tactile",
+    3
+   ],
+   [
+    "Logitech Romer-G Linear|Romer-G Linear",
+    3
+   ],
+   [
+    "Logitech Romer-G Clicky|Romer-G Clicky",
+    3
+   ],
+   [
+    "Logitech GL Tactile|GL Tactile",
+    3
+   ],
+   [
+    "Logitech GL Linear|GL Linear",
+    3
+   ],
+   [
+    "Logitech GL Clicky|GL Clicky",
+    3
+   ],
+   [
+    "Topre Realforce|Realforce",
+    3
+   ],
+   [
+    "Topre Electrostatic Capacitive",
+    3
+   ],
+   [
+    "Topre Purple Hybrid|Purple Hybrid|Topre Purple",
+    4
+   ],
+   [
+    "Alps SKCM Blue|Alps Blue|SKCM Blue",
+    4
+   ],
+   [
+    "Alps SKCM White|Alps White|SKCM White",
+    4
+   ],
+   [
+    "Alps SKCM Black|Alps Black|SKCM Black",
+    4
+   ],
+   [
+    "Alps SKCL Green|SKCL Green|Alps Green",
+    4
+   ],
+   [
+    "Matias Quiet Click|Matias",
+    4
+   ],
+   [
+    "IBM Model M buckling spring|Model M|Buckling spring|IBM buckling spring",
+    3
+   ],
+   [
+    "Unicomp buckling spring",
+    4
+   ],
+   [
+    "Xerox Model F buckling spring",
+    5
+   ],
+   [
+    "Holy Panda|Holy Pandas",
+    3
+   ],
+   [
+    "Glorious Panda",
+    4
+   ],
+   [
+    "Gazzew Boba U4|Boba U4",
+    4
+   ],
+   [
+    "Gazzew Boba U4T|Boba U4T",
+    4
+   ],
+   [
+    "Zealios|Zealio",
+    4
+   ],
+   [
+    "Zealios V2|Zealios 2",
+    4
+   ],
+   [
+    "Durock T1",
+    4
+   ],
+   [
+    "Durock Dragon",
+    4
+   ],
+   [
+    "Akko CS Jelly Blue|Akko CS Jelly|CS Jelly Blue",
+    4
+   ],
+   [
+    "Akko V3 Cream Yellow|Akko Cream Yellow",
+    4
+   ],
+   [
+    "Wooting Lekker",
+    4
+   ],
+   [
+    "Huano Blue|Huano",
+    4
+   ],
+   [
+    "Huano Pink",
+    5
+   ],
+   [
+    "Corsair MX Red|Corsair Red",
+    3
+   ],
+   [
+    "Corsair OPX",
+    4
+   ],
+   [
+    "SteelSeries OmniPoint|OmniPoint",
+    3
+   ],
+   [
+    "Microswitch|Omron microswitch",
+    3
+   ],
+   [
+    "Omron D2FC|D2FC",
+    5
+   ],
+   [
+    "Linear switch|linear",
+    1
+   ],
+   [
+    "Tactile switch|Tactile|tactile",
+    1
+   ],
+   [
+    "Clicky switch|Clicky|clicky",
+    1
+   ],
+   [
+    "Silent switch",
+    2
+   ],
+   [
+    "Rubber dome switch|Rubber dome",
+    2
+   ],
+   [
+    "Membrane switch",
+    2
+   ],
+   [
+    "Scissor switch|Scissor-switch|Scissor mechanism",
+    2
+   ],
+   [
+    "Capacitive switch",
+    3
+   ],
+   [
+    "Hall effect switch",
+    3
+   ],
+   [
+    "Optical switch",
+    3
+   ],
+   [
+    "Magnetic switch",
+    3
+   ],
+   [
+    "Electromechanical switch",
+    4
+   ],
+   [
+    "Buckling spring switch|Buckling spring keyboard",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Name a cryptographic hash function",
+  "a": [
+   [
+    "MD2|MD-2|Message Digest 2",
+    4
+   ],
+   [
+    "MD4|Message Digest 4",
+    3
+   ],
+   [
+    "MD5|Message Digest 5|MD-5",
+    1
+   ],
+   [
+    "MD6|MD-6",
+    4
+   ],
+   [
+    "SHA-0|SHA0|SHA-0 hash",
+    4
+   ],
+   [
+    "SHA-1|SHA1|SHA-1 hash|Secure Hash Algorithm 1",
+    1
+   ],
+   [
+    "SHA-224|SHA224|SHA-2 224",
+    2
+   ],
+   [
+    "SHA-256|SHA256|SHA-2 256|SHA2-256",
+    1
+   ],
+   [
+    "SHA-384|SHA384|SHA-2 384",
+    2
+   ],
+   [
+    "SHA-512|SHA512|SHA-2 512|SHA2-512",
+    1
+   ],
+   [
+    "SHA-512/224|SHA512/224|SHA-512-224",
+    3
+   ],
+   [
+    "SHA-512/256|SHA512/256|SHA-512-256",
+    3
+   ],
+   [
+    "SHA3-224|SHA-3 224|SHA3 224",
+    2
+   ],
+   [
+    "SHA3-256|SHA-3 256|SHA3 256|Keccak-256 variant",
+    2
+   ],
+   [
+    "SHA3-384|SHA-3 384|SHA3 384",
+    2
+   ],
+   [
+    "SHA3-512|SHA-3 512|SHA3 512",
+    2
+   ],
+   [
+    "SHAKE128|SHAKE-128|SHAKE 128",
+    3
+   ],
+   [
+    "SHAKE256|SHAKE-256|SHAKE 256",
+    3
+   ],
+   [
+    "cSHAKE|cSHAKE128|cSHAKE256",
+    4
+   ],
+   [
+    "Keccak|Keccak-256|Keccak 256|Keccak-f",
+    2
+   ],
+   [
+    "KangarooTwelve|K12|KangarooTwelve hash",
+    4
+   ],
+   [
+    "TurboSHAKE|TurboSHAKE128",
+    4
+   ],
+   [
+    "BLAKE|BLAKE-256|BLAKE-512|BLAKE hash",
+    3
+   ],
+   [
+    "BLAKE2|BLAKE2b|BLAKE2s|Blake2b-512|BLAKE2 hash",
+    2
+   ],
+   [
+    "BLAKE2b|Blake2b-512|BLAKE2b hash",
+    3
+   ],
+   [
+    "BLAKE2s|Blake2s-256|BLAKE2s hash",
+    3
+   ],
+   [
+    "BLAKE3|Blake3",
+    2
+   ],
+   [
+    "Grøstl|Groestl|Grøstl hash",
+    3
+   ],
+   [
+    "Skein|Skein-512|Skein hash|Skein-256",
+    3
+   ],
+   [
+    "JH|JH hash|JH-512|Hu JH",
+    4
+   ],
+   [
+    "ECHO|ECHO hash|ECHO-512",
+    4
+   ],
+   [
+    "Fugue|Fugue hash|Fugue-256",
+    4
+   ],
+   [
+    "CubeHash|CubeHash-512|CubeHash hash",
+    4
+   ],
+   [
+    "Luffa|Luffa hash",
+    4
+   ],
+   [
+    "Hamsi|Hamsi hash",
+    4
+   ],
+   [
+    "Shabal|Shabal-512|Shabal hash",
+    4
+   ],
+   [
+    "SIMD|SIMD hash|SIMD-512",
+    4
+   ],
+   [
+    "SHAvite-3|SHAvite|SHAvite3",
+    4
+   ],
+   [
+    "BMW|Blue Midnight Wish|BMW hash",
+    4
+   ],
+   [
+    "CHI|CHI hash|CHI-512",
+    5
+   ],
+   [
+    "Whirlpool|Whirlpool hash|Whirlpool-512",
+    2
+   ],
+   [
+    "Tiger|Tiger hash|Tiger-192|Tiger192",
+    3
+   ],
+   [
+    "Tiger2|Tiger-2|Tiger 2",
+    4
+   ],
+   [
+    "RIPEMD|RIPEMD-128|RIPEMD 128",
+    3
+   ],
+   [
+    "RIPEMD-160|RIPEMD160|RIPE-MD 160",
+    2
+   ],
+   [
+    "RIPEMD-256|RIPEMD256",
+    4
+   ],
+   [
+    "RIPEMD-320|RIPEMD320",
+    4
+   ],
+   [
+    "HAVAL|HAVAL-128|HAVAL hash",
+    4
+   ],
+   [
+    "HAS-160|HAS160|HAS-160 hash",
+    5
+   ],
+   [
+    "Snefru|Snefru-256|Snefru-128",
+    5
+   ],
+   [
+    "N-Hash|NHash",
+    5
+   ],
+   [
+    "Panama|Panama hash|Panama hash function",
+    5
+   ],
+   [
+    "RadioGatun|RadioGatun-32",
+    5
+   ],
+   [
+    "GOST R 34.11-94|GOST hash|GOST 34.11|Streebog-256",
+    4
+   ],
+   [
+    "Streebog|GOST R 34.11-2012|Streebog-512|Streebog hash",
+    4
+   ],
+   [
+    "SM3|SM3 hash|Chinese SM3",
+    3
+   ],
+   [
+    "Kupyna|Kupyna hash|DSTU 7564",
+    5
+   ],
+   [
+    "FORK-256|FORK256",
+    5
+   ],
+   [
+    "Edon-R|EdonR|Edon-R hash",
+    5
+   ],
+   [
+    "LASH|LASH hash",
+    5
+   ],
+   [
+    "SWIFFT|SWIFFT hash",
+    5
+   ],
+   [
+    "VSH|Vector Space Hash|VSH hash",
+    5
+   ],
+   [
+    "ARIRANG|Arirang hash",
+    5
+   ],
+   [
+    "Lane|LANE hash",
+    5
+   ],
+   [
+    "Sarmal|Sarmal hash",
+    5
+   ],
+   [
+    "NaSHA|NaSHA hash",
+    5
+   ],
+   [
+    "Maraca|Maraca hash",
+    5
+   ],
+   [
+    "Grindahl|Grindahl hash",
+    5
+   ],
+   [
+    "Shabal-256|Shabal256",
+    5
+   ],
+   [
+    "LAKE|LAKE hash",
+    5
+   ],
+   [
+    "Ascon-Hash|Ascon Hash|Ascon-Hash256",
+    4
+   ],
+   [
+    "Ascon-XOF|Ascon XOF|Ascon-XOF128",
+    4
+   ],
+   [
+    "Gimli-Hash|Gimli hash|Gimli",
+    4
+   ],
+   [
+    "Xoodyak|Xoodyak hash",
+    4
+   ],
+   [
+    "PHOTON|PHOTON hash|PHOTON-256",
+    5
+   ],
+   [
+    "SPONGENT|Spongent hash|SPONGENT-256",
+    5
+   ],
+   [
+    "QUARK|QUARK hash",
+    5
+   ],
+   [
+    "Lesamnta-LW|Lesamnta",
+    5
+   ],
+   [
+    "Haraka|Haraka-512|Haraka-256",
+    4
+   ],
+   [
+    "ParallelHash|ParallelHash128|ParallelHash256",
+    5
+   ],
+   [
+    "TupleHash|TupleHash128|TupleHash256",
+    5
+   ],
+   [
+    "Poseidon|Poseidon hash|Poseidon2",
+    4
+   ],
+   [
+    "Rescue hash|Rescue-Prime|Rescue Prime",
+    4
+   ],
+   [
+    "MiMC|MiMC hash",
+    4
+   ],
+   [
+    "Anemoi|Anemoi hash",
+    5
+   ],
+   [
+    "Griffin|Griffin hash",
+    5
+   ],
+   [
+    "Arion|Arion hash",
+    5
+   ],
+   [
+    "Tip5|Tip5 hash",
+    5
+   ],
+   [
+    "Pedersen hash|Pedersen hash function",
+    4
+   ],
+   [
+    "Reinforced Concrete|Reinforced Concrete hash",
+    5
+   ],
+   [
+    "Argon2|Argon2id|Argon2i|Argon2d",
+    2
+   ],
+   [
+    "bcrypt|Bcrypt|bcrypt hash",
+    2
+   ],
+   [
+    "scrypt|SCrypt",
+    3
+   ],
+   [
+    "PBKDF2|PBKDF2-HMAC-SHA256|PBKDF2 hash",
+    3
+   ],
+   [
+    "yescrypt|Yescrypt",
+    4
+   ],
+   [
+    "Balloon hashing|Balloon hash|Balloon",
+    5
+   ],
+   [
+    "FSB|Fast Syndrome-Based hash|FSB hash",
+    5
+   ],
+   [
+    "ECOH|ECOH hash",
+    5
+   ],
+   [
+    "SANDstorm|SANDstorm hash",
+    5
+   ],
+   [
+    "BLAKE-224|BLAKE224",
+    5
+   ],
+   [
+    "BLAKE-384|BLAKE384",
+    5
+   ],
+   [
+    "Keccak-224|Keccak224",
+    4
+   ],
+   [
+    "Keccak-384|Keccak384",
+    4
+   ],
+   [
+    "Keccak-512|Keccak512",
+    4
+   ],
+   [
+    "Skein-512-256|Skein 512-256",
+    5
+   ],
+   [
+    "Grøstl-256|Groestl-256|Groestl 256",
+    4
+   ],
+   [
+    "Grøstl-512|Groestl-512",
+    4
+   ],
+   [
+    "JH-512|JH 512",
+    5
+   ],
+   [
+    "ECHO-256|ECHO 256",
+    5
+   ],
+   [
+    "Shabal-512|Shabal 512",
+    5
+   ],
+   [
+    "HAVAL-256|HAVAL 256",
+    5
+   ],
+   [
+    "Tiger-160|Tiger160",
+    5
+   ],
+   [
+    "Whirlpool-0|Whirlpool 0",
+    5
+   ],
+   [
+    "Whirlpool-T|Whirlpool T",
+    5
+   ],
+   [
+    "MarsupilamiFourteen|Marsupilami Fourteen",
+    5
+   ],
+   [
+    "SPONGENT-128|SPONGENT 128",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a graph algorithm",
+  "a": [
+   [
+    "Dijkstra's algorithm|Dijkstra|Dijkstra shortest path",
+    1
+   ],
+   [
+    "Bellman–Ford algorithm|Bellman-Ford|Bellman Ford|Bellman-Ford-Moore",
+    1
+   ],
+   [
+    "Floyd–Warshall algorithm|Floyd-Warshall|Floyd Warshall|Floyd's algorithm",
+    1
+   ],
+   [
+    "A* search|A-star|A* algorithm|A* pathfinding",
+    1
+   ],
+   [
+    "Breadth-first search|BFS|Breadth first search",
+    1
+   ],
+   [
+    "Depth-first search|DFS|Depth first search",
+    1
+   ],
+   [
+    "Kruskal's algorithm|Kruskal|Kruskal MST",
+    1
+   ],
+   [
+    "Prim's algorithm|Prim|Prim MST|Jarník's algorithm",
+    1
+   ],
+   [
+    "Borůvka's algorithm|Boruvka|Boruvka's algorithm|Boruvka MST",
+    3
+   ],
+   [
+    "Ford–Fulkerson algorithm|Ford-Fulkerson|Ford Fulkerson",
+    1
+   ],
+   [
+    "Edmonds–Karp algorithm|Edmonds-Karp|Edmonds Karp",
+    2
+   ],
+   [
+    "Dinic's algorithm|Dinic|Dinitz algorithm|Dinic max flow",
+    2
+   ],
+   [
+    "Push–relabel algorithm|Push-relabel|Goldberg-Tarjan algorithm|Preflow-push",
+    3
+   ],
+   [
+    "Hungarian algorithm|Kuhn-Munkres|Kuhn–Munkres algorithm|Munkres algorithm|Hungarian method",
+    2
+   ],
+   [
+    "Kuhn's algorithm|Kuhn's bipartite matching|Kuhn matching",
+    3
+   ],
+   [
+    "Tarjan's strongly connected components algorithm|Tarjan's SCC|Tarjan SCC|Tarjan's algorithm",
+    2
+   ],
+   [
+    "Kosaraju's algorithm|Kosaraju|Kosaraju-Sharir algorithm",
+    2
+   ],
+   [
+    "Gabow's algorithm|Gabow SCC|Path-based strong component algorithm",
+    4
+   ],
+   [
+    "Hierholzer's algorithm|Hierholzer|Hierholzer Eulerian circuit",
+    3
+   ],
+   [
+    "Christofides algorithm|Christofides heuristic|Christofides TSP",
+    2
+   ],
+   [
+    "Held–Karp algorithm|Held-Karp|Held Karp dynamic programming TSP",
+    3
+   ],
+   [
+    "Edmonds' blossom algorithm|Blossom algorithm|Edmonds blossom|Edmonds matching",
+    3
+   ],
+   [
+    "Chu–Liu/Edmonds algorithm|Chu-Liu Edmonds|Edmonds' arborescence algorithm|Chu-Liu/Edmonds",
+    4
+   ],
+   [
+    "Gale–Shapley algorithm|Gale-Shapley|Deferred acceptance algorithm|Stable marriage algorithm",
+    2
+   ],
+   [
+    "Karger's algorithm|Karger min cut|Karger's min-cut",
+    3
+   ],
+   [
+    "Karger–Stein algorithm|Karger-Stein|Karger Stein",
+    4
+   ],
+   [
+    "Stoer–Wagner algorithm|Stoer-Wagner|Stoer Wagner min cut",
+    4
+   ],
+   [
+    "Gomory–Hu tree|Gomory-Hu algorithm|Gomory Hu tree",
+    4
+   ],
+   [
+    "Lengauer–Tarjan algorithm|Lengauer-Tarjan|Lengauer Tarjan dominator tree",
+    4
+   ],
+   [
+    "Cooper–Harvey–Kennedy algorithm|CHK dominator algorithm",
+    5
+   ],
+   [
+    "Johnson's algorithm|Johnson all-pairs shortest paths|Johnson's all pairs",
+    3
+   ],
+   [
+    "SPFA|Shortest Path Faster Algorithm|Bellman-Ford queue-based",
+    4
+   ],
+   [
+    "D'Esopo–Pape algorithm|D'Esopo-Pape|Pape algorithm",
+    5
+   ],
+   [
+    "Dial's algorithm|Dial algorithm|Dial shortest path",
+    5
+   ],
+   [
+    "Bidirectional search|Bidirectional Dijkstra|Bidirectional BFS",
+    3
+   ],
+   [
+    "Yen's algorithm|Yen's k-shortest paths|Yen k shortest paths",
+    3
+   ],
+   [
+    "Eppstein's algorithm|Eppstein k shortest paths",
+    4
+   ],
+   [
+    "Suurballe's algorithm|Suurballe disjoint paths|Suurballe",
+    4
+   ],
+   [
+    "Contraction hierarchies|Contraction Hierarchies|CH speedup technique",
+    4
+   ],
+   [
+    "Reverse-delete algorithm|Reverse delete algorithm|Reverse-delete MST",
+    5
+   ],
+   [
+    "Tarjan's offline lowest common ancestor algorithm|Tarjan LCA|Offline LCA algorithm",
+    4
+   ],
+   [
+    "Heavy-light decomposition|HLD|Heavy path decomposition",
+    3
+   ],
+   [
+    "Link-cut tree|Link–cut tree|Sleator-Tarjan link-cut tree",
+    3
+   ],
+   [
+    "Euler tour tree|ETT|Euler tour tree data structure",
+    4
+   ],
+   [
+    "Centroid decomposition|Centroid decomposition algorithm",
+    4
+   ],
+   [
+    "Tarjan's bridge-finding algorithm|Tarjan bridges|Bridge finding algorithm",
+    3
+   ],
+   [
+    "Hopcroft–Tarjan biconnected components|Biconnected components algorithm|Hopcroft-Tarjan algorithm",
+    3
+   ],
+   [
+    "Hopcroft–Tarjan planarity testing|Hopcroft-Tarjan planarity algorithm",
+    4
+   ],
+   [
+    "Boyer–Myrvold planarity algorithm|Boyer-Myrvold|Boyer Myrvold planarity",
+    5
+   ],
+   [
+    "Kahn's algorithm|Kahn topological sort|Kahn's topological sorting",
+    2
+   ],
+   [
+    "Topological sort|Topological sorting|Topsort",
+    2
+   ],
+   [
+    "Louvain method|Louvain algorithm|Louvain community detection",
+    3
+   ],
+   [
+    "Leiden algorithm|Leiden community detection",
+    4
+   ],
+   [
+    "Girvan–Newman algorithm|Girvan-Newman|Girvan Newman community detection",
+    3
+   ],
+   [
+    "Label propagation algorithm|Label propagation|Label propagation community detection",
+    4
+   ],
+   [
+    "PageRank|Google PageRank|PageRank algorithm",
+    1
+   ],
+   [
+    "HITS algorithm|Hyperlink-Induced Topic Search|HITS hubs and authorities",
+    3
+   ],
+   [
+    "Personalized PageRank|Personalised PageRank",
+    4
+   ],
+   [
+    "Prüfer code|Prufer sequence|Prüfer sequence",
+    4
+   ],
+   [
+    "Havel–Hakimi algorithm|Havel-Hakimi|Havel Hakimi graph realization",
+    4
+   ],
+   [
+    "Bron–Kerbosch algorithm|Bron-Kerbosch|Bron Kerbosch clique algorithm",
+    3
+   ],
+   [
+    "Welsh–Powell algorithm|Welsh-Powell graph coloring|Welsh Powell",
+    5
+   ],
+   [
+    "DSatur|DSATUR graph coloring|Brélaz's DSatur",
+    4
+   ],
+   [
+    "Greedy graph coloring|Greedy coloring algorithm",
+    3
+   ],
+   [
+    "Dreyfus–Wagner algorithm|Dreyfus-Wagner Steiner tree|Dreyfus Wagner",
+    5
+   ],
+   [
+    "Eulerian path algorithm|Fleury's algorithm|Fleury algorithm",
+    4
+   ],
+   [
+    "Chinese postman problem|Route inspection problem|Chinese postman",
+    4
+   ],
+   [
+    "Traveling salesman problem|TSP|Travelling salesman problem",
+    1
+   ],
+   [
+    "Hamiltonian cycle|Hamiltonian path|Hamiltonian cycle problem",
+    2
+   ],
+   [
+    "Minimum spanning tree|MST|Minimum spanning tree algorithm",
+    1
+   ],
+   [
+    "Maximum flow|Max-flow min-cut|Maximum flow problem",
+    2
+   ],
+   [
+    "Min-cost max-flow|Minimum cost flow|Min-cost flow",
+    3
+   ],
+   [
+    "Successive shortest path algorithm|Successive shortest paths",
+    4
+   ],
+   [
+    "Network simplex algorithm|Network simplex method",
+    4
+   ],
+   [
+    "Capacity scaling algorithm|Capacity scaling max flow",
+    5
+   ],
+   [
+    "Cost-scaling algorithm|Cost scaling min-cost flow",
+    5
+   ],
+   [
+    "Orlin's algorithm|Orlin max flow|Orlin's min-cost flow",
+    5
+   ],
+   [
+    "Auction algorithm|Bertsekas auction algorithm|Auction assignment",
+    4
+   ],
+   [
+    "Jonker–Volgenant algorithm|LAPJV|Jonker-Volgenant assignment",
+    5
+   ],
+   [
+    "Micali–Vazirani algorithm|Micali-Vazirani matching|MV matching",
+    5
+   ],
+   [
+    "Gabow–Tarjan algorithm|Gabow-Tarjan scaling|Gabow-Tarjan bipartite matching",
+    5
+   ],
+   [
+    "Blossom V|Kolmogorov blossom V",
+    5
+   ],
+   [
+    "Max-weight matching|Maximum weight matching|Weighted matching",
+    3
+   ],
+   [
+    "Vertex cover approximation|2-approximation vertex cover|Vertex cover problem",
+    3
+   ],
+   [
+    "Maximum independent set|Independent set problem|Max independent set",
+    3
+   ],
+   [
+    "Maximum clique problem|Clique problem|Max clique",
+    3
+   ],
+   [
+    "Graph isomorphism|Graph isomorphism problem|VF2 algorithm|VF2",
+    3
+   ],
+   [
+    "VF2 algorithm|VF2 subgraph isomorphism",
+    4
+   ],
+   [
+    "Ullmann's algorithm|Ullmann subgraph isomorphism",
+    5
+   ],
+   [
+    "Nauty|Nauty algorithm|McKay's canonical labeling",
+    5
+   ],
+   [
+    "Weisfeiler–Leman algorithm|1-WL|Color refinement algorithm",
+    4
+   ],
+   [
+    "Schieber–Vishkin algorithm|Schieber-Vishkin LCA",
+    5
+   ],
+   [
+    "Euler tour technique|Euler tour LCA",
+    4
+   ],
+   [
+    "Sparse table LCA|Binary lifting LCA|Binary lifting",
+    4
+   ],
+   [
+    "Tree isomorphism algorithm|AHU algorithm|Aho-Hopcroft-Ullman tree isomorphism",
+    5
+   ],
+   [
+    "Spectral clustering|Spectral graph partitioning|Spectral partitioning",
+    3
+   ],
+   [
+    "Fiedler vector bisection|Fiedler partitioning",
+    5
+   ],
+   [
+    "Kernighan–Lin algorithm|Kernighan-Lin|Kernighan Lin partitioning",
+    4
+   ],
+   [
+    "Fiduccia–Mattheyses algorithm|Fiduccia-Mattheyses|FM partitioning",
+    5
+   ],
+   [
+    "Multilevel graph partitioning|METIS algorithm|METIS",
+    4
+   ],
+   [
+    "Lin–Kernighan heuristic|Lin-Kernighan TSP heuristic|LK heuristic",
+    4
+   ],
+   [
+    "2-opt|2-opt heuristic|2-opt TSP",
+    3
+   ],
+   [
+    "Or-opt|Or-opt heuristic",
+    5
+   ],
+   [
+    "Nearest neighbour heuristic|Nearest neighbor heuristic|NN heuristic",
+    2
+   ],
+   [
+    "Radix heap|Radix heap Dijkstra",
+    5
+   ],
+   [
+    "Thorup's algorithm|Thorup shortest path|Thorup",
+    5
+   ],
+   [
+    "Bidirectional A*|Bidirectional A star",
+    4
+   ],
+   [
+    "Jump point search|JPS|Jump Point Search pathfinding",
+    4
+   ],
+   [
+    "Theta*|Theta-star|Theta star any-angle pathfinding",
+    5
+   ],
+   [
+    "Lifelong planning A*|LPA*|Lifelong Planning A-star",
+    5
+   ],
+   [
+    "D* Lite|D-star Lite|D Star Lite",
+    4
+   ],
+   [
+    "D* search|D-star|Dynamic A-star",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a cryptographic primitive or protocol",
+  "a": [
+   [
+    "AES|Advanced Encryption Standard|Rijndael|AES-128|AES-256",
+    1
+   ],
+   [
+    "DES|Data Encryption Standard|DES cipher",
+    1
+   ],
+   [
+    "Triple DES|3DES|TDEA|Triple DES cipher",
+    2
+   ],
+   [
+    "Blowfish|Blowfish cipher",
+    2
+   ],
+   [
+    "Twofish|Twofish cipher",
+    2
+   ],
+   [
+    "Serpent|Serpent cipher",
+    3
+   ],
+   [
+    "Camellia|Camellia cipher",
+    3
+   ],
+   [
+    "SEED|SEED cipher|KISA SEED",
+    4
+   ],
+   [
+    "ARIA|ARIA cipher|ARIA block cipher",
+    4
+   ],
+   [
+    "SM4|SM4 cipher|SMS4|Chinese SM4",
+    4
+   ],
+   [
+    "Kuznyechik|Kuznechik|GOST R 34.12-2015|Grasshopper cipher",
+    4
+   ],
+   [
+    "Magma|GOST 28147-89|Magma cipher",
+    4
+   ],
+   [
+    "GOST 28147-89|GOST block cipher|Magma",
+    4
+   ],
+   [
+    "RC4|ARC4|Rivest Cipher 4|Rivest Cipher 4 stream cipher",
+    2
+   ],
+   [
+    "RC5|Rivest Cipher 5",
+    4
+   ],
+   [
+    "RC6|Rivest Cipher 6",
+    4
+   ],
+   [
+    "RC2|Rivest Cipher 2|ARC2",
+    5
+   ],
+   [
+    "IDEA|International Data Encryption Algorithm|IDEA cipher",
+    3
+   ],
+   [
+    "Skipjack|Skipjack cipher|Clipper chip cipher",
+    4
+   ],
+   [
+    "CAST-128|CAST5|CAST128",
+    4
+   ],
+   [
+    "CAST-256|CAST6|CAST-256 cipher",
+    5
+   ],
+   [
+    "Threefish|Threefish cipher",
+    4
+   ],
+   [
+    "Salsa20|Salsa 20|Salsa20 stream cipher",
+    3
+   ],
+   [
+    "ChaCha20|ChaCha|ChaCha20 stream cipher",
+    2
+   ],
+   [
+    "XSalsa20|XSalsa 20|XSalsa20 cipher",
+    4
+   ],
+   [
+    "Rabbit|Rabbit stream cipher",
+    4
+   ],
+   [
+    "HC-128|HC128|HC-256|HC-128 stream cipher",
+    4
+   ],
+   [
+    "SNOW 3G|SNOW3G|SNOW 2.0|SNOW 3G stream cipher",
+    4
+   ],
+   [
+    "ZUC|ZUC cipher|ZUC stream cipher|ZUC-128",
+    4
+   ],
+   [
+    "A5/1|A5-1|A5/1 stream cipher",
+    3
+   ],
+   [
+    "A5/2|A5-2|A5/2 stream cipher",
+    4
+   ],
+   [
+    "E0 cipher|E0 stream cipher|Bluetooth E0",
+    4
+   ],
+   [
+    "Trivium|Trivium stream cipher",
+    4
+   ],
+   [
+    "Grain|Grain stream cipher",
+    4
+   ],
+   [
+    "MICKEY|MICKEY stream cipher",
+    5
+   ],
+   [
+    "Ascon|Ascon cipher|Ascon-128",
+    3
+   ],
+   [
+    "Simon|SIMON cipher|NSA Simon",
+    4
+   ],
+   [
+    "Speck|SPECK cipher|NSA Speck",
+    4
+   ],
+   [
+    "PRESENT|PRESENT cipher|PRESENT block cipher",
+    4
+   ],
+   [
+    "LED|LED cipher|LED block cipher",
+    5
+   ],
+   [
+    "PRINCE|PRINCE cipher|PRINCE block cipher",
+    5
+   ],
+   [
+    "KATAN|KATAN cipher|KATAN and KTANTAN",
+    5
+   ],
+   [
+    "LBlock|LBlock cipher",
+    5
+   ],
+   [
+    "Piccolo|Piccolo cipher",
+    5
+   ],
+   [
+    "SKINNY|SKINNY cipher|SKINNY block cipher",
+    5
+   ],
+   [
+    "GIFT|GIFT cipher|GIFT-64",
+    5
+   ],
+   [
+    "Lucifer|Lucifer cipher",
+    4
+   ],
+   [
+    "FEAL|FEAL cipher|FEAL-N",
+    4
+   ],
+   [
+    "Khufu|Khufu cipher",
+    5
+   ],
+   [
+    "Khafre|Khafre cipher",
+    5
+   ],
+   [
+    "LOKI91|LOKI cipher|LOKI-91",
+    5
+   ],
+   [
+    "MARS|MARS cipher",
+    4
+   ],
+   [
+    "TEA|Tiny Encryption Algorithm|TEA cipher",
+    3
+   ],
+   [
+    "XTEA|eXtended Tiny Encryption Algorithm|XTEA cipher",
+    4
+   ],
+   [
+    "XXTEA|Corrected Block TEA|XXTEA cipher",
+    4
+   ],
+   [
+    "Madryga|Madryga cipher",
+    5
+   ],
+   [
+    "NewDES|New DES cipher",
+    5
+   ],
+   [
+    "Crypton|Crypton cipher",
+    5
+   ],
+   [
+    "Frog|FROG cipher",
+    5
+   ],
+   [
+    "Anubis|Anubis cipher",
+    5
+   ],
+   [
+    "Khazad|Khazad cipher",
+    5
+   ],
+   [
+    "Noekeon|NOEKEON cipher",
+    5
+   ],
+   [
+    "Shacal|SHACAL cipher",
+    5
+   ],
+   [
+    "Hight|HIGHT cipher",
+    5
+   ],
+   [
+    "CLEFIA|CLEFIA cipher",
+    4
+   ],
+   [
+    "Chaskey|Chaskey MAC",
+    5
+   ],
+   [
+    "Electronic Codebook mode|ECB mode|ECB",
+    1
+   ],
+   [
+    "Cipher block chaining|CBC mode|CBC",
+    1
+   ],
+   [
+    "Counter mode|CTR mode|CTR",
+    2
+   ],
+   [
+    "Galois/Counter Mode|GCM|AES-GCM|GCM mode",
+    2
+   ],
+   [
+    "Counter with CBC-MAC|CCM mode|CCM",
+    3
+   ],
+   [
+    "Offset Codebook Mode|OCB mode|OCB",
+    4
+   ],
+   [
+    "EAX mode|EAX|EAX authenticated encryption",
+    4
+   ],
+   [
+    "SIV mode|Synthetic IV|AES-SIV|SIV",
+    4
+   ],
+   [
+    "XTS mode|XEX-based tweaked-codebook mode|XTS-AES",
+    3
+   ],
+   [
+    "Cipher feedback|CFB mode|CFB",
+    3
+   ],
+   [
+    "Output feedback|OFB mode|OFB",
+    3
+   ],
+   [
+    "CMAC|AES-CMAC|Cipher-based MAC|OMAC",
+    3
+   ],
+   [
+    "HMAC|Hash-based message authentication code|HMAC-SHA256",
+    1
+   ],
+   [
+    "KMAC|Keccak MAC|KMAC128|KMAC256",
+    4
+   ],
+   [
+    "UMAC|UMAC universal hash MAC",
+    5
+   ],
+   [
+    "VMAC|VMAC MAC",
+    5
+   ],
+   [
+    "Poly1305|Poly1305-AES|Poly1305 MAC",
+    3
+   ],
+   [
+    "GMAC|GMAC authenticator",
+    4
+   ],
+   [
+    "PMAC|Parallelizable MAC",
+    5
+   ],
+   [
+    "CBC-MAC|CBC MAC|Cipher block chaining MAC",
+    4
+   ],
+   [
+    "Merkle–Hellman knapsack cryptosystem|Merkle-Hellman knapsack|Knapsack cryptosystem",
+    4
+   ],
+   [
+    "RSA|Rivest–Shamir–Adleman|RSA cryptosystem|RSA encryption",
+    1
+   ],
+   [
+    "ElGamal|ElGamal encryption|ElGamal cryptosystem",
+    2
+   ],
+   [
+    "Diffie–Hellman|Diffie-Hellman key exchange|DH|Diffie Hellman",
+    1
+   ],
+   [
+    "ECDH|Elliptic-curve Diffie–Hellman|ECDH key exchange",
+    2
+   ],
+   [
+    "ECDSA|Elliptic Curve Digital Signature Algorithm|ECDSA signature",
+    2
+   ],
+   [
+    "EdDSA|Edwards-curve Digital Signature Algorithm|EdDSA signature",
+    3
+   ],
+   [
+    "Ed25519|Ed25519 signature|Edwards25519",
+    3
+   ],
+   [
+    "Ed448|Ed448-Goldilocks|Ed448 signature",
+    4
+   ],
+   [
+    "X25519|Curve25519 ECDH|X25519 key exchange",
+    3
+   ],
+   [
+    "X448|Curve448|X448 key exchange",
+    4
+   ],
+   [
+    "Schnorr signature|Schnorr|Schnorr signatures",
+    2
+   ],
+   [
+    "Schnorr identification|Schnorr identification scheme",
+    4
+   ],
+   [
+    "Rabin cryptosystem|Rabin signature|Rabin encryption",
+    4
+   ],
+   [
+    "Paillier cryptosystem|Paillier encryption|Paillier",
+    3
+   ],
+   [
+    "Goldwasser–Micali cryptosystem|Goldwasser-Micali|GM encryption",
+    5
+   ],
+   [
+    "Benaloh cryptosystem|Benaloh encryption",
+    5
+   ],
+   [
+    "Okamoto–Uchiyama cryptosystem|Okamoto-Uchiyama",
+    5
+   ],
+   [
+    "Naccache–Stern cryptosystem|Naccache-Stern",
+    5
+   ],
+   [
+    "Cramer–Shoup cryptosystem|Cramer-Shoup|Cramer Shoup",
+    4
+   ],
+   [
+    "NTRU|NTRUEncrypt|NTRU encryption",
+    3
+   ],
+   [
+    "Kyber|CRYSTALS-Kyber|ML-KEM|Kyber KEM",
+    2
+   ],
+   [
+    "CRYSTALS-Dilithium|Dilithium|ML-DSA|Dilithium signature",
+    2
+   ],
+   [
+    "Falcon|FALCON signature|Falcon signature scheme",
+    3
+   ],
+   [
+    "SPHINCS+|SPHINCS-Plus|SPHINCS+ signature|SLH-DSA",
+    3
+   ],
+   [
+    "McEliece|McEliece cryptosystem|Classic McEliece",
+    4
+   ],
+   [
+    "Niederreiter cryptosystem|Niederreiter encryption",
+    5
+   ],
+   [
+    "Rainbow signature scheme|Rainbow multivariate signature|Rainbow",
+    4
+   ],
+   [
+    "SIKE|Supersingular Isogeny Key Encapsulation|SIKE KEM",
+    4
+   ],
+   [
+    "SIDH|Supersingular Isogeny Diffie-Hellman",
+    4
+   ],
+   [
+    "CSIDH|Commutative supersingular isogeny|CSIDH key exchange",
+    4
+   ],
+   [
+    "SQIsign|SQI-Sign|SQIsign signature",
+    5
+   ],
+   [
+    "BIKE|BIKE KEM|BIKE code-based KEM",
+    5
+   ],
+   [
+    "HQC|Hamming Quasi-Cyclic|HQC KEM",
+    5
+   ],
+   [
+    "FrodoKEM|Frodo|FrodoKEM key encapsulation",
+    4
+   ],
+   [
+    "Saber|SABER KEM|Saber lattice KEM",
+    4
+   ],
+   [
+    "NewHope|NewHope key exchange",
+    4
+   ],
+   [
+    "Ring-LWE encryption|Ring Learning With Errors|Ring-LWE",
+    4
+   ],
+   [
+    "GGH cryptosystem|Goldreich-Goldwasser-Halevi|GGH encryption",
+    5
+   ],
+   [
+    "XMSS|eXtended Merkle Signature Scheme|XMSS signature",
+    4
+   ],
+   [
+    "LMS|Leighton-Micali signature|Leighton–Micali hash-based signature",
+    4
+   ],
+   [
+    "Lamport signature|Lamport one-time signature|Lamport",
+    4
+   ],
+   [
+    "Winternitz one-time signature|WOTS|Winternitz signature",
+    4
+   ],
+   [
+    "Unbalanced Oil and Vinegar|UOV|Oil and Vinegar signature",
+    5
+   ],
+   [
+    "Boneh–Lynn–Shacham signature|BLS signature|BLS",
+    3
+   ],
+   [
+    "Boneh–Franklin identity-based encryption|Boneh-Franklin IBE|Identity-based encryption",
+    4
+   ],
+   [
+    "Pedersen commitment|Pedersen commitments",
+    3
+   ],
+   [
+    "Feldman verifiable secret sharing|Feldman VSS|Verifiable secret sharing",
+    4
+   ],
+   [
+    "Shamir's secret sharing|Shamir secret sharing|Shamir's threshold scheme",
+    2
+   ],
+   [
+    "Blakley's secret sharing|Blakley scheme",
+    5
+   ],
+   [
+    "FROST|Flexible Round-Optimized Schnorr Threshold signatures",
+    5
+   ],
+   [
+    "MuSig|MuSig signature aggregation|MuSig2",
+    4
+   ],
+   [
+    "Rivest–Shamir–Tauman ring signature|Ring signature|Ring signatures",
+    3
+   ],
+   [
+    "Group signature|Chaum–van Heyst group signature|Group signatures",
+    4
+   ],
+   [
+    "Chaum's blind signature|Blind signature|RSA blind signature",
+    3
+   ],
+   [
+    "Fiat–Shamir heuristic|Fiat-Shamir transform|Fiat-Shamir",
+    3
+   ],
+   [
+    "Guillou–Quisquater identification|GQ identification|Guillou-Quisquater",
+    5
+   ],
+   [
+    "Feige–Fiat–Shamir identification|Feige-Fiat-Shamir",
+    5
+   ],
+   [
+    "Zero-knowledge proof|ZKP|Zero-knowledge",
+    2
+   ],
+   [
+    "zk-SNARK|SNARK|Succinct non-interactive argument of knowledge",
+    3
+   ],
+   [
+    "Groth16|Groth 16 SNARK",
+    4
+   ],
+   [
+    "PLONK|PLONK proof system|PLONK zk-SNARK",
+    4
+   ],
+   [
+    "Marlin|Marlin zk-SNARK",
+    5
+   ],
+   [
+    "Sonic zk-SNARK|Sonic protocol",
+    5
+   ],
+   [
+    "Halo 2|Halo2|Halo recursion",
+    4
+   ],
+   [
+    "Bulletproofs|Bulletproof|Bulletproofs range proofs",
+    4
+   ],
+   [
+    "zk-STARK|STARK|Scalable transparent argument of knowledge",
+    3
+   ],
+   [
+    "Spartan|Spartan zkSNARK",
+    5
+   ],
+   [
+    "Nova|Nova folding scheme|Nova recursive SNARK",
+    5
+   ],
+   [
+    "Supersonic|Supersonic proof system",
+    5
+   ],
+   [
+    "Aurora|Aurora zero-knowledge proof",
+    5
+   ],
+   [
+    "Ligero|Ligero zero-knowledge proof",
+    5
+   ],
+   [
+    "Pinocchio|Pinocchio protocol|Pinocchio SNARK",
+    5
+   ],
+   [
+    "Garbled circuits|Yao's garbled circuits|Yao garbled circuit protocol",
+    3
+   ],
+   [
+    "GMW protocol|Goldreich-Micali-Wigderson protocol|GMW",
+    4
+   ],
+   [
+    "BGW protocol|Ben-Or Goldwasser Wigderson protocol|BGW",
+    4
+   ],
+   [
+    "SPDZ protocol|SPDZ|SPDZ MPC",
+    4
+   ],
+   [
+    "Oblivious transfer|OT protocol|1-out-of-2 OT",
+    3
+   ],
+   [
+    "Rabin oblivious transfer|Rabin OT",
+    4
+   ],
+   [
+    "Naor–Pinkas oblivious transfer|Naor-Pinkas OT",
+    5
+   ],
+   [
+    "Even–Goldreich–Lempel protocol|EGL oblivious transfer",
+    5
+   ],
+   [
+    "Private information retrieval|PIR|Private information retrieval protocol",
+    4
+   ],
+   [
+    "Oblivious RAM|ORAM|Goldreich-Ostrovsky ORAM",
+    4
+   ],
+   [
+    "Private set intersection|PSI|Private set intersection protocol",
+    4
+   ],
+   [
+    "Fully homomorphic encryption|FHE|Gentry's FHE",
+    3
+   ],
+   [
+    "Gentry's bootstrapping|Gentry homomorphic scheme",
+    4
+   ],
+   [
+    "BFV scheme|BFV homomorphic encryption|Brakerski-Fan-Vercauteren",
+    4
+   ],
+   [
+    "BGV scheme|BGV homomorphic encryption|Brakerski-Gentry-Vaikuntanathan",
+    4
+   ],
+   [
+    "CKKS scheme|CKKS|CKKS homomorphic encryption",
+    4
+   ],
+   [
+    "TFHE|Torus FHE|TFHE scheme",
+    4
+   ],
+   [
+    "GSW scheme|Gentry-Sahai-Waters|GSW FHE",
+    5
+   ],
+   [
+    "Learning with errors|LWE|Learning With Errors problem",
+    3
+   ],
+   [
+    "Oblivious transfer extension|OT extension|IKNP extension",
+    5
+   ],
+   [
+    "Signal Protocol|Signal|Double Ratchet|Signal double ratchet",
+    2
+   ],
+   [
+    "Extended Triple Diffie-Hellman|X3DH|X3DH key agreement",
+    4
+   ],
+   [
+    "Double Ratchet algorithm|Double Ratchet|Double ratchet",
+    3
+   ],
+   [
+    "Off-the-Record Messaging|OTR|OTR protocol",
+    4
+   ],
+   [
+    "TLS|Transport Layer Security|TLS 1.3|TLS 1.2",
+    1
+   ],
+   [
+    "SSL|Secure Sockets Layer|SSL 3.0",
+    2
+   ],
+   [
+    "IPsec|IP Security|IPSec",
+    2
+   ],
+   [
+    "Internet Key Exchange|IKE|IKEv2|IKE protocol",
+    3
+   ],
+   [
+    "WireGuard|WireGuard protocol",
+    3
+   ],
+   [
+    "Noise Protocol Framework|Noise protocol|Noise framework",
+    4
+   ],
+   [
+    "OpenPGP|Pretty Good Privacy|PGP|OpenPGP protocol",
+    2
+   ],
+   [
+    "S/MIME|Secure/Multipurpose Internet Mail Extensions|SMIME",
+    3
+   ],
+   [
+    "Kerberos|Kerberos protocol|Kerberos authentication",
+    2
+   ],
+   [
+    "Secure Shell|SSH|SSH protocol",
+    1
+   ],
+   [
+    "Needham–Schroeder protocol|Needham-Schroeder|Needham Schroeder",
+    3
+   ],
+   [
+    "Otway–Rees protocol|Otway-Rees|Otway Rees",
+    5
+   ],
+   [
+    "Denning–Sacco protocol|Denning-Sacco",
+    5
+   ],
+   [
+    "Yahalom protocol|Yahalom",
+    5
+   ],
+   [
+    "Woo–Lam protocol|Woo-Lam|Woo Lam protocol",
+    5
+   ],
+   [
+    "Secure Remote Password protocol|SRP|Secure Remote Password",
+    3
+   ],
+   [
+    "OPAQUE|OPAQUE protocol|OPAQUE PAKE",
+    4
+   ],
+   [
+    "Password-authenticated key exchange|PAKE|Password-authenticated key agreement",
+    3
+   ],
+   [
+    "Encrypted key exchange|EKE|Bellovin-Merritt EKE",
+    4
+   ],
+   [
+    "SPEKE|Simple Password Exponential Key Exchange",
+    5
+   ],
+   [
+    "J-PAKE|Password Authenticated Key Exchange by Juggling",
+    5
+   ],
+   [
+    "Station-to-station protocol|STS protocol|Station-to-Station key agreement",
+    4
+   ],
+   [
+    "Message Layer Security|MLS|MLS protocol",
+    4
+   ],
+   [
+    "X.509|X509 certificates|X.509 certificate",
+    2
+   ],
+   [
+    "Public key infrastructure|PKI",
+    2
+   ],
+   [
+    "Certificate transparency|CT logs|Certificate Transparency",
+    4
+   ],
+   [
+    "Merkle tree|Hash tree|Merkle hash tree",
+    2
+   ],
+   [
+    "Hashcash|Hashcash proof of work",
+    3
+   ],
+   [
+    "Proof of work|PoW|Proof-of-work",
+    2
+   ],
+   [
+    "Proof of stake|PoS|Proof-of-stake",
+    2
+   ],
+   [
+    "Verifiable random function|VRF|Verifiable random function protocol",
+    4
+   ],
+   [
+    "Mix network|Mixnet|Chaum mix|Chaum's mix network",
+    4
+   ],
+   [
+    "Onion routing|Onion routing protocol|Onion encryption",
+    3
+   ],
+   [
+    "Tor protocol|The Onion Router|Tor",
+    2
+   ],
+   [
+    "Dining cryptographers protocol|DC-net|Dining cryptographers",
+    4
+   ],
+   [
+    "Secret handshake|Secret handshake protocol|Balfanz secret handshake",
+    5
+   ],
+   [
+    "Signcryption|Signcryption scheme|Zheng signcryption",
+    5
+   ],
+   [
+    "DHIES|Diffie-Hellman Integrated Encryption Scheme",
+    5
+   ],
+   [
+    "ECIES|Elliptic Curve Integrated Encryption Scheme|ECIES encryption",
+    4
+   ],
+   [
+    "OAEP|Optimal Asymmetric Encryption Padding|RSA-OAEP",
+    3
+   ],
+   [
+    "PSS padding|RSA-PSS|Probabilistic Signature Scheme",
+    3
+   ],
+   [
+    "PKCS #1|PKCS1|PKCS#1|RSA PKCS#1 v1.5",
+    3
+   ],
+   [
+    "PKCS #7|PKCS#7|Cryptographic Message Syntax",
+    4
+   ],
+   [
+    "Ring-CT|RingCT|Ring Confidential Transactions",
+    4
+   ],
+   [
+    "CLSAG|Concise Linkable Spontaneous Anonymous Group signature|CLSAG signature",
+    5
+   ],
+   [
+    "MLSAG|Multilayered Linkable Spontaneous Anonymous Group|MLSAG signature",
+    5
+   ],
+   [
+    "Confidential transactions|Confidential Transactions|Pedersen confidential transactions",
+    4
+   ],
+   [
+    "Taproot|Taproot protocol|BIP 340 Taproot",
+    3
+   ],
+   [
+    "Tate pairing|Tate pairing cryptography|Tate bilinear pairing",
+    5
+   ],
+   [
+    "Weil pairing|Weil pairing cryptography",
+    5
+   ],
+   [
+    "Elliptic curve cryptography|ECC|Elliptic-curve cryptography",
+    2
+   ],
+   [
+    "Diffie-Hellman key exchange over finite fields|Finite-field Diffie-Hellman|FFDH",
+    4
+   ],
+   [
+    "Lattice-based cryptography|Lattice cryptography|Lattice-based cryptosystem",
+    3
+   ],
+   [
+    "Code-based cryptography|Code-based cryptosystem",
+    4
+   ],
+   [
+    "Multivariate cryptography|Multivariate public key cryptography",
+    4
+   ],
+   [
+    "Isogeny-based cryptography|Isogeny cryptography",
+    4
+   ],
+   [
+    "Hash-based signature|Hash-based signatures|Merkle signature scheme",
+    4
+   ],
+   [
+    "Stream cipher|Stream cipher primitive",
+    2
+   ],
+   [
+    "Block cipher|Block cipher primitive",
+    2
+   ],
+   [
+    "Pseudorandom function|PRF|Pseudorandom function family",
+    3
+   ],
+   [
+    "Pseudorandom generator|PRG|Pseudo random generator",
+    4
+   ],
+   [
+    "One-way function|OWF",
+    4
+   ],
+   [
+    "Trapdoor function|Trapdoor one-way function",
+    4
+   ],
+   [
+    "Key derivation function|KDF|HKDF|HMAC-based KDF",
+    2
+   ],
+   [
+    "HKDF|HMAC-based extract-and-expand key derivation",
+    3
+   ],
+   [
+    "Authenticated encryption|AEAD|Authenticated encryption with associated data",
+    3
+   ],
+   [
+    "Format-preserving encryption|FPE|FF1|FF3-1",
+    4
+   ],
+   [
+    "Deterministic encryption|Deterministic encryption scheme",
+    5
+   ],
+   [
+    "Broadcast encryption|Fiat-Naor broadcast encryption",
+    5
+   ],
+   [
+    "Attribute-based encryption|ABE|Ciphertext-policy ABE",
+    4
+   ],
+   [
+    "Functional encryption|Functional encryption scheme",
+    5
+   ],
+   [
+    "Witness encryption|Witness encryption scheme",
+    5
+   ],
+   [
+    "Indistinguishability obfuscation|iO|Obfuscation",
+    5
+   ],
+   [
+    "Multilinear maps|Garg-Gentry-Halevi multilinear maps|Multilinear map",
+    5
+   ],
+   [
+    "Verifiable delay function|VDF",
+    4
+   ],
+   [
+    "Threshold cryptography|Threshold signature scheme|Threshold encryption",
+    4
+   ],
+   [
+    "Dual_EC_DRBG|Dual EC DRBG|Dual Elliptic Curve Deterministic Random Bit Generator",
+    4
+   ],
+   [
+    "Fortuna|Fortuna PRNG|Fortuna generator",
+    5
+   ],
+   [
+    "Yarrow|Yarrow PRNG|Yarrow generator",
+    5
+   ],
+   [
+    "Blum Blum Shub|BBS generator|Blum-Blum-Shub",
+    4
+   ],
+   [
+    "Micali–Schnorr generator|Micali-Schnorr PRG",
+    5
+   ],
+   [
+    "Forward secrecy|Perfect forward secrecy|PFS protocol",
+    3
+   ],
+   [
+    "Sigma protocol|Σ-protocol",
+    4
+   ],
+   [
+    "Chaum–Pedersen protocol|Chaum-Pedersen proof|Chaum Pedersen",
+    5
+   ]
+  ]
+ }
+]

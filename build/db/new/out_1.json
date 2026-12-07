@@ -1,0 +1,2737 @@
+[
+  {
+    "q": "Name a problem solvable in polynomial time",
+    "hint": "Anything provably in P.",
+    "person": false,
+    "a": [
+      [
+        "Shortest path|SSSP",
+        1
+      ],
+      [
+        "Minimum spanning tree|MST",
+        1
+      ],
+      [
+        "Maximum flow",
+        1
+      ],
+      [
+        "Bipartite matching",
+        1
+      ],
+      [
+        "Linear programming|LP",
+        1
+      ],
+      [
+        "Primality testing",
+        1
+      ],
+      [
+        "Sorting",
+        1
+      ],
+      [
+        "Graph reachability",
+        1
+      ],
+      [
+        "2-SAT",
+        1
+      ],
+      [
+        "Matrix multiplication",
+        1
+      ],
+      [
+        "All-pairs shortest paths|APSP",
+        2
+      ],
+      [
+        "Minimum cost flow",
+        2
+      ],
+      [
+        "Maximum cardinality matching",
+        2
+      ],
+      [
+        "Minimum weight perfect matching",
+        2
+      ],
+      [
+        "Topological sorting",
+        2
+      ],
+      [
+        "Strongly connected components|SCC",
+        2
+      ],
+      [
+        "Connected components",
+        2
+      ],
+      [
+        "Bipartiteness testing",
+        2
+      ],
+      [
+        "Eulerian circuit",
+        2
+      ],
+      [
+        "Eulerian path",
+        2
+      ],
+      [
+        "Planarity testing",
+        2
+      ],
+      [
+        "Cycle detection",
+        2
+      ],
+      [
+        "Computing determinants",
+        2
+      ],
+      [
+        "Matrix inversion",
+        2
+      ],
+      [
+        "Linear system solving",
+        2
+      ],
+      [
+        "Matrix rank",
+        2
+      ],
+      [
+        "Greatest common divisor|GCD",
+        2
+      ],
+      [
+        "Minimum cut",
+        2
+      ],
+      [
+        "Graph articulation points",
+        2
+      ],
+      [
+        "Bridge finding",
+        2
+      ],
+      [
+        "Boolean matrix multiplication",
+        2
+      ],
+      [
+        "Convex hull",
+        3
+      ],
+      [
+        "Closest pair of points",
+        3
+      ],
+      [
+        "Delaunay triangulation",
+        3
+      ],
+      [
+        "Voronoi diagram",
+        3
+      ],
+      [
+        "Point location",
+        3
+      ],
+      [
+        "Line segment intersection detection",
+        3
+      ],
+      [
+        "Polygon triangulation",
+        3
+      ],
+      [
+        "Linear-time selection",
+        3
+      ],
+      [
+        "Median finding",
+        3
+      ],
+      [
+        "Order statistics",
+        3
+      ],
+      [
+        "String matching",
+        3
+      ],
+      [
+        "Longest common subsequence|LCS",
+        3
+      ],
+      [
+        "Longest increasing subsequence|LIS",
+        3
+      ],
+      [
+        "Edit distance|Levenshtein distance",
+        3
+      ],
+      [
+        "Maximum subarray",
+        3
+      ],
+      [
+        "Minimum edit script",
+        3
+      ],
+      [
+        "Regular expression matching",
+        3
+      ],
+      [
+        "NFA acceptance",
+        3
+      ],
+      [
+        "DFA minimization",
+        3
+      ],
+      [
+        "DFA equivalence",
+        3
+      ],
+      [
+        "Context-free grammar membership",
+        3
+      ],
+      [
+        "Context-free grammar emptiness",
+        3
+      ],
+      [
+        "Horn SAT",
+        3
+      ],
+      [
+        "XOR-SAT",
+        3
+      ],
+      [
+        "System of congruences",
+        3
+      ],
+      [
+        "Modular exponentiation",
+        3
+      ],
+      [
+        "Polynomial multiplication",
+        3
+      ],
+      [
+        "Polynomial interpolation",
+        3
+      ],
+      [
+        "Perfect power testing",
+        3
+      ],
+      [
+        "Smith normal form",
+        3
+      ],
+      [
+        "Hermite normal form",
+        3
+      ],
+      [
+        "Weighted interval scheduling",
+        4
+      ],
+      [
+        "Interval scheduling",
+        4
+      ],
+      [
+        "Interval partitioning",
+        4
+      ],
+      [
+        "Optimal binary search tree",
+        4
+      ],
+      [
+        "Matrix chain multiplication",
+        4
+      ],
+      [
+        "Huffman coding",
+        4
+      ],
+      [
+        "Maximum independent set on trees",
+        4
+      ],
+      [
+        "Minimum vertex cover in bipartite graphs",
+        4
+      ],
+      [
+        "Minimum vertex cover on trees",
+        4
+      ],
+      [
+        "Minimum dominating set on trees",
+        4
+      ],
+      [
+        "Tree isomorphism",
+        4
+      ],
+      [
+        "Tree diameter",
+        4
+      ],
+      [
+        "Lowest common ancestor|LCA",
+        4
+      ],
+      [
+        "Minimum cycle basis",
+        4
+      ],
+      [
+        "Maximum weight closure",
+        4
+      ],
+      [
+        "Assignment problem",
+        4
+      ],
+      [
+        "Stable marriage",
+        4
+      ],
+      [
+        "Stable roommates",
+        4
+      ],
+      [
+        "Transitive closure",
+        4
+      ],
+      [
+        "Transitive reduction of DAGs",
+        4
+      ],
+      [
+        "Directed minimum spanning arborescence",
+        4
+      ],
+      [
+        "Global minimum cut",
+        4
+      ],
+      [
+        "Gomory-Hu tree construction",
+        4
+      ],
+      [
+        "Maximum flow with lower bounds",
+        4
+      ],
+      [
+        "Submodular function minimization",
+        4
+      ],
+      [
+        "Matroid intersection",
+        4
+      ],
+      [
+        "Matroid union",
+        4
+      ],
+      [
+        "Negative cycle detection",
+        5
+      ],
+      [
+        "Minimum mean cycle",
+        5
+      ],
+      [
+        "Widest path",
+        5
+      ],
+      [
+        "Maximum bottleneck spanning tree",
+        5
+      ],
+      [
+        "Series-parallel graph recognition",
+        5
+      ],
+      [
+        "Chordal graph recognition",
+        5
+      ],
+      [
+        "Interval graph recognition",
+        5
+      ],
+      [
+        "Cograph recognition",
+        5
+      ],
+      [
+        "Permutation graph recognition",
+        5
+      ],
+      [
+        "Split graph recognition",
+        5
+      ],
+      [
+        "Comparability graph recognition",
+        5
+      ],
+      [
+        "Biclique recognition",
+        5
+      ],
+      [
+        "Two-player reachability games",
+        5
+      ],
+      [
+        "Parity game with two priorities",
+        5
+      ],
+      [
+        "Minimum path cover in a DAG",
+        5
+      ],
+      [
+        "Chinese postman problem",
+        5
+      ],
+      [
+        "Shortest superstring of two strings",
+        5
+      ],
+      [
+        "Suffix array construction",
+        5
+      ],
+      [
+        "Suffix tree construction",
+        5
+      ],
+      [
+        "Burrows-Wheeler transform",
+        5
+      ],
+      [
+        "Modular inverse",
+        5
+      ],
+      [
+        "Integer square root",
+        5
+      ],
+      [
+        "Computing the Jacobi symbol",
+        5
+      ],
+      [
+        "Quadratic residuosity modulo a given prime",
+        5
+      ],
+      [
+        "Square-free polynomial factorization over rationals",
+        5
+      ],
+      [
+        "Finding Nash equilibria in two-player zero-sum games",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a problem that is hard to approximate",
+    "hint": "",
+    "person": false,
+    "a": [
+      [
+        "Traveling salesman|TSP",
+        1
+      ],
+      [
+        "Maximum clique",
+        1
+      ],
+      [
+        "Set cover",
+        1
+      ],
+      [
+        "Maximum independent set",
+        1
+      ],
+      [
+        "Chromatic number|Graph coloring",
+        1
+      ],
+      [
+        "Maximum cut|Max Cut",
+        1
+      ],
+      [
+        "Vertex cover",
+        1
+      ],
+      [
+        "Maximum satisfiability|Max SAT",
+        1
+      ],
+      [
+        "Maximum 3-SAT|Max 3SAT",
+        1
+      ],
+      [
+        "Minimum dominating set",
+        1
+      ],
+      [
+        "Minimum feedback vertex set",
+        2
+      ],
+      [
+        "Minimum feedback arc set",
+        2
+      ],
+      [
+        "Maximum directed cut|Max Dicut",
+        2
+      ],
+      [
+        "Maximum coverage",
+        2
+      ],
+      [
+        "Maximum biclique",
+        2
+      ],
+      [
+        "Maximum 3-dimensional matching",
+        2
+      ],
+      [
+        "Maximum 3-set packing",
+        2
+      ],
+      [
+        "Longest path",
+        2
+      ],
+      [
+        "Longest cycle",
+        2
+      ],
+      [
+        "Metric traveling salesman",
+        2
+      ],
+      [
+        "Steiner tree",
+        2
+      ],
+      [
+        "Directed Steiner tree",
+        2
+      ],
+      [
+        "Asymmetric traveling salesman|ATSP",
+        2
+      ],
+      [
+        "Maximum acyclic subgraph",
+        2
+      ],
+      [
+        "Minimum multicut",
+        2
+      ],
+      [
+        "Minimum multiway cut",
+        2
+      ],
+      [
+        "Minimum bandwidth",
+        2
+      ],
+      [
+        "Maximum 2-SAT|Max 2SAT",
+        2
+      ],
+      [
+        "Longest common subsequence of multiple strings",
+        2
+      ],
+      [
+        "Label cover",
+        3
+      ],
+      [
+        "Minimum label cover",
+        3
+      ],
+      [
+        "Minimum biclique cover",
+        3
+      ],
+      [
+        "Minimum biclique partition",
+        3
+      ],
+      [
+        "Minimum edge clique cover",
+        3
+      ],
+      [
+        "Sparsest cut",
+        3
+      ],
+      [
+        "Balanced separator",
+        3
+      ],
+      [
+        "Minimum bisection",
+        3
+      ],
+      [
+        "Maximum induced matching",
+        3
+      ],
+      [
+        "Minimum k-center",
+        3
+      ],
+      [
+        "Minimum k-median",
+        3
+      ],
+      [
+        "Facility location",
+        3
+      ],
+      [
+        "Capacitated vehicle routing",
+        3
+      ],
+      [
+        "Minimum latency problem",
+        3
+      ],
+      [
+        "Group Steiner tree",
+        3
+      ],
+      [
+        "Directed Steiner network",
+        3
+      ],
+      [
+        "Shortest common superstring",
+        3
+      ],
+      [
+        "Shortest common supersequence",
+        3
+      ],
+      [
+        "Maximum disjoint paths",
+        3
+      ],
+      [
+        "Edge-disjoint paths",
+        3
+      ],
+      [
+        "Node-disjoint paths",
+        3
+      ],
+      [
+        "Minimum linear arrangement",
+        4
+      ],
+      [
+        "Cutwidth",
+        4
+      ],
+      [
+        "Pathwidth",
+        4
+      ],
+      [
+        "Treewidth",
+        4
+      ],
+      [
+        "Maximum subgraph isomorphism",
+        4
+      ],
+      [
+        "Minimum weight codeword|Minimum distance of a linear code",
+        4
+      ],
+      [
+        "Nearest codeword problem",
+        4
+      ],
+      [
+        "Closest vector problem|CVP",
+        4
+      ],
+      [
+        "Shortest vector problem|SVP",
+        4
+      ],
+      [
+        "Minimum equivalent digraph",
+        4
+      ],
+      [
+        "Minimum broadcast time",
+        4
+      ],
+      [
+        "Minimum fill-in",
+        4
+      ],
+      [
+        "Minimum independent dominating set",
+        4
+      ],
+      [
+        "Maximum induced forest",
+        4
+      ],
+      [
+        "Maximum induced planar subgraph",
+        4
+      ],
+      [
+        "Minimum sum coloring",
+        5
+      ],
+      [
+        "Maximum Happy Vertices",
+        5
+      ],
+      [
+        "Minimum total dominating set",
+        5
+      ],
+      [
+        "Connected dominating set",
+        5
+      ],
+      [
+        "Connected vertex cover",
+        5
+      ],
+      [
+        "Minimum identifying code",
+        5
+      ],
+      [
+        "Minimum test cover",
+        5
+      ],
+      [
+        "Minimum hitting set",
+        5
+      ],
+      [
+        "Weighted set cover",
+        5
+      ],
+      [
+        "Weighted vertex cover",
+        5
+      ],
+      [
+        "Weighted independent set",
+        5
+      ],
+      [
+        "Weighted clique",
+        5
+      ],
+      [
+        "Weighted maximum satisfiability",
+        5
+      ],
+      [
+        "Minimum maximal matching",
+        5
+      ],
+      [
+        "Maximum edge biclique",
+        5
+      ],
+      [
+        "Densest k-subgraph under ETH",
+        5
+      ],
+      [
+        "Minimum rectilinear Steiner tree",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a concept from learning theory",
+    "hint": "PAC, VC, regret, and beyond.",
+    "person": false,
+    "a": [
+      [
+        "PAC learning|Probably approximately correct learning",
+        1
+      ],
+      [
+        "VC dimension|Vapnik-Chervonenkis dimension",
+        1
+      ],
+      [
+        "Overfitting",
+        1
+      ],
+      [
+        "Generalization",
+        1
+      ],
+      [
+        "Empirical risk minimization|ERM",
+        1
+      ],
+      [
+        "Sample complexity",
+        1
+      ],
+      [
+        "Regret",
+        1
+      ],
+      [
+        "Bias-variance tradeoff",
+        1
+      ],
+      [
+        "Uniform convergence",
+        1
+      ],
+      [
+        "Online learning",
+        1
+      ],
+      [
+        "No-free-lunch theorem",
+        1
+      ],
+      [
+        "Agnostic learning",
+        1
+      ],
+      [
+        "Boosting",
+        1
+      ],
+      [
+        "Regularization",
+        1
+      ],
+      [
+        "Cross-validation",
+        1
+      ],
+      [
+        "Realizable learning",
+        2
+      ],
+      [
+        "Agnostic PAC learning",
+        2
+      ],
+      [
+        "Mistake bound",
+        2
+      ],
+      [
+        "Version space",
+        2
+      ],
+      [
+        "Hypothesis class",
+        2
+      ],
+      [
+        "Bayes risk",
+        2
+      ],
+      [
+        "Structural risk minimization|SRM",
+        2
+      ],
+      [
+        "Rademacher complexity",
+        2
+      ],
+      [
+        "Covering number",
+        2
+      ],
+      [
+        "Packing number",
+        2
+      ],
+      [
+        "Metric entropy",
+        2
+      ],
+      [
+        "Fat-shattering dimension",
+        2
+      ],
+      [
+        "Littlestone dimension",
+        2
+      ],
+      [
+        "Margin",
+        2
+      ],
+      [
+        "Growth function|Shatter function",
+        2
+      ],
+      [
+        "Sauer-Shelah lemma",
+        2
+      ],
+      [
+        "Hoeffding inequality",
+        2
+      ],
+      [
+        "Chernoff bound",
+        2
+      ],
+      [
+        "Occam learning",
+        2
+      ],
+      [
+        "Label noise",
+        2
+      ],
+      [
+        "Classification noise",
+        2
+      ],
+      [
+        "Concept drift",
+        2
+      ],
+      [
+        "Excess risk",
+        2
+      ],
+      [
+        "Expected risk",
+        2
+      ],
+      [
+        "Surrogate loss",
+        2
+      ],
+      [
+        "Convex surrogate",
+        2
+      ],
+      [
+        "Universal consistency",
+        2
+      ],
+      [
+        "Calibration",
+        2
+      ],
+      [
+        "Classification calibration",
+        2
+      ],
+      [
+        "Distribution shift",
+        2
+      ],
+      [
+        "Active learning",
+        2
+      ],
+      [
+        "Membership query",
+        2
+      ],
+      [
+        "Equivalence query",
+        2
+      ],
+      [
+        "Statistical query learning|SQ learning",
+        2
+      ],
+      [
+        "Agnostic boosting",
+        3
+      ],
+      [
+        "Weak learner",
+        3
+      ],
+      [
+        "Strong learner",
+        3
+      ],
+      [
+        "Weak-to-strong learning",
+        3
+      ],
+      [
+        "AdaBoost",
+        3
+      ],
+      [
+        "Gradient boosting",
+        3
+      ],
+      [
+        "Bagging|Bootstrap aggregating",
+        3
+      ],
+      [
+        "Compression scheme",
+        3
+      ],
+      [
+        "Sample compression",
+        3
+      ],
+      [
+        "Stable compression",
+        3
+      ],
+      [
+        "Uniform stability",
+        3
+      ],
+      [
+        "Algorithmic stability",
+        3
+      ],
+      [
+        "Leave-one-out stability",
+        3
+      ],
+      [
+        "Data-dependent generalization",
+        3
+      ],
+      [
+        "PAC-Bayes",
+        3
+      ],
+      [
+        "Gibbs classifier",
+        3
+      ],
+      [
+        "Posterior averaging",
+        3
+      ],
+      [
+        "McAllester bound",
+        3
+      ],
+      [
+        "Mutual information generalization",
+        3
+      ],
+      [
+        "Description length",
+        3
+      ],
+      [
+        "MDL|Minimum description length",
+        3
+      ],
+      [
+        "Differential privacy generalization",
+        3
+      ],
+      [
+        "Adaptive data analysis",
+        3
+      ],
+      [
+        "Population risk",
+        3
+      ],
+      [
+        "Expected generalization gap",
+        3
+      ],
+      [
+        "High-probability generalization",
+        3
+      ],
+      [
+        "Transductive learning",
+        3
+      ],
+      [
+        "Inductive learning",
+        3
+      ],
+      [
+        "Semi-supervised learning",
+        3
+      ],
+      [
+        "Self-training",
+        3
+      ],
+      [
+        "Co-training",
+        3
+      ],
+      [
+        "Consistency regularization",
+        3
+      ],
+      [
+        "Domain adaptation",
+        3
+      ],
+      [
+        "Covariate shift",
+        3
+      ],
+      [
+        "Label shift",
+        3
+      ],
+      [
+        "Distributionally robust optimization",
+        3
+      ],
+      [
+        "Group DRO",
+        3
+      ],
+      [
+        "Adversarial robustness",
+        3
+      ],
+      [
+        "Robust generalization",
+        3
+      ],
+      [
+        "Certified robustness",
+        3
+      ],
+      [
+        "Adversarial examples",
+        3
+      ],
+      [
+        "Natarajan dimension",
+        4
+      ],
+      [
+        "Graph dimension",
+        4
+      ],
+      [
+        "Daniely-Shalev-Shwartz dimension|DS dimension",
+        4
+      ],
+      [
+        "Eluder dimension",
+        4
+      ],
+      [
+        "Bellman rank",
+        4
+      ],
+      [
+        "Bellman eluder dimension",
+        4
+      ],
+      [
+        "Witness rank",
+        4
+      ],
+      [
+        "Star number",
+        4
+      ],
+      [
+        "Disagreement coefficient",
+        4
+      ],
+      [
+        "Margin noise condition|Tsybakov noise condition",
+        4
+      ],
+      [
+        "Massart noise",
+        4
+      ],
+      [
+        "Random classification noise",
+        4
+      ],
+      [
+        "Adversarial label noise",
+        4
+      ],
+      [
+        "Malicious noise",
+        4
+      ],
+      [
+        "Huber contamination",
+        4
+      ],
+      [
+        "Hanneke's optimal PAC bound",
+        4
+      ],
+      [
+        "One-inclusion graph",
+        4
+      ],
+      [
+        "VC density",
+        4
+      ],
+      [
+        "Local Rademacher complexity",
+        4
+      ],
+      [
+        "Sequential Rademacher complexity",
+        4
+      ],
+      [
+        "Gaussian complexity",
+        4
+      ],
+      [
+        "Empirical process",
+        4
+      ],
+      [
+        "Symmetrization",
+        4
+      ],
+      [
+        "Ghost sample",
+        4
+      ],
+      [
+        "Contraction lemma",
+        4
+      ],
+      [
+        "Dudley entropy integral",
+        4
+      ],
+      [
+        "Generic chaining",
+        4
+      ],
+      [
+        "Bousquet inequality",
+        4
+      ],
+      [
+        "Talagrand concentration",
+        4
+      ],
+      [
+        "Fast rates",
+        4
+      ],
+      [
+        "Bernstein condition",
+        4
+      ],
+      [
+        "Mixability",
+        4
+      ],
+      [
+        "Exp-concavity",
+        4
+      ],
+      [
+        "Online-to-batch conversion",
+        4
+      ],
+      [
+        "Follow the leader|FTL",
+        4
+      ],
+      [
+        "Follow the regularized leader|FTRL",
+        4
+      ],
+      [
+        "Follow the perturbed leader|FTPL",
+        4
+      ],
+      [
+        "Exponentiated gradient",
+        4
+      ],
+      [
+        "Multiplicative weights",
+        4
+      ],
+      [
+        "Hedge",
+        4
+      ],
+      [
+        "Expert advice",
+        4
+      ],
+      [
+        "External regret",
+        4
+      ],
+      [
+        "Internal regret",
+        4
+      ],
+      [
+        "Swap regret",
+        4
+      ],
+      [
+        "Policy regret",
+        4
+      ],
+      [
+        "Dynamic regret",
+        4
+      ],
+      [
+        "Adaptive regret",
+        4
+      ],
+      [
+        "Specialist experts",
+        4
+      ],
+      [
+        "Sleeping experts",
+        4
+      ],
+      [
+        "Bandit feedback",
+        4
+      ],
+      [
+        "Partial monitoring",
+        4
+      ],
+      [
+        "Thompson sampling",
+        4
+      ],
+      [
+        "Upper confidence bound|UCB",
+        4
+      ],
+      [
+        "EXP3",
+        4
+      ],
+      [
+        "Self-bounding loss",
+        5
+      ],
+      [
+        "Localized complexity",
+        5
+      ],
+      [
+        "Offset Rademacher complexity",
+        5
+      ],
+      [
+        "Transductive Rademacher complexity",
+        5
+      ],
+      [
+        "Sequential covering number",
+        5
+      ],
+      [
+        "Sequential fat-shattering dimension",
+        5
+      ],
+      [
+        "Optimal mistake bound",
+        5
+      ],
+      [
+        "Standard optimal algorithm",
+        5
+      ],
+      [
+        "Randomized Littlestone dimension",
+        5
+      ],
+      [
+        "Strategic classification",
+        5
+      ],
+      [
+        "Recursive teaching dimension",
+        5
+      ],
+      [
+        "Angluin L-star algorithm",
+        5
+      ],
+      [
+        "Gold identification in the limit",
+        5
+      ],
+      [
+        "Distribution-free learning",
+        5
+      ],
+      [
+        "Proper learning",
+        5
+      ],
+      [
+        "Improper learning",
+        5
+      ],
+      [
+        "Weak supervision",
+        5
+      ],
+      [
+        "Positive-unlabeled learning|PU learning",
+        5
+      ],
+      [
+        "Structured prediction",
+        5
+      ],
+      [
+        "Multicalibration",
+        5
+      ],
+      [
+        "Multiaccuracy",
+        5
+      ],
+      [
+        "Conformal prediction",
+        5
+      ],
+      [
+        "Probably approximately correct prediction sets",
+        5
+      ],
+      [
+        "Abstention",
+        5
+      ],
+      [
+        "Selective risk",
+        5
+      ],
+      [
+        "Risk-coverage curve",
+        5
+      ],
+      [
+        "Reject option",
+        5
+      ],
+      [
+        "Coverage guarantee",
+        5
+      ],
+      [
+        "Anytime learning",
+        5
+      ],
+      [
+        "Self-normalized concentration",
+        5
+      ],
+      [
+        "Confidence sequence",
+        5
+      ],
+      [
+        "Best-arm identification",
+        5
+      ],
+      [
+        "Pure exploration",
+        5
+      ],
+      [
+        "Information ratio",
+        5
+      ],
+      [
+        "Regret matching",
+        5
+      ],
+      [
+        "Importance-weighted regret estimation",
+        5
+      ],
+      [
+        "Predictable sequences",
+        5
+      ],
+      [
+        "Optimistic mirror descent",
+        5
+      ],
+      [
+        "Bandit convex optimization",
+        5
+      ],
+      [
+        "Online convex optimization|OCO",
+        5
+      ],
+      [
+        "Universal portfolio",
+        5
+      ],
+      [
+        "Competing with switching experts",
+        5
+      ],
+      [
+        "First-order regret bound",
+        5
+      ],
+      [
+        "Second-order regret bound",
+        5
+      ],
+      [
+        "Minimax regret",
+        5
+      ],
+      [
+        "Uniform convergence of gradients",
+        5
+      ],
+      [
+        "Realizability coefficient",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name an error-correcting code",
+    "hint": "",
+    "person": false,
+    "a": [
+      [
+        "Hamming code",
+        1
+      ],
+      [
+        "Reed-Solomon code|RS code",
+        1
+      ],
+      [
+        "Reed-Muller code|RM code",
+        1
+      ],
+      [
+        "BCH code|Bose-Chaudhuri-Hocquenghem code",
+        1
+      ],
+      [
+        "Low-density parity-check code|LDPC",
+        1
+      ],
+      [
+        "Turbo code",
+        1
+      ],
+      [
+        "Convolutional code",
+        1
+      ],
+      [
+        "Polar code",
+        1
+      ],
+      [
+        "Repetition code",
+        1
+      ],
+      [
+        "Golay code",
+        1
+      ],
+      [
+        "Parity-check code",
+        1
+      ],
+      [
+        "Extended Hamming code",
+        2
+      ],
+      [
+        "Binary Golay code",
+        2
+      ],
+      [
+        "Extended binary Golay code",
+        2
+      ],
+      [
+        "Ternary Golay code",
+        2
+      ],
+      [
+        "Extended ternary Golay code",
+        2
+      ],
+      [
+        "Simplex code",
+        2
+      ],
+      [
+        "Hadamard code",
+        2
+      ],
+      [
+        "First-order Reed-Muller code",
+        2
+      ],
+      [
+        "Generalized Reed-Muller code",
+        2
+      ],
+      [
+        "Generalized Reed-Solomon code|GRS",
+        2
+      ],
+      [
+        "Extended Reed-Solomon code",
+        2
+      ],
+      [
+        "Cyclic redundancy check code|CRC code",
+        2
+      ],
+      [
+        "Cyclic code",
+        2
+      ],
+      [
+        "Linear block code",
+        2
+      ],
+      [
+        "Fountain code",
+        2
+      ],
+      [
+        "LT code|Luby transform code",
+        2
+      ],
+      [
+        "Raptor code",
+        2
+      ],
+      [
+        "RaptorQ",
+        2
+      ],
+      [
+        "Tornado code",
+        2
+      ],
+      [
+        "Hamming SECDED code",
+        2
+      ],
+      [
+        "Trellis code",
+        2
+      ],
+      [
+        "Trellis-coded modulation",
+        2
+      ],
+      [
+        "Goppa code",
+        3
+      ],
+      [
+        "Binary Goppa code",
+        3
+      ],
+      [
+        "Alternant code",
+        3
+      ],
+      [
+        "Algebraic geometry code|AG code",
+        3
+      ],
+      [
+        "Hermitian code",
+        3
+      ],
+      [
+        "Suzuki code",
+        3
+      ],
+      [
+        "Ree code",
+        3
+      ],
+      [
+        "Rational function field code",
+        3
+      ],
+      [
+        "Product code",
+        3
+      ],
+      [
+        "Tensor product code",
+        3
+      ],
+      [
+        "Concatenated code",
+        3
+      ],
+      [
+        "Serially concatenated convolutional code",
+        3
+      ],
+      [
+        "Parallel concatenated convolutional code",
+        3
+      ],
+      [
+        "BCH product code",
+        3
+      ],
+      [
+        "Fire code",
+        3
+      ],
+      [
+        "Burst-error-correcting code",
+        3
+      ],
+      [
+        "Interleaved Reed-Solomon code",
+        3
+      ],
+      [
+        "Interleaved BCH code",
+        3
+      ],
+      [
+        "Interleaved convolutional code",
+        3
+      ],
+      [
+        "Shortened Hamming code",
+        3
+      ],
+      [
+        "Shortened BCH code",
+        3
+      ],
+      [
+        "Punctured Reed-Muller code",
+        3
+      ],
+      [
+        "Punctured convolutional code",
+        3
+      ],
+      [
+        "Maximum distance separable code|MDS code",
+        3
+      ],
+      [
+        "Maximum rank distance code|MRD code",
+        3
+      ],
+      [
+        "Gabidulin code",
+        3
+      ],
+      [
+        "Twisted Gabidulin code",
+        3
+      ],
+      [
+        "Delsarte rank metric code",
+        3
+      ],
+      [
+        "Rank-metric code",
+        3
+      ],
+      [
+        "Constant-weight code",
+        3
+      ],
+      [
+        "Constant-dimension code",
+        3
+      ],
+      [
+        "Subspace code",
+        3
+      ],
+      [
+        "Kötter-Kschischang code|Koetter-Kschischang code",
+        3
+      ],
+      [
+        "Lattice code",
+        3
+      ],
+      [
+        "Leech lattice code",
+        3
+      ],
+      [
+        "Barnes-Wall code",
+        3
+      ],
+      [
+        "Nordstrom-Robinson code",
+        3
+      ],
+      [
+        "Kerdock code",
+        3
+      ],
+      [
+        "Preparata code",
+        3
+      ],
+      [
+        "Delsarte-Goethals code",
+        3
+      ],
+      [
+        "Goethals code",
+        3
+      ],
+      [
+        "Justesen code",
+        4
+      ],
+      [
+        "Wozencraft ensemble",
+        4
+      ],
+      [
+        "Expander code",
+        4
+      ],
+      [
+        "Sipser-Spielman expander code",
+        4
+      ],
+      [
+        "Zemor expander code",
+        4
+      ],
+      [
+        "Tanner code",
+        4
+      ],
+      [
+        "Generalized LDPC code|GLDPC",
+        4
+      ],
+      [
+        "Quasi-cyclic LDPC code|QC-LDPC",
+        4
+      ],
+      [
+        "Spatially coupled LDPC code|SC-LDPC",
+        4
+      ],
+      [
+        "MacKay-Neal code",
+        4
+      ],
+      [
+        "Repeat-accumulate code|RA code",
+        4
+      ],
+      [
+        "Irregular repeat-accumulate code|IRA code",
+        4
+      ],
+      [
+        "Accumulate-repeat-accumulate code|ARA code",
+        4
+      ],
+      [
+        "Systematic polar code",
+        4
+      ],
+      [
+        "CRC-aided polar code",
+        4
+      ],
+      [
+        "Polarization-adjusted convolutional code|PAC code",
+        4
+      ],
+      [
+        "Multi-kernel polar code",
+        4
+      ],
+      [
+        "Nonbinary LDPC code",
+        4
+      ],
+      [
+        "Protograph LDPC code",
+        4
+      ],
+      [
+        "Raptor-like LDPC code",
+        4
+      ],
+      [
+        "Luby-Mitzenmacher-Shokrollahi-Spielman code",
+        4
+      ],
+      [
+        "Primitive BCH code",
+        4
+      ],
+      [
+        "Narrow-sense BCH code",
+        4
+      ],
+      [
+        "Extended BCH code",
+        4
+      ],
+      [
+        "Quadratic residue code",
+        4
+      ],
+      [
+        "Double circulant code",
+        4
+      ],
+      [
+        "Duadic code",
+        4
+      ],
+      [
+        "Polyadic code",
+        4
+      ],
+      [
+        "Constacyclic code",
+        4
+      ],
+      [
+        "Negacyclic code",
+        4
+      ],
+      [
+        "Quasi-cyclic code",
+        4
+      ],
+      [
+        "Quasi-twisted code",
+        4
+      ],
+      [
+        "Cyclic Golay code",
+        4
+      ],
+      [
+        "Repeated-root cyclic code",
+        4
+      ],
+      [
+        "Varshamov-Tenengolts code|VT code",
+        5
+      ],
+      [
+        "Levenshtein deletion code",
+        5
+      ],
+      [
+        "Helberg code",
+        5
+      ],
+      [
+        "Synchronization string code",
+        5
+      ],
+      [
+        "Marker code",
+        5
+      ],
+      [
+        "Run-length-limited insertion-deletion code",
+        5
+      ],
+      [
+        "Watermark code",
+        5
+      ],
+      [
+        "Spinal code",
+        5
+      ],
+      [
+        "Reed-Solomon erasure code",
+        5
+      ],
+      [
+        "EVENODD code",
+        5
+      ],
+      [
+        "Row-diagonal parity code|RDP",
+        5
+      ],
+      [
+        "Liberation code",
+        5
+      ],
+      [
+        "Blaum-Roth code",
+        5
+      ],
+      [
+        "STAR code",
+        5
+      ],
+      [
+        "Locally repairable code|LRC",
+        5
+      ],
+      [
+        "Pyramid code",
+        5
+      ],
+      [
+        "Tamo-Barg code",
+        5
+      ],
+      [
+        "Regenerating code",
+        5
+      ],
+      [
+        "Product-matrix regenerating code",
+        5
+      ],
+      [
+        "Minimum storage regenerating code|MSR code",
+        5
+      ],
+      [
+        "Minimum bandwidth regenerating code|MBR code",
+        5
+      ],
+      [
+        "Piggybacked code",
+        5
+      ],
+      [
+        "Clay code",
+        5
+      ],
+      [
+        "Coupled-layer code",
+        5
+      ],
+      [
+        "Lifted Reed-Solomon code",
+        5
+      ],
+      [
+        "Lifted Reed-Muller code",
+        5
+      ],
+      [
+        "Multiplicity code",
+        5
+      ],
+      [
+        "Folded Reed-Solomon code",
+        5
+      ],
+      [
+        "Folded algebraic geometry code",
+        5
+      ],
+      [
+        "Derivative code",
+        5
+      ],
+      [
+        "Parvaresh-Vardy code",
+        5
+      ],
+      [
+        "Guruswami-Indyk code",
+        5
+      ],
+      [
+        "Woven convolutional code",
+        5
+      ],
+      [
+        "Quantum repetition code",
+        5
+      ],
+      [
+        "Shor nine-qubit code",
+        5
+      ],
+      [
+        "Steane seven-qubit code",
+        5
+      ],
+      [
+        "Five-qubit perfect code",
+        5
+      ],
+      [
+        "Calderbank-Shor-Steane code|CSS code",
+        5
+      ],
+      [
+        "Surface code",
+        5
+      ],
+      [
+        "Toric code",
+        5
+      ],
+      [
+        "Color code",
+        5
+      ],
+      [
+        "Bacon-Shor code",
+        5
+      ],
+      [
+        "Subsystem code",
+        5
+      ],
+      [
+        "Quantum LDPC code|QLDPC",
+        5
+      ],
+      [
+        "Hypergraph product code",
+        5
+      ],
+      [
+        "Lifted product code",
+        5
+      ],
+      [
+        "Balanced product code",
+        5
+      ],
+      [
+        "Quantum Tanner code",
+        5
+      ],
+      [
+        "Gottesman-Kitaev-Preskill code|GKP code",
+        5
+      ],
+      [
+        "Binomial bosonic code",
+        5
+      ],
+      [
+        "Cat code",
+        5
+      ],
+      [
+        "XZZX surface code",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a pseudorandom object",
+    "hint": "Expanders, extractors, PRGs, hash families...",
+    "person": false,
+    "a": [
+      [
+        "Pseudorandom generator|PRG",
+        1
+      ],
+      [
+        "Pseudorandom function|PRF",
+        1
+      ],
+      [
+        "Expander graph",
+        1
+      ],
+      [
+        "Randomness extractor",
+        1
+      ],
+      [
+        "Universal hash family",
+        1
+      ],
+      [
+        "Pairwise independent hash family",
+        1
+      ],
+      [
+        "Pseudorandom permutation|PRP",
+        1
+      ],
+      [
+        "Small-bias set",
+        1
+      ],
+      [
+        "Disperser",
+        1
+      ],
+      [
+        "Randomness condenser",
+        1
+      ],
+      [
+        "k-wise independent distribution",
+        2
+      ],
+      [
+        "Almost k-wise independent distribution",
+        2
+      ],
+      [
+        "Epsilon-biased distribution",
+        2
+      ],
+      [
+        "Strong seeded extractor",
+        2
+      ],
+      [
+        "Seeded extractor",
+        2
+      ],
+      [
+        "Seedless extractor",
+        2
+      ],
+      [
+        "Two-source extractor",
+        2
+      ],
+      [
+        "Multi-source extractor",
+        2
+      ],
+      [
+        "Non-malleable extractor",
+        2
+      ],
+      [
+        "Non-malleable condenser",
+        2
+      ],
+      [
+        "Lossless condenser",
+        2
+      ],
+      [
+        "Randomness-efficient sampler",
+        2
+      ],
+      [
+        "Averaging sampler",
+        2
+      ],
+      [
+        "Oblivious sampler",
+        2
+      ],
+      [
+        "Limited-independence hash family",
+        2
+      ],
+      [
+        "Strongly universal hash family",
+        2
+      ],
+      [
+        "Almost universal hash family",
+        2
+      ],
+      [
+        "Almost strongly universal hash family",
+        2
+      ],
+      [
+        "Min-wise independent permutation family",
+        2
+      ],
+      [
+        "Tabulation hash family",
+        2
+      ],
+      [
+        "Toeplitz hash family",
+        2
+      ],
+      [
+        "Linear congruential generator",
+        2
+      ],
+      [
+        "Mersenne Twister",
+        2
+      ],
+      [
+        "Xorshift generator",
+        2
+      ],
+      [
+        "Permuted congruential generator|PCG",
+        2
+      ],
+      [
+        "SplitMix64",
+        2
+      ],
+      [
+        "Philox",
+        2
+      ],
+      [
+        "Threefry",
+        2
+      ],
+      [
+        "AES counter mode generator",
+        2
+      ],
+      [
+        "ChaCha20-based generator",
+        2
+      ],
+      [
+        "Blum-Blum-Shub generator|BBS",
+        2
+      ],
+      [
+        "Blum-Micali generator",
+        2
+      ],
+      [
+        "Goldreich-Goldwasser-Micali PRF|GGM PRF",
+        2
+      ],
+      [
+        "Luby-Rackoff permutation",
+        2
+      ],
+      [
+        "Yao's generator",
+        2
+      ],
+      [
+        "Nisan's generator",
+        3
+      ],
+      [
+        "Nisan-Wigderson generator|NW generator",
+        3
+      ],
+      [
+        "Impagliazzo-Wigderson generator|IW generator",
+        3
+      ],
+      [
+        "Nisan-Zuckerman generator",
+        3
+      ],
+      [
+        "Impagliazzo-Nisan-Wigderson generator|INW generator",
+        3
+      ],
+      [
+        "Saks-Zhou generator",
+        3
+      ],
+      [
+        "Trevisan extractor",
+        3
+      ],
+      [
+        "Leftover hash lemma extractor",
+        3
+      ],
+      [
+        "Von Neumann extractor",
+        3
+      ],
+      [
+        "Elias extractor",
+        3
+      ],
+      [
+        "Peres extractor",
+        3
+      ],
+      [
+        "Chor-Goldreich extractor",
+        3
+      ],
+      [
+        "Raz two-source extractor",
+        3
+      ],
+      [
+        "Bourgain two-source extractor",
+        3
+      ],
+      [
+        "Chattopadhyay-Zuckerman two-source extractor",
+        3
+      ],
+      [
+        "Li two-source extractor",
+        3
+      ],
+      [
+        "Raz-Reingold-Vadhan extractor|RRV extractor",
+        3
+      ],
+      [
+        "Guruswami-Umans-Vadhan extractor|GUV extractor",
+        3
+      ],
+      [
+        "Ta-Shma small-bias generator",
+        3
+      ],
+      [
+        "Naor-Naor small-bias space",
+        3
+      ],
+      [
+        "Dietzfelbinger multiply-shift hash",
+        3
+      ],
+      [
+        "Carter-Wegman hash family",
+        3
+      ],
+      [
+        "Zobrist hashing",
+        3
+      ],
+      [
+        "Densified one permutation hashing",
+        3
+      ],
+      [
+        "Twisted tabulation",
+        3
+      ],
+      [
+        "Mixed tabulation",
+        3
+      ],
+      [
+        "Polynomial hash family",
+        3
+      ],
+      [
+        "Quantum-proof strong extractor",
+        3
+      ],
+      [
+        "Ramanujan graph",
+        4
+      ],
+      [
+        "Lubotzky-Phillips-Sarnak graph|LPS graph",
+        4
+      ],
+      [
+        "Margulis expander",
+        4
+      ],
+      [
+        "Gabber-Galil expander",
+        4
+      ],
+      [
+        "Morgenstern Ramanujan graph",
+        4
+      ],
+      [
+        "Pizer graph",
+        4
+      ],
+      [
+        "Random regular expander",
+        4
+      ],
+      [
+        "Paley graph",
+        4
+      ],
+      [
+        "Norm graph",
+        4
+      ],
+      [
+        "Alon-Roichman graph",
+        4
+      ],
+      [
+        "Two-sided spectral expander",
+        4
+      ],
+      [
+        "Lossless expander",
+        4
+      ],
+      [
+        "Vertex expander",
+        4
+      ],
+      [
+        "Unique-neighbor expander",
+        4
+      ],
+      [
+        "Bipartite biregular Ramanujan graph",
+        4
+      ],
+      [
+        "High-dimensional expander|HDX",
+        4
+      ],
+      [
+        "Coboundary expander",
+        4
+      ],
+      [
+        "Cosystolic expander",
+        4
+      ],
+      [
+        "Local spectral expander",
+        4
+      ],
+      [
+        "Ramanujan complex",
+        4
+      ],
+      [
+        "Zig-zag expander",
+        4
+      ],
+      [
+        "Replacement-product expander",
+        4
+      ],
+      [
+        "Powering of a spectral expander",
+        4
+      ],
+      [
+        "Expander walk sampler",
+        4
+      ],
+      [
+        "Expander mixing sampler",
+        4
+      ],
+      [
+        "Expander Chernoff sampler",
+        4
+      ],
+      [
+        "Ajtai-Komlós-Szemerédi sampler|AKS sampler",
+        4
+      ],
+      [
+        "Ta-Shma extractor",
+        4
+      ],
+      [
+        "GUV lossless condenser",
+        4
+      ],
+      [
+        "Ta-Shma-Umans-Zuckerman disperser",
+        4
+      ],
+      [
+        "Ta-Shma-Umans extractor",
+        4
+      ],
+      [
+        "Somewhere random source",
+        4
+      ],
+      [
+        "Somewhere random condenser",
+        4
+      ],
+      [
+        "Affine extractor",
+        4
+      ],
+      [
+        "Affine disperser",
+        4
+      ],
+      [
+        "Bit-fixing source extractor",
+        4
+      ],
+      [
+        "Oblivious bit-fixing generator",
+        4
+      ],
+      [
+        "Interleaved-source extractor",
+        4
+      ],
+      [
+        "Leakage-resilient PRF",
+        4
+      ],
+      [
+        "Key-homomorphic PRF",
+        4
+      ],
+      [
+        "Constrained PRF",
+        4
+      ],
+      [
+        "Puncturable PRF",
+        4
+      ],
+      [
+        "Verifiable random function|VRF",
+        4
+      ],
+      [
+        "Weak pseudorandom function",
+        4
+      ],
+      [
+        "Tweakable pseudorandom permutation",
+        4
+      ],
+      [
+        "Format-preserving pseudorandom permutation",
+        4
+      ],
+      [
+        "Naor-Reingold PRF",
+        4
+      ],
+      [
+        "Dodis-Yampolskiy VRF",
+        4
+      ],
+      [
+        "Goldreich local PRG",
+        4
+      ],
+      [
+        "Applebaum-Ishai-Kushilevitz local PRG",
+        4
+      ],
+      [
+        "Håstad-Impagliazzo-Levin-Luby generator|HILL generator",
+        4
+      ],
+      [
+        "Impagliazzo-Levin-Luby generator|ILL generator",
+        4
+      ],
+      [
+        "Gennaro PRG",
+        4
+      ],
+      [
+        "Pseudorandom restriction",
+        4
+      ]
+    ]
+  }
+]

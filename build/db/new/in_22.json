@@ -1,0 +1,44 @@
+[
+ {
+  "q": "Name a cryptocurrency",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a tech company",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a programming competition",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name an online judge or coding practice site",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a famous hacker",
+  "hint": "Real name or handle.",
+  "g": 1,
+  "person": true
+ },
+ {
+  "q": "Name a famous programmer",
+  "hint": "Surname is enough.",
+  "g": 1,
+  "person": true
+ },
+ {
+  "q": "Name a fictional computer or AI",
+  "hint": "",
+  "g": 1,
+  "person": false
+ }
+]

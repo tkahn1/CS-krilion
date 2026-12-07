@@ -1,0 +1,4238 @@
+[
+ {
+  "q": "Name a number that shows up in CS",
+  "a": [
+   [
+    "2^1|2|2**1",
+    1
+   ],
+   [
+    "2^2|4|2**2",
+    1
+   ],
+   [
+    "2^3|8|2**3",
+    1
+   ],
+   [
+    "2^4|16|2**4",
+    1
+   ],
+   [
+    "2^5|32|2**5",
+    2
+   ],
+   [
+    "2^6|64|2**6",
+    2
+   ],
+   [
+    "2^7|128|2**7",
+    2
+   ],
+   [
+    "2^8|256|2**8",
+    1
+   ],
+   [
+    "2^9|512|2**9",
+    2
+   ],
+   [
+    "2^10|1024|2**10",
+    1
+   ],
+   [
+    "2^11|2048|2**11",
+    2
+   ],
+   [
+    "2^12|4096|2**12",
+    2
+   ],
+   [
+    "2^13|8192|2**13",
+    3
+   ],
+   [
+    "2^14|16384|2**14",
+    3
+   ],
+   [
+    "2^15|32768|2**15",
+    3
+   ],
+   [
+    "2^16|65536|2**16",
+    1
+   ],
+   [
+    "2^17|131072|2**17",
+    3
+   ],
+   [
+    "2^18|262144|2**18",
+    3
+   ],
+   [
+    "2^19|524288|2**19",
+    3
+   ],
+   [
+    "2^20|1048576|2**20",
+    2
+   ],
+   [
+    "2^21|2097152|2**21",
+    3
+   ],
+   [
+    "2^22|4194304|2**22",
+    3
+   ],
+   [
+    "2^23|8388608|2**23",
+    3
+   ],
+   [
+    "2^24|16777216|2**24",
+    2
+   ],
+   [
+    "2^25|33554432|2**25",
+    3
+   ],
+   [
+    "2^26|67108864|2**26",
+    3
+   ],
+   [
+    "2^27|134217728|2**27",
+    3
+   ],
+   [
+    "2^28|268435456|2**28",
+    3
+   ],
+   [
+    "2^29|536870912|2**29",
+    3
+   ],
+   [
+    "2^30|1073741824|2**30",
+    3
+   ],
+   [
+    "2^31|2147483648|2**31",
+    2
+   ],
+   [
+    "2^32|4294967296|2**32",
+    1
+   ],
+   [
+    "2^33|8589934592|2**33",
+    4
+   ],
+   [
+    "2^34|17179869184|2**34",
+    4
+   ],
+   [
+    "2^35|34359738368|2**35",
+    4
+   ],
+   [
+    "2^36|68719476736|2**36",
+    4
+   ],
+   [
+    "2^37|137438953472|2**37",
+    4
+   ],
+   [
+    "2^38|274877906944|2**38",
+    4
+   ],
+   [
+    "2^39|549755813888|2**39",
+    4
+   ],
+   [
+    "2^40|1099511627776|2**40",
+    4
+   ],
+   [
+    "2^41|2199023255552|2**41",
+    4
+   ],
+   [
+    "2^42|4398046511104|2**42",
+    4
+   ],
+   [
+    "2^43|8796093022208|2**43",
+    4
+   ],
+   [
+    "2^44|17592186044416|2**44",
+    4
+   ],
+   [
+    "2^45|35184372088832|2**45",
+    4
+   ],
+   [
+    "2^46|70368744177664|2**46",
+    4
+   ],
+   [
+    "2^47|140737488355328|2**47",
+    4
+   ],
+   [
+    "2^48|281474976710656|2**48",
+    2
+   ],
+   [
+    "2^49|562949953421312|2**49",
+    4
+   ],
+   [
+    "2^50|1125899906842624|2**50",
+    4
+   ],
+   [
+    "2^51|2251799813685248|2**51",
+    4
+   ],
+   [
+    "2^52|4503599627370496|2**52",
+    4
+   ],
+   [
+    "2^53|9007199254740992|2**53",
+    2
+   ],
+   [
+    "2^54|18014398509481984|2**54",
+    4
+   ],
+   [
+    "2^55|36028797018963968|2**55",
+    4
+   ],
+   [
+    "2^56|72057594037927936|2**56",
+    4
+   ],
+   [
+    "2^57|144115188075855872|2**57",
+    4
+   ],
+   [
+    "2^58|288230376151711744|2**58",
+    4
+   ],
+   [
+    "2^59|576460752303423488|2**59",
+    4
+   ],
+   [
+    "2^60|1152921504606846976|2**60",
+    4
+   ],
+   [
+    "2^61|2305843009213693952|2**61",
+    4
+   ],
+   [
+    "2^62|4611686018427387904|2**62",
+    4
+   ],
+   [
+    "2^63|9223372036854775808|2**63",
+    4
+   ],
+   [
+    "2^64|18446744073709551616|2**64",
+    1
+   ],
+   [
+    "2^128|2**128|2^128",
+    3
+   ],
+   [
+    "2^256|2**256|2^256",
+    4
+   ],
+   [
+    "2^512|2**512|2^512",
+    4
+   ],
+   [
+    "2^2-1 (M2)|M2|Mersenne prime 2^2-1|3",
+    1
+   ],
+   [
+    "2^3-1 (M3)|M3|Mersenne prime 2^3-1|7",
+    1
+   ],
+   [
+    "2^5-1 (M5)|M5|Mersenne prime 2^5-1|31",
+    1
+   ],
+   [
+    "2^7-1 (M7)|M7|Mersenne prime 2^7-1|127",
+    1
+   ],
+   [
+    "2^13-1 (M13)|M13|Mersenne prime 2^13-1|8191",
+    1
+   ],
+   [
+    "2^17-1 (M17)|M17|Mersenne prime 2^17-1|131071",
+    1
+   ],
+   [
+    "2^19-1 (M19)|M19|Mersenne prime 2^19-1|524287",
+    1
+   ],
+   [
+    "2^31-1 (M31)|M31|Mersenne prime 2^31-1|2147483647",
+    2
+   ],
+   [
+    "2^61-1 (M61)|M61|Mersenne prime 2^61-1|2305843009213693951",
+    2
+   ],
+   [
+    "2^89-1 (M89)|M89|Mersenne prime 2^89-1|618970019642690137449562111",
+    2
+   ],
+   [
+    "2^107-1 (M107)|M107|Mersenne prime 2^107-1|162259276829213363391578010288127",
+    2
+   ],
+   [
+    "2^127-1 (M127)|M127|Mersenne prime 2^127-1|170141183460469231731687303715884105727",
+    2
+   ],
+   [
+    "2^521-1 (M521)|M521|Mersenne prime 2^521-1",
+    3
+   ],
+   [
+    "2^607-1 (M607)|M607|Mersenne prime 2^607-1",
+    3
+   ],
+   [
+    "2^1279-1 (M1279)|M1279|Mersenne prime 2^1279-1",
+    3
+   ],
+   [
+    "2^2203-1 (M2203)|M2203|Mersenne prime 2^2203-1",
+    3
+   ],
+   [
+    "2^2281-1 (M2281)|M2281|Mersenne prime 2^2281-1",
+    3
+   ],
+   [
+    "2^3217-1 (M3217)|M3217|Mersenne prime 2^3217-1",
+    3
+   ],
+   [
+    "2^4253-1 (M4253)|M4253|Mersenne prime 2^4253-1",
+    3
+   ],
+   [
+    "2^4423-1 (M4423)|M4423|Mersenne prime 2^4423-1",
+    3
+   ],
+   [
+    "2^9689-1 (M9689)|M9689|Mersenne prime 2^9689-1",
+    3
+   ],
+   [
+    "2^9941-1 (M9941)|M9941|Mersenne prime 2^9941-1",
+    3
+   ],
+   [
+    "2^11213-1 (M11213)|M11213|Mersenne prime 2^11213-1",
+    3
+   ],
+   [
+    "2^19937-1 (M19937)|M19937|Mersenne prime 2^19937-1",
+    3
+   ],
+   [
+    "2^21701-1 (M21701)|M21701|Mersenne prime 2^21701-1",
+    3
+   ],
+   [
+    "2^23209-1 (M23209)|M23209|Mersenne prime 2^23209-1",
+    3
+   ],
+   [
+    "2^44497-1 (M44497)|M44497|Mersenne prime 2^44497-1",
+    4
+   ],
+   [
+    "2^86243-1 (M86243)|M86243|Mersenne prime 2^86243-1",
+    4
+   ],
+   [
+    "2^110503-1 (M110503)|M110503|Mersenne prime 2^110503-1",
+    4
+   ],
+   [
+    "2^132049-1 (M132049)|M132049|Mersenne prime 2^132049-1",
+    4
+   ],
+   [
+    "2^216091-1 (M216091)|M216091|Mersenne prime 2^216091-1",
+    4
+   ],
+   [
+    "2^756839-1 (M756839)|M756839|Mersenne prime 2^756839-1",
+    4
+   ],
+   [
+    "2^859433-1 (M859433)|M859433|Mersenne prime 2^859433-1",
+    4
+   ],
+   [
+    "2^1257787-1 (M1257787)|M1257787|Mersenne prime 2^1257787-1",
+    4
+   ],
+   [
+    "2^1398269-1 (M1398269)|M1398269|Mersenne prime 2^1398269-1",
+    5
+   ],
+   [
+    "2^2976221-1 (M2976221)|M2976221|Mersenne prime 2^2976221-1",
+    5
+   ],
+   [
+    "2^3021377-1 (M3021377)|M3021377|Mersenne prime 2^3021377-1",
+    5
+   ],
+   [
+    "2^6972593-1 (M6972593)|M6972593|Mersenne prime 2^6972593-1",
+    5
+   ],
+   [
+    "2^13466917-1 (M13466917)|M13466917|Mersenne prime 2^13466917-1",
+    5
+   ],
+   [
+    "2^20996011-1 (M20996011)|M20996011|Mersenne prime 2^20996011-1",
+    5
+   ],
+   [
+    "2^24036583-1 (M24036583)|M24036583|Mersenne prime 2^24036583-1",
+    5
+   ],
+   [
+    "2^25964951-1 (M25964951)|M25964951|Mersenne prime 2^25964951-1",
+    5
+   ],
+   [
+    "2^30402457-1 (M30402457)|M30402457|Mersenne prime 2^30402457-1",
+    5
+   ],
+   [
+    "2^32582657-1 (M32582657)|M32582657|Mersenne prime 2^32582657-1",
+    5
+   ],
+   [
+    "2^37156667-1 (M37156667)|M37156667|Mersenne prime 2^37156667-1",
+    5
+   ],
+   [
+    "2^42643801-1 (M42643801)|M42643801|Mersenne prime 2^42643801-1",
+    5
+   ],
+   [
+    "2^43112609-1 (M43112609)|M43112609|Mersenne prime 2^43112609-1",
+    5
+   ],
+   [
+    "2^57885161-1 (M57885161)|M57885161|Mersenne prime 2^57885161-1",
+    5
+   ],
+   [
+    "F(10)=55|Fibonacci number F10|Fibonacci 10",
+    2
+   ],
+   [
+    "F(20)=6765|Fibonacci number F20|Fibonacci 20",
+    2
+   ],
+   [
+    "F(30)=832040|Fibonacci number F30|Fibonacci 30",
+    3
+   ],
+   [
+    "F(50)=12586269025|Fibonacci number F50|Fibonacci 50",
+    4
+   ],
+   [
+    "F(90)=2880067194370816120|Fibonacci number F90|Fibonacci 90",
+    4
+   ],
+   [
+    "F(93)=12200160415121876738|Fibonacci number F93|Fibonacci 93",
+    3
+   ],
+   [
+    "5!=120|5 factorial|factorial 5",
+    2
+   ],
+   [
+    "10!=3628800|10 factorial|factorial 10",
+    2
+   ],
+   [
+    "12!=479001600|12 factorial|factorial 12",
+    2
+   ],
+   [
+    "13!=6227020800|13 factorial|factorial 13",
+    3
+   ],
+   [
+    "20!=2432902008176640000|20 factorial|factorial 20",
+    3
+   ],
+   [
+    "25!=15511210043330985984000000|25 factorial|factorial 25",
+    4
+   ],
+   [
+    "2^31-1|2147483647|INT32_MAX|max signed 32-bit int",
+    2
+   ],
+   [
+    "2^63-1|9223372036854775807|INT64_MAX|max signed 64-bit",
+    3
+   ],
+   [
+    "2^32-1|4294967295|UINT32_MAX|0xFFFFFFFF",
+    2
+   ],
+   [
+    "2^64-1|18446744073709551615|UINT64_MAX|0xFFFFFFFFFFFFFFFF",
+    3
+   ],
+   [
+    "2^53-1|9007199254740991|MAX_SAFE_INTEGER|2^53",
+    3
+   ],
+   [
+    "2^61-1|2305843009213693951|Mersenne 61|Python hash modulus",
+    3
+   ],
+   [
+    "2^127-1|170141183460469231731687303715884105727|Mersenne prime 127",
+    3
+   ],
+   [
+    "2^160|1461501637330902918203684832716283019655932542976|SHA-1 output space",
+    4
+   ],
+   [
+    "pi|3.14159|3.1416|π|Archimedes constant",
+    1
+   ],
+   [
+    "e|2.71828|2.718|Euler's number|Napier's constant",
+    1
+   ],
+   [
+    "phi|1.618|golden ratio|φ|(1+sqrt5)/2",
+    1
+   ],
+   [
+    "1/phi|0.618|conjugate golden ratio|phi-1",
+    3
+   ],
+   [
+    "sqrt(2)|1.414|√2|Pythagoras constant",
+    2
+   ],
+   [
+    "ln 2|0.6931|0.693|natural log of 2",
+    3
+   ],
+   [
+    "log2(e)|1.4427|1/ln 2|1.44",
+    4
+   ],
+   [
+    "Euler-Mascheroni constant|gamma|γ|0.5772|0.57721",
+    4
+   ],
+   [
+    "Catalan's constant|G|0.9159|0.915965",
+    4
+   ],
+   [
+    "Apery's constant|zeta(3)|ζ(3)|1.2020569|Apéry's constant",
+    4
+   ],
+   [
+    "Riemann zeta(2)|pi^2/6|Basel constant|1.6449|zeta(2)",
+    3
+   ],
+   [
+    "Omega constant|W(1)|0.5671|Lambert W(1)",
+    4
+   ],
+   [
+    "Gauss's constant|lemniscate constant ratio|0.8346|1/agm(1,sqrt2)",
+    5
+   ],
+   [
+    "Feigenbaum delta|4.6692|Feigenbaum constant",
+    5
+   ],
+   [
+    "Feigenbaum alpha|2.5029|Feigenbaum constant alpha",
+    5
+   ],
+   [
+    "Khinchin's constant|2.6854|Khinchin",
+    5
+   ],
+   [
+    "Champernowne constant|0.1234567891011",
+    5
+   ],
+   [
+    "Chaitin's constant|Omega|halting probability|Chaitin Omega",
+    5
+   ],
+   [
+    "Reciprocal Fibonacci constant|psi|3.3599",
+    5
+   ],
+   [
+    "Plastic number|1.3247|real root of x^3=x+1",
+    5
+   ],
+   [
+    "Tribonacci constant|1.8393|tribonacci ratio",
+    5
+   ],
+   [
+    "1/e|0.3679|secretary problem constant|optimal stopping constant",
+    3
+   ],
+   [
+    "1-1/e|0.632|0.6321|1 - 1/e|Max-Coverage ratio",
+    3
+   ],
+   [
+    "0.878|0.8786|0.87856|Goemans-Williamson ratio|GW ratio",
+    4
+   ],
+   [
+    "7/8|0.875|Hastad threshold|Max-3SAT random assignment",
+    4
+   ],
+   [
+    "3/2|1.5|Christofides ratio|Christofides bound",
+    3
+   ],
+   [
+    "2|two|factor 2 approximation|2-approximation",
+    2
+   ],
+   [
+    "1/2|0.5|half|randomized Max-Cut ratio",
+    2
+   ],
+   [
+    "0.75|3/4|hash table default load factor|Java HashMap load factor",
+    2
+   ],
+   [
+    "omega|2.371552|2.3716|ω|matrix multiplication exponent",
+    4
+   ],
+   [
+    "log2(3)|1.585|Karatsuba exponent|log_2 3",
+    3
+   ],
+   [
+    "R(3,3)=6|6|Ramsey number R(3,3)|Ramsey 3,3",
+    3
+   ],
+   [
+    "R(4,4)=18|18|Ramsey number R(4,4)",
+    4
+   ],
+   [
+    "R(5,5)|Ramsey number R(5,5)",
+    5
+   ],
+   [
+    "Dedekind number D(4)=168|168|Dedekind number 4",
+    5
+   ],
+   [
+    "Dedekind number D(5)=7581|7581|Dedekind number 5",
+    5
+   ],
+   [
+    "Dedekind number D(6)=7828354|7828354|Dedekind number 6",
+    5
+   ],
+   [
+    "BB(5)=47176870|47176870|Busy Beaver 5|BB(5)",
+    4
+   ],
+   [
+    "BB(4)=107|107|Busy Beaver 4|BB(4)",
+    4
+   ],
+   [
+    "Graham's number|G64|Graham's constant",
+    2
+   ],
+   [
+    "googolplex|10^(10^100)|1e(10^100)",
+    2
+   ],
+   [
+    "googol|10^100|1e100|10^100",
+    1
+   ],
+   [
+    "Skewes's number|e^e^e^79",
+    4
+   ],
+   [
+    "Moser's number|Moser",
+    3
+   ],
+   [
+    "TREE(3)|Kruskal tree number",
+    3
+   ],
+   [
+    "Ackermann number|A(4,2)|A(4,2)=2^65536-3",
+    4
+   ],
+   [
+    "2^65536|2**65536",
+    5
+   ],
+   [
+    "0|zero|nil",
+    1
+   ],
+   [
+    "1|one|unity",
+    1
+   ],
+   [
+    "-1|minus one|negative one",
+    1
+   ],
+   [
+    "42|answer to life the universe everything|the answer",
+    1
+   ],
+   [
+    "1337|leet|elite",
+    2
+   ],
+   [
+    "256|2^8|byte values|one byte range",
+    1
+   ],
+   [
+    "128|2^7|7-bit ASCII limit|signed byte bound",
+    2
+   ],
+   [
+    "255|0xFF|max unsigned byte|UINT8_MAX",
+    1
+   ],
+   [
+    "127|0x7F|INT8_MAX|max signed byte",
+    2
+   ],
+   [
+    "65535|2^16-1|0xFFFF|max port number|UINT16_MAX",
+    2
+   ],
+   [
+    "65536|2^16|64 KiB|64K|0x10000",
+    2
+   ],
+   [
+    "1024|1 KiB|1K|kilobyte (binary)|2^10",
+    1
+   ],
+   [
+    "4096|4 KiB|page size|4K|2^12",
+    1
+   ],
+   [
+    "512|sector size|512 bytes|disk sector",
+    2
+   ],
+   [
+    "8|eight|octet|one byte in bits",
+    1
+   ],
+   [
+    "4|nibble|four",
+    2
+   ],
+   [
+    "16|hexadecimal base|base 16|hex digits",
+    1
+   ],
+   [
+    "10|decimal|base 10|radix 10",
+    1
+   ],
+   [
+    "36|base 36|radix 36",
+    3
+   ],
+   [
+    "64|64-bit word|sixty-four bit",
+    1
+   ],
+   [
+    "32|32-bit word|32 bits",
+    1
+   ],
+   [
+    "80|80 columns|eighty columns",
+    2
+   ],
+   [
+    "21000000|21 million|Bitcoin supply cap|21M",
+    2
+   ],
+   [
+    "99.999|five nines|99.999% availability",
+    2
+   ],
+   [
+    "1000000007|10^9+7|1e9+7|modulus 1e9+7",
+    2
+   ],
+   [
+    "1000000009|10^9+9|1e9+9",
+    3
+   ],
+   [
+    "998244353|NTT prime|119*2^23+1",
+    3
+   ],
+   [
+    "65537|F4|Fermat prime 4|2^16+1",
+    2
+   ],
+   [
+    "257|F2|Fermat prime 2|2^8+1",
+    3
+   ],
+   [
+    "17|F2|Fermat prime 17|Fermat prime F2",
+    3
+   ],
+   [
+    "3|F0|Fermat prime F0",
+    3
+   ],
+   [
+    "5|F1|Fermat prime F1",
+    3
+   ],
+   [
+    "4294967297|Fermat number F5|F5",
+    3
+   ],
+   [
+    "561|Carmichael number|first Carmichael number",
+    3
+   ],
+   [
+    "1729|taxicab number|Hardy-Ramanujan number|Ramanujan number",
+    2
+   ],
+   [
+    "6|first perfect number|perfect number 6",
+    2
+   ],
+   [
+    "28|second perfect number|perfect number 28",
+    2
+   ],
+   [
+    "496|perfect number 496",
+    3
+   ],
+   [
+    "8128|perfect number 8128",
+    4
+   ],
+   [
+    "14|Catalan number C4",
+    3
+   ],
+   [
+    "132|Catalan number C6",
+    3
+   ],
+   [
+    "429|Catalan number C7",
+    4
+   ],
+   [
+    "10^-6|microsecond|1 microsecond",
+    2
+   ],
+   [
+    "10^9|1 billion|one billion|1e9|gigabyte decimal",
+    1
+   ],
+   [
+    "10^6|1 million|one million|1e6|megabyte decimal",
+    1
+   ],
+   [
+    "0x5f3759df|0x5F3759DF|fast inverse square root magic|Quake magic constant",
+    2
+   ],
+   [
+    "0x9E3779B9|2654435769|golden ratio hash constant|Fibonacci hashing constant",
+    3
+   ],
+   [
+    "2654435761|Knuth multiplicative hash constant|Knuth hash",
+    4
+   ],
+   [
+    "0xDEADBEEF|3735928559|DEADBEEF magic",
+    2
+   ],
+   [
+    "0xCAFEBABE|3405691582|Java class file magic|CAFEBABE",
+    2
+   ],
+   [
+    "0xFEEDFACE|Mach-O magic|FEEDFACE",
+    3
+   ],
+   [
+    "0x7F454C46|\\x7fELF|ELF magic number|ELF magic",
+    3
+   ],
+   [
+    "0x89504E47|PNG magic|PNG signature",
+    3
+   ],
+   [
+    "0x25504446|%PDF magic|PDF signature",
+    3
+   ],
+   [
+    "0x1F8B|gzip magic|1f 8b|gzip signature",
+    3
+   ],
+   [
+    "0x504B0304|PK zip magic|ZIP local header signature",
+    3
+   ],
+   [
+    "0xFFD8FF|JPEG magic|JPEG SOI marker",
+    3
+   ],
+   [
+    "0x4D5A|MZ header|MZ magic|DOS executable signature",
+    3
+   ],
+   [
+    "0x47494638|GIF89a magic|GIF89a",
+    4
+   ],
+   [
+    "0x55AA|MBR boot signature|boot signature 0x55AA",
+    3
+   ],
+   [
+    "0xBAADF00D|BAADF00D debug marker",
+    4
+   ],
+   [
+    "0xCCCCCCCC|MSVC uninitialized stack marker",
+    4
+   ],
+   [
+    "0xFEEEFEEE|heap freed marker|no man's land",
+    4
+   ],
+   [
+    "0xABABABAB|Microsoft heap guard marker",
+    4
+   ],
+   [
+    "0xDEADC0DE|DEADC0DE magic",
+    4
+   ],
+   [
+    "0x811C9DC5|2166136261|FNV-1 32-bit offset basis|FNV offset basis",
+    3
+   ],
+   [
+    "0x01000193|16777619|FNV-1 32-bit prime|FNV prime",
+    4
+   ],
+   [
+    "0x6A09E667|1779033703|SHA-256 initial hash word H0|SHA-2 initial value",
+    4
+   ],
+   [
+    "65521|Adler modulus|Adler-32 prime",
+    4
+   ],
+   [
+    "0x04C11DB7|CRC-32 polynomial|IEEE 802.3 polynomial",
+    3
+   ],
+   [
+    "0xEDB88320|reflected CRC-32 polynomial",
+    4
+   ],
+   [
+    "0x1021|CRC-16-CCITT polynomial|CRC-CCITT polynomial",
+    4
+   ],
+   [
+    "0x9E3779B97F4A7C15|11400714819323198485|64-bit golden ratio constant",
+    4
+   ],
+   [
+    "0xBF58476D1CE4E5B9|SplitMix64 mix constant",
+    5
+   ],
+   [
+    "6364136223846793005|PCG LCG multiplier|PCG 64-bit multiplier",
+    5
+   ],
+   [
+    "1103515245|glibc rand multiplier|glibc LCG multiplier",
+    4
+   ],
+   [
+    "16807|Park-Miller multiplier|MINSTD multiplier|minimal standard generator",
+    4
+   ],
+   [
+    "48271|MINSTD alternative multiplier",
+    5
+   ],
+   [
+    "1664525|Numerical Recipes LCG multiplier",
+    4
+   ],
+   [
+    "1013904223|Numerical Recipes LCG increment",
+    5
+   ],
+   [
+    "0x5DEECE66D|25214903917|java.util.Random multiplier",
+    4
+   ],
+   [
+    "3.4028235e38|FLT_MAX|max float|float max",
+    4
+   ],
+   [
+    "1.7976931348623157e308|DBL_MAX|max double|IEEE double max",
+    4
+   ],
+   [
+    "2.2250738585072014e-308|smallest normal double|DBL_MIN",
+    5
+   ],
+   [
+    "1.1920929e-7|FLT_EPSILON|machine epsilon float|2^-23",
+    4
+   ],
+   [
+    "2.220446049250313e-16|DBL_EPSILON|machine epsilon double|2^-52",
+    4
+   ],
+   [
+    "Infinity|∞|inf|positive infinity",
+    1
+   ],
+   [
+    "NaN|not a number|quiet NaN",
+    1
+   ],
+   [
+    "1.5707963|pi/2|π/2",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a text editor or IDE",
+  "a": [
+   [
+    "Vim|vi|Vi IMproved|vim editor",
+    1
+   ],
+   [
+    "Neovim|nvim|neo vim",
+    2
+   ],
+   [
+    "Emacs|GNU Emacs|emacs editor",
+    1
+   ],
+   [
+    "GNU nano|nano|nano editor",
+    1
+   ],
+   [
+    "Micro|micro editor|micro terminal editor",
+    3
+   ],
+   [
+    "GNU ed|ed|ed editor|line editor",
+    4
+   ],
+   [
+    "Vi|vi editor|original vi",
+    2
+   ],
+   [
+    "ex|ex editor|ex line editor",
+    4
+   ],
+   [
+    "Sam|Sam editor|Plan 9 Sam",
+    5
+   ],
+   [
+    "Acme|Plan 9 Acme|Acme editor",
+    4
+   ],
+   [
+    "Pico|pico editor|PINE composer",
+    4
+   ],
+   [
+    "Joe|Joe's Own Editor|JOE editor",
+    5
+   ],
+   [
+    "MicroEmacs|mg|MicroGnuEmacs",
+    5
+   ],
+   [
+    "JED|jed editor|JED text editor",
+    5
+   ],
+   [
+    "Kakoune|kak|kakoune editor",
+    4
+   ],
+   [
+    "Helix|hx|Helix editor",
+    4
+   ],
+   [
+    "Spacemacs|spacemacs",
+    3
+   ],
+   [
+    "Doom Emacs|doom emacs",
+    3
+   ],
+   [
+    "XEmacs|Lucid Emacs|X Emacs",
+    4
+   ],
+   [
+    "Notepad|Windows Notepad|notepad.exe",
+    1
+   ],
+   [
+    "Notepad++|Notepad Plus Plus|npp",
+    2
+   ],
+   [
+    "Notepad2|notepad2",
+    5
+   ],
+   [
+    "gedit|GNOME Text Editor|gedit editor",
+    3
+   ],
+   [
+    "gnome-text-editor|GNOME text editor",
+    4
+   ],
+   [
+    "Kate|KDE Advanced Text Editor|kate editor",
+    3
+   ],
+   [
+    "KWrite|kwrite",
+    4
+   ],
+   [
+    "Leafpad|leafpad",
+    5
+   ],
+   [
+    "Mousepad|mousepad",
+    4
+   ],
+   [
+    "Geany|geany editor",
+    3
+   ],
+   [
+    "Pluma|pluma editor",
+    5
+   ],
+   [
+    "Xed|xed editor",
+    5
+   ],
+   [
+    "SciTE|Scintilla Text Editor|SciTE editor",
+    4
+   ],
+   [
+    "Sublime Text|Sublime|subl",
+    2
+   ],
+   [
+    "Atom|GitHub Atom|atom editor",
+    3
+   ],
+   [
+    "Brackets|Adobe Brackets",
+    4
+   ],
+   [
+    "Visual Studio Code|VS Code|VSCode|Code",
+    1
+   ],
+   [
+    "Visual Studio|VS|Microsoft Visual Studio|devenv",
+    1
+   ],
+   [
+    "Visual Studio for Mac|VS for Mac",
+    3
+   ],
+   [
+    "Eclipse|Eclipse IDE|Eclipse Foundation IDE",
+    1
+   ],
+   [
+    "IntelliJ IDEA|IntelliJ|IDEA",
+    1
+   ],
+   [
+    "PyCharm|PyCharm IDE",
+    1
+   ],
+   [
+    "WebStorm|WebStorm IDE",
+    2
+   ],
+   [
+    "PhpStorm|PhpStorm IDE",
+    2
+   ],
+   [
+    "RubyMine|RubyMine IDE",
+    3
+   ],
+   [
+    "GoLand|GoLand IDE",
+    3
+   ],
+   [
+    "CLion|CLion IDE",
+    3
+   ],
+   [
+    "JetBrains Rider|Rider|Rider IDE",
+    3
+   ],
+   [
+    "DataGrip|DataGrip IDE",
+    3
+   ],
+   [
+    "Android Studio|Android Studio IDE",
+    1
+   ],
+   [
+    "Xcode|Xcode IDE|Apple Xcode",
+    1
+   ],
+   [
+    "NetBeans|NetBeans IDE|Apache NetBeans",
+    2
+   ],
+   [
+    "BlueJ|BlueJ IDE",
+    3
+   ],
+   [
+    "Greenfoot|Greenfoot IDE",
+    4
+   ],
+   [
+    "Code::Blocks|CodeBlocks|Code Blocks",
+    3
+   ],
+   [
+    "Dev-C++|DevCPP|Dev C++",
+    3
+   ],
+   [
+    "Lazarus|Lazarus IDE",
+    4
+   ],
+   [
+    "Delphi|Embarcadero Delphi|RAD Studio Delphi",
+    3
+   ],
+   [
+    "Turbo Pascal|Borland Turbo Pascal",
+    3
+   ],
+   [
+    "Borland C++|Borland C++ Builder|C++Builder",
+    4
+   ],
+   [
+    "Turbo C|Borland Turbo C",
+    4
+   ],
+   [
+    "QBasic|Microsoft QBasic|GW-BASIC editor",
+    3
+   ],
+   [
+    "Visual Basic|VB|Visual Basic 6|VB6",
+    2
+   ],
+   [
+    "Visual Studio Express|VS Express",
+    5
+   ],
+   [
+    "MonoDevelop|Monodevelop IDE",
+    4
+   ],
+   [
+    "SharpDevelop|#develop|SharpDevelop IDE",
+    5
+   ],
+   [
+    "Xamarin Studio|Xamarin IDE",
+    5
+   ],
+   [
+    "KDevelop|kdevelop",
+    4
+   ],
+   [
+    "Qt Creator|QtCreator",
+    3
+   ],
+   [
+    "Anjuta|anjuta IDE",
+    5
+   ],
+   [
+    "Light Table|LightTable|Light Table IDE",
+    5
+   ],
+   [
+    "Zed|Zed editor|Zed code editor",
+    3
+   ],
+   [
+    "Cursor|Cursor IDE|Cursor editor",
+    2
+   ],
+   [
+    "Windsurf|Windsurf IDE|Codeium Windsurf",
+    3
+   ],
+   [
+    "Nova|Panic Nova",
+    4
+   ],
+   [
+    "TextMate|TextMate editor",
+    3
+   ],
+   [
+    "CotEditor|CotEditor app",
+    4
+   ],
+   [
+    "Coda|Panic Coda",
+    4
+   ],
+   [
+    "Espresso|Macrabbit Espresso",
+    4
+   ],
+   [
+    "EditPlus|EditPlus editor",
+    4
+   ],
+   [
+    "Komodo|Komodo IDE|ActiveState Komodo",
+    4
+   ],
+   [
+    "TextPad|Textpad|Helios TextPad",
+    4
+   ],
+   [
+    "Crimson Editor|CrimsonEditor",
+    5
+   ],
+   [
+    "Bluefish|Bluefish editor",
+    5
+   ],
+   [
+    "Zile|GNU Zile",
+    5
+   ],
+   [
+    "Jove|Jove editor",
+    5
+   ],
+   [
+    "MINED|Mined editor",
+    5
+   ],
+   [
+    "WordStar|WordStar editor",
+    5
+   ],
+   [
+    "edlin|MS-DOS edlin|EDLIN",
+    4
+   ],
+   [
+    "MS-DOS Editor|EDIT.COM|MS-DOS EDIT",
+    3
+   ],
+   [
+    "Brief|Brief editor|UnderWare Brief",
+    4
+   ],
+   [
+    "Epsilon|Epsilon editor|Lugaru Epsilon",
+    5
+   ],
+   [
+    "KEDIT|KEDIT editor",
+    5
+   ],
+   [
+    "ISPF|ISPF editor|IBM ISPF",
+    4
+   ],
+   [
+    "TECO|Text Editor and Corrector|TECO editor",
+    5
+   ],
+   [
+    "QED|QED editor|Quick Editor",
+    5
+   ],
+   [
+    "Eclipse Theia|Theia IDE|Theia",
+    4
+   ],
+   [
+    "Eclipse Che|Che IDE",
+    5
+   ],
+   [
+    "Orion|Eclipse Orion",
+    5
+   ],
+   [
+    "Cloud9|Cloud 9 IDE|c9",
+    3
+   ],
+   [
+    "Replit|Repl.it|replit IDE",
+    3
+   ],
+   [
+    "Gitpod|Gitpod IDE",
+    4
+   ],
+   [
+    "Glitch|Glitch IDE",
+    5
+   ],
+   [
+    "Positron|Positron IDE",
+    4
+   ],
+   [
+    "Spyder|Spyder IDE|Scientific Python Development Environment",
+    3
+   ],
+   [
+    "RStudio|RStudio IDE",
+    2
+   ],
+   [
+    "Thonny|Thonny IDE",
+    3
+   ],
+   [
+    "IDLE|Python IDLE|idle",
+    2
+   ],
+   [
+    "PyDev|Pydev Eclipse",
+    4
+   ],
+   [
+    "Wing IDE|Wingware Wing|Wing Python IDE",
+    4
+   ],
+   [
+    "Eric|Eric Python IDE|Eric IDE",
+    5
+   ],
+   [
+    "JupyterLab|Jupyter Lab|Jupyter",
+    2
+   ],
+   [
+    "Processing|Processing IDE|Processing environment",
+    3
+   ],
+   [
+    "Arduino IDE|Arduino|Arduino editor",
+    1
+   ],
+   [
+    "Scratch|Scratch IDE|Scratch programming environment",
+    2
+   ],
+   [
+    "FreeBASIC|FB IDE",
+    5
+   ],
+   [
+    "Free Pascal|Lazarus FPC",
+    5
+   ],
+   [
+    "Squeak|Squeak Smalltalk|Squeak IDE",
+    4
+   ],
+   [
+    "Pharo|Pharo IDE|Pharo Smalltalk",
+    4
+   ],
+   [
+    "DrRacket|DrScheme|Racket IDE",
+    3
+   ],
+   [
+    "SLIME|Superior Lisp Interaction Mode",
+    4
+   ],
+   [
+    "Juno|Julia Juno|Juno IDE",
+    5
+   ],
+   [
+    "MATLAB|MATLAB desktop|MATLAB IDE",
+    1
+   ],
+   [
+    "GNU Octave|Octave|Octave IDE",
+    3
+   ],
+   [
+    "Scilab|Scilab IDE|Scilab Xcos",
+    4
+   ],
+   [
+    "Maple|Maple IDE|Maplesoft Maple",
+    4
+   ],
+   [
+    "Godot|Godot Engine editor|Godot IDE",
+    3
+   ],
+   [
+    "Unreal Editor|Unreal Engine editor",
+    3
+   ],
+   [
+    "gVim|GVim|gvim",
+    3
+   ],
+   [
+    "MacVim|MacVim editor",
+    4
+   ],
+   [
+    "Neovide|Neovide GUI",
+    5
+   ],
+   [
+    "Dreamweaver|Adobe Dreamweaver|Macromedia Dreamweaver",
+    3
+   ],
+   [
+    "Aptana Studio|Aptana",
+    5
+   ],
+   [
+    "HTML-Kit|HTML Kit",
+    5
+   ],
+   [
+    "CoffeeCup HTML Editor|CoffeeCup",
+    5
+   ],
+   [
+    "Nvu|Nvu editor",
+    5
+   ],
+   [
+    "KompoZer|Kompozer",
+    5
+   ],
+   [
+    "BlueGriffon|BlueGriffon editor",
+    5
+   ],
+   [
+    "DBeaver|DBeaver IDE",
+    3
+   ],
+   [
+    "Oracle SQL Developer|SQL Developer",
+    3
+   ],
+   [
+    "MySQL Workbench|MySQL Workbench IDE",
+    3
+   ],
+   [
+    "Toad|Toad for Oracle|Quest Toad",
+    4
+   ],
+   [
+    "Pleiades|Pleiades Eclipse bundle",
+    5
+   ],
+   [
+    "Dr Java|DrJava|DrJava IDE",
+    4
+   ],
+   [
+    "Ada IDE|GNAT Programming Studio|GPS IDE",
+    4
+   ],
+   [
+    "GNAT Studio|GNAT Programming Studio",
+    4
+   ],
+   [
+    "CodeRunner|CodeRunner IDE",
+    5
+   ],
+   [
+    "Fleet|JetBrains Fleet",
+    3
+   ],
+   [
+    "Trae|Trae IDE",
+    4
+   ],
+   [
+    "Void|Void editor",
+    5
+   ],
+   [
+    "Kiro|Kiro IDE",
+    5
+   ],
+   [
+    "Visual Studio 2022|VS 2022",
+    3
+   ],
+   [
+    "Visual Studio 2019|VS 2019",
+    3
+   ],
+   [
+    "Visual Studio 6|VC++ 6.0|Visual C++ 6",
+    3
+   ],
+   [
+    "Microsoft Visual C++|MSVC IDE",
+    3
+   ],
+   [
+    "Watcom IDE|Watcom C IDE|Open Watcom",
+    5
+   ],
+   [
+    "Borland Kylix|Kylix IDE",
+    5
+   ],
+   [
+    "Borland JBuilder|JBuilder|JBuilder IDE",
+    4
+   ],
+   [
+    "Oracle JDeveloper|JDeveloper",
+    4
+   ],
+   [
+    "Sun Java Studio|Forte for Java|Sun ONE Studio",
+    5
+   ],
+   [
+    "WebSphere Studio|IBM WebSphere Studio",
+    5
+   ],
+   [
+    "IBM RSA|Rational Software Architect|IBM Rational",
+    4
+   ],
+   [
+    "Rational Application Developer|RAD IBM",
+    5
+   ],
+   [
+    "Expression Web|Microsoft Expression Web",
+    5
+   ],
+   [
+    "Emacs MUSE|Muse mode|Emacs Muse",
+    5
+   ],
+   [
+    "Smultron|Smultron editor",
+    5
+   ],
+   [
+    "TextWrangler|TextWrangler editor",
+    4
+   ],
+   [
+    "Byword|Byword editor",
+    5
+   ],
+   [
+    "iA Writer|iA Writer editor",
+    4
+   ],
+   [
+    "Scrivener|Scrivener writing app",
+    4
+   ],
+   [
+    "Typora|Typora markdown editor",
+    3
+   ],
+   [
+    "Obsidian|Obsidian editor",
+    2
+   ],
+   [
+    "Ulysses|Ulysses writing app",
+    4
+   ],
+   [
+    "Mark Text|MarkText|Marktext",
+    5
+   ],
+   [
+    "ReText|retext editor",
+    5
+   ],
+   [
+    "Zettlr|Zettlr editor",
+    5
+   ],
+   [
+    "Caret|Caret editor|Caret Chrome editor",
+    5
+   ],
+   [
+    "Evil|Emacs Evil mode|evil-mode",
+    4
+   ],
+   [
+    "SpaceVim|space vim",
+    5
+   ],
+   [
+    "LazyVim|lazy vim",
+    5
+   ],
+   [
+    "AstroNvim|astro nvim",
+    5
+   ],
+   [
+    "NvChad|nvchad",
+    5
+   ],
+   [
+    "LunarVim|lunar vim",
+    5
+   ],
+   [
+    "VILE|vile editor|VI Like Emacs",
+    5
+   ],
+   [
+    "Elvis|elvis editor",
+    5
+   ],
+   [
+    "Stevie|Stevie editor|ST Editor",
+    5
+   ],
+   [
+    "nvi|New vi|Berkeley nvi",
+    4
+   ],
+   [
+    "Busybox vi|BusyBox vi",
+    4
+   ],
+   [
+    "vis|vis editor|vis text editor",
+    5
+   ],
+   [
+    "Amp|amp editor|Amp text editor",
+    5
+   ],
+   [
+    "Yudit|yudit editor",
+    5
+   ],
+   [
+    "Lapce|Lapce editor",
+    5
+   ],
+   [
+    "Xi editor|xi-editor|xi",
+    5
+   ],
+   [
+    "Lite XL|Lite-XL|LiteXL",
+    5
+   ],
+   [
+    "Pulsar|Pulsar editor",
+    5
+   ],
+   [
+    "VSCodium|Code OSS|Code - OSS",
+    3
+   ],
+   [
+    "Textadept|Textadept editor",
+    4
+   ],
+   [
+    "Notepad Next|NotepadNext",
+    5
+   ],
+   [
+    "CudaText|Cudatext editor",
+    5
+   ],
+   [
+    "Gambas|Gambas IDE",
+    5
+   ],
+   [
+    "GNOME Builder|Builder IDE|gnome-builder",
+    4
+   ],
+   [
+    "ne|Nice Editor|ne editor",
+    5
+   ],
+   [
+    "mcedit|Midnight Commander editor|MC editor",
+    4
+   ],
+   [
+    "yi editor|yi|Yi",
+    5
+   ],
+   [
+    "Notepad3|Notepad3 editor",
+    5
+   ],
+   [
+    "Programmer's Notepad|PN2|Programmer Notepad",
+    5
+   ],
+   [
+    "Metapad|Metapad editor",
+    5
+   ],
+   [
+    "PSPad|PSPad editor",
+    5
+   ],
+   [
+    "CodeLite|CodeLite IDE",
+    4
+   ],
+   [
+    "Code Composer Studio|CCS|TI Code Composer Studio",
+    4
+   ],
+   [
+    "Keil uVision|Keil MDK|µVision|Keil IDE",
+    3
+   ],
+   [
+    "IAR Embedded Workbench|IAR EW|IAR Systems IDE",
+    3
+   ],
+   [
+    "MPLAB X IDE|MPLAB X|MPLAB IDE",
+    3
+   ],
+   [
+    "Atmel Studio|AVR Studio|Microchip Studio",
+    3
+   ],
+   [
+    "STM32CubeIDE|STM32Cube IDE",
+    3
+   ],
+   [
+    "Eclipse CDT|CDT|C/C++ Development Tooling",
+    4
+   ],
+   [
+    "PlatformIO|PlatformIO IDE|PIO",
+    3
+   ],
+   [
+    "Energia|Energia IDE",
+    5
+   ],
+   [
+    "Mbed Studio|Arm Mbed Studio",
+    4
+   ],
+   [
+    "Visual Micro|Arduino Visual Studio extension",
+    5
+   ],
+   [
+    "Mu editor|Mu Python editor|mu",
+    4
+   ],
+   [
+    "Pyzo|Pyzo IDE",
+    5
+   ],
+   [
+    "Codeanywhere|CodeAnywhere",
+    5
+   ],
+   [
+    "Codenvy|Codenvy IDE",
+    5
+   ],
+   [
+    "Koding|Koding IDE",
+    5
+   ],
+   [
+    "Bespin|Bespin editor",
+    5
+   ],
+   [
+    "Ace editor|Ace|Ajax.org Cloud9 Editor",
+    4
+   ],
+   [
+    "CodeMirror|CodeMirror editor",
+    3
+   ],
+   [
+    "Monaco editor|Monaco|Monaco Editor",
+    3
+   ],
+   [
+    "Google Colab|Colaboratory|Colab",
+    2
+   ],
+   [
+    "Deepnote|Deepnote notebook",
+    5
+   ],
+   [
+    "Source Insight|SourceInsight",
+    4
+   ],
+   [
+    "SciTools Understand|Understand IDE|Understand",
+    4
+   ],
+   [
+    "CodeWarrior|Metrowerks CodeWarrior|CW IDE",
+    3
+   ],
+   [
+    "THINK C|Symantec THINK C",
+    5
+   ],
+   [
+    "MPW|Macintosh Programmer's Workshop|MPW shell",
+    4
+   ],
+   [
+    "Lightspeed C|LightSpeed C|Think C predecessor",
+    5
+   ],
+   [
+    "VisualAge|IBM VisualAge|VisualAge for Java",
+    5
+   ],
+   [
+    "VisualWorks|Smalltalk VisualWorks",
+    5
+   ],
+   [
+    "Sublime Text 3|ST3",
+    3
+   ],
+   [
+    "Sublime Text 4|ST4",
+    3
+   ],
+   [
+    "Eclipse Ceylon IDE|Ceylon IDE",
+    5
+   ],
+   [
+    "Qt Designer|Qt Designer editor",
+    4
+   ],
+   [
+    "Glade|Glade interface designer|GtkBuilder editor",
+    5
+   ],
+   [
+    "Vim Classic|Vim classic",
+    5
+   ],
+   [
+    "Sublime Text 2|ST2",
+    4
+   ],
+   [
+    "PyCharm Community|PyCharm CE",
+    2
+   ],
+   [
+    "IntelliJ IDEA Community|IDEA CE",
+    2
+   ],
+   [
+    "Visual Studio Community|VS Community",
+    2
+   ],
+   [
+    "Rust Rover|RustRover|JetBrains RustRover",
+    3
+   ],
+   [
+    "Xcode Playgrounds|Swift Playgrounds|Playgrounds",
+    3
+   ],
+   [
+    "AppleScript Editor|Script Editor|Cocoa Scripts Editor",
+    4
+   ],
+   [
+    "SimpleText|Simple Text",
+    5
+   ],
+   [
+    "Visual Studio Code Insiders|VS Code Insiders|Code Insiders",
+    3
+   ],
+   [
+    "GitHub Codespaces|Codespaces",
+    3
+   ],
+   [
+    "Hex Fiend|Hex editor",
+    5
+   ],
+   [
+    "HxD|HxD hex editor",
+    5
+   ],
+   [
+    "010 Editor|010 hex editor",
+    4
+   ],
+   [
+    "Hiew|Hiew hex editor",
+    5
+   ],
+   [
+    "bvi|binary editor vi",
+    5
+   ],
+   [
+    "Okteta|Okteta hex editor",
+    5
+   ],
+   [
+    "GHex|ghex hex editor",
+    5
+   ],
+   [
+    "Hex Workshop|Hex Workshop editor",
+    5
+   ],
+   [
+    "MS-DOS EDIT|EDIT.COM|MS-DOS Editor",
+    3
+   ],
+   [
+    "TextMate 2|TextMate2",
+    4
+   ],
+   [
+    "CLion Nova|CLion Nova IDE",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a device driver or driver framework",
+  "a": [
+   [
+    "WDM|Windows Driver Model|NT driver model",
+    2
+   ],
+   [
+    "WDF|Windows Driver Foundation|Windows Driver Framework",
+    3
+   ],
+   [
+    "KMDF|Kernel-Mode Driver Framework|kernel mode driver framework",
+    3
+   ],
+   [
+    "UMDF|User-Mode Driver Framework|user mode driver framework",
+    3
+   ],
+   [
+    "NDIS|Network Driver Interface Specification|NDIS miniport driver",
+    3
+   ],
+   [
+    "NDIS miniport driver|miniport driver|NDIS miniport",
+    4
+   ],
+   [
+    "WDDM|Windows Display Driver Model|display driver model",
+    3
+   ],
+   [
+    "VxD|Virtual Device Driver|Windows 9x VxD",
+    4
+   ],
+   [
+    "WDK|Windows Driver Kit|DDK|Driver Development Kit",
+    2
+   ],
+   [
+    "DDK|Windows DDK|Driver Development Kit",
+    4
+   ],
+   [
+    "Filter driver|Windows filter driver",
+    4
+   ],
+   [
+    "Minifilter|file system minifilter|filesystem filter driver",
+    4
+   ],
+   [
+    "Miniport driver|Windows miniport",
+    5
+   ],
+   [
+    "DriverKit|Apple DriverKit|DEXT",
+    4
+   ],
+   [
+    "IOKit|I/O Kit|IOKit framework|Apple I/O Kit",
+    3
+   ],
+   [
+    "Kernel extension|kext|KEXT|macOS kernel extension",
+    3
+   ],
+   [
+    "System Extension|macOS system extension",
+    4
+   ],
+   [
+    "Linux device model|driver model|sysfs device model",
+    3
+   ],
+   [
+    "DRM|Direct Rendering Manager|Linux DRM",
+    3
+   ],
+   [
+    "KMS|Kernel Mode Setting|kernel modesetting",
+    4
+   ],
+   [
+    "V4L2|Video4Linux2|Video for Linux 2",
+    4
+   ],
+   [
+    "V4L|Video for Linux|Video4Linux",
+    4
+   ],
+   [
+    "ALSA|Advanced Linux Sound Architecture|ALSA sound driver",
+    3
+   ],
+   [
+    "OSS|Open Sound System|OSS driver",
+    4
+   ],
+   [
+    "USB core|Linux USB core|USB subsystem",
+    4
+   ],
+   [
+    "libusb|LibUSB|libusb library",
+    3
+   ],
+   [
+    "UIO|Userspace I/O|UIO framework",
+    5
+   ],
+   [
+    "IIO|Industrial I/O|IIO subsystem",
+    5
+   ],
+   [
+    "SPI subsystem|SPI framework|spi-core",
+    4
+   ],
+   [
+    "I2C subsystem|I2C bus driver|i2c-core",
+    3
+   ],
+   [
+    "gpiolib|GPIO subsystem|GPIO framework",
+    4
+   ],
+   [
+    "regmap|register map framework|Linux regmap",
+    5
+   ],
+   [
+    "pinctrl subsystem|pinctrl framework",
+    5
+   ],
+   [
+    "VFIO|Virtual Function I/O|vfio-pci",
+    4
+   ],
+   [
+    "MTD|Memory Technology Device|MTD subsystem",
+    4
+   ],
+   [
+    "Input subsystem|evdev|Linux input subsystem",
+    3
+   ],
+   [
+    "HID|Human Interface Device|HID class driver|hid-core",
+    2
+   ],
+   [
+    "netdev|Linux network device driver|netdev framework",
+    4
+   ],
+   [
+    "STREAMS|System V STREAMS|STREAMS framework",
+    5
+   ],
+   [
+    "IOCTL driver model|IOCTL interface",
+    5
+   ],
+   [
+    "CUPS|Common UNIX Printing System|CUPS printer driver",
+    3
+   ],
+   [
+    "Gutenprint|GIMP-Print|Gutenprint printer drivers",
+    4
+   ],
+   [
+    "HPLIP|HP Linux Imaging and Printing|hplip driver",
+    4
+   ],
+   [
+    "PostScript driver|PS printer driver|PostScript printer driver",
+    3
+   ],
+   [
+    "PCL driver|HP PCL driver",
+    4
+   ],
+   [
+    "GDI printer driver|Windows GDI printer driver",
+    4
+   ],
+   [
+    "FUSE|Filesystem in Userspace|FUSE driver",
+    3
+   ],
+   [
+    "ALSA SoC|ASoC|Audio SoC framework",
+    5
+   ],
+   [
+    "HDA|Intel High Definition Audio|Intel HDA|HD Audio",
+    3
+   ],
+   [
+    "snd-hda-intel|Intel HDA driver",
+    4
+   ],
+   [
+    "AC'97 driver|AC97|Audio Codec 97",
+    5
+   ],
+   [
+    "Sound Blaster driver|SB16 driver|Sound Blaster 16 driver",
+    3
+   ],
+   [
+    "EMU10K1|Creative EMU10K1|Sound Blaster Live driver",
+    5
+   ],
+   [
+    "ASIO|Audio Stream Input Output|ASIO driver",
+    3
+   ],
+   [
+    "Core Audio HAL|AudioServerPlugIn|Core Audio driver",
+    5
+   ],
+   [
+    "WaveRT|WaveRT miniport",
+    5
+   ],
+   [
+    "AHCI driver|ahci|AHCI SATA driver",
+    3
+   ],
+   [
+    "NVMe driver|nvme|NVMe storage driver",
+    3
+   ],
+   [
+    "SATA driver|libata|libata framework",
+    3
+   ],
+   [
+    "ata_piix|PIIX ATA driver|ata_piix driver",
+    4
+   ],
+   [
+    "IDE driver|PATA driver|IDE driver",
+    3
+   ],
+   [
+    "usb-storage|USB mass storage driver|UAS driver",
+    3
+   ],
+   [
+    "xHCI driver|xhci|xhci-hcd|xHCI host controller driver",
+    4
+   ],
+   [
+    "EHCI driver|ehci-hcd|EHCI host controller",
+    4
+   ],
+   [
+    "UHCI driver|uhci-hcd|UHCI host controller",
+    4
+   ],
+   [
+    "OHCI driver|ohci-hcd|OHCI host controller",
+    4
+   ],
+   [
+    "btusb|Bluetooth USB driver",
+    4
+   ],
+   [
+    "hci_uart|BlueZ HCI UART driver",
+    5
+   ],
+   [
+    "ath9k|Atheros ath9k driver|ath9k wireless driver",
+    4
+   ],
+   [
+    "ath10k|Atheros ath10k driver",
+    4
+   ],
+   [
+    "ath5k|Atheros ath5k driver",
+    5
+   ],
+   [
+    "iwlwifi|Intel wireless driver|Intel WiFi driver",
+    3
+   ],
+   [
+    "b43|Broadcom b43 driver",
+    4
+   ],
+   [
+    "brcmfmac|Broadcom FullMAC driver",
+    4
+   ],
+   [
+    "wl|Broadcom STA wl driver|Broadcom proprietary wifi driver",
+    4
+   ],
+   [
+    "mac80211|cfg80211 and mac80211|Linux wireless stack",
+    4
+   ],
+   [
+    "rtl8139|Realtek RTL8139 driver|RTL8139 driver",
+    4
+   ],
+   [
+    "r8169|Realtek r8169 driver|Realtek RTL8169 driver",
+    4
+   ],
+   [
+    "e1000|Intel PRO/1000 driver|e1000e driver",
+    3
+   ],
+   [
+    "ixgbe|Intel 10 GbE driver|Intel ixgbe driver",
+    4
+   ],
+   [
+    "igb|Intel Gigabit driver|igb driver",
+    4
+   ],
+   [
+    "i40e|Intel XL710 driver|i40e driver",
+    5
+   ],
+   [
+    "mlx5|Mellanox mlx5 driver|ConnectX driver",
+    4
+   ],
+   [
+    "mlx4|Mellanox mlx4 driver",
+    5
+   ],
+   [
+    "virtio-net|virtio network driver|virtio_net",
+    3
+   ],
+   [
+    "virtio-blk|virtio block driver|virtio_blk",
+    4
+   ],
+   [
+    "virtio-gpu|virtio GPU driver",
+    4
+   ],
+   [
+    "vmxnet3|VMware vmxnet3 driver",
+    4
+   ],
+   [
+    "xen-netfront|netfront|Xen network frontend",
+    4
+   ],
+   [
+    "xen-blkfront|blkfront|Xen block frontend",
+    5
+   ],
+   [
+    "Hyper-V integration services|Hyper-V integration drivers",
+    4
+   ],
+   [
+    "netvsc|Hyper-V synthetic network driver",
+    5
+   ],
+   [
+    "VirtualBox Guest Additions|VBoxGuest|VirtualBox guest driver",
+    3
+   ],
+   [
+    "tun|TUN driver|tun/tap driver",
+    3
+   ],
+   [
+    "tap|TAP driver|TAP device driver",
+    3
+   ],
+   [
+    "TAP-Windows|OpenVPN TAP driver|TAP-Windows driver",
+    4
+   ],
+   [
+    "WinUSB|Microsoft WinUSB driver|WinUSB driver",
+    3
+   ],
+   [
+    "libusb-win32|LibUSB-Win32",
+    4
+   ],
+   [
+    "Zadig|Zadig driver installer",
+    3
+   ],
+   [
+    "Npcap|NPF driver|WinPcap driver|packet capture driver",
+    4
+   ],
+   [
+    "WinPcap|WinPcap driver",
+    4
+   ],
+   [
+    "netmap|netmap framework|netmap driver",
+    4
+   ],
+   [
+    "DPDK|Data Plane Development Kit|DPDK framework",
+    3
+   ],
+   [
+    "PF_RING|PF_RING driver",
+    5
+   ],
+   [
+    "XDP|eXpress Data Path|XDP framework",
+    3
+   ],
+   [
+    "AF_XDP|AF_XDP socket",
+    4
+   ],
+   [
+    "SPDK|Storage Performance Development Kit|SPDK framework",
+    4
+   ],
+   [
+    "ibverbs|libibverbs|RDMA verbs",
+    4
+   ],
+   [
+    "OFED|OpenFabrics Enterprise Distribution|OFED driver stack",
+    5
+   ],
+   [
+    "InfiniBand driver|ib_core|InfiniBand stack",
+    4
+   ],
+   [
+    "nbd|Network Block Device|nbd driver",
+    4
+   ],
+   [
+    "loop device driver|loop|loop driver",
+    4
+   ],
+   [
+    "zram|compressed RAM block device",
+    4
+   ],
+   [
+    "ublk|userspace block driver|ublk driver",
+    5
+   ],
+   [
+    "device-mapper|dm driver|device mapper",
+    4
+   ],
+   [
+    "WireGuard kernel module|wireguard|WireGuard driver",
+    3
+   ],
+   [
+    "aic7xxx|Adaptec aic7xxx driver|Adaptec SCSI driver",
+    4
+   ],
+   [
+    "megaraid|LSI MegaRAID driver|megaraid_sas",
+    4
+   ],
+   [
+    "mpt3sas|LSI SAS3 driver|mpt3sas driver",
+    4
+   ],
+   [
+    "aacraid|Adaptec aacraid driver",
+    5
+   ],
+   [
+    "qla2xxx|QLogic qla2xxx driver",
+    4
+   ],
+   [
+    "lpfc|Emulex lpfc driver",
+    5
+   ],
+   [
+    "sym53c8xx|Symbios Logic SCSI driver",
+    5
+   ],
+   [
+    "floppy driver|fd.c|floppy disk driver",
+    4
+   ],
+   [
+    "cdrom driver|CD-ROM driver|sr_mod",
+    4
+   ],
+   [
+    "sg driver|SCSI generic|sg driver",
+    4
+   ],
+   [
+    "mmc block driver|eMMC driver|mmc_block",
+    5
+   ],
+   [
+    "sdhci|SD Host Controller Interface|SDHCI driver",
+    4
+   ],
+   [
+    "pci_driver|PCI driver framework|PCI subsystem",
+    4
+   ],
+   [
+    "platform driver|platform bus driver",
+    4
+   ],
+   [
+    "ACPI driver|ACPI subsystem|ACPI driver framework",
+    3
+   ],
+   [
+    "acpi-cpufreq|cpufreq driver",
+    4
+   ],
+   [
+    "cpufreq|CPUFreq framework",
+    4
+   ],
+   [
+    "devfreq|DEVFREQ framework",
+    5
+   ],
+   [
+    "NVIDIA driver|nvidia|NVIDIA proprietary driver",
+    2
+   ],
+   [
+    "nouveau|Nouveau driver|open source NVIDIA driver",
+    4
+   ],
+   [
+    "amdgpu|AMDGPU driver|AMD GPU driver",
+    3
+   ],
+   [
+    "radeon|Radeon driver|radeon KMS driver",
+    3
+   ],
+   [
+    "i915|Intel i915 driver|Intel graphics driver",
+    4
+   ],
+   [
+    "Intel HD Graphics driver|Intel graphics driver",
+    3
+   ],
+   [
+    "Mesa|Mesa 3D|Mesa drivers",
+    3
+   ],
+   [
+    "xf86-video-intel|Intel X.Org video driver",
+    5
+   ],
+   [
+    "X.Org video driver|xf86-video driver|Xorg video driver",
+    4
+   ],
+   [
+    "xf86-input-evdev|evdev X driver",
+    5
+   ],
+   [
+    "libinput|libinput input driver",
+    4
+   ],
+   [
+    "Synaptics driver|synaptics touchpad driver",
+    4
+   ],
+   [
+    "Wacom driver|xf86-input-wacom|Wacom Linux driver",
+    4
+   ],
+   [
+    "XInput driver|XInput|X Input driver",
+    4
+   ],
+   [
+    "xpad|Xbox 360 controller driver|Xbox controller driver",
+    4
+   ],
+   [
+    "hidclass|Microsoft HID class driver|HID class driver",
+    4
+   ],
+   [
+    "usbserial|USB serial driver",
+    4
+   ],
+   [
+    "cdc_acm|CDC ACM driver|USB modem driver",
+    4
+   ],
+   [
+    "ftdi_sio|FTDI driver|FTDI VCP driver|FTDI serial driver",
+    3
+   ],
+   [
+    "pl2303|Prolific PL2303 driver|PL2303 driver",
+    4
+   ],
+   [
+    "cp210x|Silicon Labs CP210x driver|CP210x driver",
+    4
+   ],
+   [
+    "ch341|CH341 driver|CH340 driver|WCH CH341 driver",
+    4
+   ],
+   [
+    "ASIX AX88772 driver|asix|ASIX USB Ethernet driver",
+    5
+   ],
+   [
+    "uvcvideo|USB Video Class driver|UVC driver",
+    4
+   ],
+   [
+    "psmouse|PS/2 mouse driver",
+    4
+   ],
+   [
+    "atkbd|AT keyboard driver|PS/2 keyboard driver",
+    4
+   ],
+   [
+    "NE2000 driver|ne2000|Novell NE2000 driver",
+    3
+   ],
+   [
+    "tulip driver|DEC Tulip driver|de4x5",
+    4
+   ],
+   [
+    "pcnet32|AMD PCnet32 driver|AMD LANCE driver",
+    5
+   ],
+   [
+    "8390 driver|8390 Ethernet driver",
+    5
+   ],
+   [
+    "3dfx Voodoo driver|Voodoo driver|3dfx driver",
+    4
+   ],
+   [
+    "Glide API|Glide driver",
+    4
+   ],
+   [
+    "S3 Virge driver|S3 driver",
+    5
+   ],
+   [
+    "Matrox G200 driver|Matrox driver",
+    5
+   ],
+   [
+    "3c509 driver|3Com 3c509 driver",
+    4
+   ],
+   [
+    "Adaptec driver|Adaptec SCSI driver",
+    4
+   ],
+   [
+    "ATI Rage driver|ATI driver",
+    5
+   ],
+   [
+    "Dell PERC driver|PERC driver",
+    5
+   ],
+   [
+    "HP Smart Array driver|cciss driver|Smart Array driver",
+    5
+   ],
+   [
+    "ReactOS driver model|ReactOS NT driver",
+    5
+   ],
+   [
+    "Plan 9 device driver|Plan 9 devices",
+    5
+   ],
+   [
+    "Haiku device driver|Haiku driver kit",
+    5
+   ],
+   [
+    "BeOS device driver|BeOS driver",
+    5
+   ],
+   [
+    "Solaris DDI|DDI/DKI|Solaris device driver interface",
+    4
+   ],
+   [
+    "FreeBSD newbus|newbus|FreeBSD device framework",
+    4
+   ],
+   [
+    "NetBSD autoconf|autoconf driver framework",
+    5
+   ],
+   [
+    "Fuchsia driver framework|DFv2|Driver Framework v2",
+    4
+   ],
+   [
+    "Zircon driver model|Zircon driver framework",
+    4
+   ],
+   [
+    "VxWorks driver|VxWorks device driver",
+    4
+   ],
+   [
+    "QNX resource manager|QNX device driver",
+    4
+   ],
+   [
+    "Zephyr device model|Zephyr drivers",
+    4
+   ],
+   [
+    "ESP-IDF drivers|ESP-IDF driver framework|ESP-IDF",
+    3
+   ],
+   [
+    "Pico SDK|Raspberry Pi Pico SDK|pico-sdk",
+    3
+   ],
+   [
+    "STM32 HAL|STM32 Hardware Abstraction Layer|STM32Cube HAL",
+    3
+   ],
+   [
+    "CMSIS|Cortex Microcontroller Software Interface Standard",
+    3
+   ],
+   [
+    "libopencm3|libopencm3 library",
+    5
+   ],
+   [
+    "eCos device driver|eCos",
+    5
+   ],
+   [
+    "MINIX driver|MINIX 3 driver",
+    5
+   ],
+   [
+    "Hardware abstraction layer|HAL|hardware abstraction layer",
+    2
+   ],
+   [
+    "OpenBSD driver framework|OpenBSD device driver",
+    5
+   ],
+   [
+    "CUDA driver|CUDA driver API|NVIDIA CUDA driver",
+    3
+   ],
+   [
+    "DirectX driver|DirectX kernel driver|dxgkrnl",
+    4
+   ],
+   [
+    "Vulkan ICD|Vulkan driver|Vulkan installable client driver",
+    4
+   ],
+   [
+    "OpenCL ICD|OpenCL driver|OpenCL installable client driver",
+    4
+   ],
+   [
+    "TinyUSB|TinyUSB stack",
+    4
+   ],
+   [
+    "USB gadget framework|USB gadget driver|Linux USB gadget",
+    4
+   ],
+   [
+    "Linux Bluetooth stack|BlueZ",
+    3
+   ],
+   [
+    "Bluedroid|Android Bluetooth stack",
+    4
+   ],
+   [
+    "Wi-Fi driver ath6kl|ath6kl",
+    5
+   ],
+   [
+    "rtl8188eu|Realtek RTL8188EU driver",
+    5
+   ],
+   [
+    "rt2800usb|Ralink RT2800 driver",
+    5
+   ],
+   [
+    "prism54|Intersil Prism54 driver",
+    5
+   ],
+   [
+    "orinoco|Orinoco wireless driver|Hermes driver",
+    5
+   ],
+   [
+    "ipw2200|Intel PRO/Wireless 2200 driver",
+    5
+   ],
+   [
+    "Intel PROSet|Intel PROSet driver",
+    5
+   ],
+   [
+    "snd-usb-audio|USB audio class driver|snd-usb-audio driver",
+    4
+   ],
+   [
+    "rtsx|Realtek card reader driver|rtsx_pci",
+    5
+   ],
+   [
+    "mt76|MediaTek mt76 driver|mt76 wireless driver",
+    4
+   ],
+   [
+    "rtw88|Realtek rtw88 driver",
+    5
+   ],
+   [
+    "ath11k|Qualcomm ath11k driver",
+    5
+   ],
+   [
+    "igc|Intel i225 driver|Intel 2.5G driver",
+    4
+   ],
+   [
+    "e100|Intel PRO/100 driver",
+    4
+   ],
+   [
+    "smc91x|SMC91x Ethernet driver",
+    5
+   ],
+   [
+    "lan78xx|Microchip LAN78xx driver",
+    5
+   ],
+   [
+    "ax88179_178a|ASIX AX88179 driver",
+    5
+   ],
+   [
+    "cdc_ether|CDC Ethernet driver",
+    4
+   ],
+   [
+    "rndis_host|RNDIS driver|Microsoft RNDIS driver",
+    4
+   ],
+   [
+    "usbhid|USB HID driver|usbhid class driver",
+    4
+   ],
+   [
+    "hid-multitouch|HID multitouch driver",
+    5
+   ],
+   [
+    "hid-logitech|Logitech HID driver",
+    5
+   ],
+   [
+    "joydev|Linux joystick driver|joydev",
+    4
+   ],
+   [
+    "xboxdrv|Xbox userspace driver",
+    5
+   ],
+   [
+    "dwc2|DesignWare USB 2 driver|dwc2 USB OTG driver",
+    5
+   ],
+   [
+    "dwc3|DesignWare USB 3 driver|dwc3 USB controller driver",
+    5
+   ],
+   [
+    "serial8250|8250 UART driver|8250_core driver",
+    4
+   ],
+   [
+    "pl011|ARM PL011 UART driver",
+    5
+   ],
+   [
+    "serial core|tty serial driver|UART driver framework",
+    3
+   ],
+   [
+    "tty layer|TTY driver|tty core",
+    4
+   ],
+   [
+    "i8042|i8042 PS/2 controller driver|AT keyboard controller driver",
+    4
+   ],
+   [
+    "rtc-cmos|CMOS RTC driver",
+    5
+   ],
+   [
+    "watchdog framework|watchdog driver",
+    5
+   ],
+   [
+    "thermal framework|thermal driver framework",
+    5
+   ],
+   [
+    "hwmon|hardware monitoring framework|lm-sensors driver framework",
+    4
+   ],
+   [
+    "common clock framework|CCF|Linux clock framework",
+    5
+   ],
+   [
+    "dmaengine|DMA engine framework|Linux DMA engine",
+    4
+   ],
+   [
+    "irqchip framework|IRQ chip driver",
+    5
+   ],
+   [
+    "pcie port driver|PCIe port driver",
+    5
+   ],
+   [
+    "thunderbolt driver|Thunderbolt bus driver",
+    4
+   ],
+   [
+    "powercap|RAPL driver|Intel RAPL driver",
+    5
+   ],
+   [
+    "Apple Metal driver|AGX driver|Apple GPU driver",
+    4
+   ],
+   [
+    "asahi driver|Asahi Linux DRM driver",
+    4
+   ],
+   [
+    "panfrost|Panfrost DRM driver|Mali Midgard driver",
+    4
+   ],
+   [
+    "freedreno|Freedreno DRM driver",
+    4
+   ],
+   [
+    "vc4|VideoCore IV driver|Raspberry Pi VC4 DRM driver",
+    4
+   ],
+   [
+    "v3d|VideoCore VI driver|Broadcom V3D driver",
+    5
+   ],
+   [
+    "etnaviv|Vivante GPU driver",
+    5
+   ],
+   [
+    "lima|Lima Mali DRM driver",
+    5
+   ],
+   [
+    "virtio-pci|virtio PCI transport",
+    4
+   ],
+   [
+    "vhost-net|vhost net driver",
+    4
+   ],
+   [
+    "KVM|kernel-based virtual machine driver|kvm module",
+    3
+   ],
+   [
+    "hv_storvsc|Hyper-V storage driver|storvsc",
+    5
+   ],
+   [
+    "pvscsi|VMware PVSCSI driver|VMware paravirtual SCSI driver",
+    5
+   ],
+   [
+    "Parallels Tools|Parallels guest tools",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a CPU architecture or instruction set",
+  "a": [
+   [
+    "x86|IA-32|i386|i686|x86-32|IA32",
+    1
+   ],
+   [
+    "x86-64|x64|AMD64|x86_64|Intel 64|EM64T|amd64",
+    1
+   ],
+   [
+    "ARM|AArch32|ARMv7|32-bit ARM",
+    1
+   ],
+   [
+    "ARM64|AArch64|ARMv8-A|ARMv8|arm64",
+    1
+   ],
+   [
+    "RISC-V|RISC-V ISA|RV64GC|RV32I|RV64I",
+    2
+   ],
+   [
+    "MIPS|MIPS ISA|MIPS architecture|MIPS32|MIPS64",
+    2
+   ],
+   [
+    "PowerPC|PPC|Power Architecture|PowerPC 603|PowerPC G4",
+    2
+   ],
+   [
+    "POWER|IBM POWER|POWER architecture|POWER ISA",
+    3
+   ],
+   [
+    "Power ISA|POWER ISA 3.0|ISA 3.1",
+    3
+   ],
+   [
+    "SPARC|SPARC V8|SPARC V9|SPARCv9",
+    2
+   ],
+   [
+    "UltraSPARC|Sun UltraSPARC",
+    3
+   ],
+   [
+    "SPARC64|Fujitsu SPARC64",
+    4
+   ],
+   [
+    "Alpha|DEC Alpha|Alpha AXP|Alpha architecture",
+    3
+   ],
+   [
+    "PA-RISC|HP PA-RISC|Precision Architecture|HP Precision Architecture",
+    3
+   ],
+   [
+    "IA-64|Itanium|Itanium architecture|Itanium ISA",
+    3
+   ],
+   [
+    "SuperH|SuperH SH-4|SH-4|Hitachi SuperH|SH",
+    4
+   ],
+   [
+    "SH-2|Hitachi SH-2|SuperH SH-2",
+    4
+   ],
+   [
+    "M68k|68000|Motorola 68000|MC68000|68k",
+    2
+   ],
+   [
+    "68020|Motorola 68020|MC68020",
+    4
+   ],
+   [
+    "68030|Motorola 68030",
+    4
+   ],
+   [
+    "68040|Motorola 68040",
+    4
+   ],
+   [
+    "Z80|Zilog Z80|Z-80",
+    2
+   ],
+   [
+    "Z8|Zilog Z8|Z8 microcontroller",
+    5
+   ],
+   [
+    "Z180|Zilog Z180",
+    5
+   ],
+   [
+    "eZ80|Zilog eZ80",
+    5
+   ],
+   [
+    "6502|MOS 6502|MOS Technology 6502|NMOS 6502",
+    2
+   ],
+   [
+    "65816|WDC 65C816|65C816|65816 processor",
+    3
+   ],
+   [
+    "6800|Motorola 6800|MC6800",
+    4
+   ],
+   [
+    "6809|Motorola 6809|MC6809",
+    3
+   ],
+   [
+    "8080|Intel 8080|i8080|8080 CPU",
+    3
+   ],
+   [
+    "8085|Intel 8085|i8085",
+    3
+   ],
+   [
+    "8086|Intel 8086|i8086|iAPX 86",
+    2
+   ],
+   [
+    "8088|Intel 8088|i8088",
+    2
+   ],
+   [
+    "80186|Intel 80186|i186",
+    4
+   ],
+   [
+    "80286|Intel 80286|286|i286",
+    3
+   ],
+   [
+    "80386|Intel 80386|386|i386 CPU",
+    2
+   ],
+   [
+    "80486|Intel 80486|486|i486",
+    2
+   ],
+   [
+    "Pentium|Intel Pentium|P5 microarchitecture",
+    2
+   ],
+   [
+    "Pentium Pro|P6 microarchitecture|P6|Intel P6",
+    3
+   ],
+   [
+    "Pentium 4|NetBurst|Intel NetBurst",
+    3
+   ],
+   [
+    "Intel 4004|4004|i4004",
+    2
+   ],
+   [
+    "Intel 8008|8008|i8008",
+    4
+   ],
+   [
+    "Intel 8048|MCS-48|8048 microcontroller",
+    4
+   ],
+   [
+    "Intel 8051|MCS-51|8051|8051 microcontroller",
+    3
+   ],
+   [
+    "Intel i860|i860|Intel 80860",
+    4
+   ],
+   [
+    "Intel i960|i960|80960|Intel 80960",
+    4
+   ],
+   [
+    "iAPX 432|Intel iAPX 432",
+    4
+   ],
+   [
+    "XScale|Intel XScale|XScale ARM",
+    3
+   ],
+   [
+    "StrongARM|StrongARM SA-110|Digital StrongARM",
+    3
+   ],
+   [
+    "ARM7|ARM7TDMI|ARM7 TDMI",
+    3
+   ],
+   [
+    "ARM9|ARM926|ARM9 core",
+    4
+   ],
+   [
+    "ARM11|ARM1176|ARM11 core",
+    4
+   ],
+   [
+    "ARM1|Acorn ARM1|ARM1 processor",
+    4
+   ],
+   [
+    "ARM2|Acorn ARM2|ARM2 processor",
+    4
+   ],
+   [
+    "Thumb|Thumb instruction set|Thumb-2|Thumb-2 instruction set",
+    3
+   ],
+   [
+    "ThumbEE|Thumb Execution Environment|ThumbEE instruction set",
+    5
+   ],
+   [
+    "Jazelle|Jazelle DBX|Jazelle instruction set",
+    5
+   ],
+   [
+    "NEON|Advanced SIMD|ARM NEON|ARM Advanced SIMD",
+    2
+   ],
+   [
+    "SVE|Scalable Vector Extension|ARM SVE",
+    3
+   ],
+   [
+    "SVE2|Scalable Vector Extension 2",
+    4
+   ],
+   [
+    "SME|Scalable Matrix Extension|ARM SME",
+    4
+   ],
+   [
+    "MVE|Helium|M-Profile Vector Extension|ARM MVE",
+    4
+   ],
+   [
+    "TrustZone|ARM TrustZone|Arm TrustZone",
+    3
+   ],
+   [
+    "ARMv9|ARMv9-A|Armv9",
+    3
+   ],
+   [
+    "ARMv8.5-A|Armv8.5-A",
+    5
+   ],
+   [
+    "Armv7-M|ARMv7-M|Cortex-M3 architecture",
+    4
+   ],
+   [
+    "Armv6-M|ARMv6-M|Cortex-M0 architecture",
+    4
+   ],
+   [
+    "Cortex-M|Cortex-M4|ARM Cortex-M",
+    3
+   ],
+   [
+    "Cortex-A53|ARM Cortex-A53",
+    4
+   ],
+   [
+    "Cortex-A72|ARM Cortex-A72",
+    4
+   ],
+   [
+    "Cortex-X|ARM Cortex-X",
+    4
+   ],
+   [
+    "Cortex-R|ARM Cortex-R52",
+    5
+   ],
+   [
+    "Neoverse|ARM Neoverse",
+    4
+   ],
+   [
+    "Apple M1|M1|Apple silicon M1",
+    1
+   ],
+   [
+    "Apple M2|M2 chip",
+    2
+   ],
+   [
+    "Apple M3|M3 chip",
+    2
+   ],
+   [
+    "Apple M4|M4 chip",
+    2
+   ],
+   [
+    "Apple A17 Pro|A17 Pro chip",
+    3
+   ],
+   [
+    "Apple A18|A18 chip",
+    3
+   ],
+   [
+    "Firestorm|Apple Firestorm core|Apple M1 performance core",
+    5
+   ],
+   [
+    "Icestorm|Apple Icestorm core|Apple M1 efficiency core",
+    5
+   ],
+   [
+    "Graviton|AWS Graviton|Graviton processor",
+    4
+   ],
+   [
+    "Kunpeng|HiSilicon Kunpeng|Kunpeng 920",
+    4
+   ],
+   [
+    "Zen|AMD Zen|Zen microarchitecture",
+    3
+   ],
+   [
+    "Zen 2|AMD Zen 2|Zen 2 microarchitecture",
+    3
+   ],
+   [
+    "Zen 3|AMD Zen 3|Zen 3 microarchitecture",
+    3
+   ],
+   [
+    "Zen 4|AMD Zen 4|Zen 4 microarchitecture",
+    3
+   ],
+   [
+    "Zen 5|AMD Zen 5|Zen 5 microarchitecture",
+    4
+   ],
+   [
+    "Bulldozer|AMD Bulldozer microarchitecture",
+    4
+   ],
+   [
+    "Piledriver|AMD Piledriver",
+    5
+   ],
+   [
+    "Athlon|AMD Athlon|K7",
+    3
+   ],
+   [
+    "Opteron|AMD Opteron|K8",
+    4
+   ],
+   [
+    "Duron|AMD Duron",
+    5
+   ],
+   [
+    "Skylake|Intel Skylake|Skylake microarchitecture",
+    2
+   ],
+   [
+    "Haswell|Intel Haswell|Haswell microarchitecture",
+    3
+   ],
+   [
+    "Sandy Bridge|Intel Sandy Bridge|Sandy Bridge microarchitecture",
+    3
+   ],
+   [
+    "Ivy Bridge|Intel Ivy Bridge",
+    3
+   ],
+   [
+    "Nehalem|Intel Nehalem|Nehalem microarchitecture",
+    4
+   ],
+   [
+    "Core microarchitecture|Intel Core microarchitecture|Intel Core 2",
+    4
+   ],
+   [
+    "Broadwell|Intel Broadwell",
+    4
+   ],
+   [
+    "Kaby Lake|Intel Kaby Lake",
+    3
+   ],
+   [
+    "Cannon Lake|Intel Cannon Lake",
+    4
+   ],
+   [
+    "Ice Lake|Intel Ice Lake",
+    3
+   ],
+   [
+    "Alder Lake|Intel Alder Lake",
+    2
+   ],
+   [
+    "Raptor Lake|Intel Raptor Lake",
+    3
+   ],
+   [
+    "Meteor Lake|Intel Meteor Lake",
+    4
+   ],
+   [
+    "Lunar Lake|Intel Lunar Lake",
+    5
+   ],
+   [
+    "Arrow Lake|Intel Arrow Lake",
+    4
+   ],
+   [
+    "Golden Cove|Intel Golden Cove",
+    4
+   ],
+   [
+    "Gracemont|Intel Gracemont",
+    5
+   ],
+   [
+    "Sapphire Rapids|Intel Sapphire Rapids",
+    4
+   ],
+   [
+    "Emerald Rapids|Intel Emerald Rapids",
+    5
+   ],
+   [
+    "Knights Landing|Xeon Phi Knights Landing|KNL",
+    4
+   ],
+   [
+    "Knights Corner|Xeon Phi Knights Corner",
+    5
+   ],
+   [
+    "Nvidia Grace|Grace CPU",
+    4
+   ],
+   [
+    "MMX|Intel MMX|MMX instruction set",
+    2
+   ],
+   [
+    "SSE|Streaming SIMD Extensions|SSE1",
+    2
+   ],
+   [
+    "SSE2|Streaming SIMD Extensions 2",
+    3
+   ],
+   [
+    "SSE3|Prescott New Instructions|SSE3 instruction set",
+    3
+   ],
+   [
+    "SSSE3|Supplemental SSE3",
+    3
+   ],
+   [
+    "SSE4.1|SSE4.1 instruction set|Penryn new instructions",
+    3
+   ],
+   [
+    "SSE4.2|SSE4.2 instruction set|SSE4.2 string instructions",
+    3
+   ],
+   [
+    "SSE4a|AMD SSE4a",
+    5
+   ],
+   [
+    "AVX|Advanced Vector Extensions|AVX1",
+    2
+   ],
+   [
+    "AVX2|Advanced Vector Extensions 2|AVX-2",
+    2
+   ],
+   [
+    "AVX-512|AVX512|AVX 512|Advanced Vector Extensions 512",
+    3
+   ],
+   [
+    "AVX10|AVX10 instruction set",
+    4
+   ],
+   [
+    "AMX|Advanced Matrix Extensions|Intel AMX",
+    4
+   ],
+   [
+    "3DNow!|3DNow|AMD 3DNow!",
+    3
+   ],
+   [
+    "Enhanced 3DNow!|Enhanced 3DNow",
+    5
+   ],
+   [
+    "XOP|AMD XOP|XOP instruction set",
+    5
+   ],
+   [
+    "FMA4|AMD FMA4",
+    5
+   ],
+   [
+    "FMA3|FMA|Fused multiply-add instructions",
+    4
+   ],
+   [
+    "F16C|F16C half precision conversion",
+    4
+   ],
+   [
+    "BMI1|Bit Manipulation Instruction Set 1|BMI",
+    4
+   ],
+   [
+    "BMI2|Bit Manipulation Instruction Set 2",
+    4
+   ],
+   [
+    "ADX|Multi-Precision Add-Carry|ADX instruction set",
+    5
+   ],
+   [
+    "AES-NI|AES instructions|AES New Instructions",
+    3
+   ],
+   [
+    "SHA-NI|SHA extensions|Intel SHA extensions|SHA instructions",
+    4
+   ],
+   [
+    "RDRAND|RDRAND instruction|Intel hardware RNG",
+    4
+   ],
+   [
+    "SGX|Software Guard Extensions|Intel SGX",
+    4
+   ],
+   [
+    "TSX|Transactional Synchronization Extensions|Intel TSX",
+    4
+   ],
+   [
+    "MPX|Intel MPX|Memory Protection Extensions",
+    5
+   ],
+   [
+    "TBM|AMD TBM",
+    5
+   ],
+   [
+    "VT-x|Intel VT-x|VMX|Intel VMX",
+    3
+   ],
+   [
+    "AMD-V|SVM|AMD Secure Virtual Machine",
+    3
+   ],
+   [
+    "POPCNT|POPCNT instruction",
+    4
+   ],
+   [
+    "LZCNT|LZCNT instruction",
+    5
+   ],
+   [
+    "TZCNT|TZCNT instruction",
+    5
+   ],
+   [
+    "CMOV|conditional move instructions",
+    5
+   ],
+   [
+    "CLMUL|PCLMULQDQ|carry-less multiplication",
+    5
+   ],
+   [
+    "MONITOR/MWAIT|MWAIT instructions",
+    5
+   ],
+   [
+    "RDTSCP|RDTSCP instruction",
+    5
+   ],
+   [
+    "x87|Intel x87 FPU|x87 floating point",
+    3
+   ],
+   [
+    "AltiVec|VMX|Velocity Engine|PowerPC AltiVec",
+    3
+   ],
+   [
+    "VIS|Sun VIS|UltraSPARC VIS",
+    5
+   ],
+   [
+    "MAX-2|PA-RISC MAX-2",
+    5
+   ],
+   [
+    "MDMX|MIPS MDMX",
+    5
+   ],
+   [
+    "MSA|MIPS SIMD Architecture|MIPS MSA",
+    4
+   ],
+   [
+    "RISC-V V extension|RVV|RISC-V Vector extension|V extension",
+    4
+   ],
+   [
+    "RV32E|RISC-V RV32E",
+    5
+   ],
+   [
+    "RVA23|RISC-V RVA23 profile",
+    5
+   ],
+   [
+    "RISC-V RVA22|RVA22 profile",
+    5
+   ],
+   [
+    "A64|AArch64 instruction set",
+    3
+   ],
+   [
+    "EPIC|Explicitly Parallel Instruction Computing",
+    3
+   ],
+   [
+    "VLIW|very long instruction word|VLIW architecture",
+    3
+   ],
+   [
+    "Transputer|INMOS Transputer|INMOS T800",
+    4
+   ],
+   [
+    "Cray-1|Cray vector architecture|Cray vector processor",
+    4
+   ],
+   [
+    "CDC 6600|CDC 6600 architecture",
+    4
+   ],
+   [
+    "IBM 801|801 RISC|IBM 801 minicomputer",
+    4
+   ],
+   [
+    "RISC I|Berkeley RISC|RISC-I",
+    4
+   ],
+   [
+    "Am29000|AMD 29000|29k|Am29k",
+    5
+   ],
+   [
+    "Clipper|Fairchild Clipper",
+    5
+   ],
+   [
+    "NS32000|National Semiconductor NS32000|NS32016",
+    5
+   ],
+   [
+    "Z8000|Zilog Z8000",
+    5
+   ],
+   [
+    "TMS9900|TI TMS9900|TI 990",
+    5
+   ],
+   [
+    "CP1600|Intersil CP1600",
+    5
+   ],
+   [
+    "RCA 1802|CDP1802|COSMAC 1802",
+    4
+   ],
+   [
+    "Signetics 2650|2650 CPU",
+    5
+   ],
+   [
+    "INS8060|SC/MP|SC/MP processor",
+    5
+   ],
+   [
+    "88000|Motorola 88000|MC88000|88k",
+    4
+   ],
+   [
+    "V60|NEC V60",
+    5
+   ],
+   [
+    "Rabbit 2000|Rabbit microprocessor",
+    5
+   ],
+   [
+    "IBM ROMP|ROMP processor",
+    5
+   ],
+   [
+    "AM2900|AMD Am2900 bit-slice",
+    5
+   ],
+   [
+    "PDP-11|DEC PDP-11|PDP11",
+    3
+   ],
+   [
+    "VAX|DEC VAX|VAX architecture",
+    3
+   ],
+   [
+    "System/360|IBM System/360|IBM 360|S/360",
+    3
+   ],
+   [
+    "z/Architecture|s390x|IBM z/Architecture|System/390|S/390",
+    3
+   ],
+   [
+    "Cell|Cell Broadband Engine|Cell BE|Cell processor",
+    3
+   ],
+   [
+    "LoongArch|Loongarch|LoongArch ISA",
+    4
+   ],
+   [
+    "Loongson|Godson|Loongson CPU",
+    4
+   ],
+   [
+    "Sunway|SW64|ShenWei|Sunway SW64",
+    5
+   ],
+   [
+    "Elbrus|E2K|Elbrus-8S|Elbrus 2000",
+    5
+   ],
+   [
+    "Hygon Dhyana|Hygon CPU",
+    5
+   ],
+   [
+    "Zhaoxin|Zhaoxin KaiXian",
+    5
+   ],
+   [
+    "VIA C3|VIA Nehemiah|VIA C7",
+    5
+   ],
+   [
+    "Centaur C7|Centaur CNS",
+    5
+   ],
+   [
+    "Transmeta Crusoe|Transmeta Efficeon|Transmeta Code Morphing",
+    5
+   ],
+   [
+    "Cyrix 6x86|6x86|Cyrix M II",
+    5
+   ],
+   [
+    "Nios II|Altera Nios II|Nios",
+    4
+   ],
+   [
+    "MicroBlaze|Xilinx MicroBlaze|MicroBlaze processor",
+    4
+   ],
+   [
+    "LEON|LEON3|SPARC LEON",
+    5
+   ],
+   [
+    "OpenRISC|OR1K|OR1200|OpenRISC 1000",
+    4
+   ],
+   [
+    "Blackfin|ADI Blackfin|Analog Devices Blackfin",
+    4
+   ],
+   [
+    "TMS320|TI TMS320|TMS320C6000|C6x DSP",
+    4
+   ],
+   [
+    "SHARC|ADI SHARC|SHARC DSP",
+    5
+   ],
+   [
+    "Hexagon|Qualcomm Hexagon|Hexagon DSP",
+    4
+   ],
+   [
+    "Xtensa|Tensilica Xtensa|Xtensa LX",
+    3
+   ],
+   [
+    "PIC|PIC microcontroller|Microchip PIC|PIC MCU",
+    2
+   ],
+   [
+    "PIC16|PIC16F|PIC16 instruction set",
+    3
+   ],
+   [
+    "PIC18|PIC18F|PIC18 instruction set",
+    3
+   ],
+   [
+    "PIC32|PIC32MX|MIPS-based PIC32",
+    3
+   ],
+   [
+    "AVR|AVR8|Atmel AVR|AVR microcontroller",
+    2
+   ],
+   [
+    "AVR32|Atmel AVR32",
+    5
+   ],
+   [
+    "RX|Renesas RX|RX architecture",
+    4
+   ],
+   [
+    "RL78|Renesas RL78",
+    5
+   ],
+   [
+    "V850|NEC V850",
+    5
+   ],
+   [
+    "H8|Hitachi H8|H8/300|H8 microcontroller",
+    5
+   ],
+   [
+    "ARC|ARCompact|ARC processor",
+    5
+   ],
+   [
+    "MCS-96|Intel MCS-96|8096",
+    5
+   ],
+   [
+    "PowerPC 601|PPC 601",
+    4
+   ],
+   [
+    "PowerPC 970|G5|PowerPC G5",
+    4
+   ],
+   [
+    "POWER9|IBM POWER9",
+    4
+   ],
+   [
+    "POWER10|IBM POWER10",
+    5
+   ],
+   [
+    "Power8|IBM POWER8",
+    4
+   ],
+   [
+    "Itanium 2|Madison Itanium",
+    5
+   ],
+   [
+    "UltraSPARC T1|Niagara|UltraSPARC T1 Niagara",
+    4
+   ],
+   [
+    "Pentium M|Banias",
+    5
+   ],
+   [
+    "Atom|Intel Atom|Bonnell microarchitecture",
+    3
+   ],
+   [
+    "Silvermont|Intel Silvermont",
+    5
+   ],
+   [
+    "Cortex-A9|ARM Cortex-A9",
+    4
+   ],
+   [
+    "Cortex-A15|ARM Cortex-A15",
+    4
+   ],
+   [
+    "Cortex-A76|ARM Cortex-A76",
+    4
+   ],
+   [
+    "Cortex-A78|ARM Cortex-A78",
+    4
+   ],
+   [
+    "Cortex-A510|ARM Cortex-A510",
+    5
+   ],
+   [
+    "Cortex-X4|ARM Cortex-X4",
+    5
+   ],
+   [
+    "WebAssembly|Wasm|WASM instruction set|wasm",
+    2
+   ],
+   [
+    "JVM bytecode|Java bytecode|JVM instruction set",
+    3
+   ],
+   [
+    "CIL|Common Intermediate Language|MSIL|CLI instruction set",
+    3
+   ],
+   [
+    "eBPF|eBPF instruction set|extended BPF",
+    4
+   ],
+   [
+    "EVM|Ethereum Virtual Machine opcodes|EVM bytecode",
+    3
+   ],
+   [
+    "Dalvik bytecode|DEX bytecode|Dalvik VM",
+    4
+   ],
+   [
+    "PTX|NVIDIA PTX|Parallel Thread Execution",
+    3
+   ],
+   [
+    "SASS|NVIDIA SASS|Streaming ASSembler",
+    5
+   ],
+   [
+    "GCN|Graphics Core Next|AMD GCN",
+    3
+   ],
+   [
+    "RDNA|AMD RDNA|RDNA 2|RDNA 3",
+    3
+   ],
+   [
+    "CDNA|AMD CDNA|CDNA 3",
+    4
+   ],
+   [
+    "Xe-HPG|Intel Xe|Intel Arc GPU architecture",
+    4
+   ],
+   [
+    "Fermi|NVIDIA Fermi",
+    3
+   ],
+   [
+    "Kepler|NVIDIA Kepler",
+    3
+   ],
+   [
+    "Maxwell|NVIDIA Maxwell",
+    3
+   ],
+   [
+    "Pascal|NVIDIA Pascal",
+    3
+   ],
+   [
+    "Volta|NVIDIA Volta",
+    3
+   ],
+   [
+    "Turing|NVIDIA Turing",
+    3
+   ],
+   [
+    "Ampere|NVIDIA Ampere",
+    2
+   ],
+   [
+    "Hopper|NVIDIA Hopper",
+    3
+   ],
+   [
+    "Blackwell|NVIDIA Blackwell",
+    3
+   ],
+   [
+    "Mali Bifrost|ARM Mali Bifrost",
+    5
+   ],
+   [
+    "Adreno|Qualcomm Adreno",
+    4
+   ],
+   [
+    "TeraScale|AMD TeraScale",
+    4
+   ]
+  ]
+ }
+]

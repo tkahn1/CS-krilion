@@ -1,0 +1,3458 @@
+[
+ {
+  "q": "Name an NP-complete problem",
+  "a": [
+   [
+    "Boolean satisfiability problem|SAT|Satisfiability",
+    1
+   ],
+   [
+    "3-SAT|3SAT|3-satisfiability|3-CNF satisfiability",
+    1
+   ],
+   [
+    "Max-2-SAT|MAX 2-SAT|Maximum 2-satisfiability",
+    3
+   ],
+   [
+    "MAX-SAT|Maximum satisfiability|Max SAT",
+    3
+   ],
+   [
+    "1-in-3 SAT|One-in-three SAT|Exactly-one 3SAT",
+    4
+   ],
+   [
+    "Not-all-equal 3SAT|NAE-3SAT|NAE 3SAT",
+    4
+   ],
+   [
+    "Circuit satisfiability|CIRCUIT-SAT|Circuit SAT",
+    3
+   ],
+   [
+    "Planar 3-SAT|Planar 3SAT",
+    4
+   ],
+   [
+    "Monotone 3-SAT|Monotone 3SAT",
+    4
+   ],
+   [
+    "Weighted satisfiability|Weighted SAT",
+    4
+   ],
+   [
+    "Clique|Maximum clique|Clique problem|k-clique",
+    1
+   ],
+   [
+    "Independent set|Maximum independent set|Independent set problem",
+    1
+   ],
+   [
+    "Vertex cover|Minimum vertex cover|k-vertex cover",
+    1
+   ],
+   [
+    "Dominating set|Minimum dominating set|Domination problem",
+    2
+   ],
+   [
+    "Graph coloring|Graph colouring|Chromatic number|k-coloring|k-colouring",
+    1
+   ],
+   [
+    "3-coloring|3-colouring|Three-coloring|3-colorability",
+    3
+   ],
+   [
+    "Planar 3-coloring|Planar 3-colorability",
+    4
+   ],
+   [
+    "Hamiltonian cycle|Hamiltonian circuit|Hamiltonian cycle problem",
+    1
+   ],
+   [
+    "Hamiltonian path|Hamiltonian path problem",
+    2
+   ],
+   [
+    "Traveling salesman problem|TSP|Travelling salesman problem|Traveling salesperson problem",
+    1
+   ],
+   [
+    "Euclidean TSP|Euclidean traveling salesman problem",
+    3
+   ],
+   [
+    "Metric TSP|Metric traveling salesman problem",
+    3
+   ],
+   [
+    "Directed Hamiltonian cycle|Directed Hamiltonian circuit|Directed Hamiltonian path",
+    3
+   ],
+   [
+    "Longest path problem|Longest simple path",
+    3
+   ],
+   [
+    "Steiner tree problem|Steiner tree in graphs|Graph Steiner tree",
+    2
+   ],
+   [
+    "Euclidean Steiner tree problem|Euclidean Steiner tree",
+    4
+   ],
+   [
+    "Rectilinear Steiner tree problem|Rectilinear Steiner tree",
+    4
+   ],
+   [
+    "Prize-collecting Steiner tree",
+    5
+   ],
+   [
+    "Group Steiner tree",
+    5
+   ],
+   [
+    "Feedback vertex set|Feedback vertex set problem",
+    4
+   ],
+   [
+    "Feedback arc set|Directed feedback arc set|Feedback edge set in digraphs",
+    4
+   ],
+   [
+    "Max cut|MAX-CUT|Maximum cut|Max-cut problem",
+    2
+   ],
+   [
+    "Minimum bisection|Graph bisection|Balanced graph partitioning",
+    4
+   ],
+   [
+    "Max-bisection|Maximum bisection",
+    5
+   ],
+   [
+    "Graph partitioning problem|Graph partition",
+    3
+   ],
+   [
+    "Edge coloring|Edge colouring|Chromatic index",
+    3
+   ],
+   [
+    "Clique cover problem|Minimum clique cover|Clique partition",
+    4
+   ],
+   [
+    "Bandwidth minimization|Graph bandwidth problem|Graph bandwidth",
+    4
+   ],
+   [
+    "Subgraph isomorphism|Subgraph isomorphism problem",
+    3
+   ],
+   [
+    "Induced subgraph isomorphism",
+    4
+   ],
+   [
+    "Maximum common subgraph",
+    4
+   ],
+   [
+    "Graph homomorphism problem|H-coloring|Graph homomorphism",
+    3
+   ],
+   [
+    "Perfect code|Perfect dominating set|Efficient dominating set",
+    4
+   ],
+   [
+    "Total dominating set",
+    4
+   ],
+   [
+    "Connected dominating set",
+    4
+   ],
+   [
+    "Domatic number",
+    5
+   ],
+   [
+    "Minimum fill-in|Graph triangulation minimum fill-in|Minimum chordal supergraph",
+    5
+   ],
+   [
+    "Treewidth problem|Graph treewidth|Treewidth",
+    4
+   ],
+   [
+    "Pathwidth",
+    5
+   ],
+   [
+    "Cutwidth",
+    5
+   ],
+   [
+    "Minimum linear arrangement|Optimal linear arrangement|Linear arrangement",
+    4
+   ],
+   [
+    "Maximum leaf spanning tree|Max leaf spanning tree",
+    4
+   ],
+   [
+    "Minimum degree spanning tree",
+    5
+   ],
+   [
+    "Bounded diameter spanning tree",
+    5
+   ],
+   [
+    "Degree-constrained spanning tree|Degree-bounded spanning tree",
+    4
+   ],
+   [
+    "Bounded-degree spanning tree",
+    4
+   ],
+   [
+    "Vehicle routing problem|VRP|Capacitated vehicle routing problem|CVRP",
+    2
+   ],
+   [
+    "Rural postman problem|Rural Chinese postman problem",
+    5
+   ],
+   [
+    "Mixed Chinese postman problem|Mixed Chinese postman",
+    5
+   ],
+   [
+    "Multiway cut|Multiway cut problem",
+    4
+   ],
+   [
+    "Multicut problem|Multicut",
+    4
+   ],
+   [
+    "Survivable network design",
+    5
+   ],
+   [
+    "Minimum k-spanning tree|k-spanning tree",
+    5
+   ],
+   [
+    "Minimum maximal matching|Edge dominating set|Minimum edge dominating set",
+    4
+   ],
+   [
+    "Induced matching|Maximum induced matching",
+    5
+   ],
+   [
+    "Maximum acyclic subgraph|Acyclic subgraph problem",
+    4
+   ],
+   [
+    "Clique-width|Clique width",
+    5
+   ],
+   [
+    "Maximum bipartite subgraph|Max bipartite subgraph",
+    4
+   ],
+   [
+    "Balanced biclique|Maximum balanced biclique",
+    5
+   ],
+   [
+    "Maximum edge biclique|Edge biclique",
+    5
+   ],
+   [
+    "Densest k-subgraph|Densest k subgraph",
+    4
+   ],
+   [
+    "Maximum k-colorable subgraph|Max k-colorable subgraph",
+    5
+   ],
+   [
+    "Maximum planar subgraph",
+    5
+   ],
+   [
+    "Crossing number|Graph crossing number",
+    4
+   ],
+   [
+    "Graph genus|Genus of a graph",
+    5
+   ],
+   [
+    "Minimum k-cut|k-cut problem",
+    4
+   ],
+   [
+    "Equitable coloring",
+    5
+   ],
+   [
+    "List coloring|List-colorability",
+    4
+   ],
+   [
+    "Precoloring extension",
+    5
+   ],
+   [
+    "Minimum weight dominating set",
+    3
+   ],
+   [
+    "Prize-collecting TSP|Prize collecting traveling salesman",
+    5
+   ],
+   [
+    "Orienteering problem|Orienteering",
+    4
+   ],
+   [
+    "Generalized traveling salesman problem|Generalized TSP|Group TSP",
+    4
+   ],
+   [
+    "Traveling salesman problem with time windows|TSP with time windows",
+    5
+   ],
+   [
+    "Set cover problem|Minimum set cover|Set covering problem",
+    1
+   ],
+   [
+    "Hitting set problem|Minimum hitting set|Transversal problem",
+    2
+   ],
+   [
+    "Set packing problem|Maximum set packing",
+    2
+   ],
+   [
+    "Exact cover problem|Exact cover",
+    2
+   ],
+   [
+    "Exact cover by 3-sets|X3C|Exact 3-cover",
+    3
+   ],
+   [
+    "3-dimensional matching|3DM|3-D matching|Three-dimensional matching",
+    2
+   ],
+   [
+    "Set splitting problem|Set splitting",
+    4
+   ],
+   [
+    "Set basis problem|Set basis",
+    5
+   ],
+   [
+    "Subset sum problem|Subset-sum problem|Subset sum",
+    1
+   ],
+   [
+    "Partition problem|Number partitioning|Equal sum subsets|Equal-sum partition",
+    2
+   ],
+   [
+    "Equal-cardinality partition|Balanced partition",
+    4
+   ],
+   [
+    "3-Partition|Numerical 3-dimensional matching|3-partition problem",
+    4
+   ],
+   [
+    "Knapsack problem|0-1 knapsack|Knapsack|0/1 knapsack problem",
+    1
+   ],
+   [
+    "Bin packing problem|Bin packing",
+    2
+   ],
+   [
+    "Cutting stock problem",
+    4
+   ],
+   [
+    "Multiprocessor scheduling|Minimum makespan scheduling|P|Cmax scheduling|Job scheduling on parallel machines",
+    3
+   ],
+   [
+    "Job shop scheduling|Job-shop scheduling",
+    3
+   ],
+   [
+    "Open shop scheduling|Open-shop scheduling",
+    4
+   ],
+   [
+    "Flow shop scheduling|Flow-shop scheduling",
+    4
+   ],
+   [
+    "Precedence constrained scheduling",
+    5
+   ],
+   [
+    "Job sequencing with deadlines|Job sequencing",
+    4
+   ],
+   [
+    "Minimizing weighted tardiness|Weighted tardiness scheduling",
+    4
+   ],
+   [
+    "Resource-constrained project scheduling problem|RCPSP|Resource constrained project scheduling",
+    4
+   ],
+   [
+    "Exam timetabling|Examination timetabling",
+    4
+   ],
+   [
+    "Course timetabling|Timetabling problem",
+    3
+   ],
+   [
+    "Crew scheduling|Crew pairing problem",
+    4
+   ],
+   [
+    "Vehicle scheduling",
+    5
+   ],
+   [
+    "Quadratic assignment problem|QAP|Quadratic assignment",
+    3
+   ],
+   [
+    "Integer programming|Integer linear programming|ILP|0-1 integer programming",
+    2
+   ],
+   [
+    "k-means clustering|k-means|k-means problem",
+    3
+   ],
+   [
+    "k-median problem|k-median",
+    4
+   ],
+   [
+    "Uncapacitated facility location|Facility location problem",
+    4
+   ],
+   [
+    "Art gallery problem|Minimum guard problem|Vertex guard problem",
+    4
+   ],
+   [
+    "Rectangle packing problem|Rectangle packing",
+    4
+   ],
+   [
+    "Sudoku|Generalized Sudoku|n x n Sudoku",
+    3
+   ],
+   [
+    "Latin square completion|Latin square completion problem",
+    4
+   ],
+   [
+    "Nonogram|Picross|Paint by numbers",
+    4
+   ],
+   [
+    "Minesweeper consistency|Minesweeper consistency problem",
+    4
+   ],
+   [
+    "Slitherlink",
+    5
+   ],
+   [
+    "Kakuro",
+    5
+   ],
+   [
+    "Hashiwokakero|Bridges puzzle|Hashi",
+    5
+   ],
+   [
+    "Numberlink",
+    5
+   ],
+   [
+    "Akari|Light Up|Light up puzzle",
+    5
+   ],
+   [
+    "Nurikabe",
+    5
+   ],
+   [
+    "Hitori",
+    5
+   ],
+   [
+    "Masyu",
+    5
+   ],
+   [
+    "Mastermind consistency|Mastermind consistency problem",
+    4
+   ],
+   [
+    "Cryptarithmetic puzzle|Cryptarithm|Verbal arithmetic",
+    4
+   ],
+   [
+    "Shortest common supersequence|SCS",
+    4
+   ],
+   [
+    "Longest common subsequence of many strings|LCS of multiple strings|Multiple LCS",
+    4
+   ],
+   [
+    "Shortest common superstring|SCSS",
+    4
+   ],
+   [
+    "Multiple sequence alignment|Sum-of-pairs multiple sequence alignment",
+    4
+   ],
+   [
+    "Maximum parsimony|Maximum parsimony phylogeny|Parsimony phylogeny",
+    4
+   ],
+   [
+    "Protein folding problem|HP model protein folding|Protein folding",
+    5
+   ],
+   [
+    "Closest vector problem|CVP",
+    4
+   ],
+   [
+    "Subset product problem|Subset product",
+    4
+   ],
+   [
+    "Nearest codeword problem|Maximum likelihood decoding",
+    4
+   ],
+   [
+    "Minimum distance of a linear code",
+    4
+   ],
+   [
+    "Minimum NFA problem|NFA minimization|Minimum nondeterministic automaton",
+    5
+   ],
+   [
+    "Minimum DNF|Minimum equivalent DNF|DNF minimization",
+    5
+   ],
+   [
+    "Boolean formula minimization|Formula minimization",
+    4
+   ],
+   [
+    "Restricted shortest path problem|Resource-constrained shortest path",
+    4
+   ],
+   [
+    "Multicommodity flow problem|Integer multicommodity flow",
+    4
+   ],
+   [
+    "Unsplittable flow problem|Unsplittable flow",
+    4
+   ],
+   [
+    "Winner determination problem|Combinatorial auction winner determination",
+    4
+   ],
+   [
+    "Max k-cut|Maximum k-cut",
+    5
+   ],
+   [
+    "Triangle packing|Maximum triangle packing|Maximum triangle packing problem",
+    4
+   ],
+   [
+    "Partition into triangles|Triangle partition",
+    4
+   ],
+   [
+    "Hypergraph 2-coloring|Property B|2-colorability of hypergraphs",
+    4
+   ],
+   [
+    "Shortest path with forbidden pairs|Path with forbidden pairs",
+    5
+   ],
+   [
+    "Minimum cut into bounded sets",
+    5
+   ],
+   [
+    "Equal-cardinality set partition",
+    4
+   ],
+   [
+    "Minimum sum of squares clustering",
+    4
+   ],
+   [
+    "Bin covering problem|Bin covering",
+    4
+   ],
+   [
+    "Minimum weighted vertex cover|Weighted vertex cover",
+    2
+   ],
+   [
+    "Sum of subsets problem|Sum of subsets",
+    2
+   ],
+   [
+    "Cook's problem|Cook-Levin SAT",
+    3
+   ],
+   [
+    "0-1 programming|Binary integer programming",
+    2
+   ],
+   [
+    "Longest induced path",
+    5
+   ],
+   [
+    "Graph motif problem|Colorful motif",
+    5
+   ],
+   [
+    "Maximal independent set with minimum size|Minimum maximal independent set",
+    5
+   ],
+   [
+    "Partition into paths|Path partition",
+    5
+   ],
+   [
+    "Cycle packing",
+    5
+   ],
+   [
+    "Partition into isomorphic subgraphs",
+    5
+   ],
+   [
+    "Minimum broadcast time problem|Broadcast time",
+    5
+   ],
+   [
+    "Minimum energy broadcast",
+    5
+   ],
+   [
+    "Maximum leaf subtree problem",
+    5
+   ],
+   [
+    "Bottleneck traveling salesman problem|Bottleneck TSP|Min-max TSP",
+    5
+   ],
+   [
+    "Asymmetric traveling salesman problem|Asymmetric TSP|ATSP",
+    4
+   ],
+   [
+    "Shortest Hamiltonian path problem|Shortest Hamiltonian path",
+    4
+   ],
+   [
+    "Maximum traveling salesman problem|Maximum TSP",
+    5
+   ],
+   [
+    "Pickup and delivery problem with time windows",
+    5
+   ],
+   [
+    "Traveling purchaser problem|Traveling purchaser",
+    5
+   ],
+   [
+    "Generalized assignment problem|GAP",
+    4
+   ],
+   [
+    "Multiple knapsack problem|Multiple knapsack",
+    4
+   ],
+   [
+    "Multidimensional knapsack problem|Multi-dimensional knapsack|Multidimensional 0-1 knapsack",
+    4
+   ],
+   [
+    "Quadratic knapsack problem|Quadratic knapsack",
+    4
+   ],
+   [
+    "Unbounded knapsack problem|Unbounded knapsack",
+    4
+   ],
+   [
+    "Maximum coverage problem|Max coverage problem",
+    3
+   ],
+   [
+    "Capacitated facility location problem|Capacitated facility location",
+    4
+   ],
+   [
+    "k-center problem|Metric k-center|k-center",
+    4
+   ],
+   [
+    "Min-sum k-clustering|Min-sum clustering",
+    5
+   ],
+   [
+    "Maximum weight clique|Maximum weighted clique",
+    3
+   ],
+   [
+    "Maximum weight independent set|Maximum weighted independent set",
+    3
+   ],
+   [
+    "Independent dominating set",
+    4
+   ],
+   [
+    "Odd cycle transversal|Odd cycle transversal problem",
+    4
+   ],
+   [
+    "Closest string problem|Closest string",
+    4
+   ],
+   [
+    "Closest substring problem|Closest substring",
+    5
+   ],
+   [
+    "Haplotype inference by pure parsimony|Pure parsimony haplotyping",
+    5
+   ],
+   [
+    "Graph sandwich problem|Graph sandwich",
+    5
+   ],
+   [
+    "Job interval selection problem|JISP",
+    5
+   ],
+   [
+    "Circular-arc graph coloring|Circular arc coloring",
+    5
+   ],
+   [
+    "Sorting by reversals|Genome rearrangement by reversals",
+    5
+   ],
+   [
+    "Sorting by transpositions",
+    5
+   ],
+   [
+    "Minimum sum coloring|Chromatic sum problem|Min-sum coloring",
+    5
+   ],
+   [
+    "Harmonious coloring",
+    5
+   ],
+   [
+    "Achromatic number|Complete coloring",
+    5
+   ],
+   [
+    "b-coloring|B-coloring|B-chromatic number",
+    5
+   ],
+   [
+    "Grundy number|Grundy coloring",
+    5
+   ],
+   [
+    "Acyclic coloring|Acyclic chromatic number",
+    5
+   ],
+   [
+    "Total coloring|Total chromatic number",
+    5
+   ],
+   [
+    "Strong edge coloring|Strong chromatic index",
+    4
+   ],
+   [
+    "Packing coloring|Broadcast chromatic number",
+    5
+   ],
+   [
+    "Ordered binary decision diagram minimization|Minimum OBDD size|Minimum BDD size",
+    5
+   ],
+   [
+    "Register sufficiency|Register allocation problem",
+    5
+   ],
+   [
+    "Sequencing with release times and deadlines",
+    4
+   ],
+   [
+    "Minimum weighted completion time with precedence constraints",
+    5
+   ],
+   [
+    "Partition into Hamiltonian subgraphs",
+    5
+   ],
+   [
+    "Cyclic ordering problem|Cyclic ordering",
+    5
+   ],
+   [
+    "Linear ordering problem|Linear ordering",
+    4
+   ],
+   [
+    "Betweenness problem|Betweenness",
+    5
+   ],
+   [
+    "Tatamibari",
+    5
+   ],
+   [
+    "Polyomino tiling problem|Polyomino packing",
+    5
+   ],
+   [
+    "Traveling salesman problem on the grid graph",
+    5
+   ],
+   [
+    "Minimum cost k-connected subgraph|k-connected subgraph problem",
+    5
+   ],
+   [
+    "Partition into bipartite subgraphs",
+    5
+   ],
+   [
+    "Maximum 3-colorable subgraph",
+    5
+   ],
+   [
+    "Edge-disjoint paths problem|Edge-disjoint paths|Disjoint paths problem",
+    3
+   ],
+   [
+    "Node-disjoint paths problem|Vertex-disjoint paths|Two disjoint paths problem",
+    3
+   ],
+   [
+    "Partial vertex cover",
+    5
+   ],
+   [
+    "Connected vertex cover",
+    4
+   ],
+   [
+    "Maximum stable matching with ties|Maximum stable marriage with ties",
+    5
+   ],
+   [
+    "Matching with conflict graph|Conflict-free matching",
+    5
+   ],
+   [
+    "Maximum weight k-cardinality tree|k-cardinality tree problem",
+    5
+   ],
+   [
+    "Minimum equivalent digraph|Minimum strongly connected spanning subgraph",
+    4
+   ],
+   [
+    "Balanced separator problem|Balanced vertex separator",
+    4
+   ],
+   [
+    "Cluster deletion|Cluster editing",
+    4
+   ],
+   [
+    "Correlation clustering",
+    4
+   ],
+   [
+    "Graph minor containment|Minor containment problem",
+    5
+   ],
+   [
+    "Topological minor containment|Subgraph homeomorphism|Topological containment",
+    5
+   ],
+   [
+    "Rainbow connection number|Rainbow connectivity",
+    5
+   ],
+   [
+    "Rainbow matching",
+    5
+   ],
+   [
+    "Multiple choice knapsack problem|Multiple-choice knapsack",
+    4
+   ],
+   [
+    "Budgeted maximum coverage|Budgeted max coverage",
+    5
+   ],
+   [
+    "Minimum sum set cover|Min-sum set cover",
+    5
+   ],
+   [
+    "Total tardiness scheduling|Minimizing total tardiness",
+    5
+   ],
+   [
+    "Induced path problem|Induced path",
+    5
+   ],
+   [
+    "Dominating induced matching",
+    5
+   ],
+   [
+    "Decycling set|Induced forest problem",
+    5
+   ],
+   [
+    "Feedback arc set in tournaments|Minimum feedback arc set in tournaments",
+    5
+   ],
+   [
+    "Kemeny ranking problem|Kemeny rank aggregation|Kemeny consensus",
+    4
+   ],
+   [
+    "Sparsest cut problem|Sparsest cut",
+    4
+   ],
+   [
+    "Steiner forest problem|Steiner forest",
+    4
+   ],
+   [
+    "Traveling salesman problem with neighborhoods|Close-enough traveling salesman problem",
+    5
+   ],
+   [
+    "Minimum feedback vertex set in tournaments",
+    5
+   ],
+   [
+    "Maximum satisfiable subsystem|MAX-SAT subsystem",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a data structure",
+  "a": [
+   [
+    "Array|Static array|Fixed-size array",
+    1
+   ],
+   [
+    "Dynamic array|Resizable array|ArrayList|Vector|Growable array",
+    1
+   ],
+   [
+    "Linked list|Singly linked list|Singly-linked list",
+    1
+   ],
+   [
+    "Doubly linked list|Doubly-linked list|Two-way linked list",
+    1
+   ],
+   [
+    "Circular linked list|Circularly linked list",
+    2
+   ],
+   [
+    "Stack|LIFO stack",
+    1
+   ],
+   [
+    "Queue|FIFO queue",
+    1
+   ],
+   [
+    "Deque|Double-ended queue|Double ended queue|Dequeue",
+    2
+   ],
+   [
+    "Priority queue|Priority heap",
+    1
+   ],
+   [
+    "Heap|Binary heap|Min-heap|Max-heap|Binary min-heap",
+    1
+   ],
+   [
+    "Fibonacci heap",
+    3
+   ],
+   [
+    "Binomial heap|Binomial queue",
+    3
+   ],
+   [
+    "Pairing heap",
+    4
+   ],
+   [
+    "Leftist heap|Leftist tree",
+    4
+   ],
+   [
+    "Skew heap|Self-adjusting heap",
+    4
+   ],
+   [
+    "Skew binomial heap",
+    5
+   ],
+   [
+    "Van Emde Boas tree|vEB tree|van Emde Boas tree",
+    4
+   ],
+   [
+    "Hash table|Hash map|Hashtable|Hashmap|Hash set",
+    1
+   ],
+   [
+    "Chained hash table|Separate chaining hash table",
+    3
+   ],
+   [
+    "Linear probing hash table|Open addressing hash table",
+    3
+   ],
+   [
+    "Robin Hood hashing|Robin Hood hash table",
+    4
+   ],
+   [
+    "Cuckoo hashing|Cuckoo hash table",
+    3
+   ],
+   [
+    "Hopscotch hashing",
+    4
+   ],
+   [
+    "Consistent hashing ring|Consistent hashing|Hash ring",
+    3
+   ],
+   [
+    "Hash array mapped trie|HAMT",
+    4
+   ],
+   [
+    "Bloom filter",
+    2
+   ],
+   [
+    "Counting Bloom filter",
+    3
+   ],
+   [
+    "Cuckoo filter",
+    4
+   ],
+   [
+    "Quotient filter",
+    4
+   ],
+   [
+    "Xor filter",
+    5
+   ],
+   [
+    "Count-min sketch|Count min sketch",
+    4
+   ],
+   [
+    "Count sketch|CountSketch",
+    5
+   ],
+   [
+    "HyperLogLog|HLL",
+    3
+   ],
+   [
+    "MinHash sketch|MinHash",
+    4
+   ],
+   [
+    "T-digest",
+    5
+   ],
+   [
+    "Space-saving algorithm|Space-Saving sketch",
+    5
+   ],
+   [
+    "Binary search tree|BST|Ordered binary tree",
+    1
+   ],
+   [
+    "AVL tree|Adelson-Velsky and Landis tree|AVL",
+    2
+   ],
+   [
+    "Red-black tree|Red black tree|RB tree",
+    2
+   ],
+   [
+    "Splay tree|Self-adjusting binary search tree",
+    3
+   ],
+   [
+    "Treap|Tree-heap",
+    4
+   ],
+   [
+    "Scapegoat tree",
+    4
+   ],
+   [
+    "Weight-balanced tree|Weight balanced tree",
+    4
+   ],
+   [
+    "Size-balanced tree",
+    5
+   ],
+   [
+    "Rank-balanced tree",
+    5
+   ],
+   [
+    "Order statistic tree|Order-statistic tree",
+    4
+   ],
+   [
+    "Tango tree",
+    5
+   ],
+   [
+    "Link-cut tree|Link cut tree",
+    4
+   ],
+   [
+    "Euler tour tree|ETT",
+    5
+   ],
+   [
+    "Top tree",
+    5
+   ],
+   [
+    "B-tree|B tree|Balanced tree",
+    1
+   ],
+   [
+    "B+ tree|B-plus tree|B+-tree",
+    2
+   ],
+   [
+    "B* tree|B-star tree",
+    4
+   ],
+   [
+    "2-3 tree|2-3 search tree",
+    3
+   ],
+   [
+    "2-3-4 tree|2-4 tree",
+    3
+   ],
+   [
+    "Trie|Prefix tree|Digital tree",
+    1
+   ],
+   [
+    "Radix tree|Radix trie|Compact prefix tree",
+    3
+   ],
+   [
+    "Patricia trie|Patricia tree|PATRICIA",
+    4
+   ],
+   [
+    "Ternary search tree|TST",
+    4
+   ],
+   [
+    "Burst trie",
+    5
+   ],
+   [
+    "HAT-trie",
+    5
+   ],
+   [
+    "Adaptive radix tree|ART tree",
+    4
+   ],
+   [
+    "Judy array|Judy tree",
+    5
+   ],
+   [
+    "Suffix tree|Suffix trie",
+    3
+   ],
+   [
+    "Suffix array",
+    3
+   ],
+   [
+    "Suffix automaton|DAWG|Directed acyclic word graph",
+    4
+   ],
+   [
+    "Generalized suffix tree",
+    4
+   ],
+   [
+    "Compressed suffix array",
+    5
+   ],
+   [
+    "FM-index",
+    5
+   ],
+   [
+    "Aho-Corasick automaton|Aho-Corasick trie",
+    4
+   ],
+   [
+    "Burrows-Wheeler transform|BWT",
+    4
+   ],
+   [
+    "Wavelet tree",
+    5
+   ],
+   [
+    "Wavelet matrix",
+    5
+   ],
+   [
+    "Quadtree|Quad tree",
+    2
+   ],
+   [
+    "Octree|Oct-tree",
+    2
+   ],
+   [
+    "k-d tree|KD tree|k-dimensional tree",
+    2
+   ],
+   [
+    "R-tree|R tree",
+    3
+   ],
+   [
+    "R+ tree",
+    5
+   ],
+   [
+    "R* tree|R-star tree",
+    5
+   ],
+   [
+    "Ball tree",
+    4
+   ],
+   [
+    "VP-tree|Vantage-point tree",
+    5
+   ],
+   [
+    "Interval tree",
+    3
+   ],
+   [
+    "Segment tree",
+    2
+   ],
+   [
+    "Fenwick tree|Binary indexed tree|BIT",
+    3
+   ],
+   [
+    "Persistent segment tree",
+    5
+   ],
+   [
+    "Segment tree beats",
+    5
+   ],
+   [
+    "Range tree",
+    4
+   ],
+   [
+    "Merge sort tree",
+    5
+   ],
+   [
+    "Sparse table",
+    4
+   ],
+   [
+    "Disjoint-set|Disjoint set|Union-find|Union find|Disjoint-set forest",
+    2
+   ],
+   [
+    "Skip list",
+    3
+   ],
+   [
+    "Rope|Rope data structure",
+    4
+   ],
+   [
+    "Gap buffer",
+    4
+   ],
+   [
+    "Piece table",
+    4
+   ],
+   [
+    "Zipper",
+    4
+   ],
+   [
+    "Finger tree",
+    5
+   ],
+   [
+    "Catenable list",
+    5
+   ],
+   [
+    "Difference list",
+    5
+   ],
+   [
+    "Banker's queue|Batched queue",
+    5
+   ],
+   [
+    "Braun tree",
+    5
+   ],
+   [
+    "Random access list",
+    5
+   ],
+   [
+    "Unrolled linked list",
+    4
+   ],
+   [
+    "XOR linked list|Memory-efficient doubly linked list",
+    5
+   ],
+   [
+    "Self-organizing list",
+    5
+   ],
+   [
+    "Move-to-front list|Move-to-front list",
+    5
+   ],
+   [
+    "Skip graph",
+    5
+   ],
+   [
+    "Circular buffer|Ring buffer|Circular queue",
+    2
+   ],
+   [
+    "Sparse array",
+    3
+   ],
+   [
+    "Sparse matrix",
+    2
+   ],
+   [
+    "Sparse set",
+    4
+   ],
+   [
+    "Dense set|Bit set|Bitset|Bit array|Bit vector",
+    2
+   ],
+   [
+    "Bitboard",
+    3
+   ],
+   [
+    "Bitmask",
+    3
+   ],
+   [
+    "Associative array|Dictionary|Map",
+    1
+   ],
+   [
+    "Multiset|Bag",
+    3
+   ],
+   [
+    "Multimap|Multi-map",
+    3
+   ],
+   [
+    "Ordered set",
+    3
+   ],
+   [
+    "Ordered hash table|Linked hash map|LinkedHashMap",
+    3
+   ],
+   [
+    "Sorted array",
+    3
+   ],
+   [
+    "Sorted list",
+    3
+   ],
+   [
+    "Matrix|Two-dimensional array",
+    1
+   ],
+   [
+    "Band matrix",
+    5
+   ],
+   [
+    "Jagged array|Ragged array",
+    4
+   ],
+   [
+    "Tuple",
+    2
+   ],
+   [
+    "Record|Struct|Structure",
+    1
+   ],
+   [
+    "Adjacency list",
+    2
+   ],
+   [
+    "Adjacency matrix",
+    2
+   ],
+   [
+    "Incidence matrix",
+    3
+   ],
+   [
+    "Edge list",
+    3
+   ],
+   [
+    "Graph",
+    1
+   ],
+   [
+    "Hypergraph",
+    4
+   ],
+   [
+    "Tree",
+    1
+   ],
+   [
+    "N-ary tree|k-ary tree|Multiway tree",
+    2
+   ],
+   [
+    "Rose tree|Multi-way tree",
+    4
+   ],
+   [
+    "Left-child right-sibling tree|Left-child right-sibling binary tree",
+    5
+   ],
+   [
+    "Threaded binary tree",
+    4
+   ],
+   [
+    "Cartesian tree",
+    4
+   ],
+   [
+    "Merkle tree|Hash tree",
+    3
+   ],
+   [
+    "Priority search tree",
+    5
+   ],
+   [
+    "Bounding volume hierarchy|BVH",
+    4
+   ],
+   [
+    "BSP tree|Binary space partitioning tree|Binary space partition",
+    4
+   ],
+   [
+    "Spatial hash|Spatial hashing",
+    4
+   ],
+   [
+    "Grid|Spatial grid",
+    2
+   ],
+   [
+    "Hash trie",
+    5
+   ],
+   [
+    "Hash consing table|Hash-consing table",
+    5
+   ],
+   [
+    "Interned string table|String interning table",
+    5
+   ],
+   [
+    "Lock-free queue|Michael-Scott queue",
+    4
+   ],
+   [
+    "Treiber stack|Lock-free stack",
+    4
+   ],
+   [
+    "Concurrent hash map|Concurrent hashmap",
+    3
+   ],
+   [
+    "Ctrie|Concurrent hash trie",
+    5
+   ],
+   [
+    "Min-max heap",
+    4
+   ],
+   [
+    "D-ary heap|d-ary heap|k-ary heap",
+    4
+   ],
+   [
+    "Tournament tree|Tournament heap",
+    4
+   ],
+   [
+    "Soft heap|Chazelle soft heap",
+    5
+   ],
+   [
+    "Brodal queue",
+    5
+   ],
+   [
+    "Bucket queue",
+    4
+   ],
+   [
+    "Radix heap",
+    5
+   ],
+   [
+    "Calendar queue",
+    5
+   ],
+   [
+    "Double-ended priority queue",
+    4
+   ],
+   [
+    "Interval heap",
+    5
+   ],
+   [
+    "Monotonic queue|Sliding window maximum deque",
+    4
+   ],
+   [
+    "Monotonic stack|Next greater element stack",
+    3
+   ],
+   [
+    "Min stack",
+    3
+   ],
+   [
+    "Lazy list|Lazy sequence",
+    4
+   ],
+   [
+    "Stream|Lazy stream",
+    3
+   ],
+   [
+    "Cons list|Cons cell|Lisp list",
+    2
+   ],
+   [
+    "Association list|Alist|Assoc list",
+    3
+   ],
+   [
+    "Property list|Plist",
+    4
+   ],
+   [
+    "Leftist tree heap",
+    5
+   ],
+   [
+    "LRU cache|Least recently used cache",
+    2
+   ],
+   [
+    "LFU cache|Least frequently used cache",
+    3
+   ],
+   [
+    "ARC cache|Adaptive replacement cache",
+    5
+   ],
+   [
+    "Linked hash set",
+    4
+   ],
+   [
+    "Sparse grid",
+    4
+   ],
+   [
+    "Hashed array tree",
+    5
+   ],
+   [
+    "Fusion tree",
+    5
+   ],
+   [
+    "x-fast trie",
+    5
+   ],
+   [
+    "y-fast trie",
+    5
+   ],
+   [
+    "Exponential search tree",
+    5
+   ],
+   [
+    "Weight-balanced leaf tree",
+    5
+   ],
+   [
+    "Compressed trie",
+    4
+   ],
+   [
+    "Compact trie",
+    4
+   ],
+   [
+    "Path-compressed trie",
+    5
+   ],
+   [
+    "Rank tree",
+    5
+   ],
+   [
+    "Priority R-tree",
+    5
+   ],
+   [
+    "Multi-dimensional array",
+    3
+   ],
+   [
+    "Tensor",
+    2
+   ],
+   [
+    "Heap-ordered tree",
+    4
+   ],
+   [
+    "Tree map|TreeMap",
+    3
+   ],
+   [
+    "Tree set|TreeSet",
+    3
+   ],
+   [
+    "Cover tree",
+    5
+   ],
+   [
+    "Metric tree",
+    5
+   ],
+   [
+    "Vantage point tree",
+    5
+   ],
+   [
+    "Locality-sensitive hashing table|LSH table",
+    4
+   ],
+   [
+    "Inverted index|Inverted file",
+    2
+   ],
+   [
+    "Posting list",
+    3
+   ],
+   [
+    "Bitmap index",
+    3
+   ],
+   [
+    "Lookup table|LUT",
+    2
+   ],
+   [
+    "Dispatch table|Jump table",
+    3
+   ],
+   [
+    "Sparse vector",
+    3
+   ],
+   [
+    "Dynamic perfect hashing|Perfect hash table|Perfect hashing",
+    4
+   ],
+   [
+    "Minimal perfect hash function|Minimal perfect hash",
+    5
+   ],
+   [
+    "Double hashing table",
+    5
+   ],
+   [
+    "Coalesced hashing",
+    5
+   ],
+   [
+    "Extendible hashing",
+    4
+   ],
+   [
+    "Linear hashing",
+    4
+   ],
+   [
+    "Spaghetti stack|Cactus stack",
+    5
+   ],
+   [
+    "Ordered tree|Plane tree",
+    4
+   ],
+   [
+    "Point quadtree",
+    4
+   ],
+   [
+    "Region quadtree",
+    4
+   ],
+   [
+    "PR quadtree",
+    5
+   ],
+   [
+    "Linear quadtree",
+    5
+   ],
+   [
+    "Bintree",
+    4
+   ],
+   [
+    "Hilbert R-tree",
+    5
+   ],
+   [
+    "X-tree",
+    5
+   ],
+   [
+    "M-tree",
+    5
+   ],
+   [
+    "Persistent array",
+    4
+   ],
+   [
+    "Fat node persistent structure",
+    5
+   ],
+   [
+    "Functional queue|Persistent queue",
+    4
+   ],
+   [
+    "Compressed bitmap|Roaring bitmap|Roaring",
+    4
+   ],
+   [
+    "EWAH bitmap",
+    5
+   ],
+   [
+    "Kd-B tree",
+    5
+   ],
+   [
+    "Z-order curve index|Morton order index",
+    5
+   ],
+   [
+    "Spatial index",
+    3
+   ],
+   [
+    "Geohash index",
+    4
+   ],
+   [
+    "Dancing links|Algorithm X data structure",
+    4
+   ],
+   [
+    "Circular doubly linked list",
+    3
+   ],
+   [
+    "Vector",
+    2
+   ],
+   [
+    "Sequence heap",
+    5
+   ],
+   [
+    "Kinetic heap",
+    5
+   ],
+   [
+    "Forest",
+    3
+   ],
+   [
+    "Spanning tree",
+    2
+   ],
+   [
+    "Persistent queue",
+    4
+   ],
+   [
+    "Free list",
+    3
+   ],
+   [
+    "Pennant|Bag (pennant data structure)",
+    5
+   ],
+   [
+    "Sqrt tree",
+    5
+   ],
+   [
+    "Disjoint sparse table",
+    5
+   ],
+   [
+    "Cache-oblivious B-tree|Cache-oblivious b-tree",
+    5
+   ],
+   [
+    "Lazy segment tree",
+    4
+   ],
+   [
+    "Dynamic segment tree",
+    5
+   ],
+   [
+    "BKD tree|Block KD tree",
+    5
+   ],
+   [
+    "Log-structured merge tree|LSM tree|LSM-tree",
+    3
+   ],
+   [
+    "B-epsilon tree|Bε-tree|Be-tree",
+    5
+   ],
+   [
+    "Compressed sparse row|CSR matrix|CSR",
+    4
+   ],
+   [
+    "Compressed sparse column|CSC matrix",
+    4
+   ],
+   [
+    "Coordinate list|COO format|Coordinate format",
+    4
+   ],
+   [
+    "Dictionary of keys|DOK format",
+    5
+   ],
+   [
+    "Finger search tree",
+    5
+   ],
+   [
+    "Zip tree",
+    5
+   ],
+   [
+    "Biased skip list",
+    5
+   ],
+   [
+    "LCP array|Longest common prefix array",
+    4
+   ],
+   [
+    "Eertree|Palindromic tree|Palindrome tree",
+    5
+   ],
+   [
+    "Loser tree",
+    5
+   ],
+   [
+    "Winner tree",
+    5
+   ],
+   [
+    "Generalized suffix array",
+    5
+   ],
+   [
+    "Ternary heap",
+    5
+   ],
+   [
+    "Persistent hash map",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name an undecidable problem",
+  "a": [
+   [
+    "Halting problem|Turing's halting problem|Turing halting problem|Halting problem for Turing machines",
+    1
+   ],
+   [
+    "Self-halting problem|Self halting problem",
+    3
+   ],
+   [
+    "Uniform halting problem",
+    4
+   ],
+   [
+    "Halting problem on blank tape|Blank tape halting problem",
+    4
+   ],
+   [
+    "Acceptance problem for Turing machines|A_TM problem|Turing machine acceptance problem",
+    3
+   ],
+   [
+    "Emptiness problem for Turing machines|Turing machine emptiness problem",
+    4
+   ],
+   [
+    "Totality problem for Turing machines|Totality problem",
+    4
+   ],
+   [
+    "Entscheidungsproblem|Decision problem|Hilbert's Entscheidungsproblem",
+    2
+   ],
+   [
+    "Validity problem for first-order logic|First-order validity|Church's theorem problem|First-order logic validity",
+    3
+   ],
+   [
+    "Satisfiability of first-order logic|First-order satisfiability",
+    3
+   ],
+   [
+    "Second-order logic validity|Second-order validity",
+    4
+   ],
+   [
+    "Hilbert's tenth problem|Hilbert's 10th problem|Diophantine equation solvability|Solvability of Diophantine equations|Hilbert 10th problem",
+    2
+   ],
+   [
+    "Post correspondence problem|PCP|Post's correspondence problem",
+    3
+   ],
+   [
+    "Modified Post correspondence problem|MPCP",
+    5
+   ],
+   [
+    "Tiling problem|Wang tiling problem|Domino problem|Wang tiles problem",
+    3
+   ],
+   [
+    "Aperiodic tiling problem",
+    5
+   ],
+   [
+    "Word problem for groups|Word problem|Novikov-Boone word problem",
+    3
+   ],
+   [
+    "Word problem for finitely presented groups",
+    4
+   ],
+   [
+    "Word problem for semigroups|Word problem for semigroups and Thue systems",
+    4
+   ],
+   [
+    "Thue problem|Thue word problem",
+    4
+   ],
+   [
+    "Semi-Thue word problem|Semi-Thue system word problem",
+    4
+   ],
+   [
+    "Conjugacy problem for groups|Group conjugacy problem",
+    4
+   ],
+   [
+    "Isomorphism problem for finitely presented groups",
+    5
+   ],
+   [
+    "Identity problem for matrices|Matrix identity problem",
+    4
+   ],
+   [
+    "Matrix mortality problem|Mortality problem for matrices|Mortality problem",
+    4
+   ],
+   [
+    "Membership problem for matrix semigroups|Matrix membership problem",
+    4
+   ],
+   [
+    "Ambiguity problem for context-free grammars|CFG ambiguity problem|Context-free grammar ambiguity",
+    3
+   ],
+   [
+    "Equivalence problem for context-free grammars|CFG equivalence problem",
+    4
+   ],
+   [
+    "Universality problem for context-free grammars|CFG universality",
+    4
+   ],
+   [
+    "Intersection emptiness of context-free languages|CFL intersection problem",
+    4
+   ],
+   [
+    "Regularity problem for context-free languages",
+    5
+   ],
+   [
+    "Program equivalence problem|Equivalence of programs",
+    3
+   ],
+   [
+    "Termination problem|Program termination problem|Termination of programs",
+    2
+   ],
+   [
+    "Termination of term rewriting systems|Term rewriting termination",
+    4
+   ],
+   [
+    "Confluence problem for term rewriting systems|Confluence of rewriting systems",
+    4
+   ],
+   [
+    "Higher-order unification|Unification of higher-order terms|Huet's unification",
+    4
+   ],
+   [
+    "Second-order unification",
+    4
+   ],
+   [
+    "Type inference in System F|System F type inference|Typability in System F",
+    4
+   ],
+   [
+    "Lambda calculus beta-equivalence problem|Beta-equivalence problem",
+    4
+   ],
+   [
+    "Lambda calculus normal form problem|Normalization problem for lambda calculus",
+    5
+   ],
+   [
+    "Reachability problem for two-counter machines|Two-counter machine reachability",
+    5
+   ],
+   [
+    "Reachability problem for hybrid automata|Hybrid automata reachability",
+    4
+   ],
+   [
+    "Busy Beaver function|Busy beaver problem|Rado's busy beaver",
+    3
+   ],
+   [
+    "Kolmogorov complexity|Kolmogorov complexity function|Algorithmic complexity",
+    3
+   ],
+   [
+    "Chaitin's constant|Chaitin's Omega|Halting probability|Omega number",
+    4
+   ],
+   [
+    "Theory of arithmetic with multiplication|Peano arithmetic truth|Truth in arithmetic|Arithmetic truth",
+    4
+   ],
+   [
+    "Robinson arithmetic theory|Theory of Robinson arithmetic",
+    5
+   ],
+   [
+    "Peano arithmetic provability|Provability in Peano arithmetic",
+    4
+   ],
+   [
+    "Rice's theorem problem|Non-trivial semantic property problem|Rice problem",
+    4
+   ],
+   [
+    "Equivalence of Turing machines|Turing machine equivalence problem",
+    4
+   ],
+   [
+    "Language emptiness problem for unrestricted grammars",
+    5
+   ],
+   [
+    "Membership problem for unrestricted grammars",
+    5
+   ],
+   [
+    "Regularity of recursively enumerable languages",
+    5
+   ],
+   [
+    "Type inference for Java generics|Java generics type inference",
+    5
+   ],
+   [
+    "Subtyping in Java generics",
+    5
+   ],
+   [
+    "Reachability problem for Petri nets with inhibitor arcs",
+    5
+   ],
+   [
+    "Contextual equivalence in PCF|PCF contextual equivalence",
+    5
+   ],
+   [
+    "Type inhabitation in System F|Inhabitation problem for System F",
+    5
+   ],
+   [
+    "Inhabitation of intersection types|Intersection type inhabitation",
+    5
+   ],
+   [
+    "Entailment problem for separation logic|Separation logic entailment",
+    5
+   ],
+   [
+    "Halting problem for two-counter machines|Two-counter machine halting problem|Minsky machine halting problem",
+    4
+   ],
+   [
+    "Membership problem for Turing machines|Turing machine membership problem",
+    4
+   ],
+   [
+    "First-order theory of groups|Theory of groups",
+    5
+   ],
+   [
+    "Arithmetic truth problem|Truth set of arithmetic",
+    4
+   ],
+   [
+    "Mortality problem for matrices|Matrix mortality",
+    4
+   ],
+   [
+    "Recurrence problem for two-counter machines",
+    5
+   ],
+   [
+    "Halting problem for oracle machines|Oracle halting problem|Turing jump problem",
+    5
+   ],
+   [
+    "Halting problem for Post tag systems|Tag system halting problem",
+    5
+   ],
+   [
+    "Reachability in perfect channel systems|Perfect channel system reachability",
+    5
+   ],
+   [
+    "Truth in second-order arithmetic|Second-order arithmetic truth",
+    5
+   ],
+   [
+    "First-order theory of ZFC|Validity in set theory|ZFC validity",
+    5
+   ],
+   [
+    "First-order theory of the rationals|Theory of the rationals",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a famous computer scientist",
+  "a": [
+   [
+    "Alan Turing|Turing",
+    1
+   ],
+   [
+    "Donald Knuth|Knuth",
+    1
+   ],
+   [
+    "Edsger Dijkstra|Dijkstra|Dijkstra's",
+    1
+   ],
+   [
+    "Grace Hopper|Hopper",
+    1
+   ],
+   [
+    "John von Neumann|von Neumann|Neumann",
+    1
+   ],
+   [
+    "Ada Lovelace|Lovelace",
+    1
+   ],
+   [
+    "Charles Babbage|Babbage",
+    1
+   ],
+   [
+    "Claude Shannon|Shannon",
+    1
+   ],
+   [
+    "Tony Hoare|C. A. R. Hoare|Hoare",
+    2
+   ],
+   [
+    "Niklaus Wirth|Wirth",
+    2
+   ],
+   [
+    "Alonzo Church|Church",
+    2
+   ],
+   [
+    "Kurt Gödel|Gödel|Godel",
+    1
+   ],
+   [
+    "John Backus|Backus",
+    2
+   ],
+   [
+    "John McCarthy|McCarthy",
+    2
+   ],
+   [
+    "Marvin Minsky|Minsky",
+    2
+   ],
+   [
+    "Richard Hamming|Hamming",
+    2
+   ],
+   [
+    "Robert Floyd|Floyd",
+    2
+   ],
+   [
+    "Leslie Lamport|Lamport",
+    2
+   ],
+   [
+    "Barbara Liskov|Liskov",
+    2
+   ],
+   [
+    "Robin Milner|Milner",
+    3
+   ],
+   [
+    "Peter Naur|Naur",
+    3
+   ],
+   [
+    "Dennis Ritchie|Ritchie",
+    1
+   ],
+   [
+    "Ken Thompson|Thompson",
+    1
+   ],
+   [
+    "Brian Kernighan|Kernighan",
+    2
+   ],
+   [
+    "Bjarne Stroustrup|Stroustrup",
+    2
+   ],
+   [
+    "James Gosling|Gosling",
+    3
+   ],
+   [
+    "Guido van Rossum|van Rossum|Rossum",
+    2
+   ],
+   [
+    "Linus Torvalds|Torvalds",
+    2
+   ],
+   [
+    "Tim Berners-Lee|Berners-Lee|Berners Lee|Tim Berners Lee",
+    1
+   ],
+   [
+    "Vint Cerf|Cerf",
+    2
+   ],
+   [
+    "Bob Kahn|Robert Kahn|Kahn",
+    3
+   ],
+   [
+    "John Hennessy|Hennessy",
+    2
+   ],
+   [
+    "David Patterson|Patterson",
+    3
+   ],
+   [
+    "Stephen Cook|Cook",
+    2
+   ],
+   [
+    "Richard Karp|Karp",
+    2
+   ],
+   [
+    "Leonid Levin|Levin",
+    3
+   ],
+   [
+    "Jack Edmonds|Edmonds",
+    3
+   ],
+   [
+    "Robert Tarjan|Tarjan",
+    2
+   ],
+   [
+    "John Hopcroft|Hopcroft",
+    2
+   ],
+   [
+    "Jeffrey Ullman|Ullman",
+    2
+   ],
+   [
+    "Alfred Aho|Aho",
+    2
+   ],
+   [
+    "Robert Sedgewick|Sedgewick",
+    3
+   ],
+   [
+    "Ron Rivest|Rivest",
+    2
+   ],
+   [
+    "Adi Shamir|Shamir",
+    2
+   ],
+   [
+    "Leonard Adleman|Adleman",
+    2
+   ],
+   [
+    "Whitfield Diffie|Diffie",
+    2
+   ],
+   [
+    "Martin Hellman|Hellman",
+    2
+   ],
+   [
+    "Ralph Merkle|Merkle",
+    3
+   ],
+   [
+    "Shafi Goldwasser|Goldwasser",
+    3
+   ],
+   [
+    "Silvio Micali|Micali",
+    3
+   ],
+   [
+    "Manuel Blum|Blum",
+    3
+   ],
+   [
+    "Michael Rabin|Rabin",
+    3
+   ],
+   [
+    "Dana Scott|Scott",
+    3
+   ],
+   [
+    "Amir Pnueli|Pnueli",
+    3
+   ],
+   [
+    "Edmund Clarke|Clarke",
+    3
+   ],
+   [
+    "E. Allen Emerson|Allen Emerson|Emerson",
+    4
+   ],
+   [
+    "Joseph Sifakis|Sifakis",
+    4
+   ],
+   [
+    "Leslie Valiant|Valiant",
+    3
+   ],
+   [
+    "Judea Pearl|Pearl",
+    3
+   ],
+   [
+    "Yoshua Bengio|Bengio",
+    2
+   ],
+   [
+    "Geoffrey Hinton|Hinton",
+    1
+   ],
+   [
+    "Yann LeCun|LeCun|Le Cun",
+    2
+   ],
+   [
+    "Andrew Ng|Ng",
+    2
+   ],
+   [
+    "Fei-Fei Li|Fei-Fei|Li Fei-Fei",
+    3
+   ],
+   [
+    "Sepp Hochreiter|Hochreiter",
+    3
+   ],
+   [
+    "Jürgen Schmidhuber|Schmidhuber",
+    3
+   ],
+   [
+    "Frances Allen|Fran Allen|Allen",
+    4
+   ],
+   [
+    "Barbara Ryder|Ryder",
+    5
+   ],
+   [
+    "Ole-Johan Dahl|Dahl",
+    3
+   ],
+   [
+    "Kristen Nygaard|Nygaard",
+    4
+   ],
+   [
+    "Alan Kay|Kay",
+    2
+   ],
+   [
+    "Douglas Engelbart|Engelbart",
+    2
+   ],
+   [
+    "Ivan Sutherland|Sutherland",
+    3
+   ],
+   [
+    "Seymour Papert|Papert",
+    3
+   ],
+   [
+    "Herbert Simon|Simon",
+    2
+   ],
+   [
+    "Allen Newell|Newell",
+    3
+   ],
+   [
+    "Edward Feigenbaum|Feigenbaum",
+    3
+   ],
+   [
+    "Raj Reddy|Reddy",
+    3
+   ],
+   [
+    "Lotfi Zadeh|Zadeh",
+    3
+   ],
+   [
+    "Richard Stallman|Stallman",
+    2
+   ],
+   [
+    "Kenneth Iverson|Ken Iverson|Iverson",
+    4
+   ],
+   [
+    "Adele Goldberg|Goldberg",
+    4
+   ],
+   [
+    "Alan Perlis|Perlis",
+    3
+   ],
+   [
+    "Robert Metcalfe|Metcalfe",
+    3
+   ],
+   [
+    "David Cheriton|Cheriton",
+    5
+   ],
+   [
+    "Butler Lampson|Lampson",
+    3
+   ],
+   [
+    "Chuck Thacker|Thacker",
+    4
+   ],
+   [
+    "John Cocke|Cocke",
+    4
+   ],
+   [
+    "Michael Stonebraker|Stonebraker",
+    3
+   ],
+   [
+    "Jim Gray|Gray",
+    3
+   ],
+   [
+    "Edgar Codd|E. F. Codd|Codd",
+    3
+   ],
+   [
+    "Peter Chen|Chen",
+    4
+   ],
+   [
+    "Christos Papadimitriou|Papadimitriou",
+    3
+   ],
+   [
+    "Michael Sipser|Sipser",
+    3
+   ],
+   [
+    "Umesh Vazirani|Vazirani",
+    3
+   ],
+   [
+    "Avi Wigderson|Wigderson",
+    3
+   ],
+   [
+    "Oded Goldreich|Goldreich",
+    4
+   ],
+   [
+    "Madhu Sudan|Sudan",
+    3
+   ],
+   [
+    "Salil Vadhan|Vadhan",
+    5
+   ],
+   [
+    "Irit Dinur|Dinur",
+    4
+   ],
+   [
+    "Scott Aaronson|Aaronson",
+    3
+   ],
+   [
+    "Noga Alon|Alon",
+    4
+   ],
+   [
+    "Michael Ben-Or|Ben-Or",
+    4
+   ],
+   [
+    "Richard Lipton|Lipton",
+    3
+   ],
+   [
+    "Kenneth Regan|Ken Regan|Regan",
+    5
+   ],
+   [
+    "Lance Fortnow|Fortnow",
+    4
+   ],
+   [
+    "Shimon Even|Even",
+    4
+   ],
+   [
+    "Mihalis Yannakakis|Yannakakis",
+    4
+   ],
+   [
+    "Gary Miller|Miller",
+    4
+   ],
+   [
+    "Vaughan Pratt|Pratt",
+    4
+   ],
+   [
+    "Zohar Manna|Manna",
+    4
+   ],
+   [
+    "Patrick Cousot|Cousot",
+    4
+   ],
+   [
+    "Radhia Cousot|Cousot",
+    5
+   ],
+   [
+    "Tom Mitchell|Mitchell",
+    4
+   ],
+   [
+    "Christopher Strachey|Strachey",
+    4
+   ],
+   [
+    "Peter Landin|Landin",
+    5
+   ],
+   [
+    "Henk Barendregt|Barendregt",
+    5
+   ],
+   [
+    "Per Martin-Löf|Martin-Löf|Martin-Lof",
+    4
+   ],
+   [
+    "Thierry Coquand|Coquand",
+    5
+   ],
+   [
+    "Gérard Huet|Huet",
+    5
+   ],
+   [
+    "Jean-Yves Girard|Girard",
+    5
+   ],
+   [
+    "John Reynolds|Reynolds",
+    4
+   ],
+   [
+    "Gordon Plotkin|Plotkin",
+    4
+   ],
+   [
+    "Simon Peyton Jones|Peyton Jones",
+    3
+   ],
+   [
+    "Philip Wadler|Wadler",
+    3
+   ],
+   [
+    "Luca Cardelli|Cardelli",
+    4
+   ],
+   [
+    "Benjamin Pierce|Pierce",
+    4
+   ],
+   [
+    "Haskell Curry|Curry",
+    3
+   ],
+   [
+    "William Howard|Howard",
+    4
+   ],
+   [
+    "Stephen Kleene|Kleene",
+    3
+   ],
+   [
+    "Emil Post|Post",
+    3
+   ],
+   [
+    "Moses Schönfinkel|Schönfinkel|Schonfinkel",
+    5
+   ],
+   [
+    "Nachum Dershowitz|Dershowitz",
+    5
+   ],
+   [
+    "Frank Rosenblatt|Rosenblatt",
+    4
+   ],
+   [
+    "Warren McCulloch|McCulloch",
+    4
+   ],
+   [
+    "Walter Pitts|Pitts",
+    4
+   ],
+   [
+    "Norbert Wiener|Wiener",
+    3
+   ],
+   [
+    "Andrey Kolmogorov|Kolmogorov",
+    3
+   ],
+   [
+    "Gregory Chaitin|Chaitin",
+    4
+   ],
+   [
+    "Ray Solomonoff|Solomonoff",
+    4
+   ],
+   [
+    "Andrei Markov|Markov",
+    3
+   ],
+   [
+    "Alan Cobham|Cobham",
+    5
+   ],
+   [
+    "Donald Michie|Michie",
+    4
+   ],
+   [
+    "Douglas Hofstadter|Hofstadter",
+    3
+   ],
+   [
+    "John Holland|Holland",
+    3
+   ],
+   [
+    "Larry Page|Page",
+    2
+   ],
+   [
+    "Sergey Brin|Brin",
+    2
+   ],
+   [
+    "Jeff Dean|Dean",
+    3
+   ],
+   [
+    "Sanjay Ghemawat|Ghemawat",
+    4
+   ],
+   [
+    "Bill Joy|Joy",
+    3
+   ],
+   [
+    "Frederick Brooks|Fred Brooks|Brooks",
+    3
+   ],
+   [
+    "Gene Amdahl|Amdahl",
+    3
+   ],
+   [
+    "Seymour Cray|Cray",
+    3
+   ],
+   [
+    "Gordon Bell|Bell",
+    4
+   ],
+   [
+    "Maurice Wilkes|Wilkes",
+    4
+   ],
+   [
+    "Tom Kilburn|Kilburn",
+    5
+   ],
+   [
+    "Konrad Zuse|Zuse",
+    4
+   ],
+   [
+    "Friedrich L. Bauer|Friedrich Bauer|Bauer",
+    5
+   ],
+   [
+    "Heinz Rutishauser|Rutishauser",
+    5
+   ],
+   [
+    "Adriaan van Wijngaarden|van Wijngaarden",
+    5
+   ],
+   [
+    "John Kemeny|Kemeny",
+    4
+   ],
+   [
+    "Thomas Kurtz|Kurtz",
+    4
+   ],
+   [
+    "Jean Sammet|Sammet",
+    5
+   ],
+   [
+    "Margaret Hamilton|Hamilton",
+    3
+   ],
+   [
+    "Radia Perlman|Perlman",
+    3
+   ],
+   [
+    "Jon Postel|Postel",
+    4
+   ],
+   [
+    "Andrew Tanenbaum|Tanenbaum",
+    3
+   ],
+   [
+    "Eric Brewer|Brewer",
+    3
+   ],
+   [
+    "Jeannette Wing|Wing",
+    3
+   ],
+   [
+    "Fred Schneider|Schneider",
+    4
+   ],
+   [
+    "Nancy Lynch|Lynch",
+    3
+   ],
+   [
+    "Michael Fischer|Fischer",
+    4
+   ],
+   [
+    "Jay Forrester|Forrester",
+    4
+   ],
+   [
+    "Peter Denning|Denning",
+    4
+   ],
+   [
+    "Jack Dennis|Dennis",
+    5
+   ],
+   [
+    "Fernando Corbató|Corbato|Corbató",
+    4
+   ],
+   [
+    "Dave Cutler|David Cutler|Cutler",
+    4
+   ],
+   [
+    "Mark Weiser|Weiser",
+    4
+   ],
+   [
+    "Vannevar Bush|Bush",
+    3
+   ],
+   [
+    "J. C. R. Licklider|Licklider",
+    4
+   ],
+   [
+    "Ted Nelson|Nelson",
+    4
+   ],
+   [
+    "Bruce Schneier|Schneier",
+    3
+   ],
+   [
+    "Taher Elgamal|Elgamal",
+    4
+   ],
+   [
+    "Victor Miller|Miller",
+    5
+   ],
+   [
+    "Neal Koblitz|Koblitz",
+    4
+   ],
+   [
+    "Andrew Yao|Yao",
+    3
+   ],
+   [
+    "Mark Jerrum|Jerrum",
+    5
+   ],
+   [
+    "Michael Garey|Garey",
+    4
+   ],
+   [
+    "David Johnson|Johnson",
+    4
+   ],
+   [
+    "Albert Meyer|Meyer",
+    5
+   ],
+   [
+    "Larry Stockmeyer|Stockmeyer",
+    5
+   ],
+   [
+    "Zvi Galil|Galil",
+    4
+   ],
+   [
+    "Ravi Kannan|Kannan",
+    5
+   ],
+   [
+    "Michael Kearns|Kearns",
+    4
+   ],
+   [
+    "Ronitt Rubinfeld|Rubinfeld",
+    4
+   ],
+   [
+    "Michael Luby|Luby",
+    5
+   ],
+   [
+    "Russell Impagliazzo|Impagliazzo",
+    4
+   ],
+   [
+    "Ran Raz|Raz",
+    5
+   ],
+   [
+    "Lenore Blum|Blum",
+    4
+   ],
+   [
+    "Dan Boneh|Boneh",
+    3
+   ],
+   [
+    "Moni Naor|Naor",
+    4
+   ],
+   [
+    "Hugo Krawczyk|Krawczyk",
+    5
+   ],
+   [
+    "Ronald Graham|Graham",
+    3
+   ],
+   [
+    "Paul Erdős|Erdős|Erdos",
+    2
+   ],
+   [
+    "Edward Fredkin|Fredkin",
+    5
+   ],
+   [
+    "Tommaso Toffoli|Toffoli",
+    4
+   ],
+   [
+    "Richard Feynman|Feynman",
+    2
+   ],
+   [
+    "Peter Shor|Shor",
+    2
+   ],
+   [
+    "Lov Grover|Grover",
+    3
+   ],
+   [
+    "David Deutsch|Deutsch",
+    3
+   ],
+   [
+    "Charles Bennett|Bennett",
+    4
+   ],
+   [
+    "Gilles Brassard|Brassard",
+    4
+   ],
+   [
+    "Donald Norman|Norman",
+    3
+   ],
+   [
+    "Ben Shneiderman|Shneiderman",
+    4
+   ],
+   [
+    "Jakob Nielsen|Nielsen",
+    4
+   ],
+   [
+    "Alan Cooper|Cooper",
+    4
+   ],
+   [
+    "Terry Winograd|Winograd",
+    4
+   ],
+   [
+    "Rodney Brooks|Brooks",
+    3
+   ],
+   [
+    "Hans Moravec|Moravec",
+    4
+   ],
+   [
+    "Joseph Weizenbaum|Weizenbaum",
+    3
+   ],
+   [
+    "Kenneth Colby|Colby",
+    5
+   ],
+   [
+    "Patrick Winston|Winston",
+    4
+   ],
+   [
+    "Gerald Sussman|Sussman",
+    4
+   ],
+   [
+    "Guy Steele|Steele",
+    4
+   ],
+   [
+    "Richard Greenblatt|Greenblatt",
+    5
+   ],
+   [
+    "Bill Gosper|Gosper",
+    5
+   ],
+   [
+    "Stephen Wolfram|Wolfram",
+    3
+   ],
+   [
+    "John Conway|Conway",
+    3
+   ],
+   [
+    "Robert Kowalski|Kowalski",
+    4
+   ],
+   [
+    "Alain Colmerauer|Colmerauer",
+    5
+   ],
+   [
+    "Erich Gamma|Gamma",
+    4
+   ],
+   [
+    "Ralph Johnson|Johnson",
+    4
+   ],
+   [
+    "John Vlissides|Vlissides",
+    5
+   ],
+   [
+    "Grady Booch|Booch",
+    4
+   ],
+   [
+    "Ivar Jacobson|Jacobson",
+    4
+   ],
+   [
+    "James Rumbaugh|Rumbaugh",
+    5
+   ],
+   [
+    "Kent Beck|Beck",
+    3
+   ],
+   [
+    "Ward Cunningham|Cunningham",
+    4
+   ],
+   [
+    "Martin Fowler|Fowler",
+    3
+   ],
+   [
+    "Robert C. Martin|Uncle Bob|Martin",
+    3
+   ],
+   [
+    "Edward Yourdon|Yourdon",
+    5
+   ],
+   [
+    "Tom DeMarco|DeMarco",
+    5
+   ],
+   [
+    "Pat Selinger|Selinger",
+    5
+   ],
+   [
+    "Donald Chamberlin|Chamberlin",
+    4
+   ],
+   [
+    "Jon Bentley|Bentley",
+    4
+   ],
+   [
+    "Bertrand Meyer|Meyer",
+    4
+   ],
+   [
+    "Gary Kildall|Kildall",
+    4
+   ],
+   [
+    "Douglas McIlroy|McIlroy",
+    5
+   ],
+   [
+    "Rob Pike|Pike",
+    3
+   ],
+   [
+    "Doug Cutting|Cutting",
+    4
+   ],
+   [
+    "Brendan Eich|Eich",
+    3
+   ],
+   [
+    "Anders Hejlsberg|Hejlsberg",
+    3
+   ],
+   [
+    "Yukihiro Matsumoto|Matsumoto",
+    4
+   ],
+   [
+    "Larry Wall|Wall",
+    3
+   ],
+   [
+    "Rasmus Lerdorf|Lerdorf",
+    4
+   ],
+   [
+    "Yuri Gurevich|Gurevich",
+    5
+   ],
+   [
+    "Hal Abelson|Abelson",
+    4
+   ],
+   [
+    "Arthur Samuel|Samuel",
+    4
+   ],
+   [
+    "Oliver Selfridge|Selfridge",
+    5
+   ],
+   [
+    "Jim Wilkinson|Wilkinson",
+    5
+   ],
+   [
+    "Michael Dertouzos|Dertouzos",
+    5
+   ],
+   [
+    "Jay Misra|Misra",
+    5
+   ],
+   [
+    "K. Mani Chandy|Chandy",
+    5
+   ],
+   [
+    "Dines Bjørner|Bjorner|Bjørner",
+    5
+   ],
+   [
+    "Dana Angluin|Angluin",
+    4
+   ],
+   [
+    "Leonard Kleinrock|Kleinrock",
+    3
+   ],
+   [
+    "Paul Baran|Baran",
+    4
+   ],
+   [
+    "Donald Davies|Davies",
+    5
+   ],
+   [
+    "Lawrence Roberts|Larry Roberts|Roberts",
+    4
+   ],
+   [
+    "Jean Ichbiah|Ichbiah",
+    5
+   ],
+   [
+    "Cynthia Dwork|Dwork",
+    3
+   ],
+   [
+    "Andrew Odlyzko|Odlyzko",
+    5
+   ],
+   [
+    "Eugene Myers|Myers",
+    4
+   ],
+   [
+    "Udi Manber|Manber",
+    5
+   ],
+   [
+    "Gene Golub|Golub",
+    4
+   ],
+   [
+    "Gerald Estrin|Estrin",
+    5
+   ],
+   [
+    "Jim Blinn|Blinn",
+    4
+   ],
+   [
+    "Ed Catmull|Catmull",
+    3
+   ],
+   [
+    "Henri Gouraud|Gouraud",
+    5
+   ],
+   [
+    "Bui Tuong Phong|Phong",
+    5
+   ]
+  ]
+ }
+]

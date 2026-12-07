@@ -1,0 +1,5926 @@
+[
+ {
+  "q": "Name a programming language",
+  "a": [
+   [
+    "Python|Py|CPython",
+    1
+   ],
+   [
+    "Java|OpenJDK",
+    1
+   ],
+   [
+    "JavaScript|JS|ECMAScript|ECMA-262",
+    1
+   ],
+   [
+    "C",
+    1
+   ],
+   [
+    "C++|CPP",
+    1
+   ],
+   [
+    "C#|CSharp|C Sharp",
+    1
+   ],
+   [
+    "Go|Golang",
+    1
+   ],
+   [
+    "Rust",
+    1
+   ],
+   [
+    "Ruby|CRuby|MRI",
+    1
+   ],
+   [
+    "PHP|PHP Hypertext Preprocessor",
+    1
+   ],
+   [
+    "Swift",
+    1
+   ],
+   [
+    "Kotlin",
+    1
+   ],
+   [
+    "TypeScript|TS",
+    1
+   ],
+   [
+    "Perl|Perl 5|Raku|Perl 6",
+    1
+   ],
+   [
+    "R|GNU R|S-language",
+    2
+   ],
+   [
+    "Scala",
+    2
+   ],
+   [
+    "Haskell|GHC Haskell",
+    2
+   ],
+   [
+    "Lua",
+    2
+   ],
+   [
+    "Dart",
+    2
+   ],
+   [
+    "MATLAB|Matlab",
+    2
+   ],
+   [
+    "Julia",
+    2
+   ],
+   [
+    "Fortran|FORTRAN|Fortran 90|Fortran 77",
+    2
+   ],
+   [
+    "COBOL|Cobol",
+    2
+   ],
+   [
+    "Ada|Ada 95|Ada 2012|SPARK",
+    3
+   ],
+   [
+    "Pascal|Turbo Pascal|Free Pascal",
+    2
+   ],
+   [
+    "Delphi|Object Pascal",
+    3
+   ],
+   [
+    "Visual Basic|VB|VB.NET|Visual Basic .NET|VBA|Visual Basic for Applications",
+    2
+   ],
+   [
+    "Assembly|Assembler|Assembly language|asm",
+    2
+   ],
+   [
+    "Bash|Bourne-again shell|GNU Bash",
+    2
+   ],
+   [
+    "PowerShell|Windows PowerShell|pwsh",
+    2
+   ],
+   [
+    "SQL|Structured Query Language|T-SQL|PL/SQL|PL/pgSQL",
+    2
+   ],
+   [
+    "Elixir",
+    2
+   ],
+   [
+    "Erlang",
+    2
+   ],
+   [
+    "Clojure|Clojurescript|Clojure CLR",
+    2
+   ],
+   [
+    "Lisp|LISP|Common Lisp|CL",
+    2
+   ],
+   [
+    "Scheme|R7RS|Guile|MIT Scheme",
+    3
+   ],
+   [
+    "Racket|PLT Scheme|DrRacket",
+    3
+   ],
+   [
+    "F#|FSharp|F Sharp",
+    3
+   ],
+   [
+    "OCaml|Objective Caml",
+    3
+   ],
+   [
+    "Standard ML|SML|Standard ML of New Jersey|SML/NJ|Poly/ML|MLton",
+    3
+   ],
+   [
+    "Prolog|SWI-Prolog|GNU Prolog",
+    3
+   ],
+   [
+    "Smalltalk|Squeak|Pharo|GNU Smalltalk|Smalltalk-80",
+    3
+   ],
+   [
+    "Objective-C|ObjC|Obj-C",
+    2
+   ],
+   [
+    "Groovy",
+    2
+   ],
+   [
+    "Zig",
+    3
+   ],
+   [
+    "Nim|Nimrod",
+    3
+   ],
+   [
+    "Crystal",
+    3
+   ],
+   [
+    "D|D language|Dlang",
+    3
+   ],
+   [
+    "V|Vlang|V language",
+    4
+   ],
+   [
+    "Vala",
+    4
+   ],
+   [
+    "Solidity|Sol",
+    3
+   ],
+   [
+    "Lean|Lean 4|Lean 3",
+    4
+   ],
+   [
+    "Coq|Rocq|The Coq Proof Assistant",
+    4
+   ],
+   [
+    "Agda",
+    4
+   ],
+   [
+    "Idris|Idris 2",
+    4
+   ],
+   [
+    "Isabelle|Isabelle/HOL|Isabelle/ML",
+    4
+   ],
+   [
+    "HOL|HOL4|HOL Light|HOL88",
+    4
+   ],
+   [
+    "ACL2",
+    5
+   ],
+   [
+    "Twelf",
+    5
+   ],
+   [
+    "Mizar",
+    5
+   ],
+   [
+    "Metamath",
+    5
+   ],
+   [
+    "PVS|Prototype Verification System",
+    5
+   ],
+   [
+    "Dafny",
+    4
+   ],
+   [
+    "Why3|WhyML",
+    5
+   ],
+   [
+    "F*|FStar|F-star",
+    5
+   ],
+   [
+    "Liquid Haskell",
+    5
+   ],
+   [
+    "Alloy|Alloy Analyzer",
+    4
+   ],
+   [
+    "TLA+|TLA Plus",
+    4
+   ],
+   [
+    "Event-B|Rodin",
+    5
+   ],
+   [
+    "Z notation|Z|Z specification language",
+    4
+   ],
+   [
+    "VDM|VDM-SL|VDM++",
+    5
+   ],
+   [
+    "Maude",
+    5
+   ],
+   [
+    "Beluga",
+    5
+   ],
+   [
+    "Epigram",
+    5
+   ],
+   [
+    "Cayenne",
+    5
+   ],
+   [
+    "Ur|Ur/Web",
+    5
+   ],
+   [
+    "Hope|HOPE",
+    5
+   ],
+   [
+    "Miranda",
+    4
+   ],
+   [
+    "Clean|Clean language",
+    5
+   ],
+   [
+    "Hugs|Haskell 98 Hugs",
+    5
+   ],
+   [
+    "Eiffel|Eiffel language",
+    3
+   ],
+   [
+    "Oberon|Oberon-2|Oberon-07|Active Oberon",
+    4
+   ],
+   [
+    "Modula|Modula-2|Modula-3|Modula 2",
+    3
+   ],
+   [
+    "Component Pascal|BlackBox",
+    5
+   ],
+   [
+    "Logo|UCBLogo|Berkeley Logo",
+    3
+   ],
+   [
+    "BASIC|Basic|GW-BASIC|QBasic|Microsoft BASIC|Applesoft BASIC|BASIC-80|MS BASIC|Visual Basic 6",
+    2
+   ],
+   [
+    "Dartmouth BASIC|Dartmouth Basic",
+    4
+   ],
+   [
+    "Fortran IV|FORTRAN IV",
+    4
+   ],
+   [
+    "ALGOL|Algol|ALGOL 60|ALGOL 68|ALGOL-W|ALGOL W",
+    3
+   ],
+   [
+    "PL/I|PL1|PL-I",
+    3
+   ],
+   [
+    "APL|A Programming Language|Dyalog APL|GNU APL",
+    3
+   ],
+   [
+    "J|J language|J programming language",
+    4
+   ],
+   [
+    "K|K programming language|Kdb K",
+    4
+   ],
+   [
+    "q|Q language|kdb+ q|kdb+|kdb q",
+    4
+   ],
+   [
+    "Snobol|SNOBOL|SNOBOL4",
+    4
+   ],
+   [
+    "Icon|Icon language",
+    4
+   ],
+   [
+    "Rexx|REXX|Regina REXX|Object REXX",
+    4
+   ],
+   [
+    "Tcl|TCL|Tool Command Language",
+    3
+   ],
+   [
+    "Awk|AWK|gawk|mawk|nawk",
+    3
+   ],
+   [
+    "sed|Stream editor",
+    4
+   ],
+   [
+    "Lex|lex|Flex",
+    4
+   ],
+   [
+    "Yacc|yacc|Bison",
+    4
+   ],
+   [
+    "Forth|FORTH|Gforth|Forth-79",
+    3
+   ],
+   [
+    "PostScript|Postscript|PS",
+    3
+   ],
+   [
+    "TeX|Tex|LaTeX|ConTeXt|plainTeX",
+    2
+   ],
+   [
+    "Troff|roff|groff|nroff",
+    4
+   ],
+   [
+    "Emacs Lisp|elisp",
+    3
+   ],
+   [
+    "Vimscript|VimL|Vim script",
+    3
+   ],
+   [
+    "ActionScript|AS3|ActionScript 3",
+    3
+   ],
+   [
+    "Lingo|Lingo language|Macromedia Lingo",
+    4
+   ],
+   [
+    "HyperTalk|Hypertalk",
+    4
+   ],
+   [
+    "AppleScript|Applescript",
+    3
+   ],
+   [
+    "JScript|Jscript",
+    4
+   ],
+   [
+    "VBScript|VBS",
+    3
+   ],
+   [
+    "Hack|HHVM Hack",
+    3
+   ],
+   [
+    "Haxe|HaXe",
+    3
+   ],
+   [
+    "Ceylon",
+    4
+   ],
+   [
+    "Fantom|Fan",
+    5
+   ],
+   [
+    "Gosu|Gosu language",
+    5
+   ],
+   [
+    "Xtend|Xtext Xtend",
+    4
+   ],
+   [
+    "Boo|Boo language",
+    4
+   ],
+   [
+    "Nemerle",
+    5
+   ],
+   [
+    "Oxygene|Oxygene language",
+    5
+   ],
+   [
+    "Ioke",
+    5
+   ],
+   [
+    "Io|IoLanguage",
+    4
+   ],
+   [
+    "Lisp Flavored Erlang|LFE",
+    4
+   ],
+   [
+    "Joy|Joy language",
+    5
+   ],
+   [
+    "Factor|Factor language",
+    4
+   ],
+   [
+    "Red|Red language|Red/System",
+    4
+   ],
+   [
+    "Rebol|REBOL",
+    4
+   ],
+   [
+    "Logtalk",
+    5
+   ],
+   [
+    "Mercury|Mercury language",
+    4
+   ],
+   [
+    "Oz|Mozart Oz|Oz language|Mozart Programming System",
+    4
+   ],
+   [
+    "Curry|Curry language|Sprite",
+    5
+   ],
+   [
+    "Clean language",
+    5
+   ],
+   [
+    "Ferite",
+    5
+   ],
+   [
+    "Euphoria|Euphoria language",
+    4
+   ],
+   [
+    "Gambas",
+    4
+   ],
+   [
+    "Liberty BASIC|LiberBasic|Liberty Basic",
+    5
+   ],
+   [
+    "PureBasic|PureBasic language",
+    4
+   ],
+   [
+    "Xbase|xBase|Clipper|dBase language",
+    4
+   ],
+   [
+    "FoxPro|Visual FoxPro|VFP",
+    4
+   ],
+   [
+    "Harbour|xHarbour",
+    5
+   ],
+   [
+    "ABAP|ABAP/4|Advanced Business Application Programming",
+    3
+   ],
+   [
+    "RPG|RPG III|RPG IV|RPG/400|RPGLE",
+    3
+   ],
+   [
+    "JOVIAL|Jovial",
+    5
+   ],
+   [
+    "CHILL|CCITT High Level Language",
+    5
+   ],
+   [
+    "Simula|Simula 67",
+    4
+   ],
+   [
+    "BCPL|Basic Combined Programming Language",
+    4
+   ],
+   [
+    "B|B language",
+    4
+   ],
+   [
+    "PL/M|PL/M-80",
+    5
+   ],
+   [
+    "Pascal-S",
+    5
+   ],
+   [
+    "Concurrent Pascal",
+    5
+   ],
+   [
+    "Euclid|Euclid language",
+    5
+   ],
+   [
+    "Mesa|Mesa language",
+    5
+   ],
+   [
+    "Cedar|Cedar language",
+    5
+   ],
+   [
+    "Pilot|PILOT|Pilot language",
+    5
+   ],
+   [
+    "Ratfor|RatFor",
+    5
+   ],
+   [
+    "EFL|Extended Fortran Language",
+    5
+   ],
+   [
+    "Modula-1|Modula 1",
+    5
+   ],
+   [
+    "Lucid|Lucid language",
+    5
+   ],
+   [
+    "Esterel|Esterel language",
+    5
+   ],
+   [
+    "Lustre|Lustre language",
+    5
+   ],
+   [
+    "SIGNAL|Signal language",
+    5
+   ],
+   [
+    "Occam|OCCAM",
+    4
+   ],
+   [
+    "Occam-pi|occam-pi",
+    5
+   ],
+   [
+    "Limbo|Limbo language",
+    5
+   ],
+   [
+    "Newsqueak|Newsqueak language",
+    5
+   ],
+   [
+    "Alef|Alef language",
+    5
+   ],
+   [
+    "Unicon|Unicon language",
+    5
+   ],
+   [
+    "Fennel|Fennel language",
+    4
+   ],
+   [
+    "Janet|Janet language",
+    4
+   ],
+   [
+    "Hy|Hylang|Hy language",
+    4
+   ],
+   [
+    "Arc|Arc language|Arc Lisp",
+    5
+   ],
+   [
+    "Newlisp|NewLISP",
+    5
+   ],
+   [
+    "PicoLisp",
+    5
+   ],
+   [
+    "Dylan|Dylan language|Gwydion Dylan|OpenDylan",
+    4
+   ],
+   [
+    "Self|Self language|Self programming language",
+    4
+   ],
+   [
+    "Newspeak|Newspeak language",
+    5
+   ],
+   [
+    "Strongtalk",
+    5
+   ],
+   [
+    "Cecil|Cecil language",
+    5
+   ],
+   [
+    "Hedy|Hedy language",
+    5
+   ],
+   [
+    "Scratch|Scratch language|Scratch 3",
+    1
+   ],
+   [
+    "Snap!|Snap|Snap! language|BYOB",
+    3
+   ],
+   [
+    "Alice|Alice programming environment",
+    3
+   ],
+   [
+    "Greenfoot|Greenfoot language",
+    4
+   ],
+   [
+    "BlueJ|BlueJ language",
+    4
+   ],
+   [
+    "Karel|Karel the Robot|Karel++",
+    3
+   ],
+   [
+    "Logo Turtle|Turtle Logo",
+    4
+   ],
+   [
+    "Squeak Etoys|Etoys",
+    5
+   ],
+   [
+    "Stagecast|Stagecast Creator",
+    5
+   ],
+   [
+    "App Inventor|MIT App Inventor|App Inventor language",
+    4
+   ],
+   [
+    "Blockly|Google Blockly",
+    4
+   ],
+   [
+    "Google Apps Script|Apps Script|GAS",
+    3
+   ],
+   [
+    "Lotus Script|LotusScript",
+    4
+   ],
+   [
+    "Hypercard|HyperCard|HyperTalk language",
+    4
+   ],
+   [
+    "Mathematica|Wolfram Language|WL|Wolfram",
+    3
+   ],
+   [
+    "Maple|Maple language|Maple (Waterloo)",
+    4
+   ],
+   [
+    "Maxima|Macsyma|Maxima CAS",
+    4
+   ],
+   [
+    "Mathcad|Mathcad language",
+    5
+   ],
+   [
+    "Octave|GNU Octave",
+    3
+   ],
+   [
+    "Scilab|Scilab language",
+    4
+   ],
+   [
+    "SAS|SAS language|SAS Base",
+    3
+   ],
+   [
+    "SPSS|SPSS syntax|IBM SPSS",
+    3
+   ],
+   [
+    "Stata|Stata language|Stata do-file",
+    3
+   ],
+   [
+    "Gauss|GAUSS|GAUSS language",
+    5
+   ],
+   [
+    "S-PLUS|S Plus|S+",
+    4
+   ],
+   [
+    "SciPy|Scipy language",
+    5
+   ],
+   [
+    "Dylan language",
+    5
+   ],
+   [
+    "Elm|Elm language",
+    3
+   ],
+   [
+    "PureScript|Purescript",
+    3
+   ],
+   [
+    "Opa|Opa language",
+    5
+   ],
+   [
+    "Eta|Eta language",
+    5
+   ],
+   [
+    "Frege|Frege language",
+    5
+   ],
+   [
+    "Idris language",
+    5
+   ],
+   [
+    "Carp|Carp language",
+    5
+   ],
+   [
+    "ATS|ATS/Postiats|ATS2|Applied Type System",
+    4
+   ],
+   [
+    "Pony|Pony language",
+    4
+   ],
+   [
+    "Rust-like Vale|Vale",
+    5
+   ],
+   [
+    "Austral|Austral language",
+    5
+   ],
+   [
+    "Odin|Odin language|Odin programming language",
+    4
+   ],
+   [
+    "Jai|Jai language",
+    4
+   ],
+   [
+    "Hare|Hare language|Hare programming language",
+    5
+   ],
+   [
+    "Carbon|Carbon language|Google Carbon",
+    4
+   ],
+   [
+    "Mojo|Mojo language|Modular Mojo",
+    4
+   ],
+   [
+    "Chapel|Chapel language|Cray Chapel",
+    4
+   ],
+   [
+    "X10|X10 language",
+    5
+   ],
+   [
+    "Fortress|Fortress language",
+    5
+   ],
+   [
+    "Titanium|Titanium language",
+    5
+   ],
+   [
+    "UPC|Unified Parallel C",
+    5
+   ],
+   [
+    "Co-array Fortran|Coarray Fortran|CAF",
+    5
+   ],
+   [
+    "Linda|Linda coordination language",
+    5
+   ],
+   [
+    "Sisal|Sisal language",
+    5
+   ],
+   [
+    "Id|Id language",
+    5
+   ],
+   [
+    "pH|Parallel Haskell",
+    5
+   ],
+   [
+    "Concurrent ML|CML",
+    5
+   ],
+   [
+    "Gleam|Gleam language",
+    3
+   ],
+   [
+    "Reason|ReasonML|Reason ML",
+    3
+   ],
+   [
+    "Dhall|Dhall language",
+    4
+   ],
+   [
+    "Nix|Nix language|Nix expression language",
+    3
+   ],
+   [
+    "Jsonnet|Jsonnet language",
+    4
+   ],
+   [
+    "CUE|CUE language",
+    4
+   ],
+   [
+    "HCL|HashiCorp Configuration Language",
+    3
+   ],
+   [
+    "YAML|YAML language",
+    3
+   ],
+   [
+    "Starlark|Starlark language",
+    3
+   ],
+   [
+    "Makefile|make|GNU Make|BSD make",
+    2
+   ],
+   [
+    "CMake|CMake language",
+    3
+   ],
+   [
+    "Dockerfile|Docker",
+    3
+   ],
+   [
+    "Ansible|Ansible YAML",
+    3
+   ],
+   [
+    "Terraform|Terraform HCL",
+    3
+   ],
+   [
+    "Puppet|Puppet DSL|Puppet language",
+    3
+   ],
+   [
+    "Chef|Chef DSL|Chef Ruby DSL",
+    4
+   ],
+   [
+    "SaltStack|Salt",
+    4
+   ],
+   [
+    "Jinja|Jinja2|Jinja template",
+    3
+   ],
+   [
+    "Liquid|Liquid template|Shopify Liquid",
+    4
+   ],
+   [
+    "Handlebars|Handlebars.js",
+    3
+   ],
+   [
+    "Mustache|Mustache template",
+    4
+   ],
+   [
+    "Velocity|Apache Velocity|Velocity Template Language",
+    4
+   ],
+   [
+    "Smarty|Smarty template",
+    4
+   ],
+   [
+    "XSLT|XSL|XSL Transformations",
+    3
+   ],
+   [
+    "XQuery|XQuery 3.1",
+    3
+   ],
+   [
+    "XPath|XPath 2.0|XPath 3.1",
+    3
+   ],
+   [
+    "XSL-FO|XSL Formatting Objects",
+    5
+   ],
+   [
+    "SPARQL|SPARQL 1.1",
+    3
+   ],
+   [
+    "Cypher|openCypher|Cypher query language",
+    3
+   ],
+   [
+    "Gremlin|Apache TinkerPop Gremlin",
+    4
+   ],
+   [
+    "GQL|Graph Query Language|ISO GQL",
+    4
+   ],
+   [
+    "Datalog|Datalog language",
+    4
+   ],
+   [
+    "Souffle|Soufflé|Souffle Datalog",
+    5
+   ],
+   [
+    "miniKanren|MiniKanren|core.logic",
+    5
+   ],
+   [
+    "Mercury Prolog",
+    5
+   ],
+   [
+    "Picat|Picat language",
+    5
+   ],
+   [
+    "Oz language",
+    5
+   ],
+   [
+    "Ciao Prolog|Ciao",
+    5
+   ],
+   [
+    "Visual Prolog|PDC Prolog|Turbo Prolog",
+    4
+   ],
+   [
+    "Erlog",
+    5
+   ],
+   [
+    "Bigloo|Bigloo Scheme",
+    5
+   ],
+   [
+    "Chicken Scheme|CHICKEN",
+    4
+   ],
+   [
+    "Gambit Scheme|Gambit|Gambit-C",
+    4
+   ],
+   [
+    "Chez Scheme|Chez",
+    4
+   ],
+   [
+    "Chibi-Scheme|Chibi Scheme",
+    5
+   ],
+   [
+    "Larceny|Larceny Scheme",
+    5
+   ],
+   [
+    "Kawa|Kawa Scheme",
+    5
+   ],
+   [
+    "Scheme48|Scheme 48",
+    5
+   ],
+   [
+    "T Scheme|T language|T",
+    5
+   ],
+   [
+    "Brainfuck|BF|Brainf*ck|Brainf**k",
+    3
+   ],
+   [
+    "Befunge|Befunge-93|Befunge-98",
+    4
+   ],
+   [
+    "Whitespace|Whitespace language",
+    4
+   ],
+   [
+    "INTERCAL|Intercal|C-INTERCAL",
+    4
+   ],
+   [
+    "Malbolge|Malbolge language",
+    4
+   ],
+   [
+    "Unlambda",
+    5
+   ],
+   [
+    "Chef esolang|Chef language (esolang)",
+    5
+   ],
+   [
+    "Shakespeare Programming Language|Shakespeare|SPL",
+    4
+   ],
+   [
+    "Piet|Piet language",
+    4
+   ],
+   [
+    "Ook!|Ook|Ook language",
+    4
+   ],
+   [
+    "Smallfuck",
+    5
+   ],
+   [
+    "Subleq|SUBLEQ",
+    5
+   ],
+   [
+    "Hexagony",
+    5
+   ],
+   [
+    "COW language|COW|LMAO",
+    5
+   ],
+   [
+    "LOLCODE|LOLCode",
+    4
+   ],
+   [
+    "Deadfish",
+    5
+   ],
+   [
+    "Rockstar|Rockstar language",
+    4
+   ],
+   [
+    "Grass|Grass language",
+    5
+   ],
+   [
+    "Underload",
+    5
+   ],
+   [
+    "Marbelous",
+    5
+   ],
+   [
+    "Wierd",
+    5
+   ],
+   [
+    "Textual",
+    5
+   ],
+   [
+    "Trefunge",
+    5
+   ],
+   [
+    "Flogscript",
+    5
+   ],
+   [
+    "Glass|Glass esolang",
+    5
+   ],
+   [
+    "Thue|Thue language",
+    5
+   ],
+   [
+    "Lambda calculus|Lambda Calculus|lambda calc",
+    3
+   ],
+   [
+    "SKI combinator calculus|SKI calculus|SKI",
+    4
+   ],
+   [
+    "Iota",
+    5
+   ],
+   [
+    "Jot",
+    5
+   ],
+   [
+    "Ternary|Ternary esolang",
+    5
+   ],
+   [
+    "Bloop",
+    5
+   ],
+   [
+    "Brainloller",
+    5
+   ],
+   [
+    "GolfScript|Golfscript",
+    4
+   ],
+   [
+    "05AB1E|05ab1e|Osabie",
+    4
+   ],
+   [
+    "Jelly|Jelly language",
+    4
+   ],
+   [
+    "Vyxal|Vyxal language",
+    4
+   ],
+   [
+    "BQN|BQN language",
+    4
+   ],
+   [
+    "Uiua|Uiua language",
+    4
+   ],
+   [
+    "Kona|Kona language",
+    5
+   ],
+   [
+    "Retina|Retina regex language",
+    5
+   ],
+   [
+    "GEMA|Gema",
+    5
+   ],
+   [
+    "Velato",
+    5
+   ],
+   [
+    "Algol 58|ALGOL 58|IAL",
+    5
+   ],
+   [
+    "Lisp 1.5|LISP 1.5",
+    4
+   ],
+   [
+    "MacLisp|Maclisp",
+    4
+   ],
+   [
+    "InterLISP|Interlisp",
+    4
+   ],
+   [
+    "Franz Lisp|FranzLisp",
+    5
+   ],
+   [
+    "ISLISP|ISLisp",
+    4
+   ],
+   [
+    "EuLisp|Eulisp",
+    5
+   ],
+   [
+    "NIL (New Implementation of Lisp)|NIL Lisp",
+    5
+   ],
+   [
+    "ZetaLisp|Zetalisp|Lisp Machine Lisp",
+    5
+   ],
+   [
+    "Shen|Shen language|Shen-lang",
+    4
+   ],
+   [
+    "Qi|Qi II|Qi language",
+    4
+   ],
+   [
+    "Kernel|Kernel language|John Shutt Kernel",
+    5
+   ],
+   [
+    "Pike|Pike language|Pike programming language",
+    4
+   ],
+   [
+    "Lasso|Lasso language",
+    5
+   ],
+   [
+    "Cobra|Cobra language",
+    5
+   ],
+   [
+    "Seed7|Seed7 language",
+    4
+   ],
+   [
+    "Sather|Sather language",
+    4
+   ],
+   [
+    "Lava|Lava language",
+    5
+   ],
+   [
+    "Ring|Ring language",
+    4
+   ],
+   [
+    "Wren|Wren language",
+    4
+   ],
+   [
+    "Squirrel|Squirrel language",
+    4
+   ],
+   [
+    "Monkey|Monkey language",
+    5
+   ],
+   [
+    "Lox|jlox|clox|Lox language",
+    4
+   ],
+   [
+    "Gravity|Gravity language",
+    5
+   ],
+   [
+    "Potion|Potion language",
+    5
+   ],
+   [
+    "Lily|Lily language",
+    5
+   ],
+   [
+    "Magpie|Magpie language",
+    5
+   ],
+   [
+    "Nit|Nit language",
+    5
+   ],
+   [
+    "Kitten|Kitten language",
+    5
+   ],
+   [
+    "Koka|Koka language",
+    4
+   ],
+   [
+    "Verse|Verse language|Epic Verse",
+    4
+   ],
+   [
+    "LiveScript|Livescript",
+    4
+   ],
+   [
+    "CoffeeScript|Coffee|CoffeeScript 2",
+    3
+   ],
+   [
+    "Roy|Roy language",
+    5
+   ],
+   [
+    "Pyret|Pyret language",
+    4
+   ],
+   [
+    "Typed Racket|TR",
+    4
+   ],
+   [
+    "Hopper|Hopper language",
+    5
+   ],
+   [
+    "Lush|Lush language",
+    5
+   ],
+   [
+    "Pure Data|PureData|Pd",
+    3
+   ],
+   [
+    "Csound|CSound|Music-N",
+    3
+   ],
+   [
+    "SuperCollider|SC|SCLang",
+    3
+   ],
+   [
+    "ChucK|Chuck|ChucK language",
+    4
+   ],
+   [
+    "Faust|FAUST|Faust DSP language",
+    4
+   ],
+   [
+    "Max/MSP|Max MSP|Max",
+    4
+   ],
+   [
+    "Nyquist|Nyquist language",
+    5
+   ],
+   [
+    "Extempore|xtlang",
+    5
+   ],
+   [
+    "Sonic Pi|SonicPi",
+    4
+   ],
+   [
+    "LilyPond|Lilypond|GNU LilyPond",
+    4
+   ],
+   [
+    "ABC notation|ABC music notation",
+    5
+   ],
+   [
+    "TidalCycles|Tidal Cycles|Tidal",
+    4
+   ],
+   [
+    "Haskore",
+    5
+   ],
+   [
+    "Verilog|Verilog HDL|IEEE 1364",
+    2
+   ],
+   [
+    "VHDL|VHSIC HDL|VHDL-2008",
+    2
+   ],
+   [
+    "SystemVerilog|SV|IEEE 1800",
+    3
+   ],
+   [
+    "Chisel|Chisel HDL",
+    4
+   ],
+   [
+    "Bluespec|BSV|Bluespec SystemVerilog",
+    4
+   ],
+   [
+    "SystemC|System C",
+    3
+   ],
+   [
+    "Handel-C|Handel C",
+    5
+   ],
+   [
+    "SPICE|SPICE netlist",
+    4
+   ],
+   [
+    "Verilog-A",
+    5
+   ],
+   [
+    "Clash|Clash HDL",
+    4
+   ],
+   [
+    "SpinalHDL|Spinal HDL",
+    5
+   ],
+   [
+    "MyHDL|myhdl",
+    5
+   ],
+   [
+    "PyMTL|PyMTL3",
+    5
+   ],
+   [
+    "Zsh|zsh|Z shell",
+    3
+   ],
+   [
+    "fish|Fish|fish shell",
+    3
+   ],
+   [
+    "tcsh|TENEX C shell|csh|C shell",
+    3
+   ],
+   [
+    "ksh|Korn shell|KornShell|ksh93",
+    3
+   ],
+   [
+    "Bourne shell|sh|POSIX shell",
+    2
+   ],
+   [
+    "Ash shell|ash",
+    5
+   ],
+   [
+    "Dash|dash shell",
+    5
+   ],
+   [
+    "Expect|Expect language|expect script",
+    4
+   ],
+   [
+    "rc shell|rc|Plan 9 rc",
+    5
+   ],
+   [
+    "es shell|es",
+    5
+   ],
+   [
+    "Nushell|nu|Nu shell",
+    4
+   ],
+   [
+    "Elvish|elvish shell",
+    5
+   ],
+   [
+    "Xonsh|xonsh",
+    4
+   ],
+   [
+    "Oils|OSH|Oil shell|YSH",
+    5
+   ],
+   [
+    "Batch|DOS Batch|Batch file|BAT|MS-DOS batch",
+    3
+   ],
+   [
+    "JCL|Job Control Language|IBM JCL",
+    4
+   ],
+   [
+    "CLIST|CLIST language",
+    5
+   ],
+   [
+    "ReScript|Rescript|BuckleScript",
+    3
+   ],
+   [
+    "Scala.js|ScalaJS",
+    4
+   ],
+   [
+    "Kotlin/JS|Kotlin JS",
+    3
+   ],
+   [
+    "Opal|Opal Ruby",
+    4
+   ],
+   [
+    "Brython|Brython Python",
+    4
+   ],
+   [
+    "Skulpt|Skulpt Python",
+    5
+   ],
+   [
+    "Transcrypt|Transcrypt Python",
+    5
+   ],
+   [
+    "WebAssembly|WASM|WAT|WebAssembly Text Format",
+    3
+   ],
+   [
+    "AssemblyScript|AS|AssemblyScript TypeScript",
+    4
+   ],
+   [
+    "Grain|Grain language",
+    5
+   ],
+   [
+    "Motoko|Motoko language",
+    4
+   ],
+   [
+    "Move|Move language|Move (Diem)|Move (Aptos)",
+    3
+   ],
+   [
+    "Cairo|Cairo language|Cairo-lang|StarkNet Cairo",
+    4
+   ],
+   [
+    "Sway|Sway language|Fuel Sway",
+    4
+   ],
+   [
+    "Vyper|Vyper language",
+    3
+   ],
+   [
+    "Yul|Yul language|Yul+",
+    4
+   ],
+   [
+    "Huff|Huff language",
+    5
+   ],
+   [
+    "Michelson|Michelson language|Tezos Michelson",
+    4
+   ],
+   [
+    "Plutus|Plutus Core|Plutus Haskell",
+    4
+   ],
+   [
+    "Marlowe|Marlowe language",
+    5
+   ],
+   [
+    "Scilla|Scilla language",
+    5
+   ],
+   [
+    "Clarity|Clarity language|Stacks Clarity",
+    4
+   ],
+   [
+    "LIGO|Ligo|CameLIGO|PascaLIGO",
+    5
+   ],
+   [
+    "SmartPy|Smartpy",
+    5
+   ],
+   [
+    "Pact|Pact language|Kadena Pact",
+    5
+   ],
+   [
+    "Rholang|RhoLang",
+    5
+   ],
+   [
+    "BLISS|Bliss|BLISS-11",
+    4
+   ],
+   [
+    "PL/360|PL360",
+    5
+   ],
+   [
+    "Cyclone|Cyclone language",
+    5
+   ],
+   [
+    "Hylo|Hylo language|Val",
+    5
+   ],
+   [
+    "Verona|Verona language",
+    5
+   ],
+   [
+    "Ante|Ante language",
+    5
+   ],
+   [
+    "Ballerina|Ballerina language",
+    3
+   ],
+   [
+    "Jakt|Jakt language",
+    5
+   ],
+   [
+    "C3|C3 language",
+    5
+   ],
+   [
+    "Objective-J|ObjJ",
+    5
+   ],
+   [
+    "ColdFusion|CFML|CFScript|ColdFusion Markup Language|Cold Fusion",
+    4
+   ],
+   [
+    "Classic ASP|ASP|Active Server Pages",
+    3
+   ],
+   [
+    "JSP|JavaServer Pages|Java Server Pages",
+    3
+   ],
+   [
+    "Razor|Razor syntax|ASP.NET Razor",
+    4
+   ],
+   [
+    "Apex|Salesforce Apex|Apex Code",
+    3
+   ],
+   [
+    "SOQL|Salesforce Object Query Language",
+    4
+   ],
+   [
+    "Pig Latin|Pig|Apache Pig",
+    3
+   ],
+   [
+    "HiveQL|Hive QL|HQL",
+    3
+   ],
+   [
+    "N1QL|N1QL language",
+    5
+   ],
+   [
+    "AQL|ArangoDB Query Language",
+    4
+   ],
+   [
+    "Turing|Turing language|Turing (Holt)",
+    4
+   ],
+   [
+    "Hermes|Hermes language|Hermes (IBM)",
+    5
+   ],
+   [
+    "BETA|Beta|BETA language",
+    5
+   ],
+   [
+    "ISWIM|Iswim",
+    5
+   ],
+   [
+    "ML|Meta Language|Standard ML family",
+    3
+   ],
+   [
+    "Caml|CAML|Categorical Abstract Machine Language",
+    4
+   ],
+   [
+    "Caml Light|Caml Special Light",
+    5
+   ],
+   [
+    "SASL|SASL language",
+    5
+   ],
+   [
+    "Gofer|Gofer language",
+    5
+   ],
+   [
+    "Orwell|Orwell language",
+    5
+   ],
+   [
+    "Sass|SCSS|Syntactically Awesome Style Sheets",
+    3
+   ],
+   [
+    "Less|LESS|Leaner CSS",
+    4
+   ],
+   [
+    "Stylus|Stylus CSS preprocessor",
+    4
+   ],
+   [
+    "CSS|Cascading Style Sheets|CSS3",
+    2
+   ],
+   [
+    "HTML|HyperText Markup Language|HTML5",
+    1
+   ],
+   [
+    "XML|eXtensible Markup Language|XML 1.0",
+    2
+   ],
+   [
+    "JSON|JavaScript Object Notation|JSON5",
+    2
+   ],
+   [
+    "Markdown|Markdown language|CommonMark|GitHub Flavored Markdown|GFM",
+    2
+   ],
+   [
+    "reStructuredText|RST|reST",
+    3
+   ],
+   [
+    "AsciiDoc|Asciidoctor",
+    3
+   ],
+   [
+    "Org-mode|Org mode|Emacs Org",
+    3
+   ],
+   [
+    "MediaWiki markup|Wikitext|Wikimedia wikitext",
+    4
+   ],
+   [
+    "BBCode|Bulletin Board Code",
+    4
+   ],
+   [
+    "x86 assembly|x86 Assembly|x86 asm|NASM|MASM|GAS|AT&T assembly|Intel syntax",
+    3
+   ],
+   [
+    "ARM assembly|ARM Assembly|AArch64 assembly|ARM64 assembly|Thumb assembly",
+    3
+   ],
+   [
+    "MIPS assembly|MIPS Assembly",
+    3
+   ],
+   [
+    "RISC-V assembly|RISC-V Assembly",
+    3
+   ],
+   [
+    "6502 assembly|6502 Assembly|MOS 6502 assembly",
+    4
+   ],
+   [
+    "Z80 assembly|Z80 Assembly|Zilog Z80 assembly",
+    4
+   ],
+   [
+    "PDP-11 assembly|PDP-11 Assembly",
+    4
+   ],
+   [
+    "SPARC assembly|SPARC Assembly",
+    5
+   ],
+   [
+    "MMIX|MMIX assembly",
+    5
+   ],
+   [
+    "LLVM IR|LLVM|LLVM intermediate representation",
+    3
+   ],
+   [
+    "Java bytecode|JVM bytecode|bytecode",
+    3
+   ],
+   [
+    "CIL|Common Intermediate Language|MSIL|Microsoft Intermediate Language",
+    4
+   ],
+   [
+    "CUDA|CUDA C|CUDA C++|Nvidia CUDA",
+    2
+   ],
+   [
+    "OpenCL|OpenCL C|Open Computing Language",
+    3
+   ],
+   [
+    "GLSL|OpenGL Shading Language|GLSL ES",
+    3
+   ],
+   [
+    "HLSL|High-Level Shading Language|Direct3D Shader language",
+    3
+   ],
+   [
+    "Metal Shading Language|MSL|Metal",
+    4
+   ],
+   [
+    "Cg|Cg shading language|C for Graphics",
+    4
+   ],
+   [
+    "PTX|Parallel Thread Execution|NVIDIA PTX",
+    4
+   ],
+   [
+    "SPIR-V|SPIR V|Standard Portable Intermediate Representation",
+    4
+   ],
+   [
+    "Brook|BrookGPU|Brook language",
+    5
+   ],
+   [
+    "Halide|Halide language",
+    4
+   ],
+   [
+    "Triton|OpenAI Triton|Triton language",
+    4
+   ],
+   [
+    "Futhark|Futhark language",
+    4
+   ],
+   [
+    "ispc|ISPC|Intel SPMD Program Compiler",
+    5
+   ],
+   [
+    "Gauche|Gauche Scheme",
+    5
+   ],
+   [
+    "Monkey X|MonkeyX|Monkey 2",
+    4
+   ],
+   [
+    "GDScript|Godot Script|GDScript 2",
+    3
+   ],
+   [
+    "Blueprints|Unreal Blueprints|Blueprint Visual Scripting",
+    3
+   ],
+   [
+    "HScript|Hscript",
+    5
+   ],
+   [
+    "Pawn|Pawn language|Small (Pawn)",
+    4
+   ],
+   [
+    "AngelScript|Angelscript",
+    4
+   ],
+   [
+    "Papyrus|Papyrus Script|Papyrus (Skyrim)",
+    4
+   ],
+   [
+    "QuakeC|Quake C|QC",
+    4
+   ],
+   [
+    "UnrealScript|UScript",
+    4
+   ],
+   [
+    "Inform 7|Inform|Inform 6",
+    4
+   ],
+   [
+    "TADS|TADS 3|TADS 2",
+    5
+   ],
+   [
+    "Ink|Inkle Ink|Ink (Inkle)",
+    4
+   ],
+   [
+    "Hy language",
+    5
+   ],
+   [
+    "Lilith",
+    5
+   ],
+   [
+    "Elm 0.19|Elm language",
+    3
+   ],
+   [
+    "Dhall language",
+    5
+   ],
+   [
+    "Ceylon language",
+    5
+   ],
+   [
+    "Ioke language",
+    5
+   ],
+   [
+    "Modula-3 language",
+    4
+   ],
+   [
+    "Scratch 2|Scratch 2.0",
+    1
+   ],
+   [
+    "Smalltalk-72",
+    5
+   ],
+   [
+    "Cobol-85|COBOL-85|COBOL 2002|COBOL 2023",
+    2
+   ],
+   [
+    "Algol 68 Genie|Algol 68G|Genie",
+    5
+   ],
+   [
+    "Ratfor language",
+    5
+   ],
+   [
+    "Factor language",
+    4
+   ],
+   [
+    "Joy language",
+    5
+   ],
+   [
+    "Ur language",
+    5
+   ],
+   [
+    "Plankalkül|Plankalkul|Plan Kalkül",
+    4
+   ],
+   [
+    "Flow-Matic|FLOW-MATIC|B-0",
+    5
+   ],
+   [
+    "A-0 System|A-0",
+    5
+   ],
+   [
+    "Autocode|AUTOCODE",
+    5
+   ],
+   [
+    "Speedcoding|Speedcode",
+    5
+   ],
+   [
+    "Short Code|Shortcode|Short Code language",
+    5
+   ],
+   [
+    "Prolog II|Prolog-II",
+    5
+   ],
+   [
+    "Planner|PLANNER",
+    5
+   ],
+   [
+    "Hope language",
+    5
+   ],
+   [
+    "Id Nouveau",
+    5
+   ],
+   [
+    "Kaleidoscope|Kaleidoscope language",
+    4
+   ],
+   [
+    "JavaScript dialect Flow|Flow language|Flow.js",
+    5
+   ],
+   [
+    "Dylan programming language",
+    4
+   ],
+   [
+    "Opa language",
+    5
+   ],
+   [
+    "Hack language",
+    3
+   ],
+   [
+    "Pony language",
+    4
+   ],
+   [
+    "Frink|Frink language",
+    5
+   ],
+   [
+    "Icon programming language",
+    4
+   ],
+   [
+    "Snobol4|SNOBOL4|Snobol 4",
+    4
+   ],
+   [
+    "ALGOL W|Algol W|ALGOL-W",
+    4
+   ],
+   [
+    "Transact-SQL|TSQL|T SQL",
+    3
+   ],
+   [
+    "PostgreSQL PL|PL/Python|PL/Perl|PL/Tcl",
+    4
+   ],
+   [
+    "MySQL procedural SQL|MySQL SQL|SQL/PSM",
+    4
+   ],
+   [
+    "SQLite SQL dialect|SQLite SQL",
+    4
+   ],
+   [
+    "Apache Groovy|Groovy language",
+    2
+   ],
+   [
+    "Jython|Python on JVM",
+    3
+   ],
+   [
+    "IronPython|Iron Python|IronPython language",
+    3
+   ],
+   [
+    "PyPy|PyPy Python",
+    3
+   ],
+   [
+    "Cython|Cython language|Cython (Python superset)",
+    3
+   ],
+   [
+    "Nuitka|Nuitka Python",
+    5
+   ],
+   [
+    "MicroPython|Micro Python|µPython",
+    3
+   ],
+   [
+    "CircuitPython|Circuit Python",
+    3
+   ],
+   [
+    "Coconut|Coconut language|Coconut Python",
+    4
+   ],
+   [
+    "Starlark language|Starlark Python dialect",
+    4
+   ],
+   [
+    "Pythran|Pythran language",
+    5
+   ],
+   [
+    "Numba|Numba Python",
+    4
+   ],
+   [
+    "GNU Octave language",
+    3
+   ],
+   [
+    "Scilab language",
+    4
+   ],
+   [
+    "Yorick|Yorick language",
+    5
+   ],
+   [
+    "IDL|Interactive Data Language|IDL language",
+    4
+   ],
+   [
+    "GDL|GNU Data Language",
+    5
+   ],
+   [
+    "PV-WAVE|PV-Wave",
+    5
+   ],
+   [
+    "Mathematica language|Wolfram Language|WL",
+    3
+   ],
+   [
+    "Pari/GP|PARI/GP|GP",
+    5
+   ],
+   [
+    "GAP|GAP language|GAP system",
+    4
+   ],
+   [
+    "Magma|Magma language|Magma computer algebra",
+    4
+   ],
+   [
+    "Sage|SageMath language|SageMath",
+    4
+   ],
+   [
+    "Axiom|Axiom CAS|Scratchpad",
+    5
+   ],
+   [
+    "Reduce|REDUCE|REDUCE CAS",
+    5
+   ],
+   [
+    "Macsyma|MACSYMA",
+    5
+   ],
+   [
+    "Derive|Derive CAS",
+    5
+   ],
+   [
+    "Singular language|Singular",
+    5
+   ],
+   [
+    "Macaulay2|Macaulay 2|M2",
+    5
+   ],
+   [
+    "Mizar language",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a theorem from combinatorics or graph theory",
+  "a": [
+   [
+    "Pigeonhole principle|Pigeonhole|Dirichlet's box principle|Dirichlet pigeonhole principle|Dirichlet drawer principle",
+    1
+   ],
+   [
+    "Ramsey's theorem|Ramsey theorem|Ramsey|infinite Ramsey theorem|finite Ramsey theorem",
+    2
+   ],
+   [
+    "Erdős–Ko–Rado theorem|Erdos-Ko-Rado theorem|EKR theorem|EKR|Erdős–Ko–Rado",
+    3
+   ],
+   [
+    "Kőnig's theorem|Konig's theorem|König's theorem|Kőnig's theorem (graph theory)|Kőnig's line theorem",
+    3
+   ],
+   [
+    "Hall's marriage theorem|Hall's theorem|Marriage theorem|Hall's theorem (matching)|Philip Hall's marriage theorem",
+    2
+   ],
+   [
+    "Dilworth's theorem|Dilworth theorem|Dilworth's decomposition theorem",
+    3
+   ],
+   [
+    "Sperner's theorem|Sperner theorem|Sperner's lemma",
+    3
+   ],
+   [
+    "Turán's theorem|Turan's theorem|Turán theorem|Turan theorem",
+    3
+   ],
+   [
+    "Mantel's theorem|Mantel theorem|Mantel's triangle theorem",
+    4
+   ],
+   [
+    "Kuratowski's theorem|Kuratowski theorem|Kuratowski's planarity criterion",
+    3
+   ],
+   [
+    "Four color theorem|Four colour theorem|Four-color theorem|4CT|Appel–Haken theorem|Appel-Haken theorem",
+    1
+   ],
+   [
+    "Five color theorem|Five colour theorem|Heawood's five color theorem",
+    3
+   ],
+   [
+    "Euler's formula|Euler's polyhedron formula|Euler characteristic formula|V - E + F = 2",
+    1
+   ],
+   [
+    "Euler's theorem (polyhedra)|Euler polyhedron theorem|Euler's polyhedral formula",
+    2
+   ],
+   [
+    "Petersen's theorem|Petersen theorem|Petersen's perfect matching theorem",
+    4
+   ],
+   [
+    "Menger's theorem|Menger theorem|Menger's theorem (vertex version)|Menger's theorem (edge version)",
+    3
+   ],
+   [
+    "Max-flow min-cut theorem|Max-flow min-cut|Maximum flow minimum cut theorem|Ford–Fulkerson max-flow min-cut theorem|Max flow min cut",
+    2
+   ],
+   [
+    "Ford–Fulkerson theorem|Ford-Fulkerson theorem|Ford–Fulkerson max-flow theorem",
+    3
+   ],
+   [
+    "Cayley's formula|Cayley's theorem (trees)|Cayley's tree formula|Cayley formula",
+    3
+   ],
+   [
+    "Matrix-tree theorem|Kirchhoff's matrix-tree theorem|Kirchhoff's theorem|Kirchhoff matrix tree theorem",
+    3
+   ],
+   [
+    "Handshaking lemma|Handshake lemma|Handshaking theorem|Euler's handshaking lemma",
+    1
+   ],
+   [
+    "Dirac's theorem|Dirac theorem (Hamiltonian)|Dirac's Hamiltonian cycle theorem|Dirac's theorem on Hamiltonicity",
+    3
+   ],
+   [
+    "Ore's theorem|Ore theorem (Hamiltonian)|Ore's Hamiltonicity theorem",
+    4
+   ],
+   [
+    "Whitney's theorem|Whitney 2-isomorphism theorem|Whitney's graph isomorphism theorem",
+    4
+   ],
+   [
+    "Brooks' theorem|Brooks theorem|Brooks's theorem|Brooks' coloring theorem",
+    3
+   ],
+   [
+    "Vizing's theorem|Vizing theorem|Vizing's edge coloring theorem",
+    3
+   ],
+   [
+    "Euler's theorem on bridges|Seven Bridges of Königsberg|Königsberg bridge problem|Euler's Königsberg theorem|Königsberg bridges problem",
+    1
+   ],
+   [
+    "Szemerédi regularity lemma|Szemeredi regularity lemma|Regularity lemma|Szemerédi's regularity lemma",
+    4
+   ],
+   [
+    "Szemerédi's theorem|Szemeredi's theorem|Szemerédi theorem",
+    3
+   ],
+   [
+    "Green–Tao theorem|Green-Tao theorem|Green Tao theorem",
+    3
+   ],
+   [
+    "Erdős–Stone theorem|Erdos-Stone theorem|Erdős–Stone–Simonovits theorem",
+    4
+   ],
+   [
+    "Erdős–Szekeres theorem|Erdos-Szekeres theorem|Happy ending problem theorem|Erdős–Szekeres happy ending theorem",
+    3
+   ],
+   [
+    "Erdős–Gallai theorem|Erdos-Gallai theorem|Erdős–Gallai inequality",
+    4
+   ],
+   [
+    "Erdős–Rényi model theorem|Erdős–Rényi theorem|Erdos-Renyi theorem",
+    4
+   ],
+   [
+    "Kruskal–Katona theorem|Kruskal-Katona theorem|Kruskal–Katona",
+    4
+   ],
+   [
+    "Hilton–Milner theorem|Hilton-Milner theorem",
+    5
+   ],
+   [
+    "Bollobás set-pair theorem|Bollobás theorem|Bollobas set pair theorem|Bollobás set-pair inequality",
+    5
+   ],
+   [
+    "Kneser's conjecture|Kneser conjecture|Lovász–Kneser theorem|Lovász's proof of the Kneser conjecture",
+    4
+   ],
+   [
+    "Van der Waerden's theorem|van der Waerden theorem|Van der Waerden's theorem on arithmetic progressions",
+    3
+   ],
+   [
+    "Hales–Jewett theorem|Hales-Jewett theorem|Hales Jewett theorem",
+    4
+   ],
+   [
+    "Sylvester–Gallai theorem|Sylvester-Gallai theorem|Sylvester's problem|Sylvester–Gallai",
+    3
+   ],
+   [
+    "de Bruijn–Erdős theorem|de Bruijn-Erdos theorem|de Bruijn–Erdős (projective planes)",
+    5
+   ],
+   [
+    "Robertson–Seymour theorem|Robertson-Seymour theorem|Graph minor theorem|Robertson–Seymour graph minor theorem",
+    4
+   ],
+   [
+    "Perfect graph theorem|Lovász perfect graph theorem|Lovasz perfect graph theorem|Perfect graph theorem (Lovász)",
+    4
+   ],
+   [
+    "Strong perfect graph theorem|SPGT|Chudnovsky–Robertson–Seymour–Thomas theorem|Strong perfect graph theorem (CRST)",
+    4
+   ],
+   [
+    "Wagner's theorem|Wagner theorem|Kuratowski–Wagner theorem|Wagner's planarity theorem",
+    4
+   ],
+   [
+    "Tutte's theorem|Tutte theorem|Tutte's perfect matching theorem|Tutte 1-factor theorem|Tutte's 1-factor theorem",
+    3
+   ],
+   [
+    "Tutte–Berge formula|Tutte-Berge formula|Berge–Tutte formula|Tutte-Berge theorem",
+    4
+   ],
+   [
+    "Gallai–Edmonds structure theorem|Gallai-Edmonds decomposition|Gallai–Edmonds theorem",
+    5
+   ],
+   [
+    "Nash-Williams theorem|Nash-Williams's theorem|Nash-Williams cycle theorem",
+    4
+   ],
+   [
+    "Hajnal–Szemerédi theorem|Hajnal-Szemeredi theorem|Equitable coloring theorem|Hajnal–Szemerédi equitable colouring theorem",
+    4
+   ],
+   [
+    "Pólya enumeration theorem|Polya enumeration theorem|Pólya's enumeration theorem|Polya's enumeration theorem",
+    4
+   ],
+   [
+    "Burnside's lemma|Burnside's theorem (counting)|Cauchy–Frobenius lemma|Burnside–Cauchy–Frobenius lemma|Burnside lemma",
+    2
+   ],
+   [
+    "Fáry's theorem|Fary's theorem|Fary theorem|Fáry theorem",
+    4
+   ],
+   [
+    "Steinitz theorem|Steinitz's theorem|Steinitz theorem (polyhedra)",
+    4
+   ],
+   [
+    "Pick's theorem|Pick theorem|Pick's area theorem",
+    3
+   ],
+   [
+    "Gale–Ryser theorem|Gale-Ryser theorem|Gale Ryser theorem",
+    4
+   ],
+   [
+    "Havel–Hakimi theorem|Havel-Hakimi theorem|Havel–Hakimi algorithm|Havel-Hakimi",
+    4
+   ],
+   [
+    "Caccetta–Häggkvist conjecture|Caccetta-Haggkvist conjecture|Caccetta–Häggkvist theorem",
+    5
+   ],
+   [
+    "Lubell–Yamamoto–Meshalkin inequality|LYM inequality|Lubell inequality|Yamamoto inequality|Meshalkin inequality",
+    4
+   ],
+   [
+    "Bregman's theorem|Bregman–Minc inequality|Bregman theorem (permanent)|Minc–Bregman theorem",
+    5
+   ],
+   [
+    "Mirsky's theorem|Mirsky theorem|Mirsky's dual Dilworth theorem",
+    4
+   ],
+   [
+    "Gallai–Milgram theorem|Gallai-Milgram theorem",
+    5
+   ],
+   [
+    "Greene–Kleitman theorem|Greene-Kleitman theorem",
+    5
+   ],
+   [
+    "Erdős–Moser problem|Erdős–Moser theorem|Erdos-Moser problem",
+    5
+   ],
+   [
+    "Dushnik–Miller theorem|Dushnik-Miller theorem|Dushnik–Miller",
+    5
+   ],
+   [
+    "Sauer–Shelah lemma|Sauer-Shelah lemma|Sauer–Shelah theorem|Sauer lemma|Shelah lemma|Vapnik-Chervonenkis–Sauer–Shelah lemma",
+    3
+   ],
+   [
+    "Vapnik–Chervonenkis theorem|VC theorem|VC dimension theorem|Vapnik-Chervonenkis dimension",
+    3
+   ],
+   [
+    "Combinatorial Nullstellensatz|Alon's Combinatorial Nullstellensatz|Nullstellensatz (Alon)|Alon's Nullstellensatz",
+    4
+   ],
+   [
+    "Chevalley–Warning theorem|Chevalley-Warning theorem|Chevalley theorem (finite fields)|Warning's theorem",
+    4
+   ],
+   [
+    "Erdős–Ginzburg–Ziv theorem|Erdos-Ginzburg-Ziv theorem|EGZ theorem",
+    4
+   ],
+   [
+    "Davenport constant|Davenport's constant",
+    5
+   ],
+   [
+    "Frobenius coin problem|Frobenius problem|Frobenius number|Sylvester's coin problem",
+    3
+   ],
+   [
+    "Kruskal's theorem|Kruskal's tree theorem|Kruskal tree theorem|Kruskal's theorem on well-quasi-orders",
+    4
+   ],
+   [
+    "Higman's lemma|Higman's theorem|Higman lemma",
+    4
+   ],
+   [
+    "Hindman's theorem|Hindman theorem|Finite sums theorem|Hindman's finite sums theorem",
+    5
+   ],
+   [
+    "Schur's theorem (Ramsey)|Schur's theorem|Schur theorem|Schur number theorem",
+    3
+   ],
+   [
+    "Sprague–Grundy theorem|Sprague-Grundy theorem|Sprague–Grundy|Grundy's theorem|Sprague-Grundy theory",
+    3
+   ],
+   [
+    "Lindström–Gessel–Viennot lemma|Lindström-Gessel-Viennot lemma|LGV lemma|LGV",
+    4
+   ],
+   [
+    "RSK correspondence|Robinson–Schensted–Knuth correspondence|RSK algorithm|Robinson-Schensted correspondence|Schensted algorithm",
+    4
+   ],
+   [
+    "Littlewood–Richardson rule|Littlewood-Richardson rule|LR rule|Littlewood-Richardson coefficients",
+    3
+   ],
+   [
+    "Murnaghan–Nakayama rule|Murnaghan-Nakayama rule|MN rule",
+    5
+   ],
+   [
+    "Hook length formula|Frame–Robinson–Thrall hook length formula|Hook formula|Frame-Robinson-Thrall formula",
+    3
+   ],
+   [
+    "Matrix-tree theorem (Kirchhoff)",
+    5
+   ],
+   [
+    "König–Egerváry theorem|Konig-Egervary theorem|König–Egerváry|Egerváry theorem",
+    4
+   ],
+   [
+    "Gallai–Roy theorem|Gallai-Roy theorem|Gallai–Roy inequality",
+    5
+   ],
+   [
+    "Chvátal–Erdős theorem|Chvatal-Erdos theorem|Chvátal–Erdős theorem (independence)",
+    5
+   ],
+   [
+    "Pósa's theorem|Posa's theorem|Pósa theorem|Posa theorem (Hamiltonian)",
+    4
+   ],
+   [
+    "Chvátal–Gallai theorem|Chvatal-Gallai theorem|Gallai's theorem on vertex covers",
+    5
+   ],
+   [
+    "Berge's theorem|Berge's theorem (augmenting path)|Berge theorem|Berge's matching theorem",
+    4
+   ],
+   [
+    "Edmonds' theorem|Edmonds theorem|Edmonds's theorem|Edmonds matroid theorem",
+    4
+   ],
+   [
+    "Rado's theorem|Rado theorem|Rado's selection theorem|Rado's theorem (matrices)",
+    5
+   ],
+   [
+    "Rado–Hall theorem|Rado Hall theorem|Rado-Hall theorem",
+    5
+   ],
+   [
+    "Radon's theorem|Radon theorem|Radon's convex sets theorem",
+    3
+   ],
+   [
+    "Helly's theorem|Helly theorem|Helly's theorem (convex sets)|Helly's convexity theorem",
+    3
+   ],
+   [
+    "Carathéodory's theorem|Caratheodory's theorem|Carathéodory theorem|Caratheodory theorem",
+    4
+   ],
+   [
+    "Tverberg's theorem|Tverberg theorem|Tverberg's partition theorem",
+    4
+   ],
+   [
+    "Borsuk–Ulam theorem|Borsuk-Ulam theorem|Borsuk–Ulam|Borsuk-Ulam",
+    3
+   ],
+   [
+    "Kirkman's schoolgirl problem|Kirkman's schoolgirl theorem|Kirkman triple systems|Kirkman's problem",
+    3
+   ],
+   [
+    "Ray-Chaudhuri–Wilson theorem|Ray-Chaudhuri-Wilson inequality|Ray-Chaudhuri–Wilson bound|RCW bound",
+    5
+   ],
+   [
+    "Fisher's inequality|Fisher's theorem (designs)|Fisher inequality",
+    4
+   ],
+   [
+    "Bose–Mesner algebra|Bose-Mesner theorem",
+    5
+   ],
+   [
+    "Kleitman's theorem|Kleitman's diameter theorem|Kleitman theorem",
+    5
+   ],
+   [
+    "Cheeger inequality|Cheeger's inequality|Cheeger–Alon–Milman inequality|Alon-Milman inequality",
+    3
+   ],
+   [
+    "Expander mixing lemma|Expander mixing lemma (Alon-Chung)|EML",
+    5
+   ],
+   [
+    "Alon–Boppana bound|Alon-Boppana theorem|Alon–Boppana theorem|Alon-Boppana bound",
+    5
+   ],
+   [
+    "Friedman's theorem|Friedman's second eigenvalue theorem|Friedman theorem (random regular graphs)",
+    5
+   ],
+   [
+    "Ghouila-Houri theorem|Ghouila-Houri's theorem|Ghouila–Houri theorem",
+    5
+   ],
+   [
+    "Caccetta–Häggkvist theorem|Caccetta-Haggkvist theorem",
+    5
+   ],
+   [
+    "Lovász local lemma|Lovasz local lemma|LLL|Lovász Local Lemma|local lemma",
+    3
+   ],
+   [
+    "Erdős–Lovász Tihany conjecture|Tihany conjecture",
+    5
+   ],
+   [
+    "Erdős–Faber–Lovász conjecture|Erdos-Faber-Lovasz conjecture|EFL conjecture",
+    4
+   ],
+   [
+    "Erdős–Hajnal conjecture|Erdos-Hajnal conjecture|Erdős–Hajnal property|Erdos-Hajnal property",
+    4
+   ],
+   [
+    "Erdős–Sós conjecture|Erdos-Sos conjecture|Erdős–Sós theorem",
+    5
+   ],
+   [
+    "Hadwiger's conjecture|Hadwiger conjecture|Hadwiger–Nelson problem|Hadwiger's conjecture (graph colouring)",
+    4
+   ],
+   [
+    "Hadwiger–Nelson problem|Hadwiger-Nelson problem|chromatic number of the plane|Nelson's problem",
+    3
+   ],
+   [
+    "Lovász Theta function|Lovász theta|Lovász ϑ function|Lovasz theta function",
+    4
+   ],
+   [
+    "Shannon capacity theorem|Shannon capacity|Shannon capacity of graphs|Lovász's bound on Shannon capacity",
+    4
+   ],
+   [
+    "Cauchy–Davenport theorem|Cauchy-Davenport theorem|Cauchy-Davenport|Davenport theorem",
+    4
+   ],
+   [
+    "Erdős–Turán theorem|Erdos-Turan theorem|Erdős–Turán problem|Erdos-Turan conjecture",
+    5
+   ],
+   [
+    "Sidon set theorem|Sidon sets|Sidon problem",
+    5
+   ],
+   [
+    "Ramsey–Turán theorem|Ramsey-Turan theorem|Ramsey-Turán|Erdős–Hajnal–Sós–Szemerédi theorem",
+    5
+   ],
+   [
+    "Ramsey number R(3,3)|R(3,3)|Ramsey number of three|Ramsey number R(3,3)=6",
+    3
+   ],
+   [
+    "Ramsey number R(4,4)|R(4,4)=18|Ramsey number of four",
+    4
+   ],
+   [
+    "Turán's theorem for K_r-free graphs|Turán graph theorem|Turan graph theorem|Turán's graph theorem",
+    3
+   ],
+   [
+    "Zarankiewicz problem|Zarankiewicz's problem|Zarankiewicz theorem|Zarankiewicz's crossing number conjecture",
+    4
+   ],
+   [
+    "Crossing number inequality|Crossing lemma|Ajtai-Chvátal-Newborn-Szemerédi crossing lemma|Leighton's crossing lemma",
+    4
+   ],
+   [
+    "Kneser graph theorem|Kneser's theorem (sumsets)|Kneser theorem",
+    5
+   ],
+   [
+    "Kneser's theorem|Kneser theorem (additive combinatorics)|Kneser's additive theorem",
+    5
+   ],
+   [
+    "Freiman's theorem|Freiman's 3k-4 theorem|Freiman's theorem on sumsets|Freiman-Ruzsa theorem",
+    4
+   ],
+   [
+    "Plünnecke–Ruzsa inequality|Plunnecke-Ruzsa inequality|Ruzsa triangle inequality",
+    5
+   ],
+   [
+    "Schur's theorem (additive)|Schur partition theorem|Schur's partition theorem",
+    4
+   ],
+   [
+    "Rota's basis conjecture|Rota's conjecture|Rota basis conjecture",
+    4
+   ],
+   [
+    "Matroid intersection theorem|Edmonds' matroid intersection theorem|Matroid intersection",
+    4
+   ],
+   [
+    "Rado matroid theorem|Rado's theorem (matroids)|Rado's theorem on transversals",
+    5
+   ],
+   [
+    "Greedy algorithm for matroids theorem|Rado-Edmonds theorem|Rado-Edmonds",
+    4
+   ],
+   [
+    "Matroid partition theorem|Edmonds' matroid partition theorem",
+    5
+   ],
+   [
+    "Tutte polynomial theorem|Tutte polynomial|Tutte polynomial identity",
+    4
+   ],
+   [
+    "Tutte's 3-connected theorem|Tutte's wheel theorem|Tutte's wheels theorem|Tutte's theorem on 3-connected graphs",
+    5
+   ],
+   [
+    "Whitney's 2-isomorphism theorem|Whitney's theorem (2-isomorphism)|Whitney's 2-isomorphism",
+    5
+   ],
+   [
+    "Whitney's planar graph theorem|Whitney's planarity theorem",
+    5
+   ],
+   [
+    "Hopcroft-Tarjan planarity test|Hopcroft–Tarjan algorithm|Hopcroft-Tarjan planarity theorem",
+    5
+   ],
+   [
+    "Euler's theorem on Eulerian circuits|Eulerian circuit theorem|Euler's circuit theorem|Eulerian graph theorem",
+    1
+   ],
+   [
+    "Chinese postman theorem|Chinese postman problem|Kwan's Chinese postman problem",
+    3
+   ],
+   [
+    "Erdős–Pósa theorem|Erdos-Posa theorem|Erdős–Pósa property|Erdos-Posa property",
+    4
+   ],
+   [
+    "Gyárfás–Sumner conjecture|Gyarfas-Sumner conjecture|Gyárfás conjecture",
+    5
+   ],
+   [
+    "Lovász path theorem|Lovász's path theorem|Lovasz path theorem",
+    5
+   ],
+   [
+    "Grötzsch's theorem|Grotzsch theorem|Grötzsch–Mycielski theorem|Grötzsch's theorem (triangle-free)",
+    4
+   ],
+   [
+    "Mycielski's construction|Mycielski construction|Mycielskian|Mycielski graph",
+    4
+   ],
+   [
+    "Ramsey-type theorem for hypergraphs|Erdős–Rado theorem|Erdos-Rado theorem|Erdős–Rado canonical theorem",
+    5
+   ],
+   [
+    "Erdős–Rado theorem",
+    5
+   ],
+   [
+    "Erdős–Szemerédi sum-product theorem|Erdős–Szemerédi theorem|Erdos-Szemeredi sum-product theorem|sum-product theorem",
+    4
+   ],
+   [
+    "Bourgain–Katz–Tao theorem|Bourgain-Katz-Tao theorem|sum-product estimate",
+    5
+   ],
+   [
+    "Balog–Szemerédi–Gowers theorem|Balog-Szemeredi-Gowers theorem|BSG theorem|Balog-Szemerédi theorem",
+    5
+   ],
+   [
+    "Gowers' theorem (additive combinatorics)|Gowers's theorem|Gowers uniformity norm|Gowers norm inverse theorem",
+    5
+   ],
+   [
+    "Kruskal–Katona (edge version)|Kruskal's theorem on shadows|Lovász version of Kruskal–Katona",
+    5
+   ],
+   [
+    "Frankl–Wilson theorem|Frankl-Wilson theorem|Frankl-Wilson inequality",
+    5
+   ],
+   [
+    "Frankl–Rödl theorem|Frankl-Rodl theorem|Frankl–Rödl forbidden intersection theorem",
+    5
+   ],
+   [
+    "Frankl's theorem (intersecting families)|Frankl's union-closed sets conjecture|union-closed sets conjecture|Frankl conjecture",
+    3
+   ],
+   [
+    "Chvátal's conjecture|Chvatal's conjecture|Chvátal's theorem on hereditary families",
+    5
+   ],
+   [
+    "Ahlswede–Khachatrian theorem|Ahlswede-Khachatrian theorem|complete intersection theorem",
+    5
+   ],
+   [
+    "Fishburn's theorem|Fishburn theorem|Fishburn's interval order theorem",
+    5
+   ],
+   [
+    "Ryser's theorem|Ryser theorem|Ryser's conjecture|Ryser–Brualdi–Stein conjecture",
+    4
+   ],
+   [
+    "Sperner property|Sperner's property|Sperner theory",
+    5
+   ],
+   [
+    "Stanley's theorem (Sperner)|Stanley's theorem|Stanley's theorem on Sperner property|Stanley–Sperner property",
+    5
+   ],
+   [
+    "Hall–Rado theorem|Hall-Rado theorem|Hall–Rado",
+    5
+   ],
+   [
+    "Bollobás–Erdős graph|Bollobas-Erdos theorem|Bollobás–Erdős theorem (Ramsey-Turán)",
+    5
+   ],
+   [
+    "Bondy–Chvátal theorem|Bondy-Chvatal theorem|closure theorem (Bondy-Chvátal)|Bondy–Chvátal closure",
+    4
+   ],
+   [
+    "Bondy–Chvátal closure|Chvátal–Erdős closure|Bondy's closure theorem",
+    5
+   ],
+   [
+    "Shearer's lemma|Shearer's inequality|Shearer lemma|Shearer's entropy lemma",
+    4
+   ],
+   [
+    "Kahn–Kalai conjecture|Kahn-Kalai conjecture|expectation threshold conjecture",
+    4
+   ],
+   [
+    "Talagrand's conjecture|Talagrand's selector process|Talagrand's theorem (threshold)",
+    5
+   ],
+   [
+    "Friedgut–Kalai theorem|Friedgut-Kalai theorem|Friedgut-Kalai sharp threshold",
+    5
+   ],
+   [
+    "Bollobás–Thomason theorem|Bollobas-Thomason theorem",
+    5
+   ],
+   [
+    "Erdős–Kac theorem|Erdos-Kac theorem|Erdős–Kac",
+    3
+   ],
+   [
+    "Paley-Zygmund inequality|Paley–Zygmund inequality|Paley-Zygmund",
+    4
+   ],
+   [
+    "Azuma–Hoeffding inequality|Azuma's inequality|Hoeffding–Azuma inequality|Azuma-Hoeffding inequality",
+    3
+   ],
+   [
+    "Chernoff bound|Chernoff inequality|Chernoff–Hoeffding bound|Chernoff's bound",
+    3
+   ],
+   [
+    "Janson's inequality|Janson inequality",
+    4
+   ],
+   [
+    "Harris–FKG inequality|FKG inequality|Harris inequality|Fortuin–Kasteleyn–Ginibre inequality",
+    3
+   ],
+   [
+    "Lovász–Stein theorem|Lovász-Stein theorem|Lovasz-Stein theorem",
+    5
+   ],
+   [
+    "Kőnig's theorem (bipartite)|Konig's theorem (bipartite)|König's theorem (bipartite)",
+    3
+   ],
+   [
+    "Dilworth-Mirsky theorem|Dilworth-Mirsky",
+    5
+   ],
+   [
+    "Erdős–de Bruijn theorem|Erdos-de Bruijn theorem|de Bruijn–Erdős theorem (combinatorial geometry)",
+    5
+   ],
+   [
+    "Baranyai's theorem|Baranyai theorem|Baranyai's factorization theorem",
+    5
+   ],
+   [
+    "Wilson's theorem on graph decompositions|Wilson's theorem (designs)|Wilson's theorem (graph decompositions)|Wilson's decomposition theorem",
+    4
+   ],
+   [
+    "Bruck–Ryser–Chowla theorem|Bruck-Ryser-Chowla theorem|BRC theorem|Bruck–Ryser theorem",
+    4
+   ],
+   [
+    "Snevily's conjecture|Snevily theorem|Snevily's theorem",
+    5
+   ],
+   [
+    "Alon–Tarsi conjecture|Alon-Tarsi conjecture|Alon–Tarsi theorem",
+    5
+   ],
+   [
+    "Ohba's conjecture|Noel–Reed–Wu theorem|Noel-Reed-Wu theorem|Ohba conjecture",
+    5
+   ],
+   [
+    "Hedetniemi's conjecture|Hedetniemi conjecture|Hedetniemi's conjecture (refuted)|Hedetniemi conjecture (Shitov)",
+    4
+   ],
+   [
+    "Borsuk's conjecture|Borsuk conjecture|Borsuk problem|Borsuk partition problem",
+    4
+   ],
+   [
+    "Hirsch conjecture|Hirsch's conjecture|Hirsch",
+    4
+   ],
+   [
+    "Seymour's decomposition theorem|Seymour decomposition theorem|Seymour decomposition for regular matroids",
+    5
+   ],
+   [
+    "Tutte's characterization of binary matroids|Tutte's theorem on binary matroids|Tutte's regular matroid theorem",
+    5
+   ],
+   [
+    "Rota's crosscut theorem|Rota crosscut theorem|Rota's theorem on the Möbius function",
+    5
+   ],
+   [
+    "Fan's lemma|Ky Fan's lemma|Ky Fan lemma|Fan's combinatorial lemma",
+    4
+   ],
+   [
+    "Gale–Shapley theorem|Gale–Shapley algorithm|Gale-Shapley stable matching theorem|Stable marriage theorem|Stable matching theorem",
+    3
+   ],
+   [
+    "Hanani–Tutte theorem|Hanani-Tutte theorem|Hanani–Tutte",
+    4
+   ],
+   [
+    "Lucas's theorem|Lucas theorem|Lucas congruence|Lucas's congruence theorem",
+    3
+   ],
+   [
+    "Kummer's theorem|Kummer's theorem on binomial coefficients|Kummer's theorem (p-adic valuation)",
+    4
+   ],
+   [
+    "Vandermonde's identity|Vandermonde's convolution|Chu–Vandermonde identity|Vandermonde identity|Chu-Vandermonde identity",
+    2
+   ],
+   [
+    "Pascal's rule|Pascal's identity|Pascal's triangle identity|Pascal's formula",
+    1
+   ],
+   [
+    "Inclusion–exclusion principle|Principle of inclusion–exclusion|Sylvester's inclusion-exclusion|PIE|Inclusion-exclusion",
+    1
+   ],
+   [
+    "Bonferroni inequalities|Bonferroni inequality|Bonferroni's inequality",
+    3
+   ],
+   [
+    "Möbius inversion formula|Möbius inversion|Mobius inversion|Möbius inversion theorem",
+    2
+   ],
+   [
+    "Binomial theorem|Newton's binomial theorem|Binomial expansion theorem",
+    1
+   ],
+   [
+    "Hockey-stick identity|Hockey stick identity|Christmas stocking identity|Hockey stick theorem",
+    2
+   ],
+   [
+    "Dulmage–Mendelsohn decomposition|Dulmage-Mendelsohn theorem|Dulmage–Mendelsohn",
+    5
+   ],
+   [
+    "Birkhoff–von Neumann theorem|Birkhoff-von Neumann theorem|Birkhoff theorem (doubly stochastic)|Birkhoff polytope theorem|Birkhoff–von Neumann",
+    4
+   ],
+   [
+    "Erdős–Gyárfás conjecture|Erdos-Gyarfas conjecture|Erdős–Gyárfás",
+    5
+   ],
+   [
+    "Ringel's conjecture|Ringel conjecture|Ringel–Kotzig conjecture|Ringel's conjecture on cycle decompositions",
+    4
+   ],
+   [
+    "Graceful tree conjecture|Ringel's graceful tree conjecture|Graceful labeling conjecture|Rosa's conjecture|Ringel–Kotzig graceful conjecture|Graceful tree theorem",
+    3
+   ],
+   [
+    "Erdős–Simonovits supersaturation theorem|Erdős–Simonovits supersaturation|Erdos-Simonovits supersaturation",
+    5
+   ],
+   [
+    "Kővári–Sós–Turán theorem|Kovari-Sos-Turan theorem|Kővári–Sós–Turán|KST theorem|Kovari-Sos-Turan",
+    4
+   ],
+   [
+    "Greene's theorem|Greene's theorem on RSK shapes|Greene's shape theorem",
+    5
+   ],
+   [
+    "Ballot theorem|Bertrand's ballot theorem|Ballot problem|Bertrand ballot problem|Bertrand's ballot problem",
+    3
+   ],
+   [
+    "Dvoretzky–Motzkin cycle lemma|Cycle lemma|Dvoretzky-Motzkin lemma|Raney's lemma",
+    5
+   ],
+   [
+    "Sylvester–Schur theorem|Sylvester's theorem (consecutive integers)|Sylvester–Schur theorem on products of consecutive integers",
+    5
+   ],
+   [
+    "Harary–Nash-Williams theorem|Harary-Nash-Williams theorem|Harary–Nash-Williams line graph theorem",
+    5
+   ],
+   [
+    "Whitney's line graph theorem|Whitney's theorem on line graphs|Whitney's isomorphism theorem for line graphs",
+    5
+   ],
+   [
+    "Deletion–contraction formula|Deletion-contraction|Deletion–contraction recurrence|Deletion-contraction recurrence",
+    3
+   ],
+   [
+    "Lovász conjecture (vertex-transitive)|Lovász's Hamiltonicity conjecture|Lovász conjecture on Hamiltonian paths|Lovász conjecture",
+    5
+   ],
+   [
+    "Cauchy–Binet formula|Cauchy-Binet theorem|Cauchy–Binet identity|Binet–Cauchy identity|Cauchy-Binet formula",
+    4
+   ],
+   [
+    "Gallai–Hasse–Roy–Vitaver theorem|Hasse-Roy-Vitaver theorem|Gallai-Hasse-Roy-Vitaver theorem|Hasse–Roy theorem",
+    5
+   ],
+   [
+    "Rado's infinite marriage theorem|Rado's infinite Hall theorem|Hall's infinite marriage theorem",
+    5
+   ],
+   [
+    "Gallai's path decomposition conjecture|Gallai's conjecture (path decomposition)|Gallai's path cover conjecture",
+    5
+   ],
+   [
+    "Hoffman's circulation theorem|Hoffman circulation theorem|Hoffman's theorem on circulations",
+    4
+   ],
+   [
+    "Hypergraph Turán conjecture|Turán's conjecture for hypergraphs|Turán hypergraph conjecture|Turán density conjecture",
+    5
+   ],
+   [
+    "Dias da Silva–Hamidoune theorem|Erdős–Heilbronn theorem|Erdos-Heilbronn theorem|Dias da Silva-Hamidoune theorem",
+    5
+   ],
+   [
+    "Dirac–Motzkin theorem|Motzkin–Dirac theorem|Dirac-Motzkin conjecture|Dirac–Motzkin conjecture",
+    5
+   ],
+   [
+    "Ahlswede–Zhang identity|Ahlswede-Zhang identity|Ahlswede–Zhang",
+    5
+   ],
+   [
+    "Hoffman–Singleton theorem|Hoffman-Singleton theorem|Hoffman-Singleton graph theorem",
+    4
+   ],
+   [
+    "Moore bound|Moore graph theorem|Moore graphs|Moore bound theorem",
+    4
+   ],
+   [
+    "Steiner system existence theorem|Steiner systems|Steiner system theorem|Steiner triple systems existence|Kirkman–Steiner theorem",
+    3
+   ],
+   [
+    "Hadamard conjecture|Hadamard matrix conjecture|Hadamard's maximal determinant problem|Hadamard maximal determinant conjecture",
+    4
+   ],
+   [
+    "Marcus–Spielman–Srivastava theorem|Kadison–Singer theorem|Kadison-Singer problem|MSS theorem|Interlacing families theorem",
+    5
+   ],
+   [
+    "Euler's partition theorem|Euler's theorem on partitions|Euler's partition identity|Euler's distinct parts theorem",
+    2
+   ],
+   [
+    "Euler's pentagonal number theorem|Pentagonal number theorem|Euler's pentagonal theorem",
+    2
+   ],
+   [
+    "Glaisher's theorem|Glaisher's bijection|Glaisher's identity|Glaisher's theorem on partitions",
+    4
+   ],
+   [
+    "Rogers–Ramanujan identities|Rogers-Ramanujan identities|Rogers–Ramanujan theorem|Rogers-Ramanujan theorem",
+    4
+   ],
+   [
+    "Sylvester's theorem on partitions|Sylvester's theorem (partitions)|Sylvester's partition theorem",
+    5
+   ],
+   [
+    "Ramanujan's partition congruences|Ramanujan congruences|Ramanujan's congruence theorem|Ramanujan's congruences for partitions",
+    4
+   ],
+   [
+    "Hardy–Ramanujan theorem|Hardy-Ramanujan asymptotic formula|Hardy–Ramanujan formula for partitions|Hardy-Ramanujan partition formula",
+    4
+   ],
+   [
+    "Gauss's Eureka theorem|Eureka theorem|Gauss's triangular number theorem|Gauss's three-triangle theorem",
+    4
+   ],
+   [
+    "Kneser–Lovász theorem|Lovász–Kneser theorem (independence)|Kneser-Lovász theorem",
+    4
+   ],
+   [
+    "Bollobás–Erdős theorem|Bollobás–Erdős graph|Bollobas-Erdos graph|Bollobás–Erdős theorem (Ramsey)",
+    5
+   ],
+   [
+    "Erdős–Rado canonical theorem|Erdős–Rado theorem (canonical)|Canonical Ramsey theorem|Erdős–Rado theorem",
+    5
+   ],
+   [
+    "Erdős–Szemerédi theorem (sum-product)|Erdős–Szemerédi sum-product theorem",
+    4
+   ],
+   [
+    "Kőnig–Egerváry matching theorem|Konig-Egervary matching theorem",
+    4
+   ],
+   [
+    "Dilworth decomposition theorem|Dilworth's decomposition",
+    3
+   ],
+   [
+    "Sperner's lemma (topological)|Sperner's lemma|Sperner lemma|Sperner's combinatorial lemma",
+    3
+   ],
+   [
+    "Tucker's lemma|Tucker lemma|Tucker's combinatorial lemma",
+    4
+   ],
+   [
+    "Gale's theorem|Gale's lemma|Gale's duality theorem|Gale's theorem on cyclic polytopes",
+    5
+   ],
+   [
+    "Sprague–Grundy function|Mex rule|Grundy number theorem",
+    4
+   ],
+   [
+    "Erdős–Szekeres theorem on monotone subsequences|Erdős–Szekeres monotone subsequence theorem|Erdős–Szekeres lemma",
+    2
+   ],
+   [
+    "Dilworth's dual (Mirsky)|Mirsky's theorem (poset)|Mirsky–Dilworth duality",
+    5
+   ],
+   [
+    "Frankl–Füredi theorem|Frankl-Furedi theorem|Frankl–Füredi forbidden configurations theorem",
+    5
+   ],
+   [
+    "Erdős–Kleitman theorem|Erdős–Kleitman inequality",
+    5
+   ],
+   [
+    "Tutte–Sylvester theorem|Tutte-Sylvester theorem|Sylvester-Tutte theorem",
+    5
+   ],
+   [
+    "Kirchhoff's circuit law theorem|Kirchhoff's circuit laws|Kirchhoff's current law theorem",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Name a database system",
+  "a": [
+   [
+    "MySQL|My SQL|MySQL Server",
+    1
+   ],
+   [
+    "PostgreSQL|Postgres|PG|psql-backed Postgres",
+    1
+   ],
+   [
+    "Oracle Database|Oracle|Oracle DB|Oracle RDBMS",
+    1
+   ],
+   [
+    "Microsoft SQL Server|SQL Server|MSSQL|MS SQL|T-SQL Server",
+    1
+   ],
+   [
+    "SQLite|sqlite3",
+    1
+   ],
+   [
+    "MongoDB|Mongo",
+    1
+   ],
+   [
+    "Cassandra|Apache Cassandra",
+    1
+   ],
+   [
+    "Redis|Remote Dictionary Server",
+    1
+   ],
+   [
+    "Amazon DynamoDB|DynamoDB|Dynamo DB",
+    1
+   ],
+   [
+    "Amazon Aurora|Aurora|Aurora MySQL|Aurora PostgreSQL",
+    2
+   ],
+   [
+    "Amazon Redshift|Redshift",
+    2
+   ],
+   [
+    "Google BigQuery|BigQuery|Big Query",
+    1
+   ],
+   [
+    "Snowflake|Snowflake Data Cloud|Snowflake DB",
+    2
+   ],
+   [
+    "Elasticsearch|Elastic Search|ES|OpenSearch",
+    2
+   ],
+   [
+    "Apache Solr|Solr",
+    3
+   ],
+   [
+    "Neo4j|Neo4J|Neo 4j",
+    2
+   ],
+   [
+    "Couchbase|Couchbase Server|Couchbase DB",
+    3
+   ],
+   [
+    "CouchDB|Apache CouchDB|Couch DB",
+    3
+   ],
+   [
+    "MariaDB|Maria DB|MariaDB Server",
+    2
+   ],
+   [
+    "Firebird|Firebird SQL|Firebird RDBMS",
+    3
+   ],
+   [
+    "Teradata|Teradata Database",
+    3
+   ],
+   [
+    "IBM Db2|Db2|DB2 for LUW|IBM DB2",
+    2
+   ],
+   [
+    "Sybase ASE|Sybase|Adaptive Server Enterprise|SAP ASE",
+    3
+   ],
+   [
+    "SAP HANA|HANA|SAP HANA Database",
+    2
+   ],
+   [
+    "Informix|IBM Informix|Informix Dynamic Server|IDS",
+    4
+   ],
+   [
+    "Ingres|INGRES|Ingres Database",
+    4
+   ],
+   [
+    "Berkeley DB|BerkeleyDB|Berkeley Database|Oracle Berkeley DB|BDB|Sleepycat DB",
+    3
+   ],
+   [
+    "LevelDB|Level DB",
+    3
+   ],
+   [
+    "RocksDB|Rocks DB|RocksDB KV",
+    3
+   ],
+   [
+    "LMDB|Lightning Memory-Mapped Database|OpenLDAP LMDB",
+    3
+   ],
+   [
+    "HSQLDB|HyperSQL|HyperSQL Database",
+    4
+   ],
+   [
+    "H2|H2 Database|H2 DB",
+    3
+   ],
+   [
+    "Apache Derby|Derby|Cloudscape|IBM Cloudscape|JavaDB",
+    3
+   ],
+   [
+    "Access|Microsoft Access|MS Access|Jet|Jet Database|Access DB",
+    1
+   ],
+   [
+    "dBase|dBASE|dBase III|dBase IV",
+    4
+   ],
+   [
+    "FoxPro|Visual FoxPro|FoxBase|VFP",
+    4
+   ],
+   [
+    "Paradox|Paradox DB|Borland Paradox",
+    4
+   ],
+   [
+    "FileMaker|FileMaker Pro|FileMaker Database",
+    3
+   ],
+   [
+    "Btrieve|Pervasive Btrieve|Btrieve database",
+    5
+   ],
+   [
+    "Oracle Rdb|Rdb|DEC Rdb|VAX Rdb|Rdb/VMS",
+    5
+   ],
+   [
+    "Model 204|M204|Software AG Model 204",
+    5
+   ],
+   [
+    "Adabas|ADABAS|Software AG Adabas",
+    5
+   ],
+   [
+    "IBM IMS|IMS|Information Management System|IMS DB|IBM Information Management System",
+    4
+   ],
+   [
+    "IDMS|Integrated Database Management System|CA IDMS|Cullinet IDMS",
+    5
+   ],
+   [
+    "Total|ADR Total|Cincom Total|TOTAL database",
+    5
+   ],
+   [
+    "SQL/DS|SQL/DS database",
+    5
+   ],
+   [
+    "DB2 for z/OS|DB2 z/OS|DB2 for MVS",
+    4
+   ],
+   [
+    "System R|IBM System R|System R prototype",
+    4
+   ],
+   [
+    "Multics Relational Data Store|MRDS|Multics MRDS",
+    5
+   ],
+   [
+    "Oracle v2|Oracle version 2|Relational Software Oracle v2",
+    5
+   ],
+   [
+    "Tandem NonStop SQL|NonStop SQL|HP NonStop SQL|NonStop SQL/MX",
+    4
+   ],
+   [
+    "Pick|Pick operating system database|Pick Database|Pick DBMS|D3 Pick|jBASE|UniVerse",
+    4
+   ],
+   [
+    "InterSystems Caché|Caché|Cache database|InterSystems Cache|IRIS|InterSystems IRIS",
+    3
+   ],
+   [
+    "GT.M|GT M|YottaDB|FIS GT.M|M database|MUMPS database",
+    5
+   ],
+   [
+    "Datomic|Datomic database",
+    4
+   ],
+   [
+    "XTDB|Crux|Crux database|XTDB database",
+    5
+   ],
+   [
+    "FoundationDB|Apple FoundationDB|FDB",
+    4
+   ],
+   [
+    "TiKV|TiKV KV|TiKV store",
+    4
+   ],
+   [
+    "etcd|etcd key-value store|etcd KV",
+    3
+   ],
+   [
+    "Apache Druid|Druid|Druid OLAP",
+    3
+   ],
+   [
+    "Apache Pinot|Pinot|Pinot OLAP",
+    4
+   ],
+   [
+    "ClickHouse|Click House|ClickHouse DB",
+    2
+   ],
+   [
+    "Apache Doris|Doris|Doris OLAP",
+    4
+   ],
+   [
+    "StarRocks|Star Rocks",
+    4
+   ],
+   [
+    "Apache Kudu|Kudu",
+    4
+   ],
+   [
+    "Apache Hive|Hive|Hive data warehouse",
+    3
+   ],
+   [
+    "Apache Impala|Impala",
+    4
+   ],
+   [
+    "Apache HBase|HBase|Hadoop HBase",
+    3
+   ],
+   [
+    "Apache Phoenix|Phoenix SQL|Phoenix (HBase)",
+    4
+   ],
+   [
+    "Apache Accumulo|Accumulo",
+    4
+   ],
+   [
+    "Google Bigtable|Bigtable|Cloud Bigtable",
+    2
+   ],
+   [
+    "Google Spanner|Spanner|Cloud Spanner",
+    2
+   ],
+   [
+    "Google Cloud SQL|Cloud SQL",
+    2
+   ],
+   [
+    "Google Firestore|Firestore|Cloud Firestore",
+    2
+   ],
+   [
+    "Google Datastore|Cloud Datastore|Datastore",
+    3
+   ],
+   [
+    "Google AlloyDB|AlloyDB|AlloyDB for PostgreSQL",
+    3
+   ],
+   [
+    "Google Memorystore|Memorystore",
+    4
+   ],
+   [
+    "Google F1|F1 (Google)|F1 database",
+    4
+   ],
+   [
+    "Google Megastore|Megastore",
+    4
+   ],
+   [
+    "Google Percolator|Percolator",
+    4
+   ],
+   [
+    "Google Dremel|Dremel|Dremel query engine",
+    3
+   ],
+   [
+    "Google Procella|Procella",
+    5
+   ],
+   [
+    "Google Napa|Napa (Google)",
+    5
+   ],
+   [
+    "Google Mesa|Mesa (Google)|Mesa data warehouse",
+    4
+   ],
+   [
+    "Google Tenzing|Tenzing",
+    5
+   ],
+   [
+    "Azure SQL Database|Azure SQL|Azure SQL DB",
+    2
+   ],
+   [
+    "Azure Cosmos DB|Cosmos DB|CosmosDB|Azure CosmosDB",
+    2
+   ],
+   [
+    "Azure Synapse Analytics|Synapse|Azure SQL Data Warehouse|Azure SQL DW",
+    3
+   ],
+   [
+    "Azure Table Storage|Azure Tables",
+    4
+   ],
+   [
+    "Amazon RDS|RDS|Relational Database Service",
+    2
+   ],
+   [
+    "Amazon Athena|Athena|AWS Athena",
+    3
+   ],
+   [
+    "Amazon DocumentDB|DocumentDB|Amazon DocumentDB (MongoDB compatible)",
+    3
+   ],
+   [
+    "Amazon Neptune|Neptune|AWS Neptune",
+    3
+   ],
+   [
+    "Amazon Keyspaces|Keyspaces|Amazon Keyspaces (Cassandra)",
+    4
+   ],
+   [
+    "Amazon Timestream|Timestream|Amazon Timestream DB",
+    4
+   ],
+   [
+    "Amazon QLDB|QLDB|Quantum Ledger Database",
+    4
+   ],
+   [
+    "Amazon MemoryDB|MemoryDB|MemoryDB for Redis",
+    4
+   ],
+   [
+    "Amazon ElastiCache|ElastiCache",
+    3
+   ],
+   [
+    "Firebase Realtime Database|Firebase RTDB|Realtime Database|Firebase Database",
+    3
+   ],
+   [
+    "Parse Server|Parse|Parse Platform",
+    4
+   ],
+   [
+    "Supabase|Supabase Postgres",
+    3
+   ],
+   [
+    "PlanetScale|PlanetScale MySQL|Planetscale",
+    3
+   ],
+   [
+    "Neon|Neon Postgres|Neon serverless Postgres",
+    3
+   ],
+   [
+    "Turso|Turso DB|libSQL|Turso (libSQL)",
+    4
+   ],
+   [
+    "Fauna|FaunaDB|Fauna DB|Fauna database",
+    4
+   ],
+   [
+    "Xata|Xata DB",
+    5
+   ],
+   [
+    "CockroachDB|Cockroach DB|Cockroach|CockroachDB Serverless",
+    2
+   ],
+   [
+    "TiDB|TiDB database|PingCAP TiDB",
+    3
+   ],
+   [
+    "YugabyteDB|Yugabyte|Yugabyte DB",
+    3
+   ],
+   [
+    "ScyllaDB|Scylla|Scylla DB",
+    3
+   ],
+   [
+    "Apache Ignite|Ignite|GridGain Ignite|Ignite DB",
+    4
+   ],
+   [
+    "Hazelcast|Hazelcast IMDG|Hazelcast Jet",
+    4
+   ],
+   [
+    "Apache Geode|Geode|GemFire|VMware GemFire|Pivotal GemFire",
+    4
+   ],
+   [
+    "Memcached|Memcache|Memcache daemon",
+    2
+   ],
+   [
+    "Valkey|Valkey KV|Valkey server",
+    3
+   ],
+   [
+    "KeyDB|KeyDB server",
+    4
+   ],
+   [
+    "Dragonfly|DragonflyDB|Dragonfly DB",
+    4
+   ],
+   [
+    "Redis Stack|RediSearch|RedisJSON",
+    4
+   ],
+   [
+    "RedisGraph|FalkorDB|FalkorDB graph",
+    4
+   ],
+   [
+    "Riak|Riak KV|Basho Riak",
+    4
+   ],
+   [
+    "Riak TS|Riak Time Series",
+    5
+   ],
+   [
+    "Project Voldemort|Voldemort|Voldemort DB",
+    5
+   ],
+   [
+    "RethinkDB|Rethink DB|Rethink",
+    4
+   ],
+   [
+    "Apache Kylin|Kylin|Kylin OLAP",
+    4
+   ],
+   [
+    "Vertica|HP Vertica|Vertica Analytics Platform",
+    3
+   ],
+   [
+    "Greenplum|Pivotal Greenplum|Greenplum Database|Pivotal Greenplum DB",
+    3
+   ],
+   [
+    "Netezza|IBM Netezza|Netezza Performance Server|Twinfin",
+    4
+   ],
+   [
+    "Sybase IQ|IQ|SAP IQ|Sybase Adaptive Server IQ",
+    4
+   ],
+   [
+    "TimesTen|Oracle TimesTen|TimesTen In-Memory Database",
+    4
+   ],
+   [
+    "MonetDB|Monet|MonetDB database|Monet DB",
+    4
+   ],
+   [
+    "DuckDB|Duck DB|DuckDB embedded",
+    2
+   ],
+   [
+    "Presto|PrestoDB|Facebook Presto",
+    3
+   ],
+   [
+    "Trino|Trino DB|PrestoSQL|Trino query engine",
+    3
+   ],
+   [
+    "Dremio|Dremio Data Lake|Dremio query engine",
+    4
+   ],
+   [
+    "Drill|Apache Drill|Drill query engine",
+    4
+   ],
+   [
+    "Spark SQL|SparkSQL|Apache Spark SQL",
+    3
+   ],
+   [
+    "Delta Lake|Delta|Delta Lake table format|Databricks Delta Lake",
+    3
+   ],
+   [
+    "Apache Iceberg|Iceberg|Iceberg table format",
+    3
+   ],
+   [
+    "Apache Hudi|Hudi|Hudi table format|Apache Hudi table format",
+    4
+   ],
+   [
+    "Apache Paimon|Paimon|Flink Table Store",
+    5
+   ],
+   [
+    "Vitess|Vitess database|Vitess MySQL",
+    4
+   ],
+   [
+    "Citus|Citus Data|Citus extension|Citus distributed PostgreSQL",
+    4
+   ],
+   [
+    "Yellowbrick|Yellowbrick Data|Yellowbrick DB",
+    5
+   ],
+   [
+    "Materialize|Materialize streaming DB|Materialize DB",
+    4
+   ],
+   [
+    "RisingWave|Rising Wave|RisingWave streaming DB",
+    4
+   ],
+   [
+    "ksqlDB|KSQL|Confluent ksqlDB",
+    4
+   ],
+   [
+    "Pinecone|Pinecone vector DB|Pinecone database",
+    3
+   ],
+   [
+    "Milvus|Milvus vector DB|Zilliz Milvus",
+    3
+   ],
+   [
+    "Weaviate|Weaviate vector DB",
+    3
+   ],
+   [
+    "Qdrant|Qdrant vector DB|Qdrant DB",
+    3
+   ],
+   [
+    "Chroma|ChromaDB|Chroma vector DB|Chroma DB",
+    3
+   ],
+   [
+    "LanceDB|Lance DB|Lance format",
+    4
+   ],
+   [
+    "pgvector|PG vector|pgvector extension",
+    3
+   ],
+   [
+    "Vespa|Vespa engine|Yahoo Vespa|Vespa search engine",
+    4
+   ],
+   [
+    "Algolia|Algolia search|Algolia DB",
+    3
+   ],
+   [
+    "Meilisearch|Meili Search",
+    4
+   ],
+   [
+    "Typesense|Typesense search",
+    4
+   ],
+   [
+    "Sphinx|Sphinx search|Sphinx search engine",
+    4
+   ],
+   [
+    "Apache Lucene|Lucene|Lucene index",
+    3
+   ],
+   [
+    "Xapian|Xapian search engine",
+    5
+   ],
+   [
+    "Whoosh|Whoosh search",
+    5
+   ],
+   [
+    "Tantivy|Tantivy search engine",
+    5
+   ],
+   [
+    "JanusGraph|Janus Graph|Titan graph database|Titan",
+    4
+   ],
+   [
+    "TigerGraph|Tiger Graph",
+    4
+   ],
+   [
+    "Dgraph|Dgraph DB|Dgraph graph database",
+    4
+   ],
+   [
+    "ArangoDB|Arango DB|Arango|ArangoDB multi-model",
+    3
+   ],
+   [
+    "OrientDB|Orient DB|OrientDB multi-model",
+    4
+   ],
+   [
+    "Blazegraph|Blazegraph RDF|Bigdata Blazegraph",
+    5
+   ],
+   [
+    "Virtuoso|OpenLink Virtuoso|Virtuoso Universal Server|Virtuoso DB",
+    4
+   ],
+   [
+    "GraphDB|Ontotext GraphDB|Ontotext GraphDB RDF",
+    4
+   ],
+   [
+    "Stardog|Stardog RDF|Stardog knowledge graph",
+    4
+   ],
+   [
+    "Apache Jena TDB|Jena TDB|TDB|Jena TDB store",
+    4
+   ],
+   [
+    "Apache Jena Fuseki|Fuseki|Jena Fuseki",
+    4
+   ],
+   [
+    "AllegroGraph|Franz AllegroGraph|AllegroGraph RDF",
+    4
+   ],
+   [
+    "Memgraph|Memgraph DB|Memgraph graph DB",
+    4
+   ],
+   [
+    "Kùzu|Kuzu|Kuzu graph DB",
+    5
+   ],
+   [
+    "OpenTSDB|Open TSDB|OpenTSDB time series",
+    4
+   ],
+   [
+    "Graphite Whisper|Whisper|Graphite|Carbon Whisper",
+    4
+   ],
+   [
+    "RRDtool|RRD|RRDTool|Round Robin Database",
+    4
+   ],
+   [
+    "Prometheus TSDB|Prometheus time series database|Prometheus storage engine",
+    4
+   ],
+   [
+    "QuestDB|Quest DB|QuestDB time series",
+    4
+   ],
+   [
+    "VictoriaMetrics|Victoria Metrics|VictoriaMetrics TSDB",
+    4
+   ],
+   [
+    "InfluxDB|Influx DB|Influx|InfluxDB time series",
+    2
+   ],
+   [
+    "TimescaleDB|Timescale|Timescale DB|TimescaleDB extension",
+    3
+   ],
+   [
+    "Akumuli|Akumuli TSDB",
+    5
+   ],
+   [
+    "Warp 10|Warp10|Warp 10 time series",
+    5
+   ],
+   [
+    "Apache IoTDB|IoTDB|Apache IoT database",
+    4
+   ],
+   [
+    "ObjectStore|Object Store DB|ObjectStore OODBMS",
+    5
+   ],
+   [
+    "Versant|Versant Object Database|Versant ODBMS",
+    5
+   ],
+   [
+    "db4o|Db4o|db4objects",
+    4
+   ],
+   [
+    "GemStone/S|GemStone|GemStone Smalltalk database|GemStone/S OODB",
+    5
+   ],
+   [
+    "Objectivity/DB|Objectivity|Objectivity DB",
+    5
+   ],
+   [
+    "Poet Object Database|POET|Poet DB",
+    5
+   ],
+   [
+    "ObjectDB|ObjectDB Java database",
+    5
+   ],
+   [
+    "Bitcask|Bitcask storage|Riak Bitcask",
+    4
+   ],
+   [
+    "BoltDB|Bolt|bbolt|Bolt DB",
+    4
+   ],
+   [
+    "Badger|BadgerDB|Badger DB|Dgraph Badger",
+    4
+   ],
+   [
+    "WiredTiger|Wired Tiger|WiredTiger storage engine",
+    4
+   ],
+   [
+    "HaloDB|Halo DB",
+    5
+   ],
+   [
+    "Sophia DB|Sophia",
+    5
+   ],
+   [
+    "Kyoto Cabinet|KyotoCabinet|Kyoto Cabinet DB|Kyoto Tycoon",
+    5
+   ],
+   [
+    "Tokyo Cabinet|TokyoCabinet|Tokyo Tyrant|Tokyo Cabinet DB",
+    5
+   ],
+   [
+    "Tkrzw|Tkrzw DB",
+    5
+   ],
+   [
+    "Pervasive PSQL|Pervasive SQL|Actian Zen|Zen database",
+    5
+   ],
+   [
+    "Actian Vector|Vector (Actian)|VectorWise|Actian VectorWise",
+    5
+   ],
+   [
+    "Actian Ingres|Ingres (Actian)|Actian Vector Ingres",
+    5
+   ],
+   [
+    "Cloudant|IBM Cloudant|Cloudant DB",
+    4
+   ],
+   [
+    "Apache CouchDB Mango|CouchDB Mango",
+    5
+   ],
+   [
+    "Apache Sharding Sphere|ShardingSphere|Apache ShardingSphere",
+    4
+   ],
+   [
+    "Apache Trafodion|Trafodion|Apache Trafodion SQL",
+    5
+   ],
+   [
+    "Apache AsterixDB|AsterixDB|Asterix DB",
+    4
+   ],
+   [
+    "Consul|HashiCorp Consul KV|Consul KV store",
+    3
+   ],
+   [
+    "GridDB|Griddb|Toshiba GridDB",
+    5
+   ],
+   [
+    "Splice Machine|SpliceMachine|Splice Machine DB",
+    4
+   ],
+   [
+    "SingleStore|MemSQL|SingleStore DB|MemSQL DB",
+    3
+   ],
+   [
+    "Umbra|Umbra DB|Umbra engine",
+    5
+   ],
+   [
+    "Peloton|Peloton DBMS|Peloton database",
+    5
+   ],
+   [
+    "H-Store|HStore|H-Store main-memory DB",
+    5
+   ],
+   [
+    "VoltDB|Volt DB|VoltDB in-memory DB",
+    4
+   ],
+   [
+    "Hekaton|SQL Server In-Memory OLTP|In-Memory OLTP|XTP",
+    4
+   ],
+   [
+    "Silo|Silo OCC database|Silo main-memory DB",
+    5
+   ],
+   [
+    "FaRM|Farm Memory|Microsoft FaRM",
+    5
+   ],
+   [
+    "Calvin|Calvin transaction system|Calvin DB",
+    5
+   ],
+   [
+    "Shore DB|Shore|Shore storage manager",
+    5
+   ],
+   [
+    "Gamma database machine|Gamma|Gamma DB",
+    5
+   ],
+   [
+    "Bubba|Bubba database machine|MCC Bubba",
+    5
+   ],
+   [
+    "Paradise database|Paradise DBMS",
+    5
+   ],
+   [
+    "Teradata Aster|Aster Data|Teradata Aster Analytics",
+    4
+   ],
+   [
+    "Oracle Essbase|Essbase|Hyperion Essbase|Essbase OLAP",
+    4
+   ],
+   [
+    "Microsoft Analysis Services|SSAS|SQL Server Analysis Services",
+    4
+   ],
+   [
+    "Microsoft PolyBase|PolyBase",
+    5
+   ],
+   [
+    "Cloudera Impala|Impala (Cloudera)",
+    4
+   ],
+   [
+    "Sybase SQL Anywhere|SQL Anywhere|Watcom SQL|Adaptive Server Anywhere|Watcom database",
+    4
+   ],
+   [
+    "Sybase Advantage Database Server|Advantage Database Server|Advantage DB|ADS",
+    5
+   ],
+   [
+    "Progress OpenEdge|OpenEdge|Progress DB|Progress Software database",
+    4
+   ],
+   [
+    "Progress Database|Progress RDBMS",
+    4
+   ],
+   [
+    "Unify VISION|Unify Vision|VISION database",
+    5
+   ],
+   [
+    "Universe database|UniVerse|IBM UniVerse|VMark UniVerse",
+    5
+   ],
+   [
+    "Raima Database Manager|Raima|RDM|Raima DB",
+    5
+   ],
+   [
+    "Empress RDBMS|Empress",
+    5
+   ],
+   [
+    "Ultimate Database|Ultimate (Pick)|Ultimate DB",
+    5
+   ],
+   [
+    "SQLBase|Gupta SQLBase|Centura SQLBase",
+    5
+   ],
+   [
+    "Gupta Team Developer|Gupta SQLBase DB",
+    5
+   ],
+   [
+    "Mimer SQL|Mimer|Mimer SQL database",
+    4
+   ],
+   [
+    "Ingres Vectorwise",
+    5
+   ],
+   [
+    "Nuodb|NuoDB|NuoDB DB",
+    4
+   ],
+   [
+    "Clustrix|Clustrix DB",
+    5
+   ],
+   [
+    "Akiban Server|Akiban|Akiban DB",
+    5
+   ],
+   [
+    "Drizzle|Drizzle DB|Drizzle MySQL fork",
+    4
+   ],
+   [
+    "Percona Server|Percona Server for MySQL|Percona MySQL",
+    3
+   ],
+   [
+    "Galera Cluster|Galera|MySQL Galera Cluster|Codership Galera",
+    4
+   ],
+   [
+    "MySQL Cluster|NDB Cluster|NDB|MySQL NDB Cluster",
+    4
+   ],
+   [
+    "TokuDB|Tokutek TokuDB|Tokutek|TokuMX",
+    5
+   ],
+   [
+    "Hypertable|Hypertable DB|Hypertable BigTable clone",
+    5
+   ],
+   [
+    "HyperDex|Hyperdex DB",
+    5
+   ],
+   [
+    "Sherpa|Yahoo Sherpa|Sherpa DB",
+    5
+   ],
+   [
+    "PNUTS|Yahoo PNUTS|Yahoo! PNUTS",
+    5
+   ],
+   [
+    "Oracle NoSQL Database|Oracle NoSQL|Oracle NoSQL DB|Berkeley Oracle NoSQL",
+    4
+   ],
+   [
+    "Oracle Autonomous Database|Oracle ADB|ADB",
+    3
+   ],
+   [
+    "Oracle MySQL HeatWave|HeatWave|MySQL HeatWave",
+    4
+   ],
+   [
+    "Oracle Exadata|Exadata|Exadata Database Machine",
+    4
+   ],
+   [
+    "Oracle RAC|Real Application Clusters|RAC|Oracle Real Application Clusters",
+    4
+   ],
+   [
+    "Microsoft SQL Server Compact|SQL Server Compact|SQL CE|SQL Server CE",
+    4
+   ],
+   [
+    "Microsoft Access Jet Engine|Jet Engine|JET Red",
+    4
+   ],
+   [
+    "Microsoft Azure SQL Edge|SQL Edge",
+    5
+   ],
+   [
+    "Microsoft Dataverse|Dataverse|Common Data Service|CDS",
+    3
+   ],
+   [
+    "IBM Netezza Performance Server",
+    5
+   ],
+   [
+    "Postgres95|Berkeley POSTGRES|POSTGRES|Postgres (Berkeley)",
+    4
+   ],
+   [
+    "IBM Domino|Lotus Notes|Domino database|Lotus Domino|Notes Storage Facility",
+    3
+   ],
+   [
+    "EventStoreDB|Event Store|EventStore|Event Store DB",
+    3
+   ],
+   [
+    "Prevayler|Prevayler in-memory DB",
+    5
+   ],
+   [
+    "Garnet|Microsoft Garnet|Garnet cache",
+    5
+   ],
+   [
+    "Aerospike|Aerospike DB|Aerospike database",
+    3
+   ],
+   [
+    "Infinispan|Red Hat Infinispan|JBoss Infinispan",
+    4
+   ],
+   [
+    "Cloudberry Database|Cloudberry|Cloudberry DB",
+    5
+   ],
+   [
+    "Dolt|DoltDB|DoltHub Dolt",
+    4
+   ],
+   [
+    "Noms|Noms DB|Noms content-addressed DB",
+    5
+   ],
+   [
+    "TerminusDB|Terminus DB|TerminusDB graph",
+    5
+   ],
+   [
+    "GunDB|GUN|GUN.js|Gun DB",
+    5
+   ],
+   [
+    "OrbitDB|Orbit DB|OrbitDB P2P database",
+    5
+   ],
+   [
+    "Hypercore|Hypercore protocol|Dat protocol|Dat",
+    5
+   ],
+   [
+    "Cayley|Cayley graph database|Cayley graph DB",
+    5
+   ],
+   [
+    "Dynomite|Netflix Dynomite|Dynomite proxy",
+    5
+   ],
+   [
+    "Mnesia|Erlang Mnesia|Mnesia DBMS",
+    4
+   ],
+   [
+    "Couchbase Lite|Couchbase Mobile|Couchbase Lite embedded DB",
+    4
+   ],
+   [
+    "Realm|Realm Database|Realm DB|Realm Mobile Database",
+    3
+   ],
+   [
+    "Core Data|Apple Core Data|CoreData",
+    3
+   ],
+   [
+    "Android Room|Room persistence library|Room (Android)",
+    4
+   ],
+   [
+    "HypergraphDB|Hypergraph DB|Hypergraph Database",
+    5
+   ],
+   [
+    "IBM Db2 Warehouse|Db2 Warehouse|Db2 Warehouse on Cloud",
+    4
+   ],
+   [
+    "IBM Big SQL|Big SQL|BigSQL",
+    5
+   ],
+   [
+    "Oracle Coherence|Coherence|Oracle Coherence data grid",
+    4
+   ],
+   [
+    "Terracotta BigMemory|BigMemory|Terracotta DB",
+    5
+   ],
+   [
+    "SQLCipher|SQL Cipher|sqlcipher",
+    4
+   ],
+   [
+    "Berkeley DB Java Edition|BDB JE|JE database",
+    5
+   ],
+   [
+    "Metakit|Metakit DB",
+    5
+   ],
+   [
+    "GigaBASE|GigaBase DB|Gigabase",
+    5
+   ],
+   [
+    "FastDB|Fast DB|FastDB in-memory",
+    5
+   ],
+   [
+    "Sedna|Sedna XML DB|Sedna native XML database",
+    5
+   ],
+   [
+    "eXist-db|eXist|eXist XML database|eXist DB",
+    4
+   ],
+   [
+    "BaseX|BaseX XML database",
+    4
+   ],
+   [
+    "MarkLogic|MarkLogic Server|MarkLogic DB",
+    4
+   ],
+   [
+    "Berkeley DB XML|DB XML|Berkeley XML DB",
+    5
+   ],
+   [
+    "Apache Xindice|Xindice",
+    5
+   ],
+   [
+    "Software AG Tamino|Tamino",
+    5
+   ],
+   [
+    "EdgeDB|Gel|EdgeDB Gel",
+    4
+   ],
+   [
+    "SurrealDB|Surreal DB|SurrealDB multi-model",
+    3
+   ],
+   [
+    "CrateDB|Crate|Crate.io CrateDB",
+    4
+   ],
+   [
+    "Kinetica|Kinetica DB",
+    5
+   ],
+   [
+    "Brytlyt|Brytlyt DB",
+    5
+   ],
+   [
+    "HeavyDB|OmniSci|OmniSci DB|MapD|MapD DB",
+    5
+   ],
+   [
+    "Exasol|EXASOL|Exasol database",
+    4
+   ],
+   [
+    "Kognitio|Kognitio WX2|Kognitio analytics",
+    5
+   ],
+   [
+    "Infobright|Infobright Knowledge Grid|Infobright DB",
+    5
+   ],
+   [
+    "Rockset|Rockset DB|Rockset analytics",
+    4
+   ],
+   [
+    "Hologres|Alibaba Hologres|Hologres DB",
+    4
+   ],
+   [
+    "OceanBase|Ant OceanBase|OceanBase DB",
+    4
+   ],
+   [
+    "PolarDB|Alibaba PolarDB|PolarDB for MySQL|PolarDB for PostgreSQL",
+    4
+   ],
+   [
+    "Tair|Alibaba Tair|Tair KV",
+    5
+   ],
+   [
+    "TDSQL|Tencent TDSQL|TDSQL MySQL",
+    5
+   ],
+   [
+    "GaussDB|Huawei GaussDB|openGauss|GaussDB for MySQL",
+    4
+   ],
+   [
+    "KingbaseES|Kingbase|Kingbase ES",
+    5
+   ],
+   [
+    "Tibero|TmaxSoft Tibero|Tibero DBMS",
+    5
+   ],
+   [
+    "Altibase|Altibase DB|Altibase RDBMS",
+    5
+   ],
+   [
+    "CUBRID|Cubrid|CUBRID DBMS",
+    4
+   ],
+   [
+    "Apache Tajo|Tajo",
+    5
+   ],
+   [
+    "Ocient|Ocient DB|Ocient hyperscale DB",
+    5
+   ],
+   [
+    "Apache HAWQ|HAWQ|Pivotal HAWQ",
+    5
+   ],
+   [
+    "Hortonworks HDB|Pivotal HDB|Apache HAWQ (HDB)",
+    5
+   ],
+   [
+    "Fluree|Fluree DB",
+    5
+   ],
+   [
+    "Pilosa|Pilosa DB|Featurebase",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a computer peripheral",
+  "a": [
+   [
+    "Keyboard|Computer keyboard|PC keyboard|Keypad",
+    1
+   ],
+   [
+    "Mouse|Computer mouse|Optical mouse|Wheel mouse",
+    1
+   ],
+   [
+    "Monitor|Display|Computer monitor|LCD monitor|LED monitor|Screen",
+    1
+   ],
+   [
+    "Printer|Laser printer|Inkjet printer|Office printer",
+    1
+   ],
+   [
+    "Scanner|Document scanner|Flatbed scanner|Image scanner",
+    1
+   ],
+   [
+    "Webcam|Web camera|USB camera|Cam",
+    1
+   ],
+   [
+    "Microphone|Mic|Mike|Condenser microphone|Dynamic microphone|USB microphone",
+    1
+   ],
+   [
+    "Speakers|Loudspeakers|Computer speakers|PC speakers|Speaker",
+    1
+   ],
+   [
+    "Headphones|Headset|Earphones|Cans|Headphone",
+    1
+   ],
+   [
+    "Trackball|Track ball|Logitech trackball|Trackball mouse",
+    2
+   ],
+   [
+    "Trackpad|Touchpad|Track pad|Glidepoint",
+    1
+   ],
+   [
+    "Joystick|Joy stick|Stick|Analog stick|Atari joystick",
+    1
+   ],
+   [
+    "Gamepad|Game pad|Controller|Game controller|Joypad",
+    1
+   ],
+   [
+    "Light gun|Lightgun|Zapper|Light phaser|NES Zapper|Sega Light Phaser",
+    3
+   ],
+   [
+    "Graphics tablet|Drawing tablet|Pen tablet|Wacom tablet|Digitizing tablet|Drawing pad",
+    2
+   ],
+   [
+    "Stylus|Digital pen|Pen|Active pen|Stylus pen|Apple Pencil",
+    2
+   ],
+   [
+    "Digitizer|Digitiser|Digitizing tablet|Pen digitizer",
+    3
+   ],
+   [
+    "Touchscreen|Touch screen|Touch panel|Touchscreen display",
+    1
+   ],
+   [
+    "Barcode scanner|Barcode reader|Bar code scanner|Laser barcode scanner",
+    2
+   ],
+   [
+    "QR code reader|QR scanner|2D barcode scanner|QR reader",
+    3
+   ],
+   [
+    "Card reader|Memory card reader|SD card reader|CF card reader|SD reader",
+    2
+   ],
+   [
+    "Smart card reader|Chip card reader|Smartcard reader|PC/SC reader",
+    3
+   ],
+   [
+    "USB flash drive|Thumb drive|Flash drive|Pen drive|USB stick|Jump drive|Memory stick",
+    1
+   ],
+   [
+    "External hard drive|External HDD|Portable hard drive|Hard drive|HDD|Disk drive",
+    1
+   ],
+   [
+    "Solid-state drive|SSD|Solid state drive|NVMe SSD|Flash drive (SSD)",
+    1
+   ],
+   [
+    "Floppy disk drive|Floppy drive|FDD|Floppy|5.25-inch floppy drive|3.5-inch floppy drive",
+    2
+   ],
+   [
+    "Iomega Zip drive|Zip drive|Zip disk drive|Zip",
+    3
+   ],
+   [
+    "Iomega Jaz drive|Jaz drive|Jaz",
+    4
+   ],
+   [
+    "Tape drive|Magnetic tape drive|Streaming tape drive|Reel-to-reel tape drive|Tape streamer",
+    3
+   ],
+   [
+    "DAT drive|Digital Audio Tape drive|DDS drive|DAT tape drive",
+    4
+   ],
+   [
+    "Optical drive|Optical disc drive|ODD|Disc drive",
+    2
+   ],
+   [
+    "CD-ROM drive|CD drive|CD-ROM|CD-ROM reader",
+    2
+   ],
+   [
+    "DVD drive|DVD writer|DVD-ROM drive|DVD burner|DVD recorder",
+    2
+   ],
+   [
+    "Blu-ray drive|Blu-ray writer|BD-ROM drive|Blu-ray burner",
+    2
+   ],
+   [
+    "Magneto-optical drive|MO drive|Magneto optical drive|MO disk drive",
+    4
+   ],
+   [
+    "Light pen|Lightpen|Light-pen|Light pen (CRT)",
+    4
+   ],
+   [
+    "Plotter|Pen plotter|Vector plotter|HP-GL plotter|Drum plotter|Flatbed plotter",
+    3
+   ],
+   [
+    "Dot matrix printer|Dot-matrix printer|9-pin dot matrix printer|24-pin dot matrix printer",
+    2
+   ],
+   [
+    "Daisy wheel printer|Daisywheel printer|Daisy-wheel printer|Daisy printer",
+    4
+   ],
+   [
+    "Inkjet printer|Ink jet printer|Bubble-jet printer|Bubble jet printer|Ink-jet printer",
+    1
+   ],
+   [
+    "Laser printer|LaserJet|Laser|Laser printing device",
+    1
+   ],
+   [
+    "Thermal printer|Thermal receipt printer|Direct thermal printer|Thermal transfer printer",
+    2
+   ],
+   [
+    "Line printer|Line matrix printer|Chain printer|Band printer|Drum printer",
+    4
+   ],
+   [
+    "Modem|Dial-up modem|Acoustic coupler|Modem card|Hayes modem|Cable modem",
+    2
+   ],
+   [
+    "Fax machine|Fax|Telefax|Facsimile machine|Fax modem",
+    2
+   ],
+   [
+    "Network interface card|NIC|Network card|Ethernet card|LAN card|Ethernet NIC",
+    2
+   ],
+   [
+    "Sound card|Soundcard|Audio card|Sound Blaster|Soundblaster|Audio interface card",
+    2
+   ],
+   [
+    "Graphics card|Video card|GPU|Display adapter|Video adapter|Graphics processing unit",
+    1
+   ],
+   [
+    "Capture card|Video capture card|Video capture device|Frame grabber|HDMI capture card",
+    3
+   ],
+   [
+    "TV tuner card|TV tuner|TV card|Television tuner card",
+    3
+   ],
+   [
+    "Docking station|Dock|Laptop dock|Port replicator|Thunderbolt dock",
+    2
+   ],
+   [
+    "KVM switch|KVM|Keyboard video mouse switch|KVM switcher",
+    3
+   ],
+   [
+    "USB hub|USB Hub|Powered USB hub|USB splitter",
+    2
+   ],
+   [
+    "Steering wheel|Racing wheel|Force feedback steering wheel|Game steering wheel",
+    2
+   ],
+   [
+    "Flight stick|Flight joystick|HOTAS|Joystick (flight)|Flight control stick",
+    3
+   ],
+   [
+    "Throttle quadrant|Throttle|HOTAS throttle|Throttle controller",
+    4
+   ],
+   [
+    "Rudder pedals|Pedals|Flight rudder pedals|Racing pedals",
+    3
+   ],
+   [
+    "VR headset|Virtual reality headset|HMD|Head-mounted display|Head mounted display",
+    1
+   ],
+   [
+    "Haptic vest|Tactile vest|TactSuit|Haptic suit|Haptic feedback vest",
+    4
+   ],
+   [
+    "Force feedback joystick|Force-feedback joystick|FFB joystick",
+    3
+   ],
+   [
+    "Eye tracker|Eye-tracking device|Eye-gaze tracker|Tobii eye tracker|Eye tracking device",
+    3
+   ],
+   [
+    "Fingerprint reader|Fingerprint scanner|Biometric fingerprint reader|Fingerprint sensor",
+    2
+   ],
+   [
+    "Iris scanner|Iris recognition device|Iris reader",
+    4
+   ],
+   [
+    "Dongle|Hardware dongle|License dongle|USB dongle|Copy protection dongle",
+    2
+   ],
+   [
+    "Document camera|Visualizer|Overhead camera|Doc cam",
+    3
+   ],
+   [
+    "Projector|Video projector|Data projector|DLP projector|LCD projector|Beamer",
+    1
+   ],
+   [
+    "Bluetooth adapter|Bluetooth dongle|Bluetooth USB adapter|BT adapter",
+    2
+   ],
+   [
+    "Wi-Fi adapter|WiFi adapter|Wireless network adapter|Wireless NIC|WLAN adapter|USB Wi-Fi dongle",
+    2
+   ],
+   [
+    "Thunderbolt dock|Thunderbolt docking station|Thunderbolt hub",
+    3
+   ],
+   [
+    "Power Glove|Nintendo Power Glove|NES Power Glove|Mattel Power Glove",
+    3
+   ],
+   [
+    "Wii Remote|Wiimote|Nintendo Wii Remote|Wii controller",
+    2
+   ],
+   [
+    "Kinect|Xbox Kinect|Microsoft Kinect|Kinect sensor|Kinect camera",
+    2
+   ],
+   [
+    "Leap Motion controller|Leap Motion|Leap Motion sensor|Leap Motion device",
+    3
+   ],
+   [
+    "Koala Pad|KoalaPad|Koala graphics tablet",
+    5
+   ],
+   [
+    "Trackpoint|TrackPoint|IBM TrackPoint|Pointing stick|Nub|Red nub",
+    3
+   ],
+   [
+    "Numeric keypad|Numpad|Keypad (numeric)|Ten-key|10-key pad|Numeric keypad (number pad)",
+    1
+   ],
+   [
+    "Macro pad|Macropad|Programmable keypad|Stream Deck (macro pad)",
+    3
+   ],
+   [
+    "Stream Deck|Elgato Stream Deck|Elgato StreamDeck",
+    3
+   ],
+   [
+    "MIDI keyboard|MIDI controller keyboard|Keyboard controller|Synth keyboard controller",
+    2
+   ],
+   [
+    "Foot pedal|Footswitch|Foot switch|Foot controller|Transcription foot pedal",
+    3
+   ],
+   [
+    "Braille display|Refreshable Braille display|Braille terminal|Braille reader",
+    3
+   ],
+   [
+    "Braille embosser|Braille printer|Embosser|Braille printing device",
+    4
+   ],
+   [
+    "Flatbed scanner|Flatbed|Flatbed scanner (document)",
+    2
+   ],
+   [
+    "Drum scanner|Drum scanner (prepress)|Rotary drum scanner",
+    5
+   ],
+   [
+    "Film scanner|Slide scanner|Negative scanner|35mm film scanner",
+    4
+   ],
+   [
+    "Card punch|Keypunch|IBM keypunch|Hollerith keypunch|Card punch machine",
+    4
+   ],
+   [
+    "Paper tape reader|Paper tape punch|Teletype paper tape reader|Paper tape",
+    4
+   ],
+   [
+    "Teletype|Teletypewriter|TTY|Teleprinter|Teletype Model 33|ASR-33",
+    3
+   ],
+   [
+    "Hollerith card reader|IBM card reader|Punched card reader|Card reader (punched cards)|Hollerith machine",
+    4
+   ],
+   [
+    "Magnetic stripe reader|MSR|Magstripe reader|Mag stripe reader|Card swipe reader",
+    2
+   ],
+   [
+    "PIN pad|PIN entry device|EFT PIN pad|Secure PIN pad|Payment PIN pad",
+    3
+   ],
+   [
+    "Receipt printer|POS receipt printer|Till printer|Point-of-sale receipt printer",
+    2
+   ],
+   [
+    "Cash drawer|Till drawer|POS cash drawer|Cash register drawer",
+    3
+   ],
+   [
+    "Label printer|Label maker|Barcode label printer|Thermal label printer",
+    2
+   ],
+   [
+    "Signature pad|E-signature pad|Electronic signature pad|Signature capture pad",
+    3
+   ],
+   [
+    "POS terminal|Point-of-sale terminal|POS system|Point of sale terminal",
+    2
+   ],
+   [
+    "RFID reader|RFID scanner|RFID tag reader|RFID interrogator",
+    3
+   ],
+   [
+    "NFC reader|NFC card reader|Near field communication reader|NFC reader/writer",
+    3
+   ],
+   [
+    "Biometric scanner|Biometric reader|Biometric sensor|Biometric device",
+    3
+   ],
+   [
+    "Serial port|RS-232 port|COM port|DB-9 port|RS-232 serial port",
+    2
+   ],
+   [
+    "Parallel port|LPT port|Centronics port|Printer port|DB-25 port|IEEE 1284 port",
+    2
+   ],
+   [
+    "PS/2 port|PS/2 connector|PS/2 keyboard port|Mini-DIN port|PS/2 mouse port",
+    3
+   ],
+   [
+    "USB port|Universal Serial Bus port|USB connector|Type-A port|USB-C port",
+    1
+   ],
+   [
+    "FireWire port|IEEE 1394 port|i.LINK port|FireWire",
+    3
+   ],
+   [
+    "SCSI controller|SCSI adapter|SCSI host adapter|Small Computer System Interface controller",
+    3
+   ],
+   [
+    "SCSI drive|SCSI disk|SCSI hard drive|SCSI disk drive",
+    3
+   ],
+   [
+    "IDE drive|PATA drive|Parallel ATA drive|IDE hard drive|EIDE drive",
+    3
+   ],
+   [
+    "SATA drive|Serial ATA drive|SATA hard drive|SATA disk",
+    2
+   ],
+   [
+    "Hard disk drive|Hard disk|Winchester disk drive|Winchester drive|Fixed disk",
+    2
+   ],
+   [
+    "Winchester disk|Winchester hard disk|Winchester drive (IBM 3340)",
+    4
+   ],
+   [
+    "Bernoulli drive|Iomega Bernoulli drive|Bernoulli Box",
+    5
+   ],
+   [
+    "SyQuest drive|SyQuest SparQ|SyQuest removable drive|SyQuest 44MB drive",
+    4
+   ],
+   [
+    "Imation SuperDisk|SuperDisk drive|LS-120 drive|LS-120 SuperDisk",
+    4
+   ],
+   [
+    "Compact cassette drive|Cassette tape drive|Datasette|Commodore Datasette|Cassette recorder",
+    3
+   ],
+   [
+    "Commodore 1541 disk drive|1541 disk drive|Commodore 1541|Commodore 1571 disk drive",
+    4
+   ],
+   [
+    "Apple Disk II|Disk II|Apple II disk drive",
+    4
+   ],
+   [
+    "Sony MiniDisc drive|MiniDisc drive|MD drive|MiniDisc recorder",
+    4
+   ],
+   [
+    "Hard disk cartridge|Removable hard disk cartridge|Removable hard drive|Syquest cartridge",
+    4
+   ],
+   [
+    "Punched tape reader|Teletype reader|Paper tape reader (ASR)|Tape reader",
+    4
+   ],
+   [
+    "Tape punch|Paper tape punch|Teletype tape punch",
+    4
+   ],
+   [
+    "Cassette interface|Tape interface|Kansas City standard interface",
+    5
+   ],
+   [
+    "Digitizer puck|Puck|Cursor puck|Digitizer cursor",
+    4
+   ],
+   [
+    "Data glove|DataGlove|VPL DataGlove|Sayre Glove|Cyberglove",
+    4
+   ],
+   [
+    "Spaceball|SpaceBall|Spacetec Spaceball",
+    4
+   ],
+   [
+    "SpaceNavigator|Space Navigator|3Dconnexion SpaceNavigator|3D mouse|Space mouse",
+    4
+   ],
+   [
+    "3D mouse|3D input device|6DOF controller|Six-degree-of-freedom controller",
+    3
+   ],
+   [
+    "Chording keyboard|Chorded keyboard|Twiddler|Twiddler keyboard|Chord keyboard",
+    4
+   ],
+   [
+    "Stenotype machine|Stenotype|Steno machine|Stenograph|Court reporter machine",
+    4
+   ],
+   [
+    "Ergonomic keyboard|Split keyboard|Natural keyboard|Microsoft Natural keyboard",
+    2
+   ],
+   [
+    "Mechanical keyboard|Mech keyboard|Clicky keyboard|Mechanical keyboard switches",
+    2
+   ],
+   [
+    "Model M keyboard|IBM Model M|Model M|IBM Model M keyboard|Buckling Spring keyboard",
+    4
+   ],
+   [
+    "Apple Extended Keyboard|Apple Extended Keyboard II|Extended Keyboard",
+    4
+   ],
+   [
+    "Mouse Systems mouse|Mouse Systems PC mouse",
+    5
+   ],
+   [
+    "Apple Lisa mouse|Lisa mouse|Xerox mouse",
+    5
+   ],
+   [
+    "Ball mouse|Mechanical mouse|Rollerball mouse|Trackball mouse (mechanical)",
+    3
+   ],
+   [
+    "Head mouse|Head-tracking mouse|Head pointer|Head-controlled mouse",
+    4
+   ],
+   [
+    "Sip-and-puff switch|Sip and puff switch|Sip and puff controller|Sip-and-puff controller",
+    4
+   ],
+   [
+    "Switch interface|Adaptive switch|Assistive switch|Accessibility switch",
+    4
+   ],
+   [
+    "Eye-gaze system|Eye-gaze communication device|Eye-gaze communicator",
+    4
+   ],
+   [
+    "Hand-held scanner|Handheld scanner|Hand scanner|Hand scanner (scanner)",
+    3
+   ],
+   [
+    "Sheet-fed scanner|Sheetfed scanner|ADF scanner|Sheet feed scanner",
+    3
+   ],
+   [
+    "Optical character reader|OCR scanner|OCR reader|Optical character recognition device",
+    3
+   ],
+   [
+    "Magnetic ink character reader|MICR reader|MICR|MICR printer",
+    4
+   ],
+   [
+    "Optical mark reader|OMR|OMR scanner|Optical mark recognition device",
+    4
+   ],
+   [
+    "Bar code reader|Barcode scanner|Laser scanner|CCD barcode reader",
+    2
+   ],
+   [
+    "Magnetic card reader|Magnetic card|Magnetic reader",
+    3
+   ],
+   [
+    "Smart card terminal|Card terminal|Smart card terminal (ICC reader)",
+    4
+   ],
+   [
+    "E-paper display|E Ink|Electronic paper display|Electrophoretic display",
+    3
+   ],
+   [
+    "Digital camera|DSLR|Camera (digital)|Digital still camera",
+    2
+   ],
+   [
+    "Dash camera|Dashcam|Dashboard camera|Car camera",
+    3
+   ],
+   [
+    "Action camera|GoPro|Helmet camera",
+    3
+   ],
+   [
+    "Infrared camera|IR camera|Thermal camera|FLIR camera|Thermographic camera",
+    3
+   ],
+   [
+    "Lightbox|Light box|Light table|Light pad",
+    4
+   ],
+   [
+    "Voice recognition microphone|Headset microphone|Boom microphone|Boom mic",
+    2
+   ],
+   [
+    "Gaming headset|Surround headset|7.1 headset",
+    3
+   ],
+   [
+    "Subwoofer|Sub|Woofer|Bass speaker",
+    2
+   ],
+   [
+    "Soundbar|Sound bar|Computer soundbar|Desktop soundbar",
+    2
+   ],
+   [
+    "DAC|Digital-to-analog converter|External DAC|USB DAC|Digital to analog converter",
+    3
+   ],
+   [
+    "Audio interface|Sound interface|USB audio interface|Audio I/O interface",
+    3
+   ],
+   [
+    "MIDI interface|MIDI adapter|MIDI port interface|USB MIDI interface",
+    3
+   ],
+   [
+    "Sampler|Hardware sampler|MIDI sampler|Digital sampler",
+    3
+   ],
+   [
+    "Turntable|Record player|DJ turntable|Vinyl turntable",
+    3
+   ],
+   [
+    "Mixing console|Mixer|Audio mixer|Mixing desk|Sound mixer",
+    3
+   ],
+   [
+    "Light bar|LED light bar|Sensor bar|Wii sensor bar",
+    4
+   ],
+   [
+    "Motion controller|Motion sensor|Motion tracking device",
+    3
+   ],
+   [
+    "Racing simulator wheel|Sim racing wheel|Direct drive steering wheel",
+    4
+   ],
+   [
+    "Yoke|Flight yoke|Control yoke",
+    3
+   ],
+   [
+    "Rollerball|Rollerball pointing device|Roller ball pointer",
+    4
+   ],
+   [
+    "Joy-Con|Nintendo Joy-Con|Joy-Con controller",
+    3
+   ],
+   [
+    "DualShock controller|DualSense|Sony DualShock|PlayStation controller",
+    2
+   ],
+   [
+    "Xbox controller|Xbox 360 controller|Xbox One controller|Xbox Wireless Controller",
+    2
+   ],
+   [
+    "Atari Paddle controller|Paddle controller|Paddles|Atari paddle",
+    4
+   ],
+   [
+    "Sega Genesis controller|Sega Mega Drive controller|Genesis controller|Mega Drive controller",
+    4
+   ],
+   [
+    "Nintendo 64 controller|N64 controller|Nintendo 64 gamepad",
+    3
+   ],
+   [
+    "Super Famicom controller|SNES controller|Super Nintendo controller|Super NES controller",
+    2
+   ],
+   [
+    "Game Boy link cable|Link cable|Game Link Cable|Game Boy link port",
+    4
+   ],
+   [
+    "Commodore 64 joystick|C64 joystick|Commodore joystick",
+    4
+   ],
+   [
+    "Atari 2600 joystick|Atari joystick (VCS)|VCS joystick",
+    4
+   ],
+   [
+    "Dance pad|Dance Dance Revolution dance pad|DDR pad|Dance mat",
+    3
+   ],
+   [
+    "Guitar controller|Guitar Hero controller|Rock Band guitar|Plastic guitar",
+    3
+   ],
+   [
+    "Drum kit controller|Electronic drum pad|Drum controller|Rock Band drums",
+    3
+   ],
+   [
+    "Arcade stick|Fight stick|Fightstick|Arcade joystick",
+    3
+   ],
+   [
+    "Pistol grip controller|Light-gun controller|Pistol grip",
+    4
+   ],
+   [
+    "Trackpoint keyboard|Keyboard with trackpoint",
+    5
+   ],
+   [
+    "Splitter|Signal splitter|Video splitter|VGA splitter",
+    3
+   ],
+   [
+    "Video switcher|Video switch|AV switch|HDMI switch",
+    3
+   ],
+   [
+    "HDMI splitter|HDMI distribution amplifier|HDMI splitter (multi-output)",
+    3
+   ],
+   [
+    "Ethernet switch|Network switch|Gigabit switch|Managed switch",
+    2
+   ],
+   [
+    "Network hub|Ethernet hub|Hub (network)|Repeater hub",
+    3
+   ],
+   [
+    "Wireless access point|Access point|Wi-Fi access point|WAP",
+    2
+   ],
+   [
+    "Print server|Network print server|Printer server|Print server box",
+    3
+   ],
+   [
+    "Network-attached storage|NAS|NAS device|NAS box",
+    2
+   ],
+   [
+    "Tape library|Automated tape library|Tape autoloader|Tape changer",
+    4
+   ],
+   [
+    "Storage area network|SAN|SAN device|Fibre Channel storage",
+    3
+   ],
+   [
+    "Ethernet adapter|Ethernet dongle|USB Ethernet adapter|Gigabit Ethernet adapter",
+    2
+   ],
+   [
+    "Token ring card|Token Ring adapter|Token Ring NIC",
+    4
+   ],
+   [
+    "ARCNET card|ARCNET adapter|ARCNET NIC",
+    5
+   ],
+   [
+    "ISDN card|ISDN adapter|ISDN terminal adapter|ISDN modem",
+    4
+   ],
+   [
+    "Serial mouse|RS-232 mouse|Serial port mouse",
+    4
+   ],
+   [
+    "Bus mouse|Bus-mouse|Bus mouse (Logitech)",
+    4
+   ],
+   [
+    "Digital pen tablet|Pen display|Interactive pen display|Drawing display",
+    3
+   ],
+   [
+    "Interactive whiteboard|Smartboard|SMART Board|Electronic whiteboard|Whiteboard (interactive)",
+    3
+   ],
+   [
+    "Graphics pen|Light pen tablet|Graphics pen (digital)",
+    4
+   ],
+   [
+    "Ergonomic mouse|Vertical mouse|Vertical ergonomic mouse",
+    2
+   ],
+   [
+    "Gaming mouse|Gaming mice|Gaming keyboard mouse|Esports mouse",
+    2
+   ],
+   [
+    "Trackball (ergonomic)|Ergonomic trackball|Kensington trackball",
+    3
+   ],
+   [
+    "Keyboard wrist rest|Wrist rest|Keyboard palm rest",
+    3
+   ],
+   [
+    "Monitor arm|Monitor stand|Display arm|Monitor mount",
+    2
+   ],
+   [
+    "Privacy filter|Privacy screen|Monitor privacy filter",
+    3
+   ],
+   [
+    "Monitor calibrator|Colorimeter|Spyder colorimeter|Display calibrator",
+    4
+   ],
+   [
+    "RAID array|Disk array|JBOD enclosure|Hard drive array|RAID enclosure",
+    3
+   ],
+   [
+    "Hot-swap drive bay|Drive bay|Hard drive caddy|Hot-swap bay",
+    4
+   ],
+   [
+    "CH Flightstick|CH Products Flightstick|CH Flight Sim Yoke|CH Products joystick",
+    4
+   ],
+   [
+    "Logitech TrackMan|TrackMan|Logitech Trackman Marble",
+    4
+   ],
+   [
+    "Microsoft IntelliMouse|IntelliMouse|Microsoft Intellimouse",
+    3
+   ],
+   [
+    "Apple Mouse|Apple Macintosh mouse|Macintosh mouse|Apple Mac mouse",
+    2
+   ],
+   [
+    "Commodore 1351 mouse|1351 mouse|Commodore 1351",
+    5
+   ],
+   [
+    "Dye-sublimation printer|Dye sub printer|Dye-sub printer|Dye sublimation printer",
+    3
+   ],
+   [
+    "Impact printer|Impact printing device|Impact dot-matrix printer",
+    3
+   ],
+   [
+    "IBM Selectric Printing Terminal|Selectric printer|IBM Selectric printer|Golf ball printer|Typewriter-style printer",
+    4
+   ],
+   [
+    "CalComp plotter|Calcomp plotter|CalComp 565 plotter|Calcomp 565",
+    5
+   ],
+   [
+    "HP 7470A plotter|Hewlett-Packard 7470A|HP 7475A plotter|HP 7470 plotter",
+    5
+   ],
+   [
+    "Xerox 9700|Xerox 9700 laser printer|Xerox laser printer",
+    5
+   ],
+   [
+    "Apple LaserWriter|LaserWriter|Apple LaserWriter II|LaserWriter II",
+    3
+   ],
+   [
+    "HP LaserJet|LaserJet|Hewlett-Packard LaserJet",
+    2
+   ],
+   [
+    "Epson dot matrix printer|Epson printer|Epson MX-80|Epson FX-80",
+    3
+   ],
+   [
+    "Epson MX-80|MX-80|Epson MX80",
+    4
+   ],
+   [
+    "Canon BubbleJet|Canon BJC|BubbleJet|Canon Bubble Jet",
+    4
+   ],
+   [
+    "Centronics printer|Centronics",
+    4
+   ],
+   [
+    "IBM Quietwriter|Quietwriter|IBM Quietwriter III",
+    5
+   ],
+   [
+    "Diablo 630|Diablo daisy wheel printer|Diablo printer",
+    5
+   ],
+   [
+    "NEC Spinwriter|Spinwriter|NEC Spinwriter printer",
+    5
+   ],
+   [
+    "HP ThinkJet|ThinkJet|Hewlett-Packard ThinkJet",
+    5
+   ],
+   [
+    "Apple ImageWriter|ImageWriter|ImageWriter II|Apple ImageWriter II",
+    3
+   ],
+   [
+    "Commodore MPS-801|MPS 801|MPS-801",
+    5
+   ],
+   [
+    "HP ScanJet|ScanJet|Hewlett-Packard ScanJet",
+    3
+   ],
+   [
+    "Epson Perfection scanner|Epson Perfection|Epson GT scanner",
+    4
+   ],
+   [
+    "Canon CanoScan|CanoScan",
+    4
+   ],
+   [
+    "Logitech QuickCam|QuickCam|Logitech Quickcam",
+    3
+   ],
+   [
+    "Creative Sound Blaster 16|Sound Blaster 16|SB16|Creative SB16",
+    4
+   ],
+   [
+    "AdLib sound card|AdLib|Ad Lib card|Ad Lib sound card",
+    4
+   ],
+   [
+    "Roland MT-32|MT-32|MT-32 sound module",
+    4
+   ],
+   [
+    "Gravis Ultrasound|GUS|Gravis UltraSound card|Ultrasound card",
+    4
+   ],
+   [
+    "Hercules Graphics Card|Hercules card|HGC|Hercules graphics card",
+    3
+   ],
+   [
+    "CGA card|Color Graphics Adapter|IBM CGA|CGA graphics card",
+    2
+   ],
+   [
+    "EGA card|Enhanced Graphics Adapter|IBM EGA|EGA graphics card",
+    2
+   ],
+   [
+    "VGA card|Video Graphics Array|VGA adapter|VGA graphics card",
+    1
+   ],
+   [
+    "SVGA card|Super VGA|SVGA adapter|Super VGA card",
+    2
+   ],
+   [
+    "3dfx Voodoo|Voodoo graphics|Voodoo card|Voodoo Graphics card",
+    3
+   ],
+   [
+    "GeForce|Nvidia GeForce",
+    2
+   ],
+   [
+    "Radeon|ATI Radeon|AMD Radeon",
+    2
+   ],
+   [
+    "Creative Sound Blaster AWE32|AWE32|Sound Blaster AWE32",
+    4
+   ],
+   [
+    "Wacom Intuos|Intuos|Intuos tablet|Wacom Intuos tablet",
+    3
+   ],
+   [
+    "Wacom Cintiq|Cintiq|Cintiq display|Wacom Cintiq display",
+    3
+   ],
+   [
+    "Wacom Bamboo|Bamboo tablet|Bamboo pen tablet",
+    3
+   ],
+   [
+    "Kensington Expert Mouse|Expert Mouse|Kensington Expert trackball",
+    3
+   ],
+   [
+    "Logitech MX Master|MX Master|MX Master mouse",
+    3
+   ],
+   [
+    "Razer Naga|Naga|Razer Naga mouse",
+    4
+   ],
+   [
+    "Microsoft SideWinder|SideWinder|Sidewinder joystick|Microsoft Sidewinder joystick",
+    3
+   ],
+   [
+    "Thrustmaster Warthog|Warthog|Thrustmaster Warthog flight stick",
+    4
+   ],
+   [
+    "Logitech Extreme 3D Pro|Extreme 3D Pro|Logitech Extreme 3D",
+    4
+   ],
+   [
+    "Saitek X52|X52|X52 Pro|Saitek X52 Pro",
+    4
+   ],
+   [
+    "Logitech G29|G29|G29 racing wheel|Logitech G29 driving force",
+    4
+   ],
+   [
+    "Gravis Gamepad|Gravis PC gamepad|Gravis Eliminator gamepad",
+    4
+   ],
+   [
+    "TurboGrafx-16 controller|TurboGrafx controller|PC Engine controller|TurboGrafx 16 controller",
+    4
+   ],
+   [
+    "Sega Saturn controller|Saturn controller|Saturn gamepad",
+    4
+   ],
+   [
+    "Sony PlayStation controller|PlayStation controller (original)|PS1 controller|PSX controller",
+    3
+   ],
+   [
+    "Sega Dreamcast controller|Dreamcast controller|Dreamcast gamepad|VMU",
+    4
+   ],
+   [
+    "GameCube controller|Nintendo GameCube controller|Gamecube controller",
+    3
+   ],
+   [
+    "Atari Jaguar controller|Jaguar controller",
+    5
+   ],
+   [
+    "Mouse pad|Mousepad|Mouse mat|Gaming mouse pad",
+    1
+   ],
+   [
+    "Digital pen tablet (generic)|Pen tablet (generic)|Pen digitizer tablet",
+    3
+   ],
+   [
+    "Logitech Harmony remote|Harmony remote",
+    4
+   ],
+   [
+    "Ferrite core memory|Core memory|Magnetic core memory|Ferrite-core memory",
+    5
+   ],
+   [
+    "Punched card|Hollerith card|IBM punched card|80-column card",
+    4
+   ],
+   [
+    "Sony Walkman tape deck|Tape deck|Cassette deck",
+    4
+   ],
+   [
+    "Sun keyboard|Sun Type 5 keyboard|Sun Type 6 keyboard|Sun Microsystems keyboard",
+    4
+   ],
+   [
+    "Apple Keyboard II|Apple II keyboard|Apple IIe keyboard|Apple Extended keyboard",
+    4
+   ],
+   [
+    "Commodore 64 keyboard|C64 keyboard|Commodore keyboard",
+    4
+   ],
+   [
+    "ZX Spectrum keyboard|Spectrum keyboard|ZX Spectrum rubber keyboard",
+    5
+   ],
+   [
+    "IBM PC keyboard|IBM Model F keyboard|Model F keyboard|IBM Model F",
+    4
+   ],
+   [
+    "Happy Hacking Keyboard|HHKB|Happy Hacking keyboard",
+    4
+   ],
+   [
+    "Cherry MX switch keyboard|Cherry MX keyboard|Cherry keyboard",
+    3
+   ],
+   [
+    "Logitech G915|G915|Logitech G915 keyboard",
+    4
+   ],
+   [
+    "Kinesis Advantage|Kinesis keyboard|Kinesis Advantage keyboard",
+    4
+   ],
+   [
+    "Unicomp keyboard|Unicomp Model M|Unicomp Ultra Classic",
+    4
+   ],
+   [
+    "Razer BlackWidow|BlackWidow|Razer BlackWidow keyboard",
+    4
+   ],
+   [
+    "Hewlett-Packard Series 700 keyboard|HP 700 keyboard",
+    5
+   ],
+   [
+    "Sony Trinitron monitor|Trinitron|Sony Trinitron CRT",
+    4
+   ],
+   [
+    "Cathode-ray tube monitor|CRT monitor|CRT display|Cathode ray tube display",
+    2
+   ],
+   [
+    "Plasma display|Plasma monitor|Plasma TV monitor",
+    3
+   ],
+   [
+    "OLED monitor|OLED display|Organic LED display",
+    2
+   ],
+   [
+    "Apple Studio Display|Studio Display",
+    3
+   ],
+   [
+    "Apple Cinema Display|Cinema Display|Apple Cinema HD Display",
+    4
+   ],
+   [
+    "Apple Multiple Scan monitor|Multiple Scan monitor|MultiSync monitor",
+    4
+   ],
+   [
+    "NEC MultiSync|MultiSync|NEC MultiSync monitor",
+    4
+   ],
+   [
+    "Vector display|Vector monitor|Vector CRT|Vectrex display",
+    5
+   ],
+   [
+    "Teletext display|Teletext monitor",
+    5
+   ],
+   [
+    "Light pen-enabled monitor|Light pen display",
+    5
+   ]
+  ]
+ }
+]

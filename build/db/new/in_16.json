@@ -1,0 +1,37 @@
+[
+ {
+  "q": "Name a quantum computing researcher",
+  "hint": "Surname is enough.",
+  "person": true
+ },
+ {
+  "q": "Name a Knuth Prize or Nevanlinna/Abacus Medal winner",
+  "hint": "Surname is enough.",
+  "person": true
+ },
+ {
+  "q": "Name a bioinformatics algorithm or tool",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a page replacement or caching policy",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a query-processing or join algorithm",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a normal form",
+  "hint": "From any area: logic, databases, grammars, matrices...",
+  "person": false
+ },
+ {
+  "q": "Name an asymptotic growth rate",
+  "hint": "O(1), O(n log n), and stranger.",
+  "person": false
+ }
+]

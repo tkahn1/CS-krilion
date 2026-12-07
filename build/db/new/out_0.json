@@ -1,0 +1,1637 @@
+[
+ {
+  "q": "Name a randomized algorithm",
+  "hint": "Las Vegas or Monte Carlo.",
+  "person": false,
+  "a": [
+   [
+    "Quicksort|randomized quicksort|randomised quicksort|Hoare's quicksort",
+    1
+   ],
+   [
+    "Monte Carlo method|Monte Carlo|Monte Carlo algorithm",
+    1
+   ],
+   [
+    "Las Vegas algorithm|Las Vegas|Las Vegas method",
+    2
+   ],
+   [
+    "Miller-Rabin primality test|Miller Rabin|Rabin-Miller|Miller-Rabin test",
+    2
+   ],
+   [
+    "Fermat primality test|Fermat test|Fermat's primality test|Fermat's little theorem test",
+    2
+   ],
+   [
+    "Solovay-Strassen primality test|Solovay Strassen|Solovay-Strassen test",
+    3
+   ],
+   [
+    "Karger's algorithm|Karger|Karger min cut|Karger's min-cut|Karger min-cut algorithm|random contraction algorithm",
+    3
+   ],
+   [
+    "Karger-Stein algorithm|Karger Stein|Karger-Stein min cut",
+    4
+   ],
+   [
+    "Freivalds' algorithm|Freivalds|Freivalds matrix multiplication verification",
+    3
+   ],
+   [
+    "Schwartz-Zippel lemma|Schwartz Zippel|Schwartz-Zippel test|polynomial identity testing|Zippel-Schwartz test",
+    3
+   ],
+   [
+    "Reservoir sampling|Algorithm R|reservoir sample|Vitter's algorithm",
+    2
+   ],
+   [
+    "Skip list|skip lists|Pugh skip list",
+    2
+   ],
+   [
+    "Treap|tree-treap|tree heap|randomized binary search tree",
+    3
+   ],
+   [
+    "Bloom filter|Bloom|Bloom set",
+    2
+   ],
+   [
+    "Universal hashing|Carter-Wegman hashing|universal hash family|Carter-Wegman",
+    3
+   ],
+   [
+    "Rabin fingerprinting|Rabin fingerprint|Rabin hashing|polynomial fingerprinting",
+    4
+   ],
+   [
+    "Simulated annealing|SA|simulated anneal|annealing",
+    2
+   ],
+   [
+    "Monte Carlo tree search|MCTS|UCT|upper confidence bounds applied to trees",
+    2
+   ],
+   [
+    "Metropolis algorithm|Metropolis|Metropolis method|Metropolis sampler",
+    2
+   ],
+   [
+    "Metropolis-Hastings algorithm|Metropolis-Hastings|MH algorithm|Hastings algorithm",
+    2
+   ],
+   [
+    "Gibbs sampling|Gibbs sampler|Gibbs sampler algorithm|Geman-Geman sampler|Gibbs algorithm",
+    2
+   ],
+   [
+    "Markov chain Monte Carlo|MCMC|Markov chain Monte Carlo method",
+    2
+   ],
+   [
+    "Hamiltonian Monte Carlo|HMC|hybrid Monte Carlo|Duane-Kennedy-Pendleton-Roweth algorithm",
+    3
+   ],
+   [
+    "No-U-Turn sampler|NUTS",
+    4
+   ],
+   [
+    "Importance sampling|importance sampler|importance sampling estimator",
+    3
+   ],
+   [
+    "Rejection sampling|accept-reject|acceptance-rejection|accept reject sampling|von Neumann rejection",
+    3
+   ],
+   [
+    "Inverse transform sampling|inversion method|inverse CDF sampling|inverse transform method",
+    4
+   ],
+   [
+    "Alias method|Walker's alias method|Walker alias method|alias table",
+    4
+   ],
+   [
+    "Box-Muller transform|Box-Muller|Box-Muller method",
+    3
+   ],
+   [
+    "Marsaglia polar method|polar method|Marsaglia polar",
+    4
+   ],
+   [
+    "Ziggurat algorithm|ziggurat method|ziggurat",
+    4
+   ],
+   [
+    "Ratio of uniforms|ratio-of-uniforms method|Kinderman-Monahan method",
+    5
+   ],
+   [
+    "Fisher-Yates shuffle|Fisher Yates|Knuth shuffle|Durstenfeld shuffle|Fisher-Yates algorithm|Knuth-Fisher-Yates shuffle",
+    2
+   ],
+   [
+    "Slice sampling|slice sampler|Neal's slice sampler",
+    4
+   ],
+   [
+    "Hit-and-run sampler|hit and run|hit-and-run algorithm",
+    5
+   ],
+   [
+    "Glauber dynamics|Glauber dynamics Markov chain|heat-bath Glauber dynamics",
+    4
+   ],
+   [
+    "Coupling from the past|CFTP|Propp-Wilson algorithm|Propp Wilson|perfect sampling",
+    5
+   ],
+   [
+    "Swendsen-Wang algorithm|Swendsen-Wang|cluster algorithm",
+    5
+   ],
+   [
+    "Wang-Landau algorithm|Wang Landau|Wang-Landau sampling",
+    5
+   ],
+   [
+    "Parallel tempering|replica exchange|replica exchange Monte Carlo|parallel tempering Monte Carlo",
+    4
+   ],
+   [
+    "Sequential Monte Carlo|SMC|particle filter|particle filtering|sequential importance resampling",
+    3
+   ],
+   [
+    "Langevin Monte Carlo|Metropolis-adjusted Langevin algorithm|MALA|unadjusted Langevin algorithm|ULA",
+    4
+   ],
+   [
+    "Random search|random search optimization|pure random search",
+    2
+   ],
+   [
+    "Genetic algorithm|GA|genetic algorithms|genetic search",
+    2
+   ],
+   [
+    "Ant colony optimization|ACO|ant colony optimisation|ant system",
+    3
+   ],
+   [
+    "Particle swarm optimization|PSO|particle swarm optimisation",
+    3
+   ],
+   [
+    "Stochastic gradient descent|SGD|stochastic gradient",
+    2
+   ],
+   [
+    "Random restart hill climbing|random restart|hill climbing with random restarts",
+    3
+   ],
+   [
+    "Randomized quickselect|quickselect|Hoare's find|Hoare's selection algorithm|Hoare's find algorithm|randomized select|Floyd-Rivest|Floyd-Rivest algorithm",
+    3
+   ],
+   [
+    "Randomized incremental construction|RIC|Clarkson-Shor technique|Clarkson-Shor|randomized incremental algorithm",
+    4
+   ],
+   [
+    "Seidel's linear programming algorithm|Seidel's LP algorithm|Seidel LP|randomized incremental linear programming|Seidel's algorithm",
+    4
+   ],
+   [
+    "Clarkson's algorithm|Clarkson's randomized linear programming algorithm|Clarkson LP algorithm|Clarkson's LP",
+    5
+   ],
+   [
+    "Randomized rounding|randomised rounding|randomized rounding technique|Raghavan-Thompson rounding",
+    4
+   ],
+   [
+    "Randomized weighted majority|randomised weighted majority|RWM|randomized weighted majority algorithm",
+    4
+   ],
+   [
+    "Exponential mechanism|McSherry-Talwar mechanism|McSherry Talwar|exponential mechanism of differential privacy",
+    4
+   ],
+   [
+    "Laplace mechanism|Laplace noise mechanism|Laplace mechanism of differential privacy|Dwork Laplace mechanism",
+    3
+   ],
+   [
+    "Gaussian mechanism|Gaussian noise mechanism|Gaussian mechanism of differential privacy",
+    4
+   ],
+   [
+    "Randomized response|Warner's randomized response|Warner randomised response|randomised response",
+    4
+   ],
+   [
+    "Locality-sensitive hashing|LSH|approximate nearest neighbor LSH",
+    3
+   ],
+   [
+    "MinHash|min-wise hashing|min hashing|Broder's MinHash",
+    3
+   ],
+   [
+    "SimHash|Charikar's simhash|Charikar hashing|Charikar similarity estimation",
+    4
+   ],
+   [
+    "Cuckoo hashing|cuckoo hash|cuckoo hash table|Pagh-Rodler cuckoo hashing",
+    3
+   ],
+   [
+    "Count-min sketch|CM sketch|Cormode-Muthukrishnan sketch",
+    3
+   ],
+   [
+    "HyperLogLog|HLL|hyperloglog counter",
+    2
+   ],
+   [
+    "Flajolet-Martin algorithm|Flajolet Martin|FM sketch|probabilistic counting|PCSA|Flajolet-Martin counting",
+    4
+   ],
+   [
+    "Morris counter|Morris algorithm|Morris approximate counting|approximate counting algorithm",
+    4
+   ],
+   [
+    "Karp-Luby estimator|Karp-Luby Monte Carlo|Karp Luby|Karp-Luby algorithm",
+    5
+   ],
+   [
+    "Moser-Tardos algorithm|Moser Tardos|Moser-Tardos resampling|Moser-Tardos resampling algorithm|Lovasz local lemma algorithm",
+    5
+   ],
+   [
+    "Schoning's algorithm|Schoning algorithm|Schoning random walk",
+    4
+   ],
+   [
+    "WalkSAT|WalkSAT algorithm|random walk SAT",
+    3
+   ],
+   [
+    "PPSZ algorithm|PPSZ|Paturi-Pudlak-Saks-Zane algorithm|PPSZ SAT algorithm",
+    5
+   ],
+   [
+    "Papadimitriou's 2-SAT algorithm|random walk 2-SAT|Papadimitriou 2-SAT|random walk for 2-SAT",
+    4
+   ],
+   [
+    "Pollard's rho algorithm|Pollard rho|Pollard's rho|rho method|Pollard rho factorization",
+    3
+   ],
+   [
+    "Cantor-Zassenhaus algorithm|Cantor Zassenhaus|Cantor-Zassenhaus factorization|equal-degree factorization",
+    4
+   ],
+   [
+    "Wiedemann algorithm|Wiedemann method|Wiedemann's algorithm|Wiedemann linear system solver",
+    5
+   ],
+   [
+    "Luby's algorithm|Luby MIS algorithm|Luby's maximal independent set algorithm|Luby-Alon-Goldreich algorithm",
+    4
+   ],
+   [
+    "Miller-Peng-Xu decomposition|MPX decomposition|Miller Peng Xu clustering|exponential shift clustering",
+    5
+   ],
+   [
+    "Random projection tree|RP tree|random projection trees",
+    5
+   ],
+   [
+    "Johnson-Lindenstrauss transform|JL transform|JL lemma|Johnson Lindenstrauss|random projection|Johnson-Lindenstrauss random projection",
+    3
+   ],
+   [
+    "Randomized SVD|randomized singular value decomposition|randomised SVD|Halko-Martinsson-Tropp randomized SVD",
+    4
+   ],
+   [
+    "Randomized Kaczmarz method|randomized Kaczmarz|Strohmer-Vershynin method|randomised Kaczmarz",
+    5
+   ],
+   [
+    "Randomized Cholesky|randomized Cholesky factorization|Kyng-Sachdeva randomized Cholesky",
+    5
+   ],
+   [
+    "Clarkson-Woodruff sketch|sparse embedding|CountSketch|Charikar-Chen-Farach-Colton sketch",
+    3
+   ],
+   [
+    "Valiant's randomized routing|Valiant routing|Valiant's two-phase routing|Valiant two-phase randomized routing",
+    5
+   ],
+   [
+    "Ben-Or consensus|Ben-Or randomized consensus|Ben-Or protocol|Ben-Or's algorithm",
+    5
+   ],
+   [
+    "Rabin's randomized Byzantine agreement|Rabin consensus|Rabin's Byzantine agreement|common coin Byzantine agreement",
+    5
+   ],
+   [
+    "Rabin's closest pair algorithm|Rabin closest pair|randomized closest pair|Rabin randomized closest pair",
+    5
+   ],
+   [
+    "Gossip algorithm|gossip protocol|epidemic algorithm|rumor spreading|rumour spreading|push-pull gossip",
+    4
+   ],
+   [
+    "Randomized rumor spreading|randomised rumour spreading|push-pull rumor spreading|randomized gossip",
+    4
+   ],
+   [
+    "K-means++|k-means plus plus|k-means++ seeding",
+    3
+   ],
+   [
+    "RANSAC|random sample consensus|Fischler-Bolles RANSAC",
+    2
+   ],
+   [
+    "Hyperband|Successive Halving Hyperband|hyperband search",
+    5
+   ],
+   [
+    "Reversible jump MCMC|RJMCMC|reversible-jump Markov chain Monte Carlo|Green's reversible jump",
+    5
+   ],
+   [
+    "Sample sort|sample sort algorithm|randomized sample sort",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name an online algorithm or online problem",
+  "hint": "Paging, k-server, ski rental and friends.",
+  "person": false,
+  "a": [
+   [
+    "Ski rental problem|ski rental|rent or buy|buy or rent|rent-or-buy problem",
+    1
+   ],
+   [
+    "Secretary problem|secretary|secretary problem algorithm|marriage problem|sultan's dowry problem|dowry problem|best choice problem",
+    1
+   ],
+   [
+    "Paging problem|paging|page replacement problem|page replacement|online paging",
+    2
+   ],
+   [
+    "k-server problem|k-server",
+    2
+   ],
+   [
+    "Online bipartite matching|online matching|bipartite matching online|online bipartite matching problem",
+    2
+   ],
+   [
+    "Multi-armed bandit|MAB|k-armed bandit|bandit problem|bandits",
+    2
+   ],
+   [
+    "Online learning|online learning algorithm|online learning problem",
+    2
+   ],
+   [
+    "Experts problem|prediction with expert advice|learning with expert advice|expert advice problem",
+    3
+   ],
+   [
+    "Weighted majority algorithm|weighted majority|Littlestone-Warmuth algorithm|Littlestone Warmuth",
+    3
+   ],
+   [
+    "Multiplicative weights update|multiplicative weights|MWU|multiplicative weights method|Hedge algorithm|Hedge",
+    3
+   ],
+   [
+    "Follow the leader|FTL|follow the leader algorithm",
+    3
+   ],
+   [
+    "Follow the regularized leader|FTRL",
+    4
+   ],
+   [
+    "Online gradient descent|OGD|online gradient",
+    4
+   ],
+   [
+    "Online convex optimization|OCO|online convex programming",
+    4
+   ],
+   [
+    "UCB algorithm|UCB1|upper confidence bound|UCB|upper confidence bounds",
+    3
+   ],
+   [
+    "Thompson sampling|Thompson|Thompson heuristic|posterior sampling",
+    3
+   ],
+   [
+    "EXP3|exponential-weight algorithm for exploration and exploitation|exponential weights algorithm",
+    4
+   ],
+   [
+    "Adversarial bandit|adversarial bandit problem|adversarial multi-armed bandit",
+    4
+   ],
+   [
+    "Contextual bandit|contextual bandits|contextual multi-armed bandit",
+    3
+   ],
+   [
+    "Ski rental with predictions|learning-augmented ski rental|ski rental with advice",
+    5
+   ],
+   [
+    "Caching problem|online caching|caching|cache replacement problem",
+    3
+   ],
+   [
+    "Weighted paging|generalized paging|weighted caching",
+    4
+   ],
+   [
+    "Marking algorithm|marking|marking paging algorithm",
+    4
+   ],
+   [
+    "FIFO page replacement|FIFO paging|first in first out paging|FIFO cache|first-in first-out",
+    3
+   ],
+   [
+    "Move-to-front|MTF|move-to-front rule|move-to-front heuristic",
+    3
+   ],
+   [
+    "List update problem|list update|online list update|list accessing problem",
+    4
+   ],
+   [
+    "Self-organizing list|self-organising list|self-adjusting list",
+    4
+   ],
+   [
+    "Splay tree|splay|splay trees|self-adjusting binary search tree",
+    4
+   ],
+   [
+    "Dynamic optimality problem|dynamic optimality conjecture|dynamic optimality|Sleator-Tarjan dynamic optimality",
+    5
+   ],
+   [
+    "Cow path problem|cow path|linear search problem|lost cow problem|linear search|doubling strategy",
+    3
+   ],
+   [
+    "Bahncard problem|Bahncard",
+    5
+   ],
+   [
+    "Parking permit problem|parking permit|online parking permit problem",
+    5
+   ],
+   [
+    "Online knapsack problem|online knapsack|knapsack problem online|online unbounded knapsack",
+    3
+   ],
+   [
+    "Online bin packing|online bin packing problem|bin packing online",
+    3
+   ],
+   [
+    "First Fit|first fit bin packing|first fit algorithm",
+    3
+   ],
+   [
+    "Best Fit|best fit bin packing|best fit algorithm",
+    3
+   ],
+   [
+    "Next Fit|next fit bin packing",
+    4
+   ],
+   [
+    "Harmonic algorithm|harmonic bin packing|Lee-Lee harmonic algorithm",
+    5
+   ],
+   [
+    "Online scheduling|online job scheduling|online machine scheduling|online load balancing",
+    3
+   ],
+   [
+    "Greedy load balancing|greedy algorithm for online load balancing|greedy scheduling|list scheduling|Graham's list scheduling|Graham's algorithm|Graham list scheduling",
+    4
+   ],
+   [
+    "Online makespan minimization|online makespan scheduling|online makespan problem",
+    4
+   ],
+   [
+    "Online facility location|facility location online|online facility location problem|online FLP",
+    4
+   ],
+   [
+    "Online set cover|online set cover problem|online covering problem",
+    4
+   ],
+   [
+    "Online Steiner tree|online Steiner problem|online Steiner tree problem|online Steiner forest",
+    4
+   ],
+   [
+    "Online graph coloring|online coloring",
+    4
+   ],
+   [
+    "Online vertex cover|online vertex cover problem",
+    5
+   ],
+   [
+    "Online independent set|online maximum independent set",
+    5
+   ],
+   [
+    "Online dominating set|online dominating set problem",
+    5
+   ],
+   [
+    "Online edge coloring",
+    5
+   ],
+   [
+    "Online minimum spanning tree|online MST|online minimum spanning tree problem",
+    5
+   ],
+   [
+    "Online traveling salesman problem|online TSP|online traveling salesperson problem|online traveling salesman|online TSP problem",
+    4
+   ],
+   [
+    "Online dial-a-ride problem|dial-a-ride|online dial-a-ride|DARP",
+    5
+   ],
+   [
+    "Metrical task systems|metrical task system|MTS|metrical task systems problem",
+    4
+   ],
+   [
+    "Metrical service systems|metrical service system|MSS|metric service systems",
+    5
+   ],
+   [
+    "Chasing convex bodies|convex body chasing|convex function chasing|online convex body chasing",
+    5
+   ],
+   [
+    "Two-server problem|2-server problem|2-server",
+    5
+   ],
+   [
+    "Online k-median|online k-median problem|online clustering|online k-clustering|online clustering problem",
+    5
+   ],
+   [
+    "Online stochastic matching|online stochastic bipartite matching|stochastic online matching",
+    5
+   ],
+   [
+    "Online matching with delays|min-cost perfect matching with delays|MPMD|online min-cost perfect matching with delays|matching with delays",
+    5
+   ],
+   [
+    "Online service with delay|service with delay|online service delay problem",
+    5
+   ],
+   [
+    "AdWords problem|AdWords|online ad allocation|online ad assignment|ad allocation problem",
+    3
+   ],
+   [
+    "Balance algorithm|Balance|balance strategy for adwords|Mehta-Saberi-Vazirani-Vazirani algorithm",
+    4
+   ],
+   [
+    "Online budgeted allocation|budgeted allocation|online budgeted matching|budgeted matching",
+    4
+   ],
+   [
+    "Ranking algorithm|RANKING|Karp-Vazirani-Vazirani algorithm|KVV algorithm|Karp Vazirani Vazirani",
+    5
+   ],
+   [
+    "Prophet inequality|prophet secretary problem|prophet problem|prophet inequalities|prophet",
+    3
+   ],
+   [
+    "Optimal stopping|optimal stopping problem|optimal stopping rule|stopping problem|secretary-type stopping",
+    2
+   ],
+   [
+    "Online selection problem|online selection|online selection algorithm",
+    3
+   ],
+   [
+    "Online primal-dual method|primal-dual online algorithm|online primal dual|primal-dual method",
+    4
+   ],
+   [
+    "Online algorithm with advice|advice complexity|online algorithms with advice|advice model",
+    5
+   ],
+   [
+    "Random order model|random-order arrival|random order online algorithm",
+    5
+   ],
+   [
+    "Online interval scheduling|interval scheduling online",
+    4
+   ],
+   [
+    "Shortest remaining processing time|SRPT|shortest remaining time first|SRTF|shortest remaining time",
+    4
+   ],
+   [
+    "First-come first-served|FCFS|first-come first-serve|FIFO scheduling",
+    4
+   ],
+   [
+    "Round-robin scheduling|round robin|RR scheduling",
+    3
+   ],
+   [
+    "Online sorting problem|online sorting",
+    5
+   ],
+   [
+    "Online prefetching|prefetching problem|online prefetching problem|prefetching",
+    5
+   ],
+   [
+    "Least Recently Used|LRU|least recently used cache replacement|LRU cache",
+    1
+   ],
+   [
+    "Online weighted bipartite matching|vertex-weighted online matching|online vertex-weighted matching|edge-weighted online matching",
+    4
+   ],
+   [
+    "Online b-matching|online b-matching problem|online budgeted b-matching",
+    5
+   ],
+   [
+    "Online unrelated machines scheduling|scheduling on unrelated machines online|online unrelated machine scheduling",
+    5
+   ],
+   [
+    "Online restricted assignment|restricted assignment load balancing|online restricted assignment problem",
+    5
+   ],
+   [
+    "Online job shop scheduling|online flow shop scheduling|online open shop scheduling",
+    5
+   ],
+   [
+    "Online hitting set|online hitting set problem|online hitting set problem for intervals",
+    5
+   ],
+   [
+    "Online set packing|online set packing problem",
+    5
+   ],
+   [
+    "Online integer programming|online integer packing|online packing integer programs",
+    5
+   ],
+   [
+    "Online submodular maximization|online submodular function maximization|online submodular welfare",
+    5
+   ],
+   [
+    "File migration problem|file migration|online file migration",
+    5
+   ],
+   [
+    "Snoopy caching problem|snoopy caching|competitive snoopy caching",
+    5
+   ],
+   [
+    "Online convex hull|online convex hull problem",
+    5
+   ],
+   [
+    "Online linear programming|online linear optimization|online linear programming problem",
+    4
+   ],
+   [
+    "Online resource allocation|online resource allocation problem|online resource allocation with convex objectives",
+    4
+   ],
+   [
+    "Non-clairvoyant scheduling|non-clairvoyant|non-clairvoyant online scheduling",
+    5
+   ],
+   [
+    "Weighted flow time minimization|online flow time scheduling|online weighted flow time|flow time minimization",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a streaming or sketching algorithm",
+  "hint": "Sublinear space, one pass.",
+  "person": false,
+  "a": [
+   [
+    "Count-Min sketch|CM sketch|CountMin|Cormode-Muthukrishnan sketch",
+    2
+   ],
+   [
+    "HyperLogLog|HLL|hyperloglog counter",
+    2
+   ],
+   [
+    "Bloom filter|Bloom",
+    1
+   ],
+   [
+    "Reservoir sampling|Algorithm R|reservoir sample|Vitter's algorithm R|reservoir",
+    2
+   ],
+   [
+    "MinHash|min-wise hashing|min hashing|Broder's MinHash|min-wise independent permutations",
+    2
+   ],
+   [
+    "Count sketch|Charikar-Chen-Farach-Colton sketch|CCFC sketch|Charikar Chen Farach-Colton",
+    3
+   ],
+   [
+    "AMS sketch|AMS algorithm|Alon-Matias-Szegedy|tug-of-war sketch|AMS sketch for frequency moments",
+    3
+   ],
+   [
+    "Misra-Gries|Misra-Gries summary|Misra-Gries algorithm|frequent items algorithm|Frequent algorithm",
+    3
+   ],
+   [
+    "Space-Saving|space saving algorithm|Metwally-Agrawal-El Abbadi|Metwally algorithm",
+    3
+   ],
+   [
+    "Lossy Counting|lossy counting algorithm|Manku-Motwani|Manku Motwani algorithm",
+    4
+   ],
+   [
+    "Sticky sampling|sticky sampling algorithm|Manku-Motwani sticky sampling",
+    5
+   ],
+   [
+    "Flajolet-Martin algorithm|Flajolet Martin|FM sketch|FM algorithm|probabilistic counting|PCSA|probabilistic counting with stochastic averaging|Flajolet-Martin sketch",
+    3
+   ],
+   [
+    "LogLog|LogLog counting|Durand-Flajolet LogLog|Durand Flajolet|LogLog sketch",
+    4
+   ],
+   [
+    "Linear counting|probabilistic linear counting|Whang linear counting",
+    4
+   ],
+   [
+    "Morris counter|Morris algorithm|Morris approximate counter|Morris approximate counting|approximate counting algorithm|Morris counting",
+    3
+   ],
+   [
+    "Greenwald-Khanna algorithm|Greenwald Khanna|GK algorithm|GK summary|Greenwald-Khanna summary|Greenwald-Khanna quantile summary",
+    3
+   ],
+   [
+    "KLL sketch|KLL|Karnin-Lang-Liberty sketch|KLL quantile sketch|Karnin Lang Liberty",
+    4
+   ],
+   [
+    "t-digest|Dunning t-digest|Dunning's t-digest",
+    3
+   ],
+   [
+    "Q-digest|Shrivastava quantile digest",
+    4
+   ],
+   [
+    "Munro-Paterson algorithm|Munro Paterson|Munro-Paterson selection|Munro-Paterson quantile algorithm",
+    5
+   ],
+   [
+    "Exponential histogram|exponential histograms|DGIM algorithm|DGIM|Datar-Gionis-Indyk-Motwani|sliding window exponential histogram",
+    3
+   ],
+   [
+    "Smooth histogram|smooth histograms|Braverman-Ostrovsky smooth histogram",
+    5
+   ],
+   [
+    "Priority sampling|priority sampling algorithm|Duffield-Lund-Thorup sampling|priority sampler",
+    5
+   ],
+   [
+    "Weighted reservoir sampling|A-Res|A-ES|A-ExpJ|Efraimidis-Spirakis|weighted sampling without replacement",
+    4
+   ],
+   [
+    "Algorithm L|Li's algorithm|Li's reservoir algorithm|reservoir sampling Algorithm L",
+    5
+   ],
+   [
+    "Distinct sampling|Gibbons distinct sampling|Gibbons sampling|distinct value sampling",
+    4
+   ],
+   [
+    "Bottom-k sketch|bottom-k sampling|k minimum values|KMV|KMV sketch|k-minimum values sketch|bottom-k",
+    4
+   ],
+   [
+    "CVM algorithm|Chakraborty-Vinodchandran-Meel algorithm|CVM distinct elements algorithm|Chakraborty Vinodchandran Meel",
+    4
+   ],
+   [
+    "Theta sketch|Apache DataSketches theta|DataSketches theta|theta sketches",
+    5
+   ],
+   [
+    "SimHash|Charikar's simhash|Charikar hashing|Charikar similarity estimation|simhash fingerprint",
+    4
+   ],
+   [
+    "Locality-sensitive hashing|LSH|LSH family|approximate nearest neighbor LSH",
+    2
+   ],
+   [
+    "Johnson-Lindenstrauss transform|JL transform|JL lemma|Johnson Lindenstrauss|Johnson-Lindenstrauss lemma|random projection|random projections",
+    3
+   ],
+   [
+    "Fast Johnson-Lindenstrauss transform|FJLT|Ailon-Chazelle transform|fast JL transform|Ailon Chazelle",
+    5
+   ],
+   [
+    "Sparse Johnson-Lindenstrauss transform|sparse JL|sparse random projection|Kane-Nelson sparse JL",
+    5
+   ],
+   [
+    "Compressed sensing|compressive sensing|CS sensing|sparse recovery|compressed sensing algorithm",
+    3
+   ],
+   [
+    "Heavy hitters|heavy hitter detection|heavy hitters problem|heavy hitter algorithm",
+    3
+   ],
+   [
+    "Frequency moment estimation|frequency moments|F_p estimation|frequency moment problem|frequency moments problem",
+    4
+   ],
+   [
+    "Sketching|sketch|sketches|streaming sketch|sketching algorithm",
+    3
+   ],
+   [
+    "Frequent directions|frequent directions sketch|Liberty frequent directions|matrix sketching frequent directions",
+    4
+   ],
+   [
+    "Matrix sketching|matrix sketch|sketching matrices|matrix sketches",
+    4
+   ],
+   [
+    "Subspace embedding|oblivious subspace embedding|subspace embeddings|OSE",
+    5
+   ],
+   [
+    "Streaming PCA|streaming principal component analysis|online PCA|streaming principal components",
+    5
+   ],
+   [
+    "Sample-and-hold|sample and hold algorithm|Estan-Varghese sample and hold",
+    5
+   ],
+   [
+    "Lp sampling|Lp sampler|Monemizadeh-Woodruff sampler|Lp sampling algorithm",
+    5
+   ],
+   [
+    "L0 sampling|L0 sampler|L0 sampling algorithm",
+    4
+   ],
+   [
+    "Counting Bloom filter|counting Bloom|CBF",
+    4
+   ],
+   [
+    "Cuckoo filter|cuckoo filters|Fan-Andersen-Kaminsky-Mitzenmacher cuckoo filter",
+    3
+   ],
+   [
+    "Quotient filter|quotient filters|quotient filter structure",
+    5
+   ],
+   [
+    "Xor filter|xor filters|Graf-Lemire xor filter",
+    4
+   ],
+   [
+    "Binary fuse filter|binary fuse filters|fuse filter|Graf-Lemire binary fuse",
+    5
+   ],
+   [
+    "Ribbon filter|ribbon filters|Dillinger-Walzer ribbon filter",
+    5
+   ],
+   [
+    "Blocked Bloom filter|block Bloom filter|cache-blocked Bloom filter",
+    5
+   ],
+   [
+    "Spectral Bloom filter|spectral bloom filters|spectral Bloom",
+    5
+   ],
+   [
+    "Stable Bloom filter|stable bloom filters|stable Bloom",
+    5
+   ],
+   [
+    "Scalable Bloom filter|scalable bloom filters|scalable Bloom",
+    5
+   ],
+   [
+    "Linear sketch|linear sketching|linear sketches",
+    5
+   ],
+   [
+    "Count-min with conservative update|conservative update sketch|CU sketch|conservative update count-min",
+    5
+   ],
+   [
+    "Dyadic count-min sketch|dyadic CountMin",
+    5
+   ],
+   [
+    "Hyper-MinHash",
+    5
+   ],
+   [
+    "HyperBall|HyperBall algorithm|neighborhood function HyperBall",
+    5
+   ],
+   [
+    "Distinct elements estimation|F0 estimation|count distinct|distinct elements problem|distinct count estimation|distinct elements",
+    2
+   ],
+   [
+    "Doubling algorithm|streaming k-center doubling algorithm|Charikar-Chekuri-Feder-Motwani doubling algorithm",
+    5
+   ],
+   [
+    "Streaming k-median|streaming k-median algorithm|Guha streaming k-median|streaming clustering",
+    4
+   ],
+   [
+    "Semi-streaming algorithm|semi-streaming|semi-streaming model",
+    4
+   ],
+   [
+    "AGM sketch|Ahn-Guha-McGregor sketch|AGM graph sketch|graph sketching|Ahn-Guha-McGregor",
+    5
+   ],
+   [
+    "TRIEST|TRÈST|TRIEST triangle counting|triangle counting streaming|Buriol triangle estimation",
+    5
+   ],
+   [
+    "Fast-AGMS|Fast AGMS sketch|Cormode-Garofalakis Fast-AGMS",
+    5
+   ],
+   [
+    "Indyk p-stable sketch|p-stable sketch|stable distribution sketch|Indyk sketch|Lp norm sketch|p-stable distributions",
+    5
+   ],
+   [
+    "Persistent Count-Min sketch|persistent CM sketch|persistent count-min",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a concept from parameterized complexity",
+  "hint": "FPT, kernels, W[1], treewidth...",
+  "person": false,
+  "a": [
+   [
+    "Fixed-parameter tractability|FPT|fixed parameter tractable|FPT algorithm|fixed-parameter algorithm",
+    1
+   ],
+   [
+    "Kernelization|kernel|kernels|problem kernel|kernel algorithm|kernelisation",
+    1
+   ],
+   [
+    "Parameterized complexity|parameterised complexity|parametrized complexity|parameterized complexity theory|param complexity",
+    1
+   ],
+   [
+    "W[1]|W[1]-hardness|W[1]-hard",
+    2
+   ],
+   [
+    "W hierarchy|W[t] hierarchy|W-hierarchy classes",
+    2
+   ],
+   [
+    "Tree decomposition|tree decompositions|nice tree decomposition",
+    2
+   ],
+   [
+    "Treewidth|treewidth parameter|tw",
+    2
+   ],
+   [
+    "Pathwidth|path decomposition|path decompositions",
+    3
+   ],
+   [
+    "Clique-width|clique-width parameter",
+    3
+   ],
+   [
+    "Branchwidth|branch decomposition",
+    4
+   ],
+   [
+    "Rank-width|rank decomposition",
+    4
+   ],
+   [
+    "Treedepth|elimination distance|elimination tree depth",
+    3
+   ],
+   [
+    "Feedback edge set|feedback edge number|cycle rank|cyclomatic number parameter",
+    4
+   ],
+   [
+    "Vertex integrity|vertex integrity parameter",
+    5
+   ],
+   [
+    "Modular-width|neighborhood diversity|neighbourhood diversity",
+    4
+   ],
+   [
+    "Cutwidth|cutwidth parameter|linear cutwidth",
+    4
+   ],
+   [
+    "Bandwidth|graph bandwidth|bandwidth parameter|bandwidth problem",
+    4
+   ],
+   [
+    "Carving width",
+    5
+   ],
+   [
+    "Twin-cover|twin cover number",
+    5
+   ],
+   [
+    "Vertex cover|vertex covers|k-vertex cover|parameterized vertex cover|vertex cover problem",
+    2
+   ],
+   [
+    "Feedback vertex set|FVS|feedback vertex set problem|feedback vertex set parameterized",
+    3
+   ],
+   [
+    "Directed feedback vertex set|DFVS|directed feedback vertex set problem",
+    4
+   ],
+   [
+    "Odd cycle transversal|OCT|odd cycle transversal problem|bipartization|bipartite deletion",
+    4
+   ],
+   [
+    "Dominating set|domination|dominating set problem|k-dominating set|domination number parameter",
+    3
+   ],
+   [
+    "Independent set|maximum independent set|independent set problem|k-independent set|stable set",
+    3
+   ],
+   [
+    "Clique|k-clique|clique problem|maximum clique|k-clique problem|clique parameter",
+    2
+   ],
+   [
+    "Hitting set|hitting set problem|k-hitting set|set hitting",
+    3
+   ],
+   [
+    "Set cover|k-set cover|set cover problem|parameterized set cover",
+    3
+   ],
+   [
+    "Cluster editing|cluster deletion|cluster vertex deletion|correlation clustering FPT",
+    4
+   ],
+   [
+    "Multicut|multicut problem|multicut in trees",
+    4
+   ],
+   [
+    "Multiway cut|multiway cut problem|multiway cut in graphs|multiterminal cut",
+    4
+   ],
+   [
+    "Longest path|k-path|longest path problem|k-path problem|path of length k|parameterized longest path",
+    3
+   ],
+   [
+    "Color coding|colour coding|Alon-Yuster-Zwick color coding|color-coding technique|random color coding",
+    3
+   ],
+   [
+    "Bounded search tree|bounded search trees|branching algorithm|branching|search tree algorithm|bounded-depth search tree",
+    3
+   ],
+   [
+    "Crown reduction|crown rule|crown decomposition|crown reduction rule|crown",
+    4
+   ],
+   [
+    "Sunflower lemma|sunflower|Erdős-Rado sunflower lemma|sunflower kernel|sunflower method",
+    4
+   ],
+   [
+    "Iterative compression|iterative compression technique|iterative compression method",
+    4
+   ],
+   [
+    "Polynomial kernel|polynomial kernelization|polynomial kernels|polynomial-size kernel",
+    3
+   ],
+   [
+    "Kernel lower bound|kernel lower bounds|kernelization lower bounds|lower bound for kernels",
+    4
+   ],
+   [
+    "Cross-composition|cross-composition technique|polynomial composition",
+    5
+   ],
+   [
+    "Bidimensionality|bidimensionality theory|bidimensional graph problems|bidimensionality approach",
+    5
+   ],
+   [
+    "Courcelle's theorem|Courcelle theorem|Courcelle|monadic second-order logic meta-theorem|MSO meta-theorem|MSO model checking|Courcelle's metatheorem",
+    3
+   ],
+   [
+    "XP|XP class|slice-wise polynomial|XP algorithm|slice-wise polynomial time",
+    3
+   ],
+   [
+    "Para-NP|para-NP-hard|para-NP-complete",
+    3
+   ],
+   [
+    "W[P]|W[P] class|W[P]-hard",
+    5
+   ],
+   [
+    "W[2]|W[2]-hardness|W[2]-complete",
+    5
+   ],
+   [
+    "A[1]|A-hierarchy|A[1] class|A[t] hierarchy",
+    5
+   ],
+   [
+    "M[1]|M-hierarchy|M[1] class|M[t]",
+    5
+   ],
+   [
+    "Exponential time hypothesis|ETH",
+    2
+   ],
+   [
+    "Strong exponential time hypothesis|SETH|strong ETH",
+    3
+   ],
+   [
+    "Parameterized reduction|FPT reduction|parameterized many-one reduction",
+    3
+   ],
+   [
+    "Turing kernelization|Turing kernel|Turing kernels|Turing kernelisation",
+    5
+   ],
+   [
+    "Fixed-parameter enumeration|FPT enumeration|enumeration kernel|parameterized enumeration",
+    5
+   ],
+   [
+    "Parameterized approximation|FPT approximation|parameterized approximation algorithm",
+    4
+   ],
+   [
+    "Lossy kernel|lossy kernelization|approximate kernel",
+    5
+   ],
+   [
+    "Protrusion decomposition|protrusion replacement|protrusions|protrusion technique|protrusion reduction",
+    4
+   ],
+   [
+    "Representative sets|representative families|representative set|matroid representative sets|representative sets technique",
+    4
+   ],
+   [
+    "Important separators|important separator|important cuts|important cut technique|important separator technique",
+    4
+   ],
+   [
+    "Shadow removal|shadow removal technique|shadow removal lemma",
+    5
+   ],
+   [
+    "Random contraction technique|randomized contractions|random contractions|randomized contraction technique",
+    5
+   ],
+   [
+    "Subset convolution|fast subset convolution|Björklund's algorithm|Bjorklund subset convolution|Björklund's subset convolution",
+    4
+   ],
+   [
+    "Cut and count|cut & count|cut-and-count technique|Cygan et al cut and count",
+    4
+   ],
+   [
+    "Divide and color|divide-and-color technique",
+    5
+   ],
+   [
+    "Baker's technique|Baker's approach|Baker's method|Baker technique|Baker's approach for planar graphs",
+    4
+   ],
+   [
+    "Treewidth dynamic programming|tree decomposition dynamic programming|DP over tree decompositions|treewidth DP",
+    4
+   ],
+   [
+    "Separator theorem|planar separator theorem|Lipton-Tarjan separator|balanced separator|graph separator theorem",
+    4
+   ],
+   [
+    "Excluded grid theorem|grid minor theorem|excluded grid minor theorem|Robertson-Seymour grid theorem",
+    4
+   ],
+   [
+    "Graph minor theorem|Robertson-Seymour theorem|graph minors theorem|Robertson-Seymour|graph minor structure theorem",
+    3
+   ],
+   [
+    "Well-quasi-ordering|WQO|well-quasi-order",
+    4
+   ],
+   [
+    "Irrelevant vertex technique|irrelevant vertex|irrelevant vertex rule|irrelevant vertices",
+    4
+   ],
+   [
+    "Flow augmentation|flow augmentation technique|directed flow augmentation",
+    5
+   ],
+   [
+    "First-order model checking|FO model checking",
+    4
+   ],
+   [
+    "Bounded expansion|bounded expansion classes|bounded expansion graph classes",
+    4
+   ],
+   [
+    "Nowhere dense|nowhere dense classes|nowhere dense graph classes",
+    4
+   ],
+   [
+    "Model checking on sparse graphs|sparse graph model checking|sparse structures model checking",
+    5
+   ],
+   [
+    "Max leaf spanning tree|maximum leaf spanning tree|max leaf problem",
+    5
+   ],
+   [
+    "Bounded-degree deletion|degree-bounded deletion|d-bounded deletion",
+    5
+   ],
+   [
+    "Edge clique cover|edge clique cover problem|clique cover parameterized",
+    5
+   ],
+   [
+    "Closest string problem|closest string|closest string parameterized",
+    5
+   ],
+   [
+    "Long path|path of length k problem|long path problem",
+    4
+   ],
+   [
+    "Hitting set kernel|hitting set kernelization|hitting set FPT",
+    5
+   ],
+   [
+    "Steiner tree|Steiner tree problem|parameterized Steiner tree|dreyfus-wagner|Dreyfus-Wagner algorithm",
+    4
+   ],
+   [
+    "Traveling salesman problem FPT|TSP parameterized|parameterized TSP|TSP FPT|Held-Karp algorithm|Held-Karp",
+    4
+   ],
+   [
+    "Subgraph isomorphism FPT|parameterized subgraph isomorphism|subgraph isomorphism parameterized",
+    5
+   ],
+   [
+    "Fixed-parameter intractable|FPT-intractable|W-hard|W-hardness",
+    4
+   ],
+   [
+    "Parameterized intractability|parameterised intractability|intractability for parameterized problems",
+    4
+   ],
+   [
+    "Structural parameterization|structural parameters|structural parameter|parameter structure",
+    3
+   ],
+   [
+    "Graph decomposition|decompositions of graphs|graph decompositions|tree-like decomposition",
+    3
+   ],
+   [
+    "Hereditary graph class|hereditary class|hereditary graph properties|hereditary property",
+    4
+   ],
+   [
+    "Coloring parameterized|parameterized coloring|k-coloring FPT|chromatic number parameterized",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a #P-complete problem",
+  "hint": "Counting versions welcome.",
+  "person": false,
+  "a": [
+   [
+    "#SAT|sharp SAT|counting SAT|counting satisfying assignments|model counting|#CNF SAT|counting CNF satisfying assignments",
+    1
+   ],
+   [
+    "Permanent|matrix permanent|permanent of a matrix|Valiant's permanent problem|permanent of a 0-1 matrix|0-1 permanent",
+    2
+   ],
+   [
+    "Counting perfect matchings|#PM|perfect matching counting|#perfect matchings|counting bipartite perfect matchings|perfect matchings counting",
+    3
+   ],
+   [
+    "Counting independent sets|#IS|#independent sets|independent set counting|counting stable sets|#stable sets|hard-core model partition function",
+    3
+   ],
+   [
+    "Counting graph colorings|#colorings|counting k-colorings|counting colourings|#k-coloring|chromatic polynomial evaluation|counting proper colorings",
+    4
+   ],
+   [
+    "Chromatic polynomial|evaluating the chromatic polynomial|chromatic polynomial at a point",
+    4
+   ],
+   [
+    "Counting Hamiltonian cycles|#Hamiltonian cycles|#HamCycle|Hamiltonian cycle counting|counting Hamiltonian circuits",
+    4
+   ],
+   [
+    "Counting Hamiltonian paths|#Hamiltonian paths|Hamiltonian path counting|#HamPath",
+    5
+   ],
+   [
+    "Counting cliques|#clique|clique counting|counting k-cliques|#k-clique",
+    4
+   ],
+   [
+    "Counting vertex covers|#vertex covers|#VC|vertex cover counting|counting minimal vertex covers",
+    4
+   ],
+   [
+    "Counting dominating sets|#dominating sets|#DS|dominating set counting|counting minimum dominating sets",
+    4
+   ],
+   [
+    "Counting knapsack solutions|#knapsack|counting solutions to knapsack|knapsack counting",
+    4
+   ],
+   [
+    "Counting subset sum solutions|#subset sum|counting subset sums|subset sum counting",
+    4
+   ],
+   [
+    "Counting CSP solutions|#CSP|counting constraint satisfaction solutions|#constraint satisfaction|#CSP problem",
+    3
+   ],
+   [
+    "Counting graph homomorphisms|#HOM|homomorphism counting|counting homomorphisms|#homomorphisms|graph homomorphism counting",
+    4
+   ],
+   [
+    "Counting subgraph isomorphisms|#subgraph isomorphism|subgraph counting|#subgraph isomorphisms|counting subgraph copies",
+    4
+   ],
+   [
+    "Counting simple paths|#simple paths|counting s-t paths|#s-t paths|#paths|simple path counting|counting paths between two vertices",
+    3
+   ],
+   [
+    "Counting Eulerian circuits|#Eulerian circuits|#Eulerian tours|Eulerian circuit counting|counting Euler tours",
+    4
+   ],
+   [
+    "Counting Eulerian orientations|#Eulerian orientations|Eulerian orientation counting|counting Eulerian orientations of graphs",
+    5
+   ],
+   [
+    "Counting linear extensions|#linear extensions|linear extensions of a poset|linear extension counting|poset linear extensions",
+    4
+   ],
+   [
+    "Counting matchings|#matchings|Hosoya index|matching polynomial evaluation|counting all matchings",
+    5
+   ],
+   [
+    "Counting stable matchings|#stable matchings|stable matching counting|counting stable marriages",
+    5
+   ],
+   [
+    "Counting Latin squares|#Latin squares|Latin square counting|counting Latin squares of order n",
+    5
+   ],
+   [
+    "Counting Nash equilibria|#Nash equilibria|Nash equilibrium counting|counting equilibria",
+    5
+   ],
+   [
+    "Volume of a convex polytope|polytope volume|volume computation|volume of convex bodies|convex body volume|polytope volume computation",
+    3
+   ],
+   [
+    "Lattice point counting|#lattice points|counting lattice points in a polytope|integer points in polytopes|Ehrhart polynomial evaluation",
+    4
+   ],
+   [
+    "Network reliability|all-terminal reliability|two-terminal reliability|s-t reliability|graph reliability|reliability polynomial",
+    3
+   ],
+   [
+    "Bayesian network inference|probabilistic inference|inference in Bayesian networks|Bayesian inference|belief network inference",
+    3
+   ],
+   [
+    "Counting DNF satisfying assignments|#DNF|#DNF satisfiability|counting satisfying assignments of DNF|DNF counting",
+    4
+   ],
+   [
+    "#2SAT|counting 2-SAT|sharp 2-SAT|#2-CNF|counting solutions to 2-SAT",
+    4
+   ],
+   [
+    "Monotone 2-SAT counting|#Monotone 2-SAT|monotone CNF counting|#monotone SAT",
+    5
+   ],
+   [
+    "#Horn SAT|counting Horn satisfying assignments|Horn SAT counting",
+    5
+   ],
+   [
+    "#1-in-3-SAT|1-in-3 SAT counting|counting 1-in-3 solutions",
+    5
+   ],
+   [
+    "Ising partition function|Ising model partition function|Ising model|Ising model counting",
+    3
+   ],
+   [
+    "Potts partition function|Potts model|Potts model partition function|Potts model evaluation",
+    4
+   ],
+   [
+    "Tutte polynomial|Tutte polynomial evaluation|evaluating the Tutte polynomial|Tutte polynomial at a point|Tutte",
+    3
+   ],
+   [
+    "Jones polynomial|Jones polynomial evaluation|Jones polynomial computation|knot polynomial evaluation",
+    4
+   ],
+   [
+    "Holant problem|holant|holant problems|holographic algorithms|holant counting",
+    5
+   ],
+   [
+    "Hafnian|hafnian of a matrix|matrix hafnian|hafnian computation",
+    4
+   ],
+   [
+    "Loop Hafnian|loop Hafnian of a matrix",
+    5
+   ],
+   [
+    "Partition function|partition function evaluation|counting partition function|counting states in a statistical model",
+    4
+   ],
+   [
+    "Counting independent sets in bipartite graphs|#bipartite independent sets|#BIS|bipartite independent set counting",
+    4
+   ],
+   [
+    "Counting s-t cuts|#s-t cuts|#cuts",
+    4
+   ],
+   [
+    "Counting feedback arc sets|#feedback arc sets|feedback arc set counting",
+    5
+   ],
+   [
+    "Counting feedback vertex sets|#feedback vertex sets|feedback vertex set counting",
+    5
+   ],
+   [
+    "Counting 3-colorings|#3-coloring|#3-colorings|3-coloring counting|counting 3-colourings",
+    4
+   ],
+   [
+    "Counting Hamiltonian cycles in directed graphs|#directed Hamiltonian cycles|directed Hamiltonian cycle counting",
+    5
+   ],
+   [
+    "Counting perfect matchings in general graphs|#general perfect matchings|counting general perfect matchings",
+    5
+   ],
+   [
+    "Counting maximal independent sets|#maximal independent sets|maximal independent set counting",
+    5
+   ],
+   [
+    "Counting weighted independent sets|#weighted independent sets|weighted independent set counting|hard-core model counting",
+    4
+   ],
+   [
+    "Counting cycles|#cycles|cycle counting|counting simple cycles|#simple cycles",
+    4
+   ],
+   [
+    "Counting connected subgraphs|#connected subgraphs|connected subgraph counting|counting connected induced subgraphs",
+    4
+   ],
+   [
+    "Counting k-SAT solutions|#k-SAT|counting k-SAT|#3SAT|counting 3-SAT solutions",
+    3
+   ],
+   [
+    "Counting SAT solutions of monotone CNF|monotone SAT counting|#monotone CNF",
+    5
+   ]
+  ]
+ }
+]

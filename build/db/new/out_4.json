@@ -1,0 +1,2417 @@
+[
+ {
+  "q": "Name a quantum computing concept or quantum gate",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Qubit|quantum bit",
+    1
+   ],
+   [
+    "Superposition|quantum superposition",
+    1
+   ],
+   [
+    "Entanglement|entangled states|quantum entanglement",
+    1
+   ],
+   [
+    "Measurement|wavefunction collapse|collapse of the wavefunction|quantum measurement",
+    2
+   ],
+   [
+    "Decoherence|quantum decoherence",
+    2
+   ],
+   [
+    "Quantum interference|interference",
+    3
+   ],
+   [
+    "Bloch sphere|Bloch ball",
+    3
+   ],
+   [
+    "Bell state|EPR pair|Bell pair|EPR state",
+    2
+   ],
+   [
+    "Bell's theorem|Bell theorem|Bell inequality|Bell inequalities|CHSH inequality|CHSH",
+    3
+   ],
+   [
+    "GHZ state|Greenberger-Horne-Zeilinger state|GHZ",
+    3
+   ],
+   [
+    "W state",
+    4
+   ],
+   [
+    "Cluster state|graph state",
+    4
+   ],
+   [
+    "No-cloning theorem|no-cloning|no-cloning principle",
+    3
+   ],
+   [
+    "No-deleting theorem|no deleting",
+    5
+   ],
+   [
+    "No-communication theorem|no-signalling theorem|no-signaling theorem|no signaling",
+    5
+   ],
+   [
+    "Quantum teleportation|teleportation",
+    2
+   ],
+   [
+    "Superdense coding|dense coding|quantum dense coding",
+    3
+   ],
+   [
+    "Quantum key distribution|QKD",
+    2
+   ],
+   [
+    "BB84|BB84 protocol|Bennett-Brassard 1984",
+    3
+   ],
+   [
+    "E91|E91 protocol|Ekert protocol|Ekert 91",
+    5
+   ],
+   [
+    "B92|B92 protocol",
+    5
+   ],
+   [
+    "Quantum error correction|QEC|quantum error-correcting codes",
+    2
+   ],
+   [
+    "Quantum error mitigation|error mitigation",
+    4
+   ],
+   [
+    "Quantum error detection|error detection",
+    4
+   ],
+   [
+    "Shor code|9-qubit code|nine-qubit code",
+    4
+   ],
+   [
+    "Steane code|7-qubit code|seven-qubit code|Steane 7-qubit code",
+    4
+   ],
+   [
+    "Surface code|surface codes",
+    3
+   ],
+   [
+    "Toric code|toric codes",
+    4
+   ],
+   [
+    "Color code|colour code|colour codes",
+    5
+   ],
+   [
+    "Stabilizer code|stabilizer codes|stabilizer formalism",
+    4
+   ],
+   [
+    "CSS code|Calderbank-Shor-Steane code|CSS codes",
+    4
+   ],
+   [
+    "Gottesman-Knill theorem|Gottesman-Knill",
+    5
+   ],
+   [
+    "Quantum LDPC code|qLDPC code|quantum low-density parity-check code",
+    5
+   ],
+   [
+    "Fault tolerance|fault-tolerant quantum computing|fault tolerant quantum computation|FTQC",
+    3
+   ],
+   [
+    "Threshold theorem|quantum threshold theorem|accuracy threshold|fault-tolerance threshold",
+    4
+   ],
+   [
+    "Magic state distillation|magic state|magic states|magic state factory",
+    4
+   ],
+   [
+    "Quantum volume",
+    3
+   ],
+   [
+    "Quantum supremacy|quantum advantage",
+    2
+   ],
+   [
+    "Quantum speedup|speedup",
+    3
+   ],
+   [
+    "Quantum parallelism",
+    3
+   ],
+   [
+    "Quantum annealing|quantum annealer",
+    2
+   ],
+   [
+    "Adiabatic quantum computation|adiabatic quantum computing|AQC",
+    4
+   ],
+   [
+    "Quantum walk|quantum random walk|quantum walks",
+    4
+   ],
+   [
+    "Continuous-time quantum walk|CTQW",
+    5
+   ],
+   [
+    "Quantum simulation|Hamiltonian simulation|quantum simulator",
+    4
+   ],
+   [
+    "Variational quantum eigensolver|VQE",
+    3
+   ],
+   [
+    "Quantum approximate optimization algorithm|QAOA",
+    3
+   ],
+   [
+    "Barren plateau|barren plateaus",
+    4
+   ],
+   [
+    "Quantum machine learning|QML",
+    3
+   ],
+   [
+    "Quantum neural network|QNN|quantum neural networks",
+    4
+   ],
+   [
+    "Quantum Fourier transform|QFT|quantum Fourier",
+    2
+   ],
+   [
+    "Quantum phase estimation|QPE|phase estimation",
+    3
+   ],
+   [
+    "Quantum counting",
+    5
+   ],
+   [
+    "Amplitude amplification|amplitude amplification algorithm",
+    4
+   ],
+   [
+    "Amplitude estimation|quantum amplitude estimation",
+    5
+   ],
+   [
+    "Quantum Monte Carlo|QMC|diffusion Monte Carlo",
+    4
+   ],
+   [
+    "Quantum state tomography|quantum tomography|tomography",
+    4
+   ],
+   [
+    "Randomized benchmarking|RB|randomised benchmarking",
+    5
+   ],
+   [
+    "Process tomography|quantum process tomography",
+    5
+   ],
+   [
+    "Quantum Zeno effect|quantum Zeno|Zeno effect",
+    5
+   ],
+   [
+    "Quantum eraser|delayed-choice quantum eraser",
+    5
+   ],
+   [
+    "Kochen-Specker theorem|Kochen-Specker|KS theorem|quantum contextuality|contextuality",
+    4
+   ],
+   [
+    "Heisenberg uncertainty principle|uncertainty principle|Heisenberg uncertainty",
+    2
+   ],
+   [
+    "Quantum tunneling|quantum tunnelling|tunnelling|tunneling",
+    2
+   ],
+   [
+    "Entanglement swapping|quantum entanglement swapping",
+    4
+   ],
+   [
+    "Entanglement distillation|entanglement purification|purification",
+    4
+   ],
+   [
+    "Quantum repeater|quantum repeaters",
+    4
+   ],
+   [
+    "Quantum internet",
+    3
+   ],
+   [
+    "Quantum memory|quantum memories",
+    3
+   ],
+   [
+    "Quantum channel|quantum channels",
+    4
+   ],
+   [
+    "Quantum network|quantum networks",
+    4
+   ],
+   [
+    "Quantum cryptography|quantum crypto",
+    3
+   ],
+   [
+    "Post-quantum cryptography|post-quantum cryptosystem|PQC",
+    2
+   ],
+   [
+    "Quantum random number generator|QRNG|quantum RNG",
+    4
+   ],
+   [
+    "Quantum dot qubit|quantum dot",
+    4
+   ],
+   [
+    "Transmon|transmon qubit",
+    3
+   ],
+   [
+    "Superconducting qubit|superconducting qubits|superconducting quantum computer",
+    3
+   ],
+   [
+    "Trapped ion qubit|trapped ion",
+    3
+   ],
+   [
+    "Neutral atom qubit|neutral atom|Rydberg atom qubit",
+    4
+   ],
+   [
+    "Photonic qubit|photonic quantum computing",
+    4
+   ],
+   [
+    "Topological qubit|topological quantum computation",
+    4
+   ],
+   [
+    "Majorana fermion|Majorana zero mode|Majorana",
+    4
+   ],
+   [
+    "Spin qubit|electron spin qubit",
+    4
+   ],
+   [
+    "Nitrogen-vacancy center|NV center|NV centre",
+    4
+   ],
+   [
+    "Josephson junction|Josephson",
+    4
+   ],
+   [
+    "Hadamard gate|H gate|Hadamard|Hadamard transform|H",
+    1
+   ],
+   [
+    "Pauli-X gate|X gate|NOT gate|Pauli X|quantum NOT|bit flip",
+    1
+   ],
+   [
+    "Pauli-Y gate|Y gate|Pauli Y",
+    2
+   ],
+   [
+    "Pauli-Z gate|Z gate|phase flip|Pauli Z",
+    2
+   ],
+   [
+    "Identity gate|I gate|identity",
+    3
+   ],
+   [
+    "CNOT gate|CNOT|controlled-NOT|CX|controlled-X|CX gate",
+    1
+   ],
+   [
+    "CZ gate|controlled-Z|CZ",
+    2
+   ],
+   [
+    "CY gate|controlled-Y",
+    4
+   ],
+   [
+    "CH gate|controlled-Hadamard",
+    4
+   ],
+   [
+    "Toffoli gate|CCNOT|CCX|controlled-controlled-NOT|CCNOT gate|Toffoli",
+    2
+   ],
+   [
+    "Fredkin gate|controlled-SWAP|CSWAP|CSWAP gate",
+    3
+   ],
+   [
+    "SWAP gate|swap",
+    2
+   ],
+   [
+    "iSWAP gate|iSWAP",
+    4
+   ],
+   [
+    "Square root of SWAP gate|sqrt SWAP|root SWAP",
+    5
+   ],
+   [
+    "Phase gate|S gate|sqrt Z gate|S",
+    2
+   ],
+   [
+    "T gate|pi/8 gate|π/8 gate|T",
+    2
+   ],
+   [
+    "Sqrt X gate|SX gate|sqrt NOT gate|square root of NOT gate|SX",
+    4
+   ],
+   [
+    "Sqrt Y gate|SY gate|sqrt Y",
+    5
+   ],
+   [
+    "Rotation X gate|Rx|RX gate|X rotation",
+    3
+   ],
+   [
+    "Rotation Y gate|Ry|RY gate|Y rotation",
+    3
+   ],
+   [
+    "Rotation Z gate|Rz|RZ gate|Z rotation",
+    3
+   ],
+   [
+    "Phase shift gate|P gate|phase shift",
+    3
+   ],
+   [
+    "U3 gate|U gate|universal single-qubit gate|general single-qubit gate|U",
+    4
+   ],
+   [
+    "U1 gate|U1",
+    5
+   ],
+   [
+    "U2 gate|U2",
+    5
+   ],
+   [
+    "Controlled-phase gate|CPhase|CP gate",
+    3
+   ],
+   [
+    "Controlled-R gate|controlled rotation|controlled-rotation gate",
+    5
+   ],
+   [
+    "Molmer-Sorensen gate|MS gate|Mølmer-Sørensen gate",
+    4
+   ],
+   [
+    "Ising XX gate|XX gate|RXX gate|Ising gate",
+    5
+   ],
+   [
+    "Cross-resonance gate|CR gate|cross resonance",
+    4
+   ],
+   [
+    "Echoed cross-resonance gate|ECR gate|ECR",
+    5
+   ],
+   [
+    "Deutsch gate|Deutsch's gate",
+    4
+   ],
+   [
+    "Pauli group|Pauli matrices|Pauli operators",
+    4
+   ],
+   [
+    "Clifford group|Clifford gate|Clifford gates",
+    3
+   ],
+   [
+    "Clifford hierarchy",
+    5
+   ],
+   [
+    "Non-Clifford gate|non-Clifford|non-Clifford operation",
+    4
+   ],
+   [
+    "Ancilla qubit|ancilla|ancillary qubit",
+    3
+   ],
+   [
+    "Qudit|qudits",
+    3
+   ],
+   [
+    "Qutrit",
+    4
+   ],
+   [
+    "Bell basis|Bell states basis",
+    4
+   ],
+   [
+    "Computational basis|standard basis|computational basis state",
+    3
+   ],
+   [
+    "Quantum circuit|quantum circuit model|circuit model",
+    2
+   ],
+   [
+    "Measurement-based quantum computation|MBQC|one-way quantum computer|one-way quantum computing",
+    4
+   ],
+   [
+    "Quantum Turing machine|quantum Turing",
+    3
+   ],
+   [
+    "Quantum finite automaton|quantum finite automata|QFA",
+    4
+   ],
+   [
+    "BQP|bounded-error quantum polynomial time",
+    3
+   ],
+   [
+    "QMA|quantum Merlin-Arthur",
+    4
+   ],
+   [
+    "QCMA|quantum-classical Merlin-Arthur",
+    5
+   ],
+   [
+    "QIP|quantum interactive proofs|quantum interactive proof",
+    4
+   ],
+   [
+    "Quantum PCP|quantum PCP conjecture",
+    5
+   ],
+   [
+    "Shor's algorithm|Shor|Shor algorithm|Shor's factoring algorithm|quantum factoring",
+    1
+   ],
+   [
+    "Grover's algorithm|Grover|Grover search|Grover's search|quantum search",
+    1
+   ],
+   [
+    "Simon's algorithm|Simon|Simon problem",
+    4
+   ],
+   [
+    "Bernstein-Vazirani algorithm|Bernstein-Vazirani|BV algorithm",
+    4
+   ],
+   [
+    "Deutsch-Jozsa algorithm|Deutsch-Jozsa|Deutsch algorithm",
+    3
+   ],
+   [
+    "HHL algorithm|Harrow-Hassidim-Lloyd|HHL",
+    4
+   ],
+   [
+    "Quantum singular value transformation|QSVT",
+    5
+   ],
+   [
+    "Quantum Hamiltonian|quantum Hamiltonians",
+    4
+   ],
+   [
+    "Quantum register|register",
+    4
+   ],
+   [
+    "Quantum state|pure state|pure states",
+    2
+   ],
+   [
+    "Density matrix|density operator",
+    3
+   ],
+   [
+    "Mixed state|mixed states",
+    4
+   ],
+   [
+    "Purity",
+    5
+   ],
+   [
+    "Quantum fidelity|fidelity",
+    4
+   ],
+   [
+    "Trace distance",
+    5
+   ],
+   [
+    "Von Neumann entropy|quantum entropy",
+    4
+   ],
+   [
+    "Entanglement entropy",
+    4
+   ],
+   [
+    "Schmidt decomposition|Schmidt rank|Schmidt number",
+    4
+   ],
+   [
+    "Concurrence",
+    5
+   ],
+   [
+    "Peres-Horodecki criterion|PPT criterion|positive partial transpose|PPT",
+    5
+   ],
+   [
+    "Quantum discord|discord",
+    5
+   ],
+   [
+    "Wigner function|Wigner quasiprobability",
+    5
+   ],
+   [
+    "Quantum Darwinism",
+    5
+   ],
+   [
+    "Copenhagen interpretation|Copenhagen",
+    2
+   ],
+   [
+    "Many-worlds interpretation|many-worlds|Everett interpretation|Everettian",
+    3
+   ],
+   [
+    "Pilot wave theory|de Broglie-Bohm|Bohmian mechanics|pilot wave",
+    4
+   ],
+   [
+    "QBism|quantum Bayesianism",
+    4
+   ],
+   [
+    "Schrodinger's cat|Schrodinger cat",
+    3
+   ],
+   [
+    "Quantum secret sharing|secret sharing",
+    4
+   ],
+   [
+    "Quantum money|Wiesner money|quantum banknotes",
+    5
+   ],
+   [
+    "Quantum oblivious transfer|oblivious transfer",
+    5
+   ],
+   [
+    "Quantum bit commitment|bit commitment",
+    5
+   ],
+   [
+    "Quantum coin flipping|coin flipping",
+    5
+   ],
+   [
+    "Quantum digital signature|quantum signatures",
+    5
+   ],
+   [
+    "Quantum zero-knowledge",
+    5
+   ],
+   [
+    "Quantum sensing|quantum sensor",
+    3
+   ],
+   [
+    "Quantum metrology|quantum-enhanced metrology",
+    3
+   ],
+   [
+    "Heisenberg limit|Heisenberg scaling",
+    4
+   ],
+   [
+    "Standard quantum limit|shot noise limit",
+    5
+   ],
+   [
+    "Squeezed state|squeezed light|squeezed states",
+    4
+   ],
+   [
+    "Coherent state|coherent states|glauber state",
+    4
+   ],
+   [
+    "Fock state|number state|Fock states",
+    4
+   ],
+   [
+    "Lattice surgery",
+    4
+   ],
+   [
+    "Braiding|anyon braiding",
+    4
+   ],
+   [
+    "Anyon|anyons",
+    3
+   ],
+   [
+    "Non-Abelian anyon|non-abelian anyons",
+    4
+   ],
+   [
+    "Fibonacci anyon|Fibonacci anyons",
+    5
+   ],
+   [
+    "Erasure conversion",
+    5
+   ],
+   [
+    "Pauli frame|Pauli frame tracking",
+    5
+   ],
+   [
+    "Entanglement witness",
+    5
+   ],
+   [
+    "Quantum error erasure|erasure error",
+    5
+   ],
+   [
+    "Bell test|Bell experiment",
+    4
+   ],
+   [
+    "Quantum cloning|optimal quantum cloning",
+    5
+   ],
+   [
+    "Quantum state discrimination|state discrimination|Helstrom measurement",
+    5
+   ],
+   [
+    "Quantum hypothesis testing",
+    5
+   ],
+   [
+    "Qubit routing",
+    5
+   ],
+   [
+    "Quantum compiling|quantum compilation|quantum transpilation",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a type of reduction",
+  "hint": "Karp, Cook, and much stranger.",
+  "person": false,
+  "a": [
+   [
+    "Karp reduction|Karp|many-one reduction|polynomial many-one reduction|polynomial-time many-one reduction|Karp reducibility|m-reduction|polynomial-time many-one|many-one",
+    1
+   ],
+   [
+    "Cook reduction|Cook|Cook reducibility|Cook-Turing reduction|Cook-style reduction",
+    2
+   ],
+   [
+    "Turing reduction|Turing|Turing reducibility|oracle reduction",
+    1
+   ],
+   [
+    "Levin reduction|Levin|Levin's reduction|Levin reducibility",
+    4
+   ],
+   [
+    "Parsimonious reduction|parsimonious",
+    3
+   ],
+   [
+    "Polynomial-time reduction|polynomial reduction|poly-time reduction",
+    2
+   ],
+   [
+    "Polynomial-time Turing reduction|polytime Turing reduction|polynomial Turing reduction",
+    3
+   ],
+   [
+    "Logspace reduction|logspace many-one reduction|logarithmic space reduction",
+    3
+   ],
+   [
+    "AC0 reduction|AC0 many-one reduction|AC0 reducibility|constant-depth reduction",
+    4
+   ],
+   [
+    "NC0 reduction|NC0 many-one reduction",
+    5
+   ],
+   [
+    "NC1 reduction|NC1 many-one reduction",
+    5
+   ],
+   [
+    "Truth-table reduction|tt-reduction|truth-table reducibility",
+    3
+   ],
+   [
+    "Bounded truth-table reduction|btt-reduction|btt",
+    4
+   ],
+   [
+    "Weak truth-table reduction|wtt-reduction|wtt",
+    4
+   ],
+   [
+    "Positive reduction|positive reducibility",
+    4
+   ],
+   [
+    "Disjunctive reduction|disjunctive truth-table reduction|dtt-reduction",
+    5
+   ],
+   [
+    "Conjunctive reduction|conjunctive truth-table reduction|ctt-reduction",
+    5
+   ],
+   [
+    "Enumeration reduction|e-reduction|enumeration reducibility",
+    5
+   ],
+   [
+    "One-one reduction|one-to-one reduction|1-reduction|1-reducibility|one-one",
+    4
+   ],
+   [
+    "Post reduction|Post reducibility",
+    5
+   ],
+   [
+    "Medvedev reduction|Medvedev reducibility",
+    5
+   ],
+   [
+    "Muchnik reduction|Muchnik reducibility|Muchnik",
+    5
+   ],
+   [
+    "Weihrauch reduction|Weihrauch reducibility|Weihrauch",
+    5
+   ],
+   [
+    "Computable reduction|computable many-one reduction|computable reducibility",
+    4
+   ],
+   [
+    "Borel reduction|Borel reducibility|Borel many-one reduction",
+    5
+   ],
+   [
+    "Gap reduction|gap-preserving reduction|gap reducibility|gap-producing reduction",
+    4
+   ],
+   [
+    "Gap-introducing reduction|gap amplifying reduction",
+    5
+   ],
+   [
+    "L-reduction|linear reduction",
+    4
+   ],
+   [
+    "PTAS reduction|PTAS-preserving reduction",
+    4
+   ],
+   [
+    "AP-reduction|approximation-preserving reduction",
+    4
+   ],
+   [
+    "A-reduction|approximation reduction",
+    5
+   ],
+   [
+    "E-reducibility",
+    5
+   ],
+   [
+    "P-reduction",
+    5
+   ],
+   [
+    "Gadget reduction|reduction by gadgets|gadget-based reduction|gadget construction",
+    3
+   ],
+   [
+    "Self-reduction|self reducibility",
+    3
+   ],
+   [
+    "Random self-reduction|random self-reducibility|randomized self-reduction",
+    4
+   ],
+   [
+    "Randomized reduction|probabilistic reduction|randomized many-one reduction|randomised reduction",
+    4
+   ],
+   [
+    "First-order reduction|FO reduction|FO-reducibility",
+    4
+   ],
+   [
+    "Quantifier-free reduction|qf reduction",
+    5
+   ],
+   [
+    "Projection reduction|projections|projection",
+    4
+   ],
+   [
+    "Kernelization|kernelisation|kernel reduction|problem kernel|kernelization reduction",
+    4
+   ],
+   [
+    "Turing kernelization|Turing kernel|Turing kernelisation",
+    5
+   ],
+   [
+    "Fixed-parameter reduction|FPT reduction|parameterized reduction|parametrized reduction",
+    4
+   ],
+   [
+    "Sparsification|sparsification lemma|sparsifying reduction",
+    5
+   ],
+   [
+    "Hyperarithmetical reduction|hyperarithmetic reduction|hyperarithmetic reducibility",
+    5
+   ],
+   [
+    "Arithmetical reduction|arithmetic reduction|arithmetical reducibility|arithmetic reducibility",
+    5
+   ],
+   [
+    "Solovay reduction|Solovay reducibility|Solovay",
+    5
+   ],
+   [
+    "Polynomial-time isomorphism|isomorphism reduction|Berman-Hartmanis isomorphism|polynomial isomorphism",
+    5
+   ],
+   [
+    "Bounded-query reduction|bounded query reducibility",
+    5
+   ],
+   [
+    "Communication reduction|communication complexity reduction",
+    4
+   ],
+   [
+    "SAT reduction|reduction to SAT|3-SAT reduction|reduction to 3-SAT",
+    3
+   ],
+   [
+    "Beta reduction|beta|β-reduction",
+    1
+   ],
+   [
+    "Eta reduction|eta",
+    2
+   ],
+   [
+    "Delta reduction|delta",
+    3
+   ],
+   [
+    "Zeta reduction|zeta",
+    4
+   ],
+   [
+    "Iota reduction|iota",
+    4
+   ],
+   [
+    "Head reduction|head beta reduction|weak head reduction|weak head beta reduction",
+    3
+   ],
+   [
+    "Normal order reduction|normal order|leftmost-outermost reduction",
+    3
+   ],
+   [
+    "Applicative order reduction|applicative order|call-by-value reduction",
+    3
+   ],
+   [
+    "Call-by-name reduction|call-by-name",
+    4
+   ],
+   [
+    "Call-by-need reduction|call-by-need|lazy reduction",
+    4
+   ],
+   [
+    "Parallel reduction|parallel beta reduction",
+    4
+   ],
+   [
+    "Full beta reduction|full beta|complete development|complete developments",
+    5
+   ],
+   [
+    "Strong reduction|strong beta reduction|strong normalization reduction",
+    5
+   ],
+   [
+    "Weak reduction|weak beta reduction|weak normalization reduction",
+    5
+   ],
+   [
+    "Term rewriting reduction|term reduction",
+    4
+   ],
+   [
+    "Graph reduction|graph rewriting reduction|graph rewriting",
+    3
+   ],
+   [
+    "Reduction rules|kernelization rules|reduction rule",
+    4
+   ],
+   [
+    "Mapping reduction|mapping reducibility|polynomial transformation",
+    3
+   ],
+   [
+    "Fine-grained reduction|tight reduction",
+    4
+   ],
+   [
+    "PLS reduction|polynomial local search reduction",
+    5
+   ],
+   [
+    "Non-uniform reduction|advice reduction",
+    4
+   ],
+   [
+    "Uniform reduction|uniform many-one reduction",
+    5
+   ],
+   [
+    "Monotone reduction|monotone many-one reduction",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a parsing algorithm or grammar class",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "LL(1)|LL(1) grammar|LL(1) parser|LL(1) parsing",
+    1
+   ],
+   [
+    "LL(k)|LL(k) grammar|LL(k) parser",
+    3
+   ],
+   [
+    "LR(0)|LR(0) grammar|LR(0) parser|LR zero|LR(0) parsing",
+    3
+   ],
+   [
+    "SLR|SLR(1)|simple LR|simple LR(1)|SLR parser",
+    3
+   ],
+   [
+    "LALR|LALR(1)|lookahead LR|LALR parser|LALR(1) parser",
+    2
+   ],
+   [
+    "LR(1)|canonical LR|canonical LR(1)|CLR|CLR(1)|LR(1) parser",
+    3
+   ],
+   [
+    "LR(k)|LR(k) grammar|LR(k) parser",
+    4
+   ],
+   [
+    "Pager's LR(1)|Pager LR(1)|minimal LR(1)|minimal LR|Pager",
+    5
+   ],
+   [
+    "Earley|Earley parser|Earley algorithm|Earley parsing",
+    2
+   ],
+   [
+    "CYK|Cocke-Younger-Kasami|CKY|Cocke-Kasami-Younger|CYK algorithm|CKY algorithm",
+    2
+   ],
+   [
+    "Packrat parsing|packrat|packrat parser",
+    3
+   ],
+   [
+    "PEG|parsing expression grammar|parsing expression grammars|PEGs",
+    3
+   ],
+   [
+    "Pratt parsing|Pratt parser|Pratt|top-down operator precedence|TDOP",
+    3
+   ],
+   [
+    "Operator precedence parsing|operator-precedence parser|operator precedence|operator precedence grammar",
+    3
+   ],
+   [
+    "Simple precedence grammar|simple precedence parsing|simple precedence",
+    4
+   ],
+   [
+    "Weak precedence grammar|weak precedence parsing|weak precedence",
+    5
+   ],
+   [
+    "Bounded-context grammar|bounded-context parsing|BC grammar",
+    5
+   ],
+   [
+    "Floyd-Evans parsing|Floyd-Evans",
+    5
+   ],
+   [
+    "Recursive ascent parsing|recursive ascent|recursive ascent parser",
+    5
+   ],
+   [
+    "Shift-reduce parsing|shift-reduce parser|shift-reduce",
+    2
+   ],
+   [
+    "Bottom-up parsing|bottom-up parser",
+    2
+   ],
+   [
+    "Top-down parsing|top-down parser",
+    2
+   ],
+   [
+    "Predictive parsing|predictive parser|predictive parsing table",
+    2
+   ],
+   [
+    "Recursive descent parsing|recursive descent|recursive descent parser",
+    1
+   ],
+   [
+    "Generalized LR parsing|generalised LR parsing|GLR|GLR parsing|GLR parser|Tomita parsing|Tomita's algorithm|Tomita",
+    3
+   ],
+   [
+    "GLL parsing|GLL|generalized LL|generalised LL|GLL parser",
+    4
+   ],
+   [
+    "Marpa|Marpa parser|Marpa algorithm",
+    5
+   ],
+   [
+    "Valiant's algorithm|Valiant parser|Valiant",
+    5
+   ],
+   [
+    "Unger's parser|Unger parsing|Unger",
+    5
+   ],
+   [
+    "Chart parsing|chart parser",
+    3
+   ],
+   [
+    "Left-corner parsing|left-corner parser",
+    4
+   ],
+   [
+    "Head-driven parsing|head-driven parser",
+    5
+   ],
+   [
+    "Chomsky normal form|CNF|Chomsky normal form grammar",
+    4
+   ],
+   [
+    "Greibach normal form|GNF|Greibach normal form grammar",
+    4
+   ],
+   [
+    "Context-free grammar|CFG|CFGs|type-2 grammar|Chomsky type 2",
+    1
+   ],
+   [
+    "Regular grammar|regular|type-3 grammar|regular language grammar",
+    2
+   ],
+   [
+    "Right-linear grammar|right-linear",
+    3
+   ],
+   [
+    "Left-linear grammar",
+    4
+   ],
+   [
+    "Linear grammar|linear context-free grammar|linear CFG",
+    4
+   ],
+   [
+    "Context-sensitive grammar|CSG|type-1 grammar|context-sensitive",
+    2
+   ],
+   [
+    "Unrestricted grammar|phrase structure grammar|type-0 grammar|recursively enumerable grammar",
+    2
+   ],
+   [
+    "Deterministic context-free grammar|DCFG|deterministic CFG|deterministic context-free language",
+    3
+   ],
+   [
+    "Visibly pushdown grammar|visibly pushdown",
+    5
+   ],
+   [
+    "Tree-adjoining grammar|TAG|tree-adjoining",
+    4
+   ],
+   [
+    "Combinatory categorial grammar|CCG|combinatory categorial",
+    3
+   ],
+   [
+    "Lexical functional grammar|LFG",
+    4
+   ],
+   [
+    "Head-driven phrase structure grammar|HPSG",
+    4
+   ],
+   [
+    "Generalized phrase structure grammar|GPSG",
+    5
+   ],
+   [
+    "Categorial grammar|categorial grammars|type-logical grammar",
+    4
+   ],
+   [
+    "Lambek calculus|Lambek grammar|Lambek",
+    5
+   ],
+   [
+    "Dependency grammar|dependency parsing|dependency grammars",
+    3
+   ],
+   [
+    "Link grammar|link parser",
+    5
+   ],
+   [
+    "Stochastic context-free grammar|SCFG|probabilistic context-free grammar|PCFG|probabilistic CFG|stochastic CFG",
+    3
+   ],
+   [
+    "Attribute grammar|attributed grammar|attribute grammars",
+    4
+   ],
+   [
+    "L-attributed grammar|L-attributed",
+    5
+   ],
+   [
+    "S-attributed grammar|S-attributed",
+    5
+   ],
+   [
+    "Two-level grammar|van Wijngaarden grammar|vW grammar|W-grammar",
+    5
+   ],
+   [
+    "Affix grammar|affix grammars",
+    5
+   ],
+   [
+    "Definite clause grammar|DCG|definite clause grammars|DCGs",
+    4
+   ],
+   [
+    "Extended Backus-Naur form|EBNF|extended BNF",
+    3
+   ],
+   [
+    "Backus-Naur form|BNF|Backus-Naur|Backus normal form",
+    2
+   ],
+   [
+    "Conjunctive grammar|conjunctive context-free grammar",
+    5
+   ],
+   [
+    "Boolean grammar|boolean grammars",
+    5
+   ],
+   [
+    "Multiple context-free grammar|MCFG|multiple CFG",
+    5
+   ],
+   [
+    "Parallel multiple context-free grammar|PMCFG",
+    5
+   ],
+   [
+    "Range concatenation grammar|RCG|range concatenation",
+    5
+   ],
+   [
+    "Mildly context-sensitive grammar|mildly context-sensitive",
+    5
+   ],
+   [
+    "Indexed grammar|index grammar|indexed grammars",
+    5
+   ],
+   [
+    "Graph grammar|graph grammars",
+    5
+   ],
+   [
+    "Tree grammar|tree grammars",
+    4
+   ],
+   [
+    "Regular tree grammar|regular tree grammars",
+    5
+   ],
+   [
+    "Tree substitution grammar|TSG",
+    5
+   ],
+   [
+    "Parsing with derivatives|derivative parsing|Brzozowski derivatives|parsing with Brzozowski derivatives",
+    4
+   ],
+   [
+    "Parser combinators|parser combinator|parsec|monadic parser|monadic parsing",
+    3
+   ],
+   [
+    "Shunting-yard algorithm|shunting yard|Dijkstra's shunting yard",
+    3
+   ],
+   [
+    "Viterbi parsing|Viterbi algorithm|Viterbi parser",
+    4
+   ],
+   [
+    "Inside-outside algorithm|inside-outside",
+    4
+   ],
+   [
+    "Recursive transition network|RTN|recursive transition networks",
+    4
+   ],
+   [
+    "Augmented transition network|ATN|augmented transition networks",
+    4
+   ],
+   [
+    "Precedence climbing|precedence climbing algorithm|Clint's precedence climbing",
+    4
+   ],
+   [
+    "Pika parsing|pika|Pika parser",
+    5
+   ],
+   [
+    "ANTLR|ANTLR parser|ALL(*)|adaptive LL(*)|LL(*)",
+    4
+   ],
+   [
+    "Chart-based parsing",
+    4
+   ],
+   [
+    "Dynamic programming parsing|DP parsing",
+    5
+   ],
+   [
+    "Recursive ascent-descent parsing|recursive ascent-descent|ascent-descent",
+    5
+   ],
+   [
+    "Pushdown automaton parser|pushdown parser",
+    5
+   ],
+   [
+    "Nondeterministic pushdown automata|NPDA|nondeterministic PDA",
+    4
+   ],
+   [
+    "Deterministic pushdown automata|DPDA|deterministic PDA",
+    4
+   ],
+   [
+    "Finite-state transducer|FST",
+    4
+   ],
+   [
+    "Weighted finite-state transducer|WFST|weighted FST",
+    5
+   ],
+   [
+    "Chomsky hierarchy|Chomsky hierarchy of grammars",
+    3
+   ],
+   [
+    "Operator grammar|operator grammars",
+    5
+   ],
+   [
+    "Lemon parser|Lemon",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a compiler optimization or compiler technique",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Constant folding|compile-time evaluation|constant evaluation",
+    1
+   ],
+   [
+    "Dead code elimination|DCE|dead store elimination",
+    1
+   ],
+   [
+    "Common subexpression elimination|CSE|common subexpression",
+    1
+   ],
+   [
+    "Loop-invariant code motion|LICM|hoisting|code hoisting",
+    1
+   ],
+   [
+    "Inlining|function inlining|inline expansion|inline substitution",
+    1
+   ],
+   [
+    "Strength reduction|operator strength reduction|reduction in strength",
+    1
+   ],
+   [
+    "Register allocation|register allocator|register assignment",
+    1
+   ],
+   [
+    "Graph coloring register allocation|graph colouring|graph coloring|Chaitin's algorithm|Chaitin-Briggs|Chaitin-Briggs allocator|Chaitin",
+    2
+   ],
+   [
+    "Static single assignment|SSA|SSA form|static single-assignment form",
+    2
+   ],
+   [
+    "Peephole optimization|peephole|peephole optimisation",
+    1
+   ],
+   [
+    "Loop unrolling|loop unroll|unrolling|unroll",
+    1
+   ],
+   [
+    "Tail call optimization|TCO|tail call elimination|tail recursion elimination|last call optimization|LCO",
+    1
+   ],
+   [
+    "Vectorization|auto-vectorization|automatic vectorization|SIMD vectorization|loop vectorization",
+    2
+   ],
+   [
+    "Auto-parallelization|automatic parallelization|parallelizing compiler",
+    3
+   ],
+   [
+    "Copy propagation",
+    2
+   ],
+   [
+    "Constant propagation",
+    2
+   ],
+   [
+    "Sparse conditional constant propagation|SCCP|conditional constant propagation",
+    3
+   ],
+   [
+    "Global value numbering|GVN|value numbering",
+    3
+   ],
+   [
+    "Partial redundancy elimination|PRE|partial redundancy",
+    3
+   ],
+   [
+    "Lazy code motion|LCM",
+    4
+   ],
+   [
+    "Alias analysis|pointer analysis|points-to analysis|may-alias analysis",
+    2
+   ],
+   [
+    "Escape analysis",
+    2
+   ],
+   [
+    "Devirtualization|speculative devirtualization|devirtualisation",
+    2
+   ],
+   [
+    "Bounds check elimination|array bounds check elimination|range check elimination|BCE",
+    2
+   ],
+   [
+    "Instruction scheduling|list scheduling|instruction scheduler",
+    2
+   ],
+   [
+    "Software pipelining|modulo scheduling|swing modulo scheduling",
+    3
+   ],
+   [
+    "Register coalescing|coalescing|copy coalescing",
+    3
+   ],
+   [
+    "Live range splitting",
+    4
+   ],
+   [
+    "Linear scan register allocation|linear scan|linear-scan allocation",
+    3
+   ],
+   [
+    "Spilling|register spilling|spill code|spill",
+    2
+   ],
+   [
+    "Rematerialization|rematerialisation",
+    4
+   ],
+   [
+    "Profile-guided optimization|PGO|feedback-directed optimization|FDO",
+    2
+   ],
+   [
+    "Just-in-time compilation|JIT|JIT compilation",
+    2
+   ],
+   [
+    "Superoptimization|superoptimizer|superoptimiser|superoptimisation",
+    4
+   ],
+   [
+    "Hot-cold splitting|hot-cold optimization",
+    4
+   ],
+   [
+    "Branch prediction hints|branch hints|branch likelihood",
+    4
+   ],
+   [
+    "Trace scheduling|trace scheduler",
+    4
+   ],
+   [
+    "Superblock formation|superblock scheduling|superblock|superblocks",
+    4
+   ],
+   [
+    "Loop fusion|loop jamming|fusion",
+    2
+   ],
+   [
+    "Loop fission|loop distribution|loop splitting|fission",
+    3
+   ],
+   [
+    "Loop tiling|loop blocking|cache blocking|tiling",
+    3
+   ],
+   [
+    "Loop interchange|loop permutation|loop swapping",
+    3
+   ],
+   [
+    "Loop peeling|peeling",
+    4
+   ],
+   [
+    "Loop unswitching|unswitching|loop unswitch",
+    4
+   ],
+   [
+    "Loop normalization|loop normalisation",
+    5
+   ],
+   [
+    "Polyhedral compilation|polyhedral model|polyhedral optimization|polyhedral|polyhedral transformation",
+    4
+   ],
+   [
+    "Polly|Polly polyhedral optimizer",
+    5
+   ],
+   [
+    "Induction variable elimination|induction variable optimization|induction variable strength reduction|IV elimination",
+    4
+   ],
+   [
+    "Induction variable analysis|induction variable",
+    4
+   ],
+   [
+    "Loop-carried dependence analysis|dependence analysis|data dependence analysis|dependence testing",
+    4
+   ],
+   [
+    "Scalar replacement|scalar replacement of aggregates|scalarization|SRA",
+    3
+   ],
+   [
+    "Escape analysis stack allocation|stack allocation|stack allocation of objects",
+    3
+   ],
+   [
+    "Inline caching|inline cache|monomorphic inline cache|polymorphic inline cache|PIC",
+    3
+   ],
+   [
+    "Type specialization|specialization|function specialization|monomorphization",
+    3
+   ],
+   [
+    "Partial evaluation|partial evaluator",
+    4
+   ],
+   [
+    "Supercompilation|supercompiler",
+    5
+   ],
+   [
+    "Deforestation|fusion of list transformers|deforestation transformation",
+    4
+   ],
+   [
+    "Fold/unfold transformation|fold unfold|unfold/fold",
+    5
+   ],
+   [
+    "Closure conversion|closure converter|lambda lifting",
+    3
+   ],
+   [
+    "lambda lift",
+    4
+   ],
+   [
+    "Continuation-passing style|CPS|CPS conversion|CPS transform",
+    3
+   ],
+   [
+    "A-normal form|ANF|administrative normal form|ANF conversion",
+    4
+   ],
+   [
+    "code motion",
+    3
+   ],
+   [
+    "Sinking|code sinking",
+    4
+   ],
+   [
+    "Branch elimination|if-conversion|predication|predicated execution",
+    3
+   ],
+   [
+    "Jump threading|jump threading optimization|branch threading|threading",
+    4
+   ],
+   [
+    "Block layout|basic block layout|code layout|block placement",
+    4
+   ],
+   [
+    "Basic block reordering|basic block ordering",
+    4
+   ],
+   [
+    "Function reordering|procedure reordering|function ordering",
+    4
+   ],
+   [
+    "Interprocedural optimization|IPO|interprocedural analysis|whole program optimization",
+    3
+   ],
+   [
+    "Link-time optimization|LTO",
+    3
+   ],
+   [
+    "Global code motion|global scheduling",
+    4
+   ],
+   [
+    "Reassociation|associativity-based reassociation|expression reassociation|reassociate",
+    3
+   ],
+   [
+    "Algebraic simplification|algebraic simplifications|algebraic identity|algebraic optimization",
+    2
+   ],
+   [
+    "Expression simplification|simplification|instcombine|instruction combining",
+    3
+   ],
+   [
+    "Strength reduction of multiplication|multiply strength reduction",
+    4
+   ],
+   [
+    "Redundant load elimination|load elimination|redundant load|redundant store elimination",
+    4
+   ],
+   [
+    "Store-to-load forwarding|store forwarding|load forwarding",
+    4
+   ],
+   [
+    "Memory to register promotion|mem2reg|promotion of memory to registers|scalar promotion",
+    3
+   ],
+   [
+    "Scalar evolution|SCEV|scalar evolution analysis",
+    5
+   ],
+   [
+    "Dominator tree|dominator analysis|dominators",
+    3
+   ],
+   [
+    "Dominance frontier|dominance frontiers",
+    4
+   ],
+   [
+    "Control flow graph|CFG simplification|CFG|control-flow simplification",
+    3
+   ],
+   [
+    "Reaching definitions|reaching definition analysis|reaching definition",
+    4
+   ],
+   [
+    "Available expressions|available expression analysis",
+    4
+   ],
+   [
+    "Live variable analysis|liveness analysis|liveness|live variables",
+    3
+   ],
+   [
+    "Very busy expressions|anticipable expressions|anticipability",
+    5
+   ],
+   [
+    "Data-flow analysis|dataflow|monotone framework|iterative data flow",
+    3
+   ],
+   [
+    "Abstract interpretation|abstract interpreter|abstract interpretation-based optimization",
+    4
+   ],
+   [
+    "Interval analysis|range analysis|value range propagation|value range analysis",
+    4
+   ],
+   [
+    "Bit-value analysis|known bits analysis",
+    5
+   ],
+   [
+    "Sparse constant propagation|sparse data flow",
+    5
+   ],
+   [
+    "Chaitin-style spilling|spill cost heuristics|spill heuristics",
+    5
+   ],
+   [
+    "Register pressure reduction|register pressure|register pressure management",
+    4
+   ],
+   [
+    "Graph partitioning register allocation|PBQP register allocation|partitioned boolean quadratic programming|PBQP",
+    5
+   ],
+   [
+    "Integer linear programming register allocation|ILP register allocation|optimal register allocation",
+    5
+   ],
+   [
+    "Instruction selection|instruction selector|tree pattern matching|BURS|bottom-up rewrite system",
+    3
+   ],
+   [
+    "Bottom-up rewriting|BURG",
+    5
+   ],
+   [
+    "instruction combine",
+    3
+   ],
+   [
+    "Software prefetching|prefetching|prefetch insertion|prefetch",
+    3
+   ],
+   [
+    "Cache-oblivious optimization|cache oblivious|cache-aware optimization",
+    5
+   ],
+   [
+    "Loop nest optimization|loop nest transformation",
+    4
+   ],
+   [
+    "Array contraction|array contraction optimization",
+    5
+   ],
+   [
+    "Array privatization|privatization",
+    5
+   ],
+   [
+    "Reduction recognition|reduction parallelization|parallel reduction|reduction variable",
+    5
+   ],
+   [
+    "Parallel loop optimization|parallelization|parallel loop",
+    3
+   ],
+   [
+    "Thread-level speculation|TLS|speculative parallelization|speculative execution",
+    5
+   ],
+   [
+    "Speculative optimization|speculation|speculative compilation",
+    3
+   ],
+   [
+    "Deoptimization|deopt|deoptimisation",
+    3
+   ],
+   [
+    "On-stack replacement|OSR",
+    3
+   ],
+   [
+    "Tiered compilation|tiered compilation policy|tiering",
+    4
+   ],
+   [
+    "Partial inlining|partial inlining optimization",
+    5
+   ],
+   [
+    "Function outlining|outlining|code outlining|procedural abstraction",
+    5
+   ],
+   [
+    "Code compaction|code size reduction|size optimization|code size optimization",
+    4
+   ],
+   [
+    "Dead function elimination|unreachable code elimination|dead function removal",
+    2
+   ],
+   [
+    "unreachable code removal|unreachable code",
+    2
+   ],
+   [
+    "Jump optimization|jump elimination|jump-to-jump elimination",
+    3
+   ],
+   [
+    "Tail merging|tail merge|cross-jumping|identical code folding|ICF|code folding",
+    4
+   ],
+   [
+    "identical code merging|ICF optimization",
+    4
+   ],
+   [
+    "Cross-module inlining|cross module optimization",
+    4
+   ],
+   [
+    "Hot code optimization|hot path optimization|hot path",
+    4
+   ],
+   [
+    "Block duplication|tail duplication",
+    4
+   ],
+   [
+    "Function cloning|procedure cloning|cloning",
+    4
+   ],
+   [
+    "Argument promotion|argument promotion pass|parameter promotion",
+    4
+   ],
+   [
+    "Return value optimization|RVO|return value optimisation",
+    2
+   ],
+   [
+    "Named return value optimization|NRVO",
+    4
+   ],
+   [
+    "Copy elision|elision",
+    3
+   ],
+   [
+    "Move semantics optimization|move elision",
+    4
+   ],
+   [
+    "Loop idiom recognition|idiom recognition|loop idiom",
+    5
+   ],
+   [
+    "Memset optimization|memcpy optimization|memcpy inlining",
+    5
+   ],
+   [
+    "Constant pool optimization|constant pooling|literal pool",
+    5
+   ],
+   [
+    "Immediate operand folding|immediate folding",
+    5
+   ],
+   [
+    "Comparison elimination|redundant comparison elimination|redundant compare elimination",
+    4
+   ],
+   [
+    "Flag reuse|condition code reuse|condition code optimization",
+    5
+   ],
+   [
+    "Redundant move elimination|move elimination|mov elimination",
+    4
+   ],
+   [
+    "Zero idiom elimination|zero idiom",
+    5
+   ],
+   [
+    "Address mode optimization|addressing mode optimization",
+    4
+   ],
+   [
+    "Macro fusion|micro-fusion|instruction fusion",
+    4
+   ],
+   [
+    "Software loop pipelining|pipelining|loop pipelining",
+    3
+   ],
+   [
+    "Unroll and jam|loop unroll-and-jam",
+    4
+   ],
+   [
+    "Vector merging|vector merge|SLP vectorization|superword level parallelism|SLP",
+    4
+   ],
+   [
+    "Loop versioning|versioning|loop multiversioning|multiversioning",
+    4
+   ],
+   [
+    "distribution|loop distribution optimization",
+    4
+   ],
+   [
+    "Index set splitting",
+    5
+   ],
+   [
+    "Redundant array access elimination|array access elimination",
+    5
+   ],
+   [
+    "Escape-based stack allocation|escape-based stack promotion",
+    5
+   ],
+   [
+    "Tree shaking|dead code stripping|dead stripping",
+    3
+   ],
+   [
+    "Constant hoisting|constant pool hoisting",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a garbage collection technique",
+  "hint": "",
+  "person": false,
+  "a": [
+   [
+    "Mark-sweep|mark and sweep|McCarthy's collector",
+    1
+   ],
+   [
+    "Mark-compact|mark-compact collection|compacting collector|compaction",
+    2
+   ],
+   [
+    "Copying collection|copying garbage collector|copying GC|semispace collection|semi-space collector|semispace copying",
+    1
+   ],
+   [
+    "Cheney's algorithm|Cheney|Cheney's copying collector|Cheney collector",
+    3
+   ],
+   [
+    "Generational garbage collection|generational GC|generational collection|generational collector|generational",
+    1
+   ],
+   [
+    "Reference counting|ref counting|RC|reference count",
+    1
+   ],
+   [
+    "Deferred reference counting|deferred reference counts|deferred RC",
+    4
+   ],
+   [
+    "Tracing garbage collection|tracing GC|tracing collector|tracing",
+    2
+   ],
+   [
+    "Incremental garbage collection|incremental GC|incremental collection|incremental collector",
+    3
+   ],
+   [
+    "Concurrent garbage collection|concurrent GC|concurrent collector|concurrent marking",
+    3
+   ],
+   [
+    "Tri-color marking|three-color marking|tri-colour marking|three-colour marking",
+    3
+   ],
+   [
+    "Dijkstra's write barrier|Dijkstra write barrier|incremental update write barrier|Dijkstra barrier",
+    4
+   ],
+   [
+    "Steele's write barrier|Steele barrier|snapshot-at-the-beginning|Yuasa deletion barrier|Yuasa barrier|SATB",
+    4
+   ],
+   [
+    "Write barrier|write barriers|barrier|card marking|card table|card marks",
+    3
+   ],
+   [
+    "Remembered set|remembered sets|remembered set barrier",
+    3
+   ],
+   [
+    "Baker's treadmill|treadmill|Baker treadmill",
+    4
+   ],
+   [
+    "Train algorithm|train collector|train collection|Hudson and Moss train algorithm",
+    5
+   ],
+   [
+    "Mostly-copying collector|mostly copying|mostly-copying garbage collection|Bartlett collector|Bartlett's mostly-copying",
+    5
+   ],
+   [
+    "Immix|immix collector|Immix garbage collector|mark-region collector|mark region",
+    4
+   ],
+   [
+    "G1|G1 GC|Garbage-First|G1 garbage collector",
+    2
+   ],
+   [
+    "ZGC|Z Garbage Collector",
+    3
+   ],
+   [
+    "Shenandoah|Shenandoah GC|Shenandoah collector",
+    3
+   ],
+   [
+    "CMS|Concurrent Mark Sweep|concurrent mark and sweep",
+    3
+   ],
+   [
+    "C4|Azul C4|continuously concurrent compacting collector|Pauseless GC|pauseless collector",
+    4
+   ],
+   [
+    "Epsilon|Epsilon GC|no-op garbage collector|no-op collector",
+    5
+   ],
+   [
+    "Conservative garbage collection|conservative GC|conservative collector|conservative collection",
+    3
+   ],
+   [
+    "Boehm garbage collector|Boehm-Demers-Weiser|BDW GC|Boehm GC|Boehm collector|Boehm-Demers-Weiser garbage collector",
+    3
+   ],
+   [
+    "Stop-the-world collection|stop-the-world|STW",
+    2
+   ],
+   [
+    "Lisp 2 collection|Lisp 2|Lisp2 compaction",
+    5
+   ],
+   [
+    "Morris sliding compaction|sliding compaction|Morris compaction|Morris's algorithm",
+    5
+   ],
+   [
+    "Jonkers compaction|Jonkers algorithm",
+    5
+   ],
+   [
+    "Two-finger compaction|two-finger algorithm",
+    5
+   ],
+   [
+    "Lieberman-Hewitt collector|Lieberman and Hewitt|Lieberman-Hewitt|Lieberman and Hewitt collector",
+    5
+   ],
+   [
+    "Ungar generation scavenging|generation scavenging|scavenging|scavenge",
+    4
+   ],
+   [
+    "Appel's generational collector|Appel generational|simple generational collector|Appel collector",
+    4
+   ],
+   [
+    "Beltway|Beltway collector|Beltway garbage collector",
+    5
+   ],
+   [
+    "Bacon-Rajan cycle collection|trial deletion|Bacon Rajan|synchronous cycle collection",
+    4
+   ],
+   [
+    "Recycler|Bacon-Rajan Recycler|concurrent cycle collection|Recycler collector",
+    5
+   ],
+   [
+    "Lins's cycle collection|Lins algorithm|Lins garbage collector|Lins collector",
+    5
+   ],
+   [
+    "Reference listing|reference list",
+    5
+   ],
+   [
+    "Weighted reference counting|weighted reference counts|weighted RC|weighted refcounting",
+    4
+   ],
+   [
+    "Indirect reference counting|indirect RC",
+    5
+   ],
+   [
+    "Coalescing reference counting|coalesced reference counting|coalesced RC",
+    5
+   ],
+   [
+    "Conservative stack scanning|stack scanning|conservative stack scan|stack scanning GC",
+    4
+   ],
+   [
+    "Precise garbage collection|precise GC|precise collector|precise collection",
+    3
+   ],
+   [
+    "Ephemeron|ephemerons|ephemeron collection",
+    5
+   ],
+   [
+    "Metronome|Metronome collector|Metronome GC",
+    5
+   ],
+   [
+    "Staccato|Staccato collector|Staccato GC",
+    5
+   ],
+   [
+    "Region-based memory management|region-based management|region allocation|region inference|regions|region-based GC",
+    4
+   ],
+   [
+    "Arena allocation|arena|arenas|arena-based memory management",
+    3
+   ],
+   [
+    "Lazy sweeping|lazy sweep|sweeping",
+    4
+   ],
+   [
+    "Bitmap marking|bitmap marking GC",
+    5
+   ],
+   [
+    "Parallel garbage collection|parallel GC|parallel collector|parallel collection",
+    3
+   ],
+   [
+    "Real-time garbage collection|real-time GC|real time garbage collector",
+    4
+   ],
+   [
+    "Hard real-time garbage collection|hard real time collector",
+    5
+   ],
+   [
+    "Nursery|nursery collection|nursery GC",
+    3
+   ],
+   [
+    "Young generation|young gen|eden|eden space",
+    3
+   ],
+   [
+    "Survivor spaces|survivor space|survivor|tenured generation|old generation|tenured space",
+    3
+   ],
+   [
+    "Mark-region garbage collection|mark region collection|mark-region GC",
+    4
+   ],
+   [
+    "Cycle collection|cycle collector|cycle detection",
+    3
+   ],
+   [
+    "Trial deletion algorithm|trial deletion collection",
+    5
+   ],
+   [
+    "Hybrid garbage collection|hybrid collector|hybrid GC",
+    4
+   ],
+   [
+    "Thread-local garbage collection|thread-local heap|thread local heaps|thread-local collection",
+    5
+   ],
+   [
+    "Stack maps|stack map|GC maps|garbage collection maps",
+    4
+   ],
+   [
+    "Root set|roots|GC roots|root scanning|root enumeration",
+    3
+   ],
+   [
+    "Pinning|pinned objects|object pinning|pin",
+    4
+   ],
+   [
+    "Mostly-concurrent collection|mostly concurrent|mostly concurrent collector",
+    5
+   ],
+   [
+    "Incremental mark-sweep|incremental mark and sweep",
+    4
+   ],
+   [
+    "Non-moving garbage collection|non-moving GC|nonmoving collector",
+    4
+   ],
+   [
+    "Moving garbage collection|moving GC|moving collector",
+    4
+   ],
+   [
+    "Read barrier|read barriers|Brooks forwarding pointer|Brooks barrier",
+    4
+   ],
+   [
+    "Forwarding pointer|forwarding pointers|forwarding address|forwarding",
+    4
+   ],
+   [
+    "Compressor|Compressor collector|Kermany-Petrank compressor|Kermany Petrank",
+    5
+   ],
+   [
+    "Sticky mark bits|sticky mark-bit generational|sticky mark bit",
+    5
+   ],
+   [
+    "Card table marking|card tables",
+    4
+   ],
+   [
+    "Age-based collection|age-based promotion|tenuring|age based tenuring|tenuring threshold",
+    4
+   ],
+   [
+    "Adaptive tenuring|adaptive garbage collection|adaptive GC",
+    5
+   ],
+   [
+    "Heap compaction|heap compact|heap defragmentation|defragmentation",
+    4
+   ],
+   [
+    "Free-list allocation|free-list collector",
+    4
+   ],
+   [
+    "Bump-pointer allocation|bump allocation|bump pointer|pointer bumping",
+    3
+   ],
+   [
+    "Atomic reference counting|thread-safe reference counting|atomic refcount",
+    5
+   ],
+   [
+    "Automatic memory management|automatic memory reclamation|managed memory",
+    3
+   ],
+   [
+    "Garbage collection|garbage collector|GC|garbage collection algorithm|automatic garbage collection",
+    1
+   ],
+   [
+    "Hybrid reference counting|tracing reference counting hybrid|deferred reference-counting tracing hybrid",
+    5
+   ],
+   [
+    "Ulterior reference counting|ulterior RC|ulterior reference counts",
+    5
+   ],
+   [
+    "sliding collector",
+    4
+   ],
+   [
+    "Multi-generational collection|multiple generations",
+    4
+   ],
+   [
+    "Exact garbage collection|exact GC|accurate garbage collection|accurate GC",
+    4
+   ]
+  ]
+ }
+]

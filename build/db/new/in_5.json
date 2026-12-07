@@ -1,0 +1,27 @@
+[
+ {
+  "q": "Name a formal verification tool or technique",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a proof assistant or automated theorem prover",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a famous computer science paper",
+  "hint": "Title or common nickname.",
+  "person": false
+ },
+ {
+  "q": "Name a complexity theorist",
+  "hint": "Surname is enough.",
+  "person": true
+ },
+ {
+  "q": "Name a cryptographer",
+  "hint": "Surname is enough.",
+  "person": true
+ }
+]

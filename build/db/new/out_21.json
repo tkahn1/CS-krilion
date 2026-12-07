@@ -1,0 +1,5102 @@
+[
+  {
+    "q": "Name a loss function",
+    "hint": "",
+    "g": 1,
+    "person": false,
+    "a": [
+      [
+        "Mean squared error|MSE",
+        1
+      ],
+      [
+        "Mean absolute error|MAE",
+        1
+      ],
+      [
+        "Cross-entropy loss",
+        1
+      ],
+      [
+        "Binary cross-entropy|BCE",
+        1
+      ],
+      [
+        "Hinge loss",
+        1
+      ],
+      [
+        "Huber loss",
+        1
+      ],
+      [
+        "Zero-one loss|0-1 loss",
+        1
+      ],
+      [
+        "Logistic loss|Log loss",
+        2
+      ],
+      [
+        "Negative log-likelihood|NLL",
+        2
+      ],
+      [
+        "Categorical cross-entropy",
+        2
+      ],
+      [
+        "Squared hinge loss",
+        2
+      ],
+      [
+        "Smooth L1 loss",
+        2
+      ],
+      [
+        "Mean absolute percentage error|MAPE",
+        2
+      ],
+      [
+        "Kullback–Leibler divergence|KL divergence",
+        2
+      ],
+      [
+        "Triplet loss",
+        2
+      ],
+      [
+        "Contrastive loss",
+        2
+      ],
+      [
+        "Focal loss",
+        2
+      ],
+      [
+        "Dice loss",
+        2
+      ],
+      [
+        "Cosine embedding loss",
+        2
+      ],
+      [
+        "Quantile loss|Pinball loss",
+        3
+      ],
+      [
+        "Poisson deviance",
+        3
+      ],
+      [
+        "Gamma deviance",
+        3
+      ],
+      [
+        "Tweedie deviance",
+        3
+      ],
+      [
+        "Root mean squared error|RMSE",
+        3
+      ],
+      [
+        "Mean squared logarithmic error|MSLE",
+        3
+      ],
+      [
+        "Cauchy loss",
+        3
+      ],
+      [
+        "Tukey biweight loss|Bisquare loss",
+        3
+      ],
+      [
+        "Log-cosh loss",
+        3
+      ],
+      [
+        "Exponential loss",
+        3
+      ],
+      [
+        "Squared epsilon-insensitive loss",
+        3
+      ],
+      [
+        "Epsilon-insensitive loss",
+        3
+      ],
+      [
+        "Perceptron loss",
+        3
+      ],
+      [
+        "Pairwise ranking loss",
+        3
+      ],
+      [
+        "Margin ranking loss",
+        3
+      ],
+      [
+        "Connectionist temporal classification loss|CTC loss",
+        3
+      ],
+      [
+        "InfoNCE loss",
+        3
+      ],
+      [
+        "Wasserstein loss",
+        3
+      ],
+      [
+        "Jaccard loss|IoU loss",
+        3
+      ],
+      [
+        "Tversky loss",
+        3
+      ],
+      [
+        "Generalized Dice loss",
+        3
+      ],
+      [
+        "Lovasz hinge loss",
+        3
+      ],
+      [
+        "Brier loss|Brier score",
+        4
+      ],
+      [
+        "Spherical scoring loss",
+        4
+      ],
+      [
+        "Bregman loss",
+        4
+      ],
+      [
+        "Dawid–Sebastiani score",
+        4
+      ],
+      [
+        "Continuous ranked probability score|CRPS",
+        4
+      ],
+      [
+        "Energy score",
+        4
+      ],
+      [
+        "Variogram score",
+        4
+      ],
+      [
+        "Weighted absolute percentage error|WAPE",
+        4
+      ],
+      [
+        "Symmetric mean absolute percentage error|SMAPE",
+        4
+      ],
+      [
+        "Mean absolute scaled error|MASE",
+        4
+      ],
+      [
+        "RMSLE",
+        4
+      ],
+      [
+        "Generalized cross-entropy",
+        4
+      ],
+      [
+        "Symmetric cross-entropy",
+        4
+      ],
+      [
+        "Categorical hinge loss",
+        4
+      ],
+      [
+        "Sparse categorical cross-entropy",
+        4
+      ],
+      [
+        "Label-smoothed cross-entropy",
+        4
+      ],
+      [
+        "Hamming loss",
+        4
+      ],
+      [
+        "Subset zero-one loss",
+        4
+      ],
+      [
+        "Ramp loss",
+        4
+      ],
+      [
+        "Savage loss",
+        4
+      ],
+      [
+        "Barron loss",
+        4
+      ],
+      [
+        "Geman–McClure loss",
+        4
+      ],
+      [
+        "Welsch loss|Leclerc loss",
+        4
+      ],
+      [
+        "Fair loss",
+        4
+      ],
+      [
+        "Charbonnier loss",
+        4
+      ],
+      [
+        "Pseudo-Huber loss",
+        4
+      ],
+      [
+        "Wing loss",
+        4
+      ],
+      [
+        "Adaptive Wing loss",
+        4
+      ],
+      [
+        "Focal Tversky loss",
+        4
+      ],
+      [
+        "Focal frequency loss",
+        4
+      ],
+      [
+        "Center loss",
+        4
+      ],
+      [
+        "ArcFace loss",
+        4
+      ],
+      [
+        "CosFace loss",
+        4
+      ],
+      [
+        "SphereFace loss",
+        4
+      ],
+      [
+        "Itakura–Saito divergence",
+        5
+      ],
+      [
+        "Beta divergence",
+        5
+      ],
+      [
+        "Jensen–Shannon divergence",
+        5
+      ],
+      [
+        "Squared Hellinger distance",
+        5
+      ],
+      [
+        "Earth mover's distance loss|EMD loss",
+        5
+      ],
+      [
+        "Chamfer distance loss",
+        5
+      ],
+      [
+        "Hausdorff distance loss",
+        5
+      ],
+      [
+        "Sinkhorn divergence",
+        5
+      ],
+      [
+        "Boundary loss",
+        5
+      ],
+      [
+        "Lovasz–Softmax loss",
+        5
+      ],
+      [
+        "Complete IoU loss|CIoU loss",
+        5
+      ],
+      [
+        "Distance IoU loss|DIoU loss",
+        5
+      ],
+      [
+        "Generalized IoU loss|GIoU loss",
+        5
+      ],
+      [
+        "Generalized Wasserstein Dice loss",
+        5
+      ],
+      [
+        "Supervised contrastive loss|SupCon loss",
+        5
+      ],
+      [
+        "Neighborhood components analysis loss|NCA loss",
+        5
+      ],
+      [
+        "N-pair loss",
+        5
+      ],
+      [
+        "Circle loss",
+        5
+      ],
+      [
+        "Barlow Twins loss",
+        5
+      ],
+      [
+        "VICReg loss",
+        5
+      ],
+      [
+        "Soft-DTW loss",
+        5
+      ],
+      [
+        "Structural similarity loss|SSIM loss",
+        5
+      ],
+      [
+        "Multiscale structural similarity loss|MS-SSIM loss",
+        5
+      ],
+      [
+        "LPIPS loss",
+        5
+      ],
+      [
+        "Asymmetric loss",
+        5
+      ],
+      [
+        "PolyLoss",
+        5
+      ],
+      [
+        "Unhinged loss",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a large language model",
+    "hint": "",
+    "g": 1,
+    "person": false,
+    "a": [
+      [
+        "GPT-4",
+        1
+      ],
+      [
+        "GPT-3",
+        1
+      ],
+      [
+        "GPT-3.5",
+        1
+      ],
+      [
+        "GPT-4o",
+        1
+      ],
+      [
+        "Llama 3",
+        1
+      ],
+      [
+        "Claude 3",
+        1
+      ],
+      [
+        "Gemini 1.5",
+        1
+      ],
+      [
+        "DeepSeek-R1",
+        1
+      ],
+      [
+        "GPT-5",
+        1
+      ],
+      [
+        "GPT-2",
+        2
+      ],
+      [
+        "GPT-J",
+        2
+      ],
+      [
+        "GPT-NeoX",
+        2
+      ],
+      [
+        "Llama 2",
+        2
+      ],
+      [
+        "LLaMA",
+        2
+      ],
+      [
+        "Llama 3.1",
+        2
+      ],
+      [
+        "Llama 3.2",
+        2
+      ],
+      [
+        "Llama 3.3",
+        2
+      ],
+      [
+        "Mistral 7B",
+        2
+      ],
+      [
+        "Mixtral 8x7B",
+        2
+      ],
+      [
+        "Qwen2.5",
+        2
+      ],
+      [
+        "Qwen3",
+        2
+      ],
+      [
+        "Claude 3.5 Sonnet",
+        2
+      ],
+      [
+        "Claude 3.7 Sonnet",
+        2
+      ],
+      [
+        "Claude Opus 4",
+        2
+      ],
+      [
+        "Gemini 2.0 Flash",
+        2
+      ],
+      [
+        "Gemini 2.5 Pro",
+        2
+      ],
+      [
+        "OpenAI o1",
+        2
+      ],
+      [
+        "OpenAI o3",
+        2
+      ],
+      [
+        "DeepSeek-V3",
+        2
+      ],
+      [
+        "BLOOM",
+        2
+      ],
+      [
+        "Falcon 40B",
+        2
+      ],
+      [
+        "PaLM",
+        2
+      ],
+      [
+        "PaLM 2",
+        2
+      ],
+      [
+        "OPT",
+        2
+      ],
+      [
+        "GPT-4 Turbo",
+        3
+      ],
+      [
+        "GPT-4o mini",
+        3
+      ],
+      [
+        "GPT-4.1",
+        3
+      ],
+      [
+        "GPT-4.1 mini",
+        3
+      ],
+      [
+        "GPT-4.1 nano",
+        3
+      ],
+      [
+        "GPT-4.5",
+        3
+      ],
+      [
+        "OpenAI o1-mini",
+        3
+      ],
+      [
+        "OpenAI o3-mini",
+        3
+      ],
+      [
+        "OpenAI o4-mini",
+        3
+      ],
+      [
+        "Claude 3 Haiku",
+        3
+      ],
+      [
+        "Claude 3 Sonnet",
+        3
+      ],
+      [
+        "Claude 3 Opus",
+        3
+      ],
+      [
+        "Claude 3.5 Haiku",
+        3
+      ],
+      [
+        "Claude Sonnet 4",
+        3
+      ],
+      [
+        "Claude Opus 4.1",
+        3
+      ],
+      [
+        "Llama 4 Scout",
+        3
+      ],
+      [
+        "Llama 4 Maverick",
+        3
+      ],
+      [
+        "Gemini 1.0 Ultra",
+        3
+      ],
+      [
+        "Gemini 1.0 Pro",
+        3
+      ],
+      [
+        "Gemini 1.5 Pro",
+        3
+      ],
+      [
+        "Gemini 1.5 Flash",
+        3
+      ],
+      [
+        "Gemini 2.5 Flash",
+        3
+      ],
+      [
+        "Gemini 2.5 Flash-Lite",
+        3
+      ],
+      [
+        "Gemma 2",
+        3
+      ],
+      [
+        "Gemma 3",
+        3
+      ],
+      [
+        "Code Llama",
+        3
+      ],
+      [
+        "StarCoder",
+        3
+      ],
+      [
+        "StarCoder2",
+        3
+      ],
+      [
+        "CodeGen",
+        3
+      ],
+      [
+        "Dolly 2.0",
+        3
+      ],
+      [
+        "StableLM",
+        3
+      ],
+      [
+        "Vicuna",
+        3
+      ],
+      [
+        "Alpaca",
+        3
+      ],
+      [
+        "Phi-2",
+        3
+      ],
+      [
+        "Phi-3",
+        3
+      ],
+      [
+        "Phi-4",
+        3
+      ],
+      [
+        "ERNIE 4.0",
+        3
+      ],
+      [
+        "Amazon Nova Pro",
+        3
+      ],
+      [
+        "Amazon Nova Lite",
+        3
+      ],
+      [
+        "Grok-1",
+        3
+      ],
+      [
+        "Grok-2",
+        3
+      ],
+      [
+        "Grok-3",
+        3
+      ],
+      [
+        "Grok 4",
+        3
+      ],
+      [
+        "Qwen1.5",
+        4
+      ],
+      [
+        "Qwen2",
+        4
+      ],
+      [
+        "Qwen2.5-Coder",
+        4
+      ],
+      [
+        "Qwen3-Coder",
+        4
+      ],
+      [
+        "QwQ-32B",
+        4
+      ],
+      [
+        "DeepSeek-Coder",
+        4
+      ],
+      [
+        "DeepSeek-Coder-V2",
+        4
+      ],
+      [
+        "DeepSeek-V2",
+        4
+      ],
+      [
+        "DeepSeek-V2.5",
+        4
+      ],
+      [
+        "DeepSeek-R1-Distill-Qwen-32B",
+        4
+      ],
+      [
+        "DeepSeek-R1-Distill-Llama-70B",
+        4
+      ],
+      [
+        "DeepSeekMath",
+        4
+      ],
+      [
+        "DeepSeek-Prover-V2",
+        4
+      ],
+      [
+        "Yi-34B",
+        4
+      ],
+      [
+        "Yi-1.5",
+        4
+      ],
+      [
+        "ChatGLM-6B",
+        4
+      ],
+      [
+        "ChatGLM2-6B",
+        4
+      ],
+      [
+        "ChatGLM3-6B",
+        4
+      ],
+      [
+        "GLM-4-9B",
+        4
+      ],
+      [
+        "GLM-4.5",
+        4
+      ],
+      [
+        "Baichuan 2",
+        4
+      ],
+      [
+        "InternLM2",
+        4
+      ],
+      [
+        "InternLM2.5",
+        4
+      ],
+      [
+        "MiniCPM",
+        4
+      ],
+      [
+        "SmolLM2",
+        4
+      ],
+      [
+        "OLMo",
+        4
+      ],
+      [
+        "OLMo 2",
+        4
+      ],
+      [
+        "Pythia",
+        4
+      ],
+      [
+        "MPT-7B",
+        4
+      ],
+      [
+        "MPT-30B",
+        4
+      ],
+      [
+        "Cerebras-GPT",
+        4
+      ],
+      [
+        "BTLM",
+        4
+      ],
+      [
+        "Command R",
+        4
+      ],
+      [
+        "Command R+",
+        4
+      ],
+      [
+        "Command A",
+        4
+      ],
+      [
+        "Jamba",
+        4
+      ],
+      [
+        "Jamba 1.5 Mini",
+        4
+      ],
+      [
+        "Jamba 1.5 Large",
+        4
+      ],
+      [
+        "Mistral Large 2",
+        4
+      ],
+      [
+        "Mistral NeMo",
+        4
+      ],
+      [
+        "Mixtral 8x22B",
+        4
+      ],
+      [
+        "Codestral",
+        4
+      ],
+      [
+        "Mathstral",
+        4
+      ],
+      [
+        "Pixtral 12B",
+        4
+      ],
+      [
+        "Ministral 8B",
+        4
+      ],
+      [
+        "Magistral Small",
+        4
+      ],
+      [
+        "Magistral Medium",
+        4
+      ],
+      [
+        "OpenLLaMA",
+        5
+      ],
+      [
+        "RedPajama-INCITE",
+        5
+      ],
+      [
+        "OpenChat 3.5",
+        5
+      ],
+      [
+        "Zephyr 7B",
+        5
+      ],
+      [
+        "Stable Beluga 2",
+        5
+      ],
+      [
+        "Tülu 2",
+        5
+      ],
+      [
+        "Tülu 3",
+        5
+      ],
+      [
+        "Granite 3.0",
+        5
+      ],
+      [
+        "Granite 3.2",
+        5
+      ],
+      [
+        "Granite 3.3",
+        5
+      ],
+      [
+        "XGen-7B",
+        5
+      ],
+      [
+        "Mamba-2.8B",
+        5
+      ],
+      [
+        "Falcon 180B",
+        5
+      ],
+      [
+        "Falcon 7B",
+        5
+      ],
+      [
+        "XVERSE-13B",
+        5
+      ],
+      [
+        "DBRX",
+        5
+      ],
+      [
+        "Snowflake Arctic",
+        5
+      ],
+      [
+        "Nemotron-4 340B",
+        5
+      ],
+      [
+        "Nemotron 3 8B",
+        5
+      ],
+      [
+        "Llama-3.1-Nemotron-70B-Instruct",
+        5
+      ],
+      [
+        "Reka Core",
+        5
+      ],
+      [
+        "Reka Flash",
+        5
+      ],
+      [
+        "Reka Edge",
+        5
+      ],
+      [
+        "Persimmon-8B",
+        5
+      ],
+      [
+        "Orion-14B",
+        5
+      ],
+      [
+        "Aquila2",
+        5
+      ],
+      [
+        "TeleChat-12B",
+        5
+      ],
+      [
+        "Skywork-13B",
+        5
+      ],
+      [
+        "OpenELM",
+        5
+      ],
+      [
+        "Aya 101",
+        5
+      ],
+      [
+        "Aya 23",
+        5
+      ],
+      [
+        "Aya Expanse",
+        5
+      ],
+      [
+        "SaulLM-7B",
+        5
+      ],
+      [
+        "Meditron-70B",
+        5
+      ],
+      [
+        "BioMistral-7B",
+        5
+      ],
+      [
+        "FinGPT",
+        5
+      ],
+      [
+        "GatorTronGPT",
+        5
+      ],
+      [
+        "Galactica",
+        5
+      ],
+      [
+        "Chinchilla",
+        5
+      ],
+      [
+        "Gopher",
+        5
+      ],
+      [
+        "Jurassic-1",
+        5
+      ],
+      [
+        "Jurassic-2",
+        5
+      ],
+      [
+        "RWKV-4",
+        5
+      ],
+      [
+        "RWKV-5",
+        5
+      ],
+      [
+        "RWKV-6",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a CPU microarchitecture concept",
+    "hint": "Pipelining, branch prediction...",
+    "g": 1,
+    "person": false,
+    "a": [
+      [
+        "Instruction pipelining|Pipelining",
+        1
+      ],
+      [
+        "Branch prediction",
+        1
+      ],
+      [
+        "CPU cache",
+        1
+      ],
+      [
+        "Superscalar execution",
+        1
+      ],
+      [
+        "Out-of-order execution|OoO",
+        1
+      ],
+      [
+        "Speculative execution",
+        1
+      ],
+      [
+        "Simultaneous multithreading|SMT",
+        1
+      ],
+      [
+        "Microcode",
+        1
+      ],
+      [
+        "Registers",
+        1
+      ],
+      [
+        "Pipeline hazard",
+        2
+      ],
+      [
+        "Data hazard",
+        2
+      ],
+      [
+        "Control hazard",
+        2
+      ],
+      [
+        "Structural hazard",
+        2
+      ],
+      [
+        "Pipeline stall|Bubble",
+        2
+      ],
+      [
+        "Data forwarding|Bypassing",
+        2
+      ],
+      [
+        "Branch misprediction",
+        2
+      ],
+      [
+        "Branch target buffer|BTB",
+        2
+      ],
+      [
+        "Register renaming",
+        2
+      ],
+      [
+        "Reorder buffer|ROB",
+        2
+      ],
+      [
+        "Reservation station",
+        2
+      ],
+      [
+        "Load-store queue|LSQ",
+        2
+      ],
+      [
+        "Instruction decoding",
+        2
+      ],
+      [
+        "Instruction fetch",
+        2
+      ],
+      [
+        "Instruction retirement",
+        2
+      ],
+      [
+        "Instruction dispatch",
+        2
+      ],
+      [
+        "Instruction issue",
+        2
+      ],
+      [
+        "Execution unit",
+        2
+      ],
+      [
+        "Arithmetic logic unit|ALU",
+        2
+      ],
+      [
+        "Floating-point unit|FPU",
+        2
+      ],
+      [
+        "Translation lookaside buffer|TLB",
+        2
+      ],
+      [
+        "Cache coherence",
+        2
+      ],
+      [
+        "Cache line",
+        2
+      ],
+      [
+        "Cache miss",
+        2
+      ],
+      [
+        "Cache hit",
+        2
+      ],
+      [
+        "Hardware prefetching",
+        2
+      ],
+      [
+        "L1 cache",
+        2
+      ],
+      [
+        "L2 cache",
+        2
+      ],
+      [
+        "L3 cache",
+        2
+      ],
+      [
+        "Single instruction multiple data|SIMD",
+        2
+      ],
+      [
+        "Vector execution",
+        2
+      ],
+      [
+        "Cache associativity",
+        3
+      ],
+      [
+        "Direct-mapped cache",
+        3
+      ],
+      [
+        "Set-associative cache",
+        3
+      ],
+      [
+        "Fully associative cache",
+        3
+      ],
+      [
+        "Write-back cache",
+        3
+      ],
+      [
+        "Write-through cache",
+        3
+      ],
+      [
+        "Victim cache",
+        3
+      ],
+      [
+        "Trace cache",
+        3
+      ],
+      [
+        "Micro-op cache|Decoded instruction cache",
+        3
+      ],
+      [
+        "Micro-op fusion",
+        3
+      ],
+      [
+        "Macro-op fusion",
+        3
+      ],
+      [
+        "Instruction window",
+        3
+      ],
+      [
+        "Issue queue",
+        3
+      ],
+      [
+        "Physical register file|PRF",
+        3
+      ],
+      [
+        "Scoreboarding",
+        3
+      ],
+      [
+        "Tomasulo's algorithm",
+        3
+      ],
+      [
+        "In-order execution",
+        3
+      ],
+      [
+        "Dual issue",
+        3
+      ],
+      [
+        "Multiple issue",
+        3
+      ],
+      [
+        "Delayed branch",
+        3
+      ],
+      [
+        "Branch delay slot",
+        3
+      ],
+      [
+        "Return address stack|RAS",
+        3
+      ],
+      [
+        "Static branch prediction",
+        3
+      ],
+      [
+        "Dynamic branch prediction",
+        3
+      ],
+      [
+        "Bimodal predictor",
+        3
+      ],
+      [
+        "Two-level adaptive predictor",
+        3
+      ],
+      [
+        "Tournament predictor",
+        3
+      ],
+      [
+        "Local history predictor",
+        3
+      ],
+      [
+        "Global history predictor",
+        3
+      ],
+      [
+        "Gshare predictor",
+        3
+      ],
+      [
+        "Gselect predictor",
+        3
+      ],
+      [
+        "Perceptron branch predictor",
+        3
+      ],
+      [
+        "TAGE predictor",
+        3
+      ],
+      [
+        "Loop predictor",
+        3
+      ],
+      [
+        "Predication",
+        3
+      ],
+      [
+        "Conditional move",
+        3
+      ],
+      [
+        "Memory disambiguation",
+        3
+      ],
+      [
+        "Store-to-load forwarding",
+        3
+      ],
+      [
+        "Store buffer",
+        3
+      ],
+      [
+        "Load buffer",
+        3
+      ],
+      [
+        "Memory dependence prediction",
+        3
+      ],
+      [
+        "Fence instruction",
+        3
+      ],
+      [
+        "Instruction-level parallelism|ILP",
+        4
+      ],
+      [
+        "Memory-level parallelism|MLP",
+        4
+      ],
+      [
+        "Thread-level parallelism|TLP",
+        4
+      ],
+      [
+        "Cache inclusion",
+        4
+      ],
+      [
+        "Exclusive cache",
+        4
+      ],
+      [
+        "Non-inclusive cache",
+        4
+      ],
+      [
+        "Nonblocking cache",
+        4
+      ],
+      [
+        "Hit under miss",
+        4
+      ],
+      [
+        "Miss under miss",
+        4
+      ],
+      [
+        "Miss status holding register|MSHR",
+        4
+      ],
+      [
+        "Banked cache",
+        4
+      ],
+      [
+        "Bank conflict",
+        4
+      ],
+      [
+        "Hardware page-table walker",
+        4
+      ],
+      [
+        "Second-level TLB|STLB",
+        4
+      ],
+      [
+        "Micro-TLB",
+        4
+      ],
+      [
+        "Speculative store bypass",
+        4
+      ],
+      [
+        "Reorder buffer flush",
+        4
+      ],
+      [
+        "Pipeline replay",
+        4
+      ],
+      [
+        "Precise exception",
+        4
+      ],
+      [
+        "Checkpointed register renaming",
+        4
+      ],
+      [
+        "Free list",
+        4
+      ],
+      [
+        "Wakeup and select",
+        4
+      ],
+      [
+        "Age matrix",
+        4
+      ],
+      [
+        "Port contention",
+        4
+      ],
+      [
+        "Execution port",
+        4
+      ],
+      [
+        "Operand collection",
+        4
+      ],
+      [
+        "Operand steering",
+        4
+      ],
+      [
+        "Clustered execution",
+        4
+      ],
+      [
+        "Register file banking",
+        4
+      ],
+      [
+        "Retirement bandwidth",
+        4
+      ],
+      [
+        "Fetch bandwidth",
+        4
+      ],
+      [
+        "Decode bandwidth",
+        4
+      ],
+      [
+        "Issue width",
+        4
+      ],
+      [
+        "Dispatch width",
+        4
+      ],
+      [
+        "Retire width",
+        4
+      ],
+      [
+        "Critical word first",
+        4
+      ],
+      [
+        "Early restart",
+        4
+      ],
+      [
+        "Cache line fill buffer",
+        4
+      ],
+      [
+        "Read-for-ownership|RFO",
+        4
+      ],
+      [
+        "Branch history table|BHT",
+        5
+      ],
+      [
+        "Pattern history table|PHT",
+        5
+      ],
+      [
+        "History folding",
+        5
+      ],
+      [
+        "Indirect branch predictor",
+        5
+      ],
+      [
+        "Agree predictor",
+        5
+      ],
+      [
+        "Bi-mode predictor",
+        5
+      ],
+      [
+        "Skewed branch predictor",
+        5
+      ],
+      [
+        "YAGS predictor",
+        5
+      ],
+      [
+        "Loop stream detector|LSD",
+        5
+      ],
+      [
+        "Instruction predecode",
+        5
+      ],
+      [
+        "Loop buffer",
+        5
+      ],
+      [
+        "Line predictor",
+        5
+      ],
+      [
+        "Next-line prefetcher",
+        5
+      ],
+      [
+        "Stride prefetcher",
+        5
+      ],
+      [
+        "Spatial memory streaming",
+        5
+      ],
+      [
+        "Best-offset prefetching",
+        5
+      ],
+      [
+        "Signature path prefetcher",
+        5
+      ],
+      [
+        "Data cache unit streamer",
+        5
+      ],
+      [
+        "Fill buffer",
+        5
+      ],
+      [
+        "Micro-op sequencing",
+        5
+      ],
+      [
+        "Microcode ROM",
+        5
+      ],
+      [
+        "Decoded stream buffer|DSB",
+        5
+      ],
+      [
+        "Microcode sequencer|MS",
+        5
+      ],
+      [
+        "Instruction queue",
+        5
+      ],
+      [
+        "Instruction steering",
+        5
+      ],
+      [
+        "Fetch target queue|FTQ",
+        5
+      ],
+      [
+        "Store set predictor",
+        5
+      ],
+      [
+        "Runahead execution",
+        5
+      ],
+      [
+        "Value prediction",
+        5
+      ],
+      [
+        "Load value prediction",
+        5
+      ],
+      [
+        "Selective replay",
+        5
+      ],
+      [
+        "Checkpoint processing and recovery",
+        5
+      ],
+      [
+        "Memory dependence speculation",
+        5
+      ],
+      [
+        "Decoupled access-execute",
+        5
+      ],
+      [
+        "Snoop filter",
+        5
+      ],
+      [
+        "Directory-based coherence",
+        5
+      ],
+      [
+        "MESI protocol",
+        5
+      ],
+      [
+        "MOESI protocol",
+        5
+      ],
+      [
+        "MESIF protocol",
+        5
+      ],
+      [
+        "Dragon protocol",
+        5
+      ],
+      [
+        "Owned state",
+        5
+      ],
+      [
+        "Silent store elimination",
+        5
+      ],
+      [
+        "Store merging",
+        5
+      ],
+      [
+        "Write combining",
+        5
+      ],
+      [
+        "Way prediction",
+        5
+      ],
+      [
+        "Way partitioning",
+        5
+      ],
+      [
+        "Pseudo-LRU replacement|PLRU",
+        5
+      ],
+      [
+        "RRIP replacement",
+        5
+      ],
+      [
+        "Bimodal insertion policy|BIP",
+        5
+      ],
+      [
+        "Dynamic insertion policy|DIP",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name an operating systems concept",
+    "hint": "",
+    "g": 1,
+    "person": false,
+    "a": [
+      [
+        "Process",
+        1
+      ],
+      [
+        "Thread",
+        1
+      ],
+      [
+        "Virtual memory",
+        1
+      ],
+      [
+        "Scheduling",
+        1
+      ],
+      [
+        "File system",
+        1
+      ],
+      [
+        "Kernel",
+        1
+      ],
+      [
+        "System call",
+        1
+      ],
+      [
+        "Deadlock",
+        1
+      ],
+      [
+        "Paging",
+        1
+      ],
+      [
+        "Interrupt",
+        1
+      ],
+      [
+        "Context switch",
+        1
+      ],
+      [
+        "Memory management",
+        1
+      ],
+      [
+        "Semaphore",
+        2
+      ],
+      [
+        "Mutex",
+        2
+      ],
+      [
+        "Spinlock",
+        2
+      ],
+      [
+        "Page fault",
+        2
+      ],
+      [
+        "Address space",
+        2
+      ],
+      [
+        "Process control block|PCB",
+        2
+      ],
+      [
+        "Ready queue",
+        2
+      ],
+      [
+        "Zombie process",
+        2
+      ],
+      [
+        "Orphan process",
+        2
+      ],
+      [
+        "Fork",
+        2
+      ],
+      [
+        "Exec",
+        2
+      ],
+      [
+        "Wait system call",
+        2
+      ],
+      [
+        "Signal",
+        2
+      ],
+      [
+        "User mode",
+        2
+      ],
+      [
+        "Kernel mode",
+        2
+      ],
+      [
+        "Preemption",
+        2
+      ],
+      [
+        "Multitasking",
+        2
+      ],
+      [
+        "Multiprocessing",
+        2
+      ],
+      [
+        "Interprocess communication|IPC",
+        2
+      ],
+      [
+        "Pipe",
+        2
+      ],
+      [
+        "Named pipe|FIFO",
+        2
+      ],
+      [
+        "Shared memory",
+        2
+      ],
+      [
+        "Message queue",
+        2
+      ],
+      [
+        "Demand paging",
+        2
+      ],
+      [
+        "Swapping",
+        2
+      ],
+      [
+        "Page table",
+        2
+      ],
+      [
+        "Segmentation",
+        2
+      ],
+      [
+        "Memory mapped file",
+        2
+      ],
+      [
+        "Access control list|ACL",
+        2
+      ],
+      [
+        "Device driver",
+        2
+      ],
+      [
+        "Device file",
+        2
+      ],
+      [
+        "System daemon",
+        2
+      ],
+      [
+        "Round-robin scheduling",
+        3
+      ],
+      [
+        "First-come first-served scheduling|FCFS",
+        3
+      ],
+      [
+        "Shortest job first scheduling|SJF",
+        3
+      ],
+      [
+        "Shortest remaining time first|SRTF",
+        3
+      ],
+      [
+        "Priority scheduling",
+        3
+      ],
+      [
+        "Multilevel feedback queue|MLFQ",
+        3
+      ],
+      [
+        "Priority inversion",
+        3
+      ],
+      [
+        "Priority inheritance",
+        3
+      ],
+      [
+        "Priority ceiling",
+        3
+      ],
+      [
+        "Real-time scheduling",
+        3
+      ],
+      [
+        "Rate-monotonic scheduling|RMS",
+        3
+      ],
+      [
+        "Earliest deadline first|EDF",
+        3
+      ],
+      [
+        "Lottery scheduling",
+        3
+      ],
+      [
+        "Stride scheduling",
+        3
+      ],
+      [
+        "Completely Fair Scheduler|CFS",
+        3
+      ],
+      [
+        "Earliest Eligible Virtual Deadline First|EEVDF",
+        3
+      ],
+      [
+        "Load balancing",
+        3
+      ],
+      [
+        "CPU affinity",
+        3
+      ],
+      [
+        "Thread pool",
+        3
+      ],
+      [
+        "Kernel thread",
+        3
+      ],
+      [
+        "User-level thread",
+        3
+      ],
+      [
+        "Green thread",
+        3
+      ],
+      [
+        "Lightweight process",
+        3
+      ],
+      [
+        "Process group",
+        3
+      ],
+      [
+        "Session",
+        3
+      ],
+      [
+        "Terminal emulator",
+        3
+      ],
+      [
+        "Pseudo-terminal|PTY",
+        3
+      ],
+      [
+        "Job control",
+        3
+      ],
+      [
+        "Copy-on-write|COW",
+        3
+      ],
+      [
+        "Executable and Linkable Format|ELF",
+        3
+      ],
+      [
+        "Dynamic linking",
+        3
+      ],
+      [
+        "Static linking",
+        3
+      ],
+      [
+        "Shared library",
+        3
+      ],
+      [
+        "Page cache",
+        3
+      ],
+      [
+        "Buffer cache",
+        3
+      ],
+      [
+        "VFS|Virtual file system",
+        3
+      ],
+      [
+        "Inode",
+        3
+      ],
+      [
+        "Directory entry|Dentry",
+        3
+      ],
+      [
+        "File descriptor",
+        3
+      ],
+      [
+        "File offset",
+        3
+      ],
+      [
+        "Hard link",
+        3
+      ],
+      [
+        "Symbolic link|Symlink",
+        3
+      ],
+      [
+        "Mount point",
+        3
+      ],
+      [
+        "Journaling",
+        3
+      ],
+      [
+        "File system snapshot",
+        3
+      ],
+      [
+        "Block device",
+        3
+      ],
+      [
+        "Character device",
+        3
+      ],
+      [
+        "Page replacement",
+        4
+      ],
+      [
+        "FIFO page replacement",
+        4
+      ],
+      [
+        "LRU page replacement",
+        4
+      ],
+      [
+        "Clock page replacement",
+        4
+      ],
+      [
+        "Second-chance replacement",
+        4
+      ],
+      [
+        "Belady's anomaly",
+        4
+      ],
+      [
+        "Working set",
+        4
+      ],
+      [
+        "Thrashing",
+        4
+      ],
+      [
+        "Page coloring",
+        4
+      ],
+      [
+        "Memory pressure",
+        4
+      ],
+      [
+        "Out-of-memory killer|OOM killer",
+        4
+      ],
+      [
+        "Memory ballooning",
+        4
+      ],
+      [
+        "Memory compaction",
+        4
+      ],
+      [
+        "Huge page",
+        4
+      ],
+      [
+        "Transparent huge page|THP",
+        4
+      ],
+      [
+        "Buddy allocator",
+        4
+      ],
+      [
+        "Slab allocator",
+        4
+      ],
+      [
+        "SLUB allocator",
+        4
+      ],
+      [
+        "Kernel heap",
+        4
+      ],
+      [
+        "Kernel stack",
+        4
+      ],
+      [
+        "Kernel module",
+        4
+      ],
+      [
+        "Microkernel",
+        4
+      ],
+      [
+        "Monolithic kernel",
+        4
+      ],
+      [
+        "Hybrid kernel",
+        4
+      ],
+      [
+        "Exokernel",
+        4
+      ],
+      [
+        "Unikernel",
+        4
+      ],
+      [
+        "Multikernel",
+        4
+      ],
+      [
+        "User-space filesystem|FUSE",
+        4
+      ],
+      [
+        "Overlay filesystem",
+        4
+      ],
+      [
+        "Union filesystem",
+        4
+      ],
+      [
+        "Log-structured filesystem",
+        4
+      ],
+      [
+        "Extent",
+        4
+      ],
+      [
+        "Sparse file",
+        4
+      ],
+      [
+        "File locking",
+        4
+      ],
+      [
+        "Advisory lock",
+        4
+      ],
+      [
+        "Mandatory lock",
+        4
+      ],
+      [
+        "Read-ahead",
+        4
+      ],
+      [
+        "Direct I/O",
+        4
+      ],
+      [
+        "Asynchronous I/O",
+        4
+      ],
+      [
+        "Memory-mapped I/O|MMIO",
+        4
+      ],
+      [
+        "Direct memory access|DMA",
+        4
+      ],
+      [
+        "Interrupt handler|ISR",
+        4
+      ],
+      [
+        "Polling",
+        4
+      ],
+      [
+        "Interrupt coalescing",
+        4
+      ],
+      [
+        "Deferred procedure call|DPC",
+        4
+      ],
+      [
+        "Tasklet",
+        4
+      ],
+      [
+        "Softirq",
+        4
+      ],
+      [
+        "Workqueue",
+        4
+      ],
+      [
+        "Watchdog timer",
+        4
+      ],
+      [
+        "Capability-based security",
+        4
+      ],
+      [
+        "Discretionary access control|DAC",
+        4
+      ],
+      [
+        "Mandatory access control|MAC",
+        4
+      ],
+      [
+        "Control group|cgroup",
+        5
+      ],
+      [
+        "Namespace",
+        5
+      ],
+      [
+        "PID namespace",
+        5
+      ],
+      [
+        "Mount namespace",
+        5
+      ],
+      [
+        "User namespace",
+        5
+      ],
+      [
+        "Network namespace",
+        5
+      ],
+      [
+        "Chroot",
+        5
+      ],
+      [
+        "Seccomp",
+        5
+      ],
+      [
+        "Seqlock",
+        5
+      ],
+      [
+        "Futex",
+        5
+      ],
+      [
+        "Read-copy-update|RCU",
+        5
+      ],
+      [
+        "Wait queue",
+        5
+      ],
+      [
+        "Per-CPU data",
+        5
+      ],
+      [
+        "Kernel preemption",
+        5
+      ],
+      [
+        "Tickless kernel",
+        5
+      ],
+      [
+        "High-resolution timer",
+        5
+      ],
+      [
+        "Interrupt affinity",
+        5
+      ],
+      [
+        "NUMA balancing",
+        5
+      ],
+      [
+        "NUMA node",
+        5
+      ],
+      [
+        "Kernel same-page merging|KSM",
+        5
+      ],
+      [
+        "Memory hotplug",
+        5
+      ],
+      [
+        "Multigenerational LRU|MGLRU",
+        5
+      ],
+      [
+        "Clock-Pro",
+        5
+      ],
+      [
+        "Adaptive Replacement Cache|ARC",
+        5
+      ],
+      [
+        "Working set clock|WSClock",
+        5
+      ],
+      [
+        "Swap cache",
+        5
+      ],
+      [
+        "Zswap",
+        5
+      ],
+      [
+        "Zram",
+        5
+      ],
+      [
+        "Kernel page table isolation|KPTI",
+        5
+      ],
+      [
+        "Shadow page table",
+        5
+      ],
+      [
+        "Nested page table",
+        5
+      ],
+      [
+        "Inverted page table",
+        5
+      ],
+      [
+        "Recursive page table",
+        5
+      ],
+      [
+        "Demand zeroing",
+        5
+      ],
+      [
+        "Zero page",
+        5
+      ],
+      [
+        "Resident set size|RSS",
+        5
+      ],
+      [
+        "Proportional set size|PSS",
+        5
+      ],
+      [
+        "Scheduler activation",
+        5
+      ],
+      [
+        "Two-level threading",
+        5
+      ],
+      [
+        "Readiness notification",
+        5
+      ],
+      [
+        "Completion notification",
+        5
+      ],
+      [
+        "I/O multiplexing",
+        5
+      ],
+      [
+        "Epoll",
+        5
+      ],
+      [
+        "Kqueue",
+        5
+      ],
+      [
+        "io_uring",
+        5
+      ],
+      [
+        "Kernel bypass",
+        5
+      ],
+      [
+        "Open file description",
+        5
+      ],
+      [
+        "Vnode",
+        5
+      ],
+      [
+        "Page writeback",
+        5
+      ],
+      [
+        "Dirty page",
+        5
+      ],
+      [
+        "Elevator algorithm",
+        5
+      ],
+      [
+        "Deadline I/O scheduler",
+        5
+      ],
+      [
+        "Budget Fair Queueing|BFQ",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a database concept",
+    "hint": "",
+    "g": 1,
+    "person": false,
+    "a": [
+      [
+        "Table",
+        1
+      ],
+      [
+        "Row|Tuple",
+        1
+      ],
+      [
+        "Column|Attribute",
+        1
+      ],
+      [
+        "Primary key",
+        1
+      ],
+      [
+        "Foreign key",
+        1
+      ],
+      [
+        "Index",
+        1
+      ],
+      [
+        "Query",
+        1
+      ],
+      [
+        "Transaction",
+        1
+      ],
+      [
+        "Relational database",
+        1
+      ],
+      [
+        "JOIN",
+        1
+      ],
+      [
+        "Schema",
+        1
+      ],
+      [
+        "Normalization",
+        1
+      ],
+      [
+        "ACID",
+        2
+      ],
+      [
+        "Atomicity",
+        2
+      ],
+      [
+        "Consistency",
+        2
+      ],
+      [
+        "Isolation",
+        2
+      ],
+      [
+        "Durability",
+        2
+      ],
+      [
+        "View",
+        2
+      ],
+      [
+        "Stored procedure",
+        2
+      ],
+      [
+        "Trigger",
+        2
+      ],
+      [
+        "Unique constraint",
+        2
+      ],
+      [
+        "Check constraint",
+        2
+      ],
+      [
+        "Not-null constraint",
+        2
+      ],
+      [
+        "Referential integrity",
+        2
+      ],
+      [
+        "Composite key",
+        2
+      ],
+      [
+        "Candidate key",
+        2
+      ],
+      [
+        "Surrogate key",
+        2
+      ],
+      [
+        "Natural key",
+        2
+      ],
+      [
+        "Superkey",
+        2
+      ],
+      [
+        "DDL|Data definition language",
+        2
+      ],
+      [
+        "DML|Data manipulation language",
+        2
+      ],
+      [
+        "DCL|Data control language",
+        2
+      ],
+      [
+        "Query optimizer",
+        2
+      ],
+      [
+        "Query plan",
+        2
+      ],
+      [
+        "Execution plan",
+        2
+      ],
+      [
+        "Relational algebra",
+        2
+      ],
+      [
+        "Selection",
+        2
+      ],
+      [
+        "Projection",
+        2
+      ],
+      [
+        "Aggregation",
+        2
+      ],
+      [
+        "Inner join",
+        2
+      ],
+      [
+        "Outer join",
+        2
+      ],
+      [
+        "Left join",
+        2
+      ],
+      [
+        "Right join",
+        2
+      ],
+      [
+        "Full outer join",
+        2
+      ],
+      [
+        "Cross join",
+        2
+      ],
+      [
+        "Self join",
+        2
+      ],
+      [
+        "Subquery",
+        2
+      ],
+      [
+        "Common table expression|CTE",
+        2
+      ],
+      [
+        "Window function",
+        2
+      ],
+      [
+        "B-tree index",
+        3
+      ],
+      [
+        "B+ tree index",
+        3
+      ],
+      [
+        "Hash index",
+        3
+      ],
+      [
+        "Bitmap index",
+        3
+      ],
+      [
+        "Clustered index",
+        3
+      ],
+      [
+        "Nonclustered index",
+        3
+      ],
+      [
+        "Secondary index",
+        3
+      ],
+      [
+        "Covering index",
+        3
+      ],
+      [
+        "Partial index",
+        3
+      ],
+      [
+        "Expression index",
+        3
+      ],
+      [
+        "Composite index",
+        3
+      ],
+      [
+        "Unique index",
+        3
+      ],
+      [
+        "Inverted index",
+        3
+      ],
+      [
+        "Spatial index",
+        3
+      ],
+      [
+        "Full-text index",
+        3
+      ],
+      [
+        "Materialized view",
+        3
+      ],
+      [
+        "Table scan",
+        3
+      ],
+      [
+        "Index scan",
+        3
+      ],
+      [
+        "Index seek",
+        3
+      ],
+      [
+        "Index-only scan",
+        3
+      ],
+      [
+        "Partition pruning",
+        3
+      ],
+      [
+        "Predicate pushdown",
+        3
+      ],
+      [
+        "Nested-loop join",
+        3
+      ],
+      [
+        "Hash join",
+        3
+      ],
+      [
+        "Merge join",
+        3
+      ],
+      [
+        "Semi-join",
+        3
+      ],
+      [
+        "Anti-join",
+        3
+      ],
+      [
+        "Equijoin",
+        3
+      ],
+      [
+        "Theta join",
+        3
+      ],
+      [
+        "Correlated subquery",
+        3
+      ],
+      [
+        "Recursive CTE",
+        3
+      ],
+      [
+        "Scalar subquery",
+        3
+      ],
+      [
+        "Relational division",
+        3
+      ],
+      [
+        "Functional dependency",
+        3
+      ],
+      [
+        "Multivalued dependency",
+        3
+      ],
+      [
+        "Join dependency",
+        3
+      ],
+      [
+        "First normal form|1NF",
+        3
+      ],
+      [
+        "Second normal form|2NF",
+        3
+      ],
+      [
+        "Third normal form|3NF",
+        3
+      ],
+      [
+        "Boyce–Codd normal form|BCNF",
+        3
+      ],
+      [
+        "Fourth normal form|4NF",
+        3
+      ],
+      [
+        "Fifth normal form|5NF",
+        3
+      ],
+      [
+        "Denormalization",
+        3
+      ],
+      [
+        "Serializability",
+        4
+      ],
+      [
+        "Strict serializability",
+        4
+      ],
+      [
+        "Snapshot isolation",
+        4
+      ],
+      [
+        "Read committed",
+        4
+      ],
+      [
+        "Read uncommitted",
+        4
+      ],
+      [
+        "Repeatable read",
+        4
+      ],
+      [
+        "Dirty read",
+        4
+      ],
+      [
+        "Nonrepeatable read",
+        4
+      ],
+      [
+        "Phantom read",
+        4
+      ],
+      [
+        "Lost update",
+        4
+      ],
+      [
+        "Write skew",
+        4
+      ],
+      [
+        "Savepoint",
+        4
+      ],
+      [
+        "Rollback",
+        4
+      ],
+      [
+        "Commit",
+        4
+      ],
+      [
+        "Write-ahead logging|WAL",
+        4
+      ],
+      [
+        "Undo log",
+        4
+      ],
+      [
+        "Redo log",
+        4
+      ],
+      [
+        "Checkpoint",
+        4
+      ],
+      [
+        "Multiversion concurrency control|MVCC",
+        4
+      ],
+      [
+        "Optimistic concurrency control|OCC",
+        4
+      ],
+      [
+        "Pessimistic concurrency control",
+        4
+      ],
+      [
+        "Two-phase locking|2PL",
+        4
+      ],
+      [
+        "Strict two-phase locking|S2PL",
+        4
+      ],
+      [
+        "Deadlock detection",
+        4
+      ],
+      [
+        "Row-level locking",
+        4
+      ],
+      [
+        "Table-level locking",
+        4
+      ],
+      [
+        "Lock escalation",
+        4
+      ],
+      [
+        "Intention lock",
+        4
+      ],
+      [
+        "Gap lock",
+        4
+      ],
+      [
+        "Predicate lock",
+        4
+      ],
+      [
+        "Timestamp ordering",
+        4
+      ],
+      [
+        "Conflict serializability",
+        4
+      ],
+      [
+        "View serializability",
+        4
+      ],
+      [
+        "Two-phase commit|2PC",
+        4
+      ],
+      [
+        "Three-phase commit|3PC",
+        4
+      ],
+      [
+        "Replication",
+        4
+      ],
+      [
+        "Sharding",
+        4
+      ],
+      [
+        "Range partitioning",
+        4
+      ],
+      [
+        "Hash partitioning",
+        4
+      ],
+      [
+        "Horizontal partitioning",
+        4
+      ],
+      [
+        "Vertical partitioning",
+        4
+      ],
+      [
+        "Read replica",
+        4
+      ],
+      [
+        "Primary replica",
+        4
+      ],
+      [
+        "Change data capture|CDC",
+        4
+      ],
+      [
+        "Log shipping",
+        4
+      ],
+      [
+        "Logical replication",
+        4
+      ],
+      [
+        "Physical replication",
+        4
+      ],
+      [
+        "Point-in-time recovery|PITR",
+        4
+      ],
+      [
+        "LSM tree|Log-structured merge tree",
+        5
+      ],
+      [
+        "Memtable",
+        5
+      ],
+      [
+        "Sorted string table|SSTable",
+        5
+      ],
+      [
+        "Leveled compaction",
+        5
+      ],
+      [
+        "Size-tiered compaction",
+        5
+      ],
+      [
+        "Tombstone",
+        5
+      ],
+      [
+        "Read amplification",
+        5
+      ],
+      [
+        "Write amplification",
+        5
+      ],
+      [
+        "Zone map",
+        5
+      ],
+      [
+        "Late materialization",
+        5
+      ],
+      [
+        "Vectorized execution",
+        5
+      ],
+      [
+        "Volcano iterator model",
+        5
+      ],
+      [
+        "Cascades optimizer",
+        5
+      ],
+      [
+        "Cost-based optimizer|CBO",
+        5
+      ],
+      [
+        "Rule-based optimizer",
+        5
+      ],
+      [
+        "Cardinality estimation",
+        5
+      ],
+      [
+        "Join ordering",
+        5
+      ],
+      [
+        "Interesting order",
+        5
+      ],
+      [
+        "Histogram statistics",
+        5
+      ],
+      [
+        "Most common value statistics|MCV statistics",
+        5
+      ],
+      [
+        "Multiway join",
+        5
+      ],
+      [
+        "Worst-case optimal join",
+        5
+      ],
+      [
+        "Leapfrog triejoin",
+        5
+      ],
+      [
+        "Grace hash join",
+        5
+      ],
+      [
+        "Hybrid hash join",
+        5
+      ],
+      [
+        "Block nested-loop join",
+        5
+      ],
+      [
+        "Index nested-loop join",
+        5
+      ],
+      [
+        "Bloom filter join",
+        5
+      ],
+      [
+        "Deferred constraint",
+        5
+      ],
+      [
+        "Immediate constraint",
+        5
+      ],
+      [
+        "Serializable snapshot isolation|SSI",
+        5
+      ],
+      [
+        "Write intent",
+        5
+      ],
+      [
+        "Optimistic locking",
+        5
+      ],
+      [
+        "Tuple version chain",
+        5
+      ],
+      [
+        "Heap-only tuple|HOT update",
+        5
+      ],
+      [
+        "Vacuum",
+        5
+      ],
+      [
+        "Freeze transaction ID",
+        5
+      ],
+      [
+        "Dirty page table",
+        5
+      ],
+      [
+        "Steal policy",
+        5
+      ],
+      [
+        "No-steal policy",
+        5
+      ],
+      [
+        "Force policy",
+        5
+      ],
+      [
+        "No-force policy",
+        5
+      ],
+      [
+        "ARIES recovery",
+        5
+      ],
+      [
+        "Fuzzy checkpoint",
+        5
+      ],
+      [
+        "Physiological logging",
+        5
+      ],
+      [
+        "Log sequence number|LSN",
+        5
+      ],
+      [
+        "Buffer pool",
+        5
+      ],
+      [
+        "Pin count",
+        5
+      ],
+      [
+        "Clock sweep",
+        5
+      ],
+      [
+        "Page split",
+        5
+      ],
+      [
+        "Fill factor",
+        5
+      ],
+      [
+        "Slotted page",
+        5
+      ],
+      [
+        "Visibility map",
+        5
+      ],
+      [
+        "Free space map",
+        5
+      ],
+      [
+        "Schema migration",
+        5
+      ],
+      [
+        "Online schema change",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name an SQL keyword",
+    "hint": "",
+    "g": 1,
+    "person": false,
+    "a": [
+      [
+        "SELECT",
+        1
+      ],
+      [
+        "FROM",
+        1
+      ],
+      [
+        "WHERE",
+        1
+      ],
+      [
+        "INSERT",
+        1
+      ],
+      [
+        "UPDATE",
+        1
+      ],
+      [
+        "DELETE",
+        1
+      ],
+      [
+        "JOIN",
+        1
+      ],
+      [
+        "CREATE",
+        1
+      ],
+      [
+        "DROP",
+        1
+      ],
+      [
+        "ALTER",
+        1
+      ],
+      [
+        "TABLE",
+        1
+      ],
+      [
+        "INTO",
+        1
+      ],
+      [
+        "VALUES",
+        1
+      ],
+      [
+        "SET",
+        1
+      ],
+      [
+        "AS",
+        1
+      ],
+      [
+        "GROUP BY",
+        1
+      ],
+      [
+        "ORDER BY",
+        1
+      ],
+      [
+        "GROUP",
+        2
+      ],
+      [
+        "ORDER",
+        2
+      ],
+      [
+        "BY",
+        2
+      ],
+      [
+        "HAVING",
+        2
+      ],
+      [
+        "LIMIT",
+        2
+      ],
+      [
+        "OFFSET",
+        2
+      ],
+      [
+        "DISTINCT",
+        2
+      ],
+      [
+        "UNION",
+        2
+      ],
+      [
+        "ALL",
+        2
+      ],
+      [
+        "AND",
+        2
+      ],
+      [
+        "OR",
+        2
+      ],
+      [
+        "NOT",
+        2
+      ],
+      [
+        "NULL",
+        2
+      ],
+      [
+        "IS",
+        2
+      ],
+      [
+        "IN",
+        2
+      ],
+      [
+        "BETWEEN",
+        2
+      ],
+      [
+        "LIKE",
+        2
+      ],
+      [
+        "EXISTS",
+        2
+      ],
+      [
+        "ON",
+        2
+      ],
+      [
+        "USING",
+        2
+      ],
+      [
+        "INNER",
+        2
+      ],
+      [
+        "OUTER",
+        2
+      ],
+      [
+        "LEFT",
+        2
+      ],
+      [
+        "RIGHT",
+        2
+      ],
+      [
+        "FULL",
+        2
+      ],
+      [
+        "CROSS",
+        2
+      ],
+      [
+        "NATURAL",
+        2
+      ],
+      [
+        "ASC",
+        2
+      ],
+      [
+        "DESC",
+        2
+      ],
+      [
+        "CASE",
+        2
+      ],
+      [
+        "WHEN",
+        2
+      ],
+      [
+        "THEN",
+        2
+      ],
+      [
+        "ELSE",
+        2
+      ],
+      [
+        "END",
+        2
+      ],
+      [
+        "WITH",
+        2
+      ],
+      [
+        "PRIMARY",
+        3
+      ],
+      [
+        "KEY",
+        3
+      ],
+      [
+        "FOREIGN",
+        3
+      ],
+      [
+        "REFERENCES",
+        3
+      ],
+      [
+        "UNIQUE",
+        3
+      ],
+      [
+        "CHECK",
+        3
+      ],
+      [
+        "DEFAULT",
+        3
+      ],
+      [
+        "CONSTRAINT",
+        3
+      ],
+      [
+        "INDEX",
+        3
+      ],
+      [
+        "VIEW",
+        3
+      ],
+      [
+        "TRIGGER",
+        3
+      ],
+      [
+        "PROCEDURE",
+        3
+      ],
+      [
+        "FUNCTION",
+        3
+      ],
+      [
+        "DATABASE",
+        3
+      ],
+      [
+        "SCHEMA",
+        3
+      ],
+      [
+        "TRANSACTION",
+        3
+      ],
+      [
+        "BEGIN",
+        3
+      ],
+      [
+        "COMMIT",
+        3
+      ],
+      [
+        "ROLLBACK",
+        3
+      ],
+      [
+        "SAVEPOINT",
+        3
+      ],
+      [
+        "GRANT",
+        3
+      ],
+      [
+        "REVOKE",
+        3
+      ],
+      [
+        "TRUNCATE",
+        3
+      ],
+      [
+        "RENAME",
+        3
+      ],
+      [
+        "EXPLAIN",
+        3
+      ],
+      [
+        "ANALYZE",
+        3
+      ],
+      [
+        "SHOW",
+        3
+      ],
+      [
+        "DESCRIBE",
+        3
+      ],
+      [
+        "USE",
+        3
+      ],
+      [
+        "REPLACE",
+        3
+      ],
+      [
+        "MERGE",
+        3
+      ],
+      [
+        "RETURNING",
+        3
+      ],
+      [
+        "INTERSECT",
+        3
+      ],
+      [
+        "EXCEPT",
+        3
+      ],
+      [
+        "FETCH",
+        3
+      ],
+      [
+        "FIRST",
+        3
+      ],
+      [
+        "NEXT",
+        3
+      ],
+      [
+        "ROW",
+        3
+      ],
+      [
+        "ROWS",
+        3
+      ],
+      [
+        "ONLY",
+        3
+      ],
+      [
+        "TOP",
+        3
+      ],
+      [
+        "RECURSIVE",
+        4
+      ],
+      [
+        "OVER",
+        4
+      ],
+      [
+        "PARTITION",
+        4
+      ],
+      [
+        "RANGE",
+        4
+      ],
+      [
+        "GROUPS",
+        4
+      ],
+      [
+        "UNBOUNDED",
+        4
+      ],
+      [
+        "PRECEDING",
+        4
+      ],
+      [
+        "FOLLOWING",
+        4
+      ],
+      [
+        "CURRENT",
+        4
+      ],
+      [
+        "FILTER",
+        4
+      ],
+      [
+        "WINDOW",
+        4
+      ],
+      [
+        "NULLS",
+        4
+      ],
+      [
+        "LAST",
+        4
+      ],
+      [
+        "LATERAL",
+        4
+      ],
+      [
+        "MATERIALIZED",
+        4
+      ],
+      [
+        "GENERATED",
+        4
+      ],
+      [
+        "ALWAYS",
+        4
+      ],
+      [
+        "IDENTITY",
+        4
+      ],
+      [
+        "COLUMN",
+        4
+      ],
+      [
+        "ADD",
+        4
+      ],
+      [
+        "CASCADE",
+        4
+      ],
+      [
+        "RESTRICT",
+        4
+      ],
+      [
+        "DEFERRABLE",
+        4
+      ],
+      [
+        "INITIALLY",
+        4
+      ],
+      [
+        "DEFERRED",
+        4
+      ],
+      [
+        "IMMEDIATE",
+        4
+      ],
+      [
+        "NO",
+        4
+      ],
+      [
+        "ACTION",
+        4
+      ],
+      [
+        "MATCH",
+        4
+      ],
+      [
+        "SIMPLE",
+        4
+      ],
+      [
+        "PARTIAL",
+        4
+      ],
+      [
+        "TEMP",
+        4
+      ],
+      [
+        "TEMPORARY",
+        4
+      ],
+      [
+        "UNLOGGED",
+        4
+      ],
+      [
+        "LOCAL",
+        4
+      ],
+      [
+        "GLOBAL",
+        4
+      ],
+      [
+        "ADMIN",
+        4
+      ],
+      [
+        "OPTION",
+        4
+      ],
+      [
+        "PUBLIC",
+        4
+      ],
+      [
+        "ROLE",
+        4
+      ],
+      [
+        "USER",
+        4
+      ],
+      [
+        "SESSION",
+        4
+      ],
+      [
+        "ISOLATION",
+        4
+      ],
+      [
+        "LEVEL",
+        4
+      ],
+      [
+        "SERIALIZABLE",
+        4
+      ],
+      [
+        "REPEATABLE",
+        4
+      ],
+      [
+        "READ",
+        4
+      ],
+      [
+        "COMMITTED",
+        4
+      ],
+      [
+        "UNCOMMITTED",
+        4
+      ],
+      [
+        "WORK",
+        4
+      ],
+      [
+        "CHAIN",
+        4
+      ],
+      [
+        "RELEASE",
+        4
+      ],
+      [
+        "FOR",
+        4
+      ],
+      [
+        "NOWAIT",
+        4
+      ],
+      [
+        "SKIP",
+        4
+      ],
+      [
+        "LOCKED",
+        4
+      ],
+      [
+        "ANY",
+        5
+      ],
+      [
+        "SOME",
+        5
+      ],
+      [
+        "UNKNOWN",
+        5
+      ],
+      [
+        "TRUE",
+        5
+      ],
+      [
+        "FALSE",
+        5
+      ],
+      [
+        "COLLATE",
+        5
+      ],
+      [
+        "COLLATION",
+        5
+      ],
+      [
+        "CHARACTER",
+        5
+      ],
+      [
+        "VARYING",
+        5
+      ],
+      [
+        "BINARY",
+        5
+      ],
+      [
+        "DECIMAL",
+        5
+      ],
+      [
+        "NUMERIC",
+        5
+      ],
+      [
+        "SMALLINT",
+        5
+      ],
+      [
+        "BIGINT",
+        5
+      ],
+      [
+        "INTEGER",
+        5
+      ],
+      [
+        "CAST",
+        5
+      ],
+      [
+        "INTERVAL",
+        5
+      ],
+      [
+        "TIME",
+        5
+      ],
+      [
+        "TIMESTAMP",
+        5
+      ],
+      [
+        "ZONE",
+        5
+      ],
+      [
+        "ARRAY",
+        5
+      ],
+      [
+        "MULTISET",
+        5
+      ],
+      [
+        "UNNEST",
+        5
+      ],
+      [
+        "ORDINALITY",
+        5
+      ],
+      [
+        "CUBE",
+        5
+      ],
+      [
+        "ROLLUP",
+        5
+      ],
+      [
+        "GROUPING",
+        5
+      ],
+      [
+        "SETS",
+        5
+      ],
+      [
+        "TABLESAMPLE",
+        5
+      ],
+      [
+        "BERNOULLI",
+        5
+      ],
+      [
+        "SYSTEM",
+        5
+      ],
+      [
+        "PERCENT",
+        5
+      ],
+      [
+        "TIES",
+        5
+      ],
+      [
+        "CORRESPONDING",
+        5
+      ],
+      [
+        "EXCLUDE",
+        5
+      ],
+      [
+        "LEADING",
+        5
+      ],
+      [
+        "TRAILING",
+        5
+      ],
+      [
+        "BOTH",
+        5
+      ],
+      [
+        "SYMMETRIC",
+        5
+      ],
+      [
+        "ASYMMETRIC",
+        5
+      ],
+      [
+        "ILIKE",
+        5
+      ],
+      [
+        "SIMILAR",
+        5
+      ],
+      [
+        "ESCAPE",
+        5
+      ],
+      [
+        "OPERATOR",
+        5
+      ],
+      [
+        "CONCURRENTLY",
+        5
+      ],
+      [
+        "EXTENSION",
+        5
+      ],
+      [
+        "OWNED",
+        5
+      ],
+      [
+        "OWNER",
+        5
+      ],
+      [
+        "DOMAIN",
+        5
+      ],
+      [
+        "ENUM",
+        5
+      ],
+      [
+        "SEQUENCE",
+        5
+      ],
+      [
+        "RESTART",
+        5
+      ],
+      [
+        "INCREMENT",
+        5
+      ],
+      [
+        "MINVALUE",
+        5
+      ],
+      [
+        "MAXVALUE",
+        5
+      ],
+      [
+        "CYCLE",
+        5
+      ],
+      [
+        "CACHE",
+        5
+      ],
+      [
+        "VERBOSE",
+        5
+      ],
+      [
+        "COSTS",
+        5
+      ],
+      [
+        "BUFFERS",
+        5
+      ],
+      [
+        "SETTINGS",
+        5
+      ],
+      [
+        "FORMAT",
+        5
+      ],
+      [
+        "VACUUM",
+        5
+      ],
+      [
+        "REINDEX",
+        5
+      ],
+      [
+        "CLUSTER",
+        5
+      ],
+      [
+        "COMMENT",
+        5
+      ],
+      [
+        "LISTEN",
+        5
+      ],
+      [
+        "NOTIFY",
+        5
+      ],
+      [
+        "UNLISTEN",
+        5
+      ],
+      [
+        "DISCARD",
+        5
+      ],
+      [
+        "PREPARE",
+        5
+      ],
+      [
+        "EXECUTE",
+        5
+      ],
+      [
+        "DEALLOCATE",
+        5
+      ],
+      [
+        "DECLARE",
+        5
+      ],
+      [
+        "CURSOR",
+        5
+      ],
+      [
+        "SCROLL",
+        5
+      ],
+      [
+        "HOLD",
+        5
+      ],
+      [
+        "MOVE",
+        5
+      ],
+      [
+        "CLOSE",
+        5
+      ],
+      [
+        "SEARCH",
+        5
+      ],
+      [
+        "DEPTH",
+        5
+      ],
+      [
+        "BREADTH",
+        5
+      ],
+      [
+        "CONNECT",
+        5
+      ],
+      [
+        "START",
+        5
+      ],
+      [
+        "PRIOR",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a blockchain or cryptocurrency concept",
+    "hint": "",
+    "g": 1,
+    "person": false,
+    "a": [
+      [
+        "Blockchain",
+        1
+      ],
+      [
+        "Bitcoin",
+        1
+      ],
+      [
+        "Cryptocurrency",
+        1
+      ],
+      [
+        "Proof of work|PoW",
+        1
+      ],
+      [
+        "Proof of stake|PoS",
+        1
+      ],
+      [
+        "Smart contract",
+        1
+      ],
+      [
+        "Mining",
+        1
+      ],
+      [
+        "Wallet",
+        1
+      ],
+      [
+        "Public key",
+        1
+      ],
+      [
+        "Private key",
+        1
+      ],
+      [
+        "Transaction fee",
+        1
+      ],
+      [
+        "Gas",
+        1
+      ],
+      [
+        "Non-fungible token|NFT",
+        1
+      ],
+      [
+        "Distributed ledger|DLT",
+        2
+      ],
+      [
+        "Consensus mechanism",
+        2
+      ],
+      [
+        "Validator",
+        2
+      ],
+      [
+        "Miner",
+        2
+      ],
+      [
+        "Block reward",
+        2
+      ],
+      [
+        "Halving",
+        2
+      ],
+      [
+        "Block height",
+        2
+      ],
+      [
+        "Genesis block",
+        2
+      ],
+      [
+        "Block header",
+        2
+      ],
+      [
+        "Difficulty adjustment",
+        2
+      ],
+      [
+        "Hash rate",
+        2
+      ],
+      [
+        "Nonce",
+        2
+      ],
+      [
+        "Mempool",
+        2
+      ],
+      [
+        "Merkle tree",
+        2
+      ],
+      [
+        "Merkle root",
+        2
+      ],
+      [
+        "Merkle proof",
+        2
+      ],
+      [
+        "Digital signature",
+        2
+      ],
+      [
+        "Address",
+        2
+      ],
+      [
+        "Seed phrase|Mnemonic phrase",
+        2
+      ],
+      [
+        "Hardware wallet",
+        2
+      ],
+      [
+        "Cold wallet",
+        2
+      ],
+      [
+        "Hot wallet",
+        2
+      ],
+      [
+        "Multi-signature wallet|Multisig wallet",
+        2
+      ],
+      [
+        "Decentralized finance|DeFi",
+        2
+      ],
+      [
+        "Decentralized exchange|DEX",
+        2
+      ],
+      [
+        "Stablecoin",
+        2
+      ],
+      [
+        "Liquidity pool",
+        2
+      ],
+      [
+        "Automated market maker|AMM",
+        2
+      ],
+      [
+        "Airdrop",
+        2
+      ],
+      [
+        "Staking",
+        2
+      ],
+      [
+        "Delegated proof of stake|DPoS",
+        2
+      ],
+      [
+        "Tokenomics",
+        2
+      ],
+      [
+        "Hard fork",
+        2
+      ],
+      [
+        "Soft fork",
+        2
+      ],
+      [
+        "Fork choice rule",
+        2
+      ],
+      [
+        "Unspent transaction output|UTXO",
+        3
+      ],
+      [
+        "Account model",
+        3
+      ],
+      [
+        "Coinbase transaction",
+        3
+      ],
+      [
+        "Coin selection",
+        3
+      ],
+      [
+        "Change output",
+        3
+      ],
+      [
+        "Confirmation",
+        3
+      ],
+      [
+        "Finality",
+        3
+      ],
+      [
+        "Probabilistic finality",
+        3
+      ],
+      [
+        "Deterministic finality",
+        3
+      ],
+      [
+        "Chain reorganization|Reorg",
+        3
+      ],
+      [
+        "Orphan block",
+        3
+      ],
+      [
+        "Stale block",
+        3
+      ],
+      [
+        "Uncle block|Ommer block",
+        3
+      ],
+      [
+        "Censorship resistance",
+        3
+      ],
+      [
+        "Full node",
+        3
+      ],
+      [
+        "Light client",
+        3
+      ],
+      [
+        "Archive node",
+        3
+      ],
+      [
+        "Pruned node",
+        3
+      ],
+      [
+        "Simple payment verification|SPV",
+        3
+      ],
+      [
+        "Transaction relay",
+        3
+      ],
+      [
+        "Gossip protocol",
+        3
+      ],
+      [
+        "Peer discovery",
+        3
+      ],
+      [
+        "Masternode",
+        3
+      ],
+      [
+        "Mining pool",
+        3
+      ],
+      [
+        "Stratum protocol",
+        3
+      ],
+      [
+        "Mining share",
+        3
+      ],
+      [
+        "Auxiliary proof of work|AuxPoW",
+        3
+      ],
+      [
+        "Merged mining",
+        3
+      ],
+      [
+        "Initial block download|IBD",
+        3
+      ],
+      [
+        "Checkpoints",
+        3
+      ],
+      [
+        "Distributed hash table|DHT",
+        3
+      ],
+      [
+        "Layer 1|L1",
+        3
+      ],
+      [
+        "Layer 2|L2",
+        3
+      ],
+      [
+        "Sidechain",
+        3
+      ],
+      [
+        "State channel",
+        3
+      ],
+      [
+        "Payment channel",
+        3
+      ],
+      [
+        "Rollup",
+        3
+      ],
+      [
+        "Optimistic rollup",
+        3
+      ],
+      [
+        "ZK rollup|Zero-knowledge rollup",
+        3
+      ],
+      [
+        "Validium",
+        3
+      ],
+      [
+        "Volition",
+        3
+      ],
+      [
+        "Data availability",
+        3
+      ],
+      [
+        "Fraud proof",
+        3
+      ],
+      [
+        "Validity proof",
+        3
+      ],
+      [
+        "Cross-chain bridge",
+        3
+      ],
+      [
+        "Atomic swap",
+        4
+      ],
+      [
+        "Hashed timelock contract|HTLC",
+        4
+      ],
+      [
+        "Timelock",
+        4
+      ],
+      [
+        "Relative timelock",
+        4
+      ],
+      [
+        "Absolute timelock",
+        4
+      ],
+      [
+        "Replace-by-fee|RBF",
+        4
+      ],
+      [
+        "Child pays for parent|CPFP",
+        4
+      ],
+      [
+        "Fee market",
+        4
+      ],
+      [
+        "Base fee",
+        4
+      ],
+      [
+        "Priority fee",
+        4
+      ],
+      [
+        "Transaction weight",
+        4
+      ],
+      [
+        "Virtual byte|vbyte",
+        4
+      ],
+      [
+        "Segregated Witness|SegWit",
+        4
+      ],
+      [
+        "Taproot",
+        4
+      ],
+      [
+        "Tapscript",
+        4
+      ],
+      [
+        "P2PKH|Pay to public key hash",
+        4
+      ],
+      [
+        "P2SH|Pay to script hash",
+        4
+      ],
+      [
+        "P2WPKH|Pay to witness public key hash",
+        4
+      ],
+      [
+        "P2WSH|Pay to witness script hash",
+        4
+      ],
+      [
+        "P2TR|Pay to Taproot",
+        4
+      ],
+      [
+        "Hierarchical deterministic wallet|HD wallet",
+        4
+      ],
+      [
+        "Extended public key|xpub",
+        4
+      ],
+      [
+        "Extended private key|xprv",
+        4
+      ],
+      [
+        "Schnorr signature",
+        4
+      ],
+      [
+        "MuSig",
+        4
+      ],
+      [
+        "ScriptPubKey",
+        4
+      ],
+      [
+        "ScriptSig",
+        4
+      ],
+      [
+        "Witness stack",
+        4
+      ],
+      [
+        "Dust limit",
+        4
+      ],
+      [
+        "CoinJoin",
+        4
+      ],
+      [
+        "PayJoin",
+        4
+      ],
+      [
+        "Silent payments",
+        4
+      ],
+      [
+        "Watchtower",
+        4
+      ],
+      [
+        "Channel factory",
+        4
+      ],
+      [
+        "Liquidity provider",
+        4
+      ],
+      [
+        "Impermanent loss",
+        4
+      ],
+      [
+        "Slippage",
+        4
+      ],
+      [
+        "Flash loan",
+        4
+      ],
+      [
+        "Collateralization ratio",
+        4
+      ],
+      [
+        "Liquidation",
+        4
+      ],
+      [
+        "Yield farming",
+        4
+      ],
+      [
+        "Liquidity mining",
+        4
+      ],
+      [
+        "Token vesting",
+        4
+      ],
+      [
+        "Governance token",
+        4
+      ],
+      [
+        "Soulbound token",
+        4
+      ],
+      [
+        "Decentralized autonomous organization|DAO",
+        4
+      ],
+      [
+        "Oracle",
+        4
+      ],
+      [
+        "Multisig treasury",
+        4
+      ],
+      [
+        "Byzantine fault tolerance|BFT",
+        5
+      ],
+      [
+        "Practical Byzantine fault tolerance|PBFT",
+        5
+      ],
+      [
+        "Proof of authority|PoA",
+        5
+      ],
+      [
+        "Proof of burn",
+        5
+      ],
+      [
+        "Proof of space",
+        5
+      ],
+      [
+        "Proof of elapsed time|PoET",
+        5
+      ],
+      [
+        "Proof of history|PoH",
+        5
+      ],
+      [
+        "Proof of replication|PoRep",
+        5
+      ],
+      [
+        "Proof of spacetime|PoSt",
+        5
+      ],
+      [
+        "Nothing at stake",
+        5
+      ],
+      [
+        "Slashing",
+        5
+      ],
+      [
+        "Weak subjectivity",
+        5
+      ],
+      [
+        "Longest chain rule",
+        5
+      ],
+      [
+        "Greedy Heaviest Observed SubTree|GHOST",
+        5
+      ],
+      [
+        "Latest Message Driven GHOST|LMD-GHOST",
+        5
+      ],
+      [
+        "Casper FFG",
+        5
+      ],
+      [
+        "Gasper",
+        5
+      ],
+      [
+        "Tendermint consensus",
+        5
+      ],
+      [
+        "HotStuff",
+        5
+      ],
+      [
+        "Nakamoto consensus",
+        5
+      ],
+      [
+        "Avalanche consensus",
+        5
+      ],
+      [
+        "Snowball consensus",
+        5
+      ],
+      [
+        "Slot leader",
+        5
+      ],
+      [
+        "Epoch",
+        5
+      ],
+      [
+        "Attestation",
+        5
+      ],
+      [
+        "Sync committee",
+        5
+      ],
+      [
+        "Proposer-builder separation|PBS",
+        5
+      ],
+      [
+        "Maximal extractable value|MEV",
+        5
+      ],
+      [
+        "Builder auction",
+        5
+      ],
+      [
+        "Blob transaction",
+        5
+      ],
+      [
+        "Proto-danksharding",
+        5
+      ],
+      [
+        "Danksharding",
+        5
+      ],
+      [
+        "Data availability sampling|DAS",
+        5
+      ],
+      [
+        "KZG commitment",
+        5
+      ],
+      [
+        "Verkle tree",
+        5
+      ],
+      [
+        "Merkle Patricia trie",
+        5
+      ],
+      [
+        "Sparse Merkle tree",
+        5
+      ],
+      [
+        "Utreexo",
+        5
+      ],
+      [
+        "AssumeUTXO",
+        5
+      ],
+      [
+        "Compact block relay",
+        5
+      ],
+      [
+        "Compact block filters",
+        5
+      ],
+      [
+        "Neutrino protocol",
+        5
+      ],
+      [
+        "Channel commitment transaction",
+        5
+      ],
+      [
+        "Revocation key",
+        5
+      ],
+      [
+        "Onion routing",
+        5
+      ],
+      [
+        "Trampoline payment",
+        5
+      ],
+      [
+        "Multipart payment|MPP",
+        5
+      ],
+      [
+        "Submarine swap",
+        5
+      ],
+      [
+        "Adaptor signature",
+        5
+      ],
+      [
+        "Discreet log contract|DLC",
+        5
+      ],
+      [
+        "Coin control",
+        5
+      ],
+      [
+        "Coin age",
+        5
+      ]
+    ]
+  }
+]

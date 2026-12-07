@@ -1,0 +1,3502 @@
+[
+ {
+  "q": "Name a Turing Award winner",
+  "a": [
+   [
+    "Alan Perlis|Perlis",
+    1
+   ],
+   [
+    "Maurice Wilkes|Wilkes",
+    3
+   ],
+   [
+    "Richard Hamming|Hamming",
+    2
+   ],
+   [
+    "Marvin Minsky|Minsky",
+    2
+   ],
+   [
+    "James H. Wilkinson|Wilkinson|Jim Wilkinson",
+    3
+   ],
+   [
+    "John McCarthy|McCarthy",
+    1
+   ],
+   [
+    "Edsger Dijkstra|Dijkstra|Dijkstra's",
+    1
+   ],
+   [
+    "Charles Bachman|Bachman",
+    3
+   ],
+   [
+    "Donald Knuth|Knuth",
+    1
+   ],
+   [
+    "Allen Newell|Newell",
+    2
+   ],
+   [
+    "Herbert Simon|Simon",
+    2
+   ],
+   [
+    "Michael Rabin|Rabin",
+    3
+   ],
+   [
+    "Dana Scott|Scott",
+    3
+   ],
+   [
+    "John Backus|Backus",
+    2
+   ],
+   [
+    "Robert Floyd|Floyd",
+    3
+   ],
+   [
+    "Kenneth Iverson|Iverson",
+    4
+   ],
+   [
+    "Tony Hoare|Hoare|C. A. R. Hoare|Antony Hoare",
+    2
+   ],
+   [
+    "Edgar Codd|Codd",
+    3
+   ],
+   [
+    "Stephen Cook|Cook",
+    2
+   ],
+   [
+    "Ken Thompson|Thompson",
+    1
+   ],
+   [
+    "Dennis Ritchie|Ritchie",
+    1
+   ],
+   [
+    "Niklaus Wirth|Wirth",
+    3
+   ],
+   [
+    "Richard Karp|Karp",
+    2
+   ],
+   [
+    "John Hopcroft|Hopcroft",
+    3
+   ],
+   [
+    "Robert Tarjan|Tarjan",
+    3
+   ],
+   [
+    "John Cocke|Cocke",
+    4
+   ],
+   [
+    "Ivan Sutherland|Sutherland",
+    3
+   ],
+   [
+    "William Kahan|Kahan|W. Kahan",
+    4
+   ],
+   [
+    "Fernando Corbato|Corbató|Corbato|Fernando Corbató",
+    4
+   ],
+   [
+    "Robin Milner|Milner",
+    4
+   ],
+   [
+    "Butler Lampson|Lampson",
+    4
+   ],
+   [
+    "Juris Hartmanis|Hartmanis",
+    3
+   ],
+   [
+    "Richard Stearns|Stearns",
+    4
+   ],
+   [
+    "Edward Feigenbaum|Feigenbaum",
+    4
+   ],
+   [
+    "Raj Reddy|Reddy",
+    4
+   ],
+   [
+    "Manuel Blum|Blum",
+    3
+   ],
+   [
+    "Amir Pnueli|Pnueli",
+    4
+   ],
+   [
+    "Douglas Engelbart|Engelbart",
+    2
+   ],
+   [
+    "Jim Gray|Gray",
+    3
+   ],
+   [
+    "Frederick Brooks|Fred Brooks|Brooks",
+    3
+   ],
+   [
+    "Andrew Yao|Yao|Andrew Chi-Chih Yao",
+    3
+   ],
+   [
+    "Ole-Johan Dahl|Dahl",
+    4
+   ],
+   [
+    "Kristen Nygaard|Nygaard",
+    4
+   ],
+   [
+    "Ronald Rivest|Rivest",
+    2
+   ],
+   [
+    "Adi Shamir|Shamir",
+    2
+   ],
+   [
+    "Leonard Adleman|Adleman",
+    2
+   ],
+   [
+    "Alan Kay|Kay",
+    3
+   ],
+   [
+    "Vinton Cerf|Vint Cerf|Cerf",
+    2
+   ],
+   [
+    "Robert Kahn|Bob Kahn|Kahn",
+    3
+   ],
+   [
+    "Peter Naur|Naur",
+    4
+   ],
+   [
+    "Frances Allen|Allen",
+    4
+   ],
+   [
+    "Edmund Clarke|Clarke",
+    3
+   ],
+   [
+    "E. Allen Emerson|Emerson",
+    4
+   ],
+   [
+    "Joseph Sifakis|Sifakis",
+    5
+   ],
+   [
+    "Barbara Liskov|Liskov",
+    3
+   ],
+   [
+    "Charles Thacker|Chuck Thacker|Thacker",
+    5
+   ],
+   [
+    "Leslie Lamport|Lamport",
+    3
+   ],
+   [
+    "Judea Pearl|Pearl",
+    3
+   ],
+   [
+    "Shafi Goldwasser|Goldwasser",
+    3
+   ],
+   [
+    "Silvio Micali|Micali",
+    3
+   ],
+   [
+    "Leslie Valiant|Valiant",
+    3
+   ],
+   [
+    "Michael Stonebraker|Stonebraker",
+    3
+   ],
+   [
+    "Whitfield Diffie|Diffie",
+    3
+   ],
+   [
+    "Martin Hellman|Hellman",
+    3
+   ],
+   [
+    "Tim Berners-Lee|Berners-Lee|Tim Berners Lee|Sir Tim Berners-Lee",
+    1
+   ],
+   [
+    "John Hennessy|Hennessy",
+    3
+   ],
+   [
+    "David Patterson|Patterson",
+    3
+   ],
+   [
+    "Yoshua Bengio|Bengio",
+    2
+   ],
+   [
+    "Geoffrey Hinton|Hinton",
+    1
+   ],
+   [
+    "Yann LeCun|LeCun|Yann Lecun",
+    2
+   ],
+   [
+    "Alfred Aho|Aho",
+    2
+   ],
+   [
+    "Jeffrey Ullman|Ullman",
+    2
+   ],
+   [
+    "Jack Dongarra|Dongarra",
+    3
+   ],
+   [
+    "Robert Metcalfe|Metcalfe",
+    2
+   ],
+   [
+    "Avi Wigderson|Wigderson",
+    3
+   ],
+   [
+    "Andrew Barto|Barto",
+    3
+   ],
+   [
+    "Richard Sutton|Sutton",
+    2
+   ],
+   [
+    "Ed Catmull|Catmull|Edwin Catmull",
+    3
+   ],
+   [
+    "Pat Hanrahan|Hanrahan",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a theorem from complexity or computability",
+  "a": [
+   [
+    "AKS primality test|Agrawal–Kayal–Saxena theorem|AKS",
+    2
+   ],
+   [
+    "Aaronson–Wigderson algebrization|Algebrization barrier|Aaronson-Wigderson",
+    5
+   ],
+   [
+    "Adleman's theorem|BPP in P/poly",
+    4
+   ],
+   [
+    "Ajtai's lower bound|Ajtai's theorem",
+    4
+   ],
+   [
+    "Arora–Lund–Motwani–Sudan–Szegedy theorem|ALMSS PCP theorem",
+    4
+   ],
+   [
+    "Arora–Safra theorem|Arora-Safra",
+    4
+   ],
+   [
+    "Babai's Arthur–Merlin theorem|Babai Arthur-Merlin",
+    5
+   ],
+   [
+    "Babai–Fortnow–Lund theorem|BFL theorem|NEXP in MIP",
+    4
+   ],
+   [
+    "Baker–Gill–Solovay theorem|Baker-Gill-Solovay|BGS theorem|Relativization barrier",
+    4
+   ],
+   [
+    "Bar-Hillel lemma|Bar-Hillel pumping lemma",
+    5
+   ],
+   [
+    "Bar-Hillel–Perles–Shamir theorem|Bar-Hillel-Perles-Shamir",
+    5
+   ],
+   [
+    "Barrington's theorem|Barrington's theorem NC1",
+    4
+   ],
+   [
+    "Bennett–Gill theorem|Bennett-Gill random oracle theorem",
+    5
+   ],
+   [
+    "Berman–Hartmanis conjecture|Berman-Hartmanis|Berman-Hartmanis isomorphism conjecture",
+    4
+   ],
+   [
+    "Berry paradox|Berry's paradox",
+    4
+   ],
+   [
+    "Beth definability theorem|Beth's theorem",
+    4
+   ],
+   [
+    "Blum axioms|Blum complexity measures",
+    4
+   ],
+   [
+    "Blum speedup theorem|Blum speedup",
+    4
+   ],
+   [
+    "Blum–Shub–Smale theory|BSS model|Blum-Shub-Smale",
+    4
+   ],
+   [
+    "Bodlaender's theorem|Bodlaender treewidth theorem",
+    5
+   ],
+   [
+    "Borodin's gap theorem|Borodin gap theorem",
+    5
+   ],
+   [
+    "Bulatov–Zhuk theorem|Zhuk theorem|CSP dichotomy",
+    5
+   ],
+   [
+    "Böhm's theorem|Bohm's theorem",
+    5
+   ],
+   [
+    "Büchi's theorem|Buchi theorem|Büchi-Elgot-Trakhtenbrot",
+    4
+   ],
+   [
+    "Büchi–Landweber theorem|Büchi-Landweber",
+    5
+   ],
+   [
+    "Cantor's diagonal argument|Cantor diagonalization|Diagonal argument",
+    2
+   ],
+   [
+    "Chaitin's constant|Omega|Chaitin Omega",
+    4
+   ],
+   [
+    "Chaitin's incompleteness theorem|Chaitin's theorem",
+    4
+   ],
+   [
+    "Chandra–Kozen–Stockmeyer theorem|Alternating time-space theorem",
+    4
+   ],
+   [
+    "Chomsky hierarchy|Chomsky hierarchy theorem",
+    2
+   ],
+   [
+    "Chomsky normal form theorem|Chomsky normal form",
+    3
+   ],
+   [
+    "Chomsky–Schützenberger theorem|Chomsky-Schützenberger|Chomsky-Schutzenberger representation theorem",
+    4
+   ],
+   [
+    "Church's theorem|Church's undecidability theorem|Undecidability of first-order logic",
+    3
+   ],
+   [
+    "Church–Kleene ordinal|Church-Kleene",
+    5
+   ],
+   [
+    "Church–Rosser theorem|Church-Rosser|Church–Rosser property",
+    3
+   ],
+   [
+    "Church–Turing thesis|Church-Turing thesis|Church's thesis|Turing's thesis",
+    1
+   ],
+   [
+    "Cobham–Edmonds thesis|Cobham's thesis|Cobham-Edmonds thesis",
+    4
+   ],
+   [
+    "Compactness theorem|Compactness theorem first-order logic",
+    3
+   ],
+   [
+    "Cook-Levin theorem|Cook–Levin|Cook's theorem|SAT is NP-complete",
+    1
+   ],
+   [
+    "Cook–Reckhow proof systems|Cook-Reckhow theorem",
+    4
+   ],
+   [
+    "Courcelle's theorem|Courcelle theorem",
+    4
+   ],
+   [
+    "Craig interpolation theorem|Craig's interpolation theorem|Craig interpolation",
+    3
+   ],
+   [
+    "Curry–Howard correspondence|Curry-Howard isomorphism|Propositions as types",
+    3
+   ],
+   [
+    "Dekker's deficiency set theorem|Dekker's theorem",
+    5
+   ],
+   [
+    "Diagonal lemma|Gödel diagonal lemma|Carnap's diagonal lemma",
+    4
+   ],
+   [
+    "Dinur's PCP proof|Dinur gap amplification",
+    4
+   ],
+   [
+    "Ehrenfeucht–Fraïssé games|Ehrenfeucht-Fraisse theorem|EF games",
+    4
+   ],
+   [
+    "Eilenberg–Schützenberger variety theorem|Eilenberg variety theorem",
+    5
+   ],
+   [
+    "Elgot–Büchi–Trakhtenbrot theorem|Büchi-Elgot-Trakhtenbrot",
+    4
+   ],
+   [
+    "Entscheidungsproblem|Turing's undecidability of Entscheidungsproblem",
+    3
+   ],
+   [
+    "Exponential time hypothesis|ETH",
+    3
+   ],
+   [
+    "Fagin's theorem|Fagin's theorem descriptive complexity|Fagin's characterization of NP",
+    4
+   ],
+   [
+    "Feferman–Vaught theorem|Feferman-Vaught",
+    4
+   ],
+   [
+    "Feige–Goldwasser–Lovász–Safra–Szegedy theorem|FGLSS theorem",
+    5
+   ],
+   [
+    "Fine–Wilf theorem|Fine-Wilf periodicity lemma|Periodicity lemma",
+    4
+   ],
+   [
+    "Friedberg jump inversion theorem|Jump inversion theorem",
+    5
+   ],
+   [
+    "Friedberg–Muchnik theorem|Friedberg-Muchnik",
+    5
+   ],
+   [
+    "Furst–Saxe–Sipser theorem|FSS theorem",
+    4
+   ],
+   [
+    "Gaifman's locality theorem|Gaifman locality",
+    5
+   ],
+   [
+    "Gandy selection theorem|Gandy selection",
+    5
+   ],
+   [
+    "Gap-ETH|Gap exponential time hypothesis",
+    4
+   ],
+   [
+    "Gentzen's Hauptsatz|Cut-elimination theorem|Hauptsatz",
+    3
+   ],
+   [
+    "Gentzen's consistency theorem|Gentzen's consistency proof",
+    4
+   ],
+   [
+    "Ginsburg–Rice theorem|Ginsburg-Rice",
+    5
+   ],
+   [
+    "Ginsburg–Spanier theorem|Ginsburg-Spanier",
+    5
+   ],
+   [
+    "Goldreich–Levin theorem|Goldreich-Levin hardcore bit",
+    4
+   ],
+   [
+    "Goldreich–Micali–Wigderson theorem|GMW theorem|Goldreich-Micali-Wigderson",
+    4
+   ],
+   [
+    "Goldwasser–Sipser theorem|Goldwasser-Sipser set lower bound",
+    5
+   ],
+   [
+    "Goodstein's theorem|Goodstein",
+    4
+   ],
+   [
+    "Greibach normal form theorem|Greibach's theorem|Greibach normal form",
+    4
+   ],
+   [
+    "Gödel's Dialectica interpretation|Dialectica interpretation",
+    5
+   ],
+   [
+    "Gödel's completeness theorem|Completeness theorem|Gödel completeness",
+    2
+   ],
+   [
+    "Gödel's first incompleteness theorem|First incompleteness theorem|Gödel's first theorem",
+    2
+   ],
+   [
+    "Gödel's incompleteness theorems|Godel's incompleteness theorem|Incompleteness theorem|Gödel incompleteness",
+    1
+   ],
+   [
+    "Gödel's second incompleteness theorem|Second incompleteness theorem|Gödel's second theorem",
+    2
+   ],
+   [
+    "Gödel's speedup theorem|Speedup theorem|Gödel speedup",
+    5
+   ],
+   [
+    "Gödel–Rosser theorem|Rosser's theorem|Rosser incompleteness",
+    4
+   ],
+   [
+    "Haken's pigeonhole lower bound|Haken's theorem",
+    4
+   ],
+   [
+    "Halting problem undecidability|Halting problem|Turing's halting theorem|Halting theorem",
+    1
+   ],
+   [
+    "Hanf locality theorem|Hanf's theorem",
+    5
+   ],
+   [
+    "Hartmanis–Immerman–Sewelson theorem|Hartmanis-Immerman-Sewelson",
+    5
+   ],
+   [
+    "Hartmanis–Stearns hierarchy|Hartmanis-Stearns",
+    4
+   ],
+   [
+    "Hell–Nešetřil theorem|Hell-Nesetril theorem",
+    4
+   ],
+   [
+    "Hennie–Stearns theorem|Hennie-Stearns",
+    5
+   ],
+   [
+    "Herbrand's theorem|Herbrand theorem",
+    4
+   ],
+   [
+    "Higman's lemma|Higman's theorem",
+    4
+   ],
+   [
+    "Hilbert's tenth problem|Matiyasevich theorem|MRDP theorem|Matiyasevich–Robinson–Davis–Putnam theorem",
+    3
+   ],
+   [
+    "Hindley–Milner type inference|Hindley-Milner|Damas-Milner",
+    3
+   ],
+   [
+    "Hopcroft–Paul–Valiant theorem|Hopcroft-Paul-Valiant|HPV time-space",
+    5
+   ],
+   [
+    "Håstad's 3-bit PCP theorem|Hastad 3-bit PCP",
+    4
+   ],
+   [
+    "Håstad's switching lemma|Hastad switching lemma|Switching lemma",
+    4
+   ],
+   [
+    "Håstad–Impagliazzo–Levin–Luby theorem|HILL theorem|HILL",
+    4
+   ],
+   [
+    "Immerman's theorem on NL|Immerman's theorem",
+    4
+   ],
+   [
+    "Immerman–Szelepcsényi theorem|Immerman-Szelepcsenyi|Immerman-Szelepcsényi|NL equals coNL",
+    3
+   ],
+   [
+    "Immerman–Vardi theorem|Immerman-Vardi theorem|Immerman-Vardi",
+    5
+   ],
+   [
+    "Impagliazzo–Nisan theorem|Impagliazzo-Nisan",
+    5
+   ],
+   [
+    "Impagliazzo–Wigderson theorem|Impagliazzo-Wigderson",
+    4
+   ],
+   [
+    "Incompressibility theorem|Incompressibility lemma",
+    3
+   ],
+   [
+    "Isolation lemma|Mulmuley-Vazirani-Vazirani isolation lemma",
+    4
+   ],
+   [
+    "Jones–Ladner theorem|Jones-Ladner",
+    5
+   ],
+   [
+    "Kabanets–Impagliazzo theorem|Kabanets-Impagliazzo",
+    5
+   ],
+   [
+    "Kannan's theorem|Kannan theorem",
+    5
+   ],
+   [
+    "Karchmer–Wigderson theorem|Karchmer-Wigderson",
+    4
+   ],
+   [
+    "Karp's 21 NP-complete problems|Karp 21|Karp's list",
+    3
+   ],
+   [
+    "Karp–Lipton theorem|Karp-Lipton theorem|Karp-Lipton",
+    4
+   ],
+   [
+    "Kirby–Paris hydra theorem|Hydra game theorem",
+    5
+   ],
+   [
+    "Kleene T predicate|T predicate",
+    5
+   ],
+   [
+    "Kleene algebra completeness|Kozen's completeness",
+    5
+   ],
+   [
+    "Kleene normal form theorem|Kleene normal form",
+    4
+   ],
+   [
+    "Kleene's O|Kleene O|Kleene's ordinal",
+    5
+   ],
+   [
+    "Kleene's recursion theorem|Kleene recursion theorem|Recursion theorem|Kleene fixed-point theorem",
+    3
+   ],
+   [
+    "Kleene's second recursion theorem|Recursion theorem second",
+    4
+   ],
+   [
+    "Kleene's theorem|Kleene's theorem regular expressions|Kleene's theorem on regular languages",
+    3
+   ],
+   [
+    "Kleene–Mostowski theorem|Kleene-Mostowski",
+    5
+   ],
+   [
+    "Kleene–Post theorem|Kleene-Post|Kleene–Post incomparable degrees",
+    4
+   ],
+   [
+    "Kleene–Rosser paradox|Kleene-Rosser paradox",
+    4
+   ],
+   [
+    "Knaster–Tarski theorem|Knaster-Tarski|Tarski fixed point theorem",
+    3
+   ],
+   [
+    "Kolmogorov complexity invariance theorem|Invariance theorem",
+    4
+   ],
+   [
+    "Kolmogorov–Loveland theorem|Kolmogorov-Loveland",
+    5
+   ],
+   [
+    "Kraft inequality|Kraft-McMillan inequality|Kraft's inequality",
+    3
+   ],
+   [
+    "Kreisel's basis theorem|Kreisel basis",
+    5
+   ],
+   [
+    "Kreisel–Lacombe–Shoenfield theorem|Kreisel-Lacombe-Shoenfield",
+    5
+   ],
+   [
+    "Krohn–Rhodes theorem|Krohn-Rhodes decomposition",
+    5
+   ],
+   [
+    "Kruskal's tree theorem|Kruskal theorem well-quasi-order",
+    4
+   ],
+   [
+    "Lachlan's theorem|Lachlan",
+    5
+   ],
+   [
+    "Ladner's theorem|NP-intermediate existence|Ladner",
+    4
+   ],
+   [
+    "Ladner–Lynch theorem|Ladner-Lynch",
+    5
+   ],
+   [
+    "Levin's coding theorem|Levin's universal distribution theorem",
+    5
+   ],
+   [
+    "Lichtenstein's theorem|Planar SAT NP-complete",
+    5
+   ],
+   [
+    "Lindenbaum's lemma|Lindenbaum's theorem",
+    4
+   ],
+   [
+    "Lindström's theorem|Lindstrom's theorem",
+    4
+   ],
+   [
+    "Lovász local lemma|Lovasz Local Lemma|Lemma of Lovász",
+    3
+   ],
+   [
+    "Low basis theorem|Jockusch–Soare low basis theorem|Low basis",
+    5
+   ],
+   [
+    "Lund–Fortnow–Karloff–Nisan theorem|LFKN sumcheck theorem|Sumcheck theorem",
+    4
+   ],
+   [
+    "Lupanov's circuit bound|Lupanov theorem",
+    5
+   ],
+   [
+    "Lyndon–Schützenberger theorem|Lyndon-Schutzenberger",
+    5
+   ],
+   [
+    "Löb's theorem|Lob's theorem|Löb theorem",
+    4
+   ],
+   [
+    "Löwenheim–Skolem theorem|Lowenheim-Skolem|Downward Löwenheim–Skolem",
+    3
+   ],
+   [
+    "MIP = NEXP theorem|MIP equals NEXP",
+    4
+   ],
+   [
+    "Mahaney's theorem|Mahaney theorem|Sparse NP-complete sets",
+    5
+   ],
+   [
+    "Martin-Löf randomness|ML-randomness",
+    4
+   ],
+   [
+    "Matiyasevich's theorem on Diophantine sets|Diophantine representation",
+    4
+   ],
+   [
+    "McCreight–Meyer union theorem|Union theorem",
+    4
+   ],
+   [
+    "McNaughton's theorem|McNaughton",
+    4
+   ],
+   [
+    "McNaughton–Yamada theorem|McNaughton-Yamada",
+    5
+   ],
+   [
+    "Meyer–Stockmeyer theorem|Stockmeyer-Meyer",
+    4
+   ],
+   [
+    "Mostowski collapse lemma|Mostowski collapse",
+    4
+   ],
+   [
+    "Muchnik's theorem|Muchnik",
+    5
+   ],
+   [
+    "Myhill isomorphism theorem|Myhill's theorem",
+    5
+   ],
+   [
+    "Myhill's theorem on creative sets|Creative set theorem|Myhill creative sets",
+    4
+   ],
+   [
+    "Myhill–Nerode theorem|Myhill-Nerode|Nerode theorem",
+    3
+   ],
+   [
+    "Myhill–Shepherdson theorem|Myhill-Shepherdson",
+    5
+   ],
+   [
+    "Nash-Williams theorem|Nash-Williams lemma",
+    5
+   ],
+   [
+    "Nisan–Wigderson generator|Nisan-Wigderson",
+    4
+   ],
+   [
+    "No-cloning theorem|No cloning theorem",
+    3
+   ],
+   [
+    "Ogden's lemma|Ogden lemma",
+    5
+   ],
+   [
+    "P versus NP problem|P vs NP|P=NP problem|P ≠ NP conjecture",
+    1
+   ],
+   [
+    "PCP theorem|Probabilistically checkable proofs theorem|PCP",
+    3
+   ],
+   [
+    "Parikh's theorem for context-free languages|Parikh's commutative image theorem",
+    4
+   ],
+   [
+    "Parikh's theorem|Parikh theorem",
+    4
+   ],
+   [
+    "Paris–Harrington theorem|Paris-Harrington",
+    4
+   ],
+   [
+    "Paris–Wilkie theorem|Paris-Wilkie",
+    5
+   ],
+   [
+    "Paul–Pippenger–Szemerédi–Trotter theorem|Paul-Pippenger-Szemeredi-Trotter",
+    5
+   ],
+   [
+    "Pippenger–Fischer theorem|Pippenger-Fischer",
+    5
+   ],
+   [
+    "Polynomial hierarchy collapse theorem|PH collapse",
+    4
+   ],
+   [
+    "Posner–Robinson theorem|Posner-Robinson",
+    5
+   ],
+   [
+    "Post correspondence problem|PCP undecidability|Post's correspondence problem",
+    3
+   ],
+   [
+    "Post's lattice|Post's completeness theorem|Post lattice",
+    4
+   ],
+   [
+    "Post's problem|Post's problem solution|Friedberg-Muchnik solution",
+    4
+   ],
+   [
+    "Post's theorem|Post's theorem arithmetical hierarchy",
+    4
+   ],
+   [
+    "Presburger arithmetic decidability|Presburger's theorem",
+    3
+   ],
+   [
+    "Pumping lemma for context-free languages|CFL pumping lemma",
+    3
+   ],
+   [
+    "Pumping lemma for regular languages|Pumping lemma|Regular pumping lemma",
+    2
+   ],
+   [
+    "Rabin's S2S decidability theorem|S2S decidability|Rabin's tree theorem",
+    5
+   ],
+   [
+    "Rabin's tree automata theorem|Rabin theorem tree automata",
+    5
+   ],
+   [
+    "Rabin–Scott theorem|Rabin-Scott",
+    4
+   ],
+   [
+    "Rasiowa–Sikorski lemma|Rasiowa-Sikorski",
+    5
+   ],
+   [
+    "Raz's parallel repetition theorem|Parallel repetition theorem|Raz parallel repetition",
+    4
+   ],
+   [
+    "Razborov's monotone circuit lower bound|Razborov monotone lower bound",
+    4
+   ],
+   [
+    "Razborov–Rudich natural proofs|Natural proofs barrier|Razborov-Rudich",
+    4
+   ],
+   [
+    "Razborov–Smolensky theorem|Razborov-Smolensky|Smolensky's theorem",
+    4
+   ],
+   [
+    "Raz–McKenzie theorem|Raz-McKenzie",
+    5
+   ],
+   [
+    "Reingold's theorem|SL equals L|Reingold SL = L",
+    4
+   ],
+   [
+    "Rice's index set theorem|Rice index theorem",
+    4
+   ],
+   [
+    "Rice's theorem|Rice theorem",
+    2
+   ],
+   [
+    "Rice–Shapiro theorem|Rice-Shapiro",
+    5
+   ],
+   [
+    "Richardson's theorem|Richardson's zero-equivalence theorem",
+    5
+   ],
+   [
+    "Robertson–Seymour theorem|Graph minor theorem|Wagner's conjecture",
+    4
+   ],
+   [
+    "Robinson consistency theorem|Robinson's consistency theorem",
+    5
+   ],
+   [
+    "Rogers isomorphism theorem|Rogers theorem",
+    5
+   ],
+   [
+    "Rogers' acceptable numberings|Acceptable numberings",
+    5
+   ],
+   [
+    "Sacks density theorem|Sacks density",
+    5
+   ],
+   [
+    "Sacks splitting theorem|Sacks splitting",
+    5
+   ],
+   [
+    "Sauer–Shelah lemma|Sauer-Shelah",
+    3
+   ],
+   [
+    "Savitch's theorem|Savitch|NPSPACE equals PSPACE",
+    3
+   ],
+   [
+    "Schaefer's dichotomy theorem|Schaefer's theorem|Dichotomy theorem for CSP",
+    4
+   ],
+   [
+    "Schnorr's theorem on randomness|Schnorr randomness theorem",
+    5
+   ],
+   [
+    "Schwartz–Zippel lemma|Schwartz-Zippel|DeMillo-Lipton-Schwartz-Zippel",
+    4
+   ],
+   [
+    "Schützenberger's theorem on star-free languages|Star-free languages characterization",
+    5
+   ],
+   [
+    "Scott's theorem|Scott's isomorphism theorem",
+    5
+   ],
+   [
+    "Selman's theorem|Selman's theorem on p-isomorphism",
+    5
+   ],
+   [
+    "Shamir's theorem|IP equals PSPACE|IP = PSPACE",
+    3
+   ],
+   [
+    "Shannon's counting argument|Shannon counting argument",
+    3
+   ],
+   [
+    "Shannon's noisy channel coding theorem|Noisy channel coding theorem",
+    3
+   ],
+   [
+    "Shannon's source coding theorem|Shannon's noiseless coding theorem|Shannon coding theorem",
+    2
+   ],
+   [
+    "Shannon–Hartley theorem|Hartley-Shannon theorem",
+    3
+   ],
+   [
+    "Shoenfield limit lemma|Shoenfield limit",
+    5
+   ],
+   [
+    "Sipser–Gács theorem|Sipser-Gacs",
+    5
+   ],
+   [
+    "Sipser–Lautemann theorem|Lautemann's theorem|BPP in Sigma2",
+    4
+   ],
+   [
+    "Skolem normal form theorem|Skolem's theorem",
+    4
+   ],
+   [
+    "Solomonoff's completeness theorem|Solomonoff induction",
+    4
+   ],
+   [
+    "Solovay–Kitaev theorem|Solovay-Kitaev",
+    4
+   ],
+   [
+    "Space hierarchy theorem|Space hierarchy",
+    3
+   ],
+   [
+    "Spector's theorem|Spector minimal pair theorem",
+    5
+   ],
+   [
+    "Sprague–Grundy theorem|Sprague-Grundy",
+    4
+   ],
+   [
+    "Standardization theorem|Curry–Feys standardization",
+    5
+   ],
+   [
+    "Stockmeyer's theorem|Stockmeyer approximate counting",
+    4
+   ],
+   [
+    "Strong exponential time hypothesis|SETH",
+    3
+   ],
+   [
+    "Strong normalization theorem|Strong normalization",
+    4
+   ],
+   [
+    "Subject reduction theorem|Subject reduction",
+    5
+   ],
+   [
+    "Tarski's undefinability theorem|Tarski's theorem|Undefinability of truth",
+    3
+   ],
+   [
+    "Tarski–Vaught test|Tarski-Vaught",
+    5
+   ],
+   [
+    "Tennenbaum's theorem|Tennenbaum",
+    5
+   ],
+   [
+    "Thue's theorem on squarefree words|Thue's theorem",
+    4
+   ],
+   [
+    "Time hierarchy theorem|Time hierarchy",
+    3
+   ],
+   [
+    "Toda's theorem|Toda theorem|PH in P^#P",
+    4
+   ],
+   [
+    "Toda–Ogiwara theorem|Toda-Ogiwara",
+    5
+   ],
+   [
+    "Trakhtenbrot's gap theorem|Gap theorem|Trakhtenbrot gap",
+    4
+   ],
+   [
+    "Trakhtenbrot's theorem|Trakhtenbrot theorem|Finite satisfiability undecidable",
+    5
+   ],
+   [
+    "Tseitin formula lower bound|Tseitin lower bound|Tseitin formula",
+    4
+   ],
+   [
+    "Turing completeness|Turing-complete",
+    2
+   ],
+   [
+    "Turing's ordinal logic theorem|Turing ordinal logic",
+    5
+   ],
+   [
+    "Unique games conjecture|UGC|Khot's unique games",
+    3
+   ],
+   [
+    "Universal Turing machine existence|Universal Turing machine theorem",
+    2
+   ],
+   [
+    "Valiant's theorem on permanent|Valiant permanent #P-complete",
+    3
+   ],
+   [
+    "Valiant–Vazirani theorem|Valiant-Vazirani theorem|Valiant-Vazirani",
+    4
+   ],
+   [
+    "Yao's XOR lemma|XOR lemma|Yao XOR lemma",
+    4
+   ],
+   [
+    "Yao's minimax principle|Yao's principle",
+    4
+   ],
+   [
+    "Yao's next-bit theorem|Next-bit unpredictability theorem",
+    4
+   ],
+   [
+    "Zero-knowledge proofs for NP|NP has zero-knowledge proofs",
+    4
+   ],
+   [
+    "s-m-n theorem|Kleene s-m-n theorem|Parameter theorem",
+    4
+   ],
+   [
+    "Łoś's theorem|Los theorem|Los's theorem",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Name a string algorithm",
+  "a": [
+   [
+    "Knuth–Morris–Pratt|KMP|Knuth-Morris-Pratt algorithm",
+    1
+   ],
+   [
+    "Boyer–Moore|Boyer-Moore string search|Boyer-Moore algorithm",
+    1
+   ],
+   [
+    "Rabin–Karp|Rabin-Karp|Karp-Rabin|Rabin-Karp hashing",
+    1
+   ],
+   [
+    "Aho–Corasick|Aho-Corasick algorithm|Aho Corasick",
+    2
+   ],
+   [
+    "Z-algorithm|Z algorithm|Z-function",
+    3
+   ],
+   [
+    "Suffix array|Suffix arrays|Manber-Myers suffix array",
+    2
+   ],
+   [
+    "Suffix tree|Suffix trees|Generalized suffix tree",
+    2
+   ],
+   [
+    "Ukkonen's algorithm|Ukkonen|Ukkonen suffix tree construction",
+    3
+   ],
+   [
+    "McCreight's algorithm|McCreight suffix tree|McCreight",
+    4
+   ],
+   [
+    "Burrows–Wheeler transform|BWT|Burrows-Wheeler|Burrows Wheeler",
+    2
+   ],
+   [
+    "FM-index|Ferragina–Manzini index|Ferragina-Manzini",
+    4
+   ],
+   [
+    "LZ77|Lempel-Ziv 1977|LZ1|Lempel–Ziv 77",
+    2
+   ],
+   [
+    "LZ78|Lempel-Ziv 1978|LZ2",
+    2
+   ],
+   [
+    "LZW|Lempel–Ziv–Welch|Lempel-Ziv-Welch",
+    1
+   ],
+   [
+    "Huffman coding|Huffman|Huffman encoding",
+    1
+   ],
+   [
+    "Needleman–Wunsch|Needleman-Wunsch algorithm|Needleman Wunsch",
+    2
+   ],
+   [
+    "Smith–Waterman|Smith-Waterman algorithm|Smith Waterman",
+    2
+   ],
+   [
+    "Levenshtein distance|Levenshtein|edit distance",
+    2
+   ],
+   [
+    "Hirschberg's algorithm|Hirschberg|Hirschberg linear space alignment",
+    4
+   ],
+   [
+    "Myers' bit-vector algorithm|Myers bit-parallel|Myers algorithm edit distance",
+    4
+   ],
+   [
+    "Horspool algorithm|Boyer-Moore-Horspool|Horspool",
+    3
+   ],
+   [
+    "Sunday algorithm|Quick Search|Sunday string search",
+    4
+   ],
+   [
+    "Galil–Seiferas algorithm|Galil-Seiferas",
+    5
+   ],
+   [
+    "Crochemore–Perrin two-way algorithm|Two-way algorithm|Crochemore-Perrin",
+    5
+   ],
+   [
+    "Apostolico–Giancarlo algorithm|Apostolico-Giancarlo",
+    5
+   ],
+   [
+    "Commentz-Walter algorithm|Commentz-Walter",
+    4
+   ],
+   [
+    "Wu–Manber algorithm|Wu-Manber",
+    4
+   ],
+   [
+    "Manacher's algorithm|Manacher|Manacher palindromes",
+    3
+   ],
+   [
+    "Booth's algorithm|Booth lexicographically least rotation",
+    4
+   ],
+   [
+    "Duval's algorithm|Duval Lyndon factorization",
+    5
+   ],
+   [
+    "Lyndon factorization|Lyndon words factorization",
+    4
+   ],
+   [
+    "Kasai's algorithm|Kasai LCP|Kasai's LCP algorithm",
+    4
+   ],
+   [
+    "LCP array|Longest common prefix array|LCP",
+    3
+   ],
+   [
+    "SA-IS|Suffix array induced sorting|Nong-Zhang-Chan SA-IS",
+    5
+   ],
+   [
+    "DC3 algorithm|Skew algorithm|Kärkkäinen-Sanders DC3",
+    5
+   ],
+   [
+    "Larsson–Sadakane algorithm|Larsson-Sadakane",
+    5
+   ],
+   [
+    "Ko–Aluru algorithm|Ko-Aluru",
+    5
+   ],
+   [
+    "Farach's algorithm|Farach suffix tree construction",
+    5
+   ],
+   [
+    "Hunt–McIlroy algorithm|Hunt-McIlroy diff",
+    4
+   ],
+   [
+    "Myers diff algorithm|Myers O(ND) diff|Myers diff",
+    3
+   ],
+   [
+    "Patience diff|Patience sorting diff",
+    5
+   ],
+   [
+    "Histogram diff|Histogram diff algorithm",
+    5
+   ],
+   [
+    "Ratcliff/Obershelp|Gestalt pattern matching|Ratcliff-Obershelp",
+    4
+   ],
+   [
+    "Jaro–Winkler distance|Jaro-Winkler|Jaro distance",
+    3
+   ],
+   [
+    "Damerau–Levenshtein distance|Damerau-Levenshtein|Optimal string alignment",
+    3
+   ],
+   [
+    "Hamming distance|Hamming|Hamming string distance",
+    2
+   ],
+   [
+    "Soundex|Soundex algorithm",
+    3
+   ],
+   [
+    "Metaphone|Metaphone algorithm",
+    4
+   ],
+   [
+    "Double Metaphone|Double Metaphone algorithm",
+    4
+   ],
+   [
+    "NYSIIS|New York State Identification and Intelligence System",
+    5
+   ],
+   [
+    "Match Rating Approach|MRA codex",
+    5
+   ],
+   [
+    "Porter stemmer|Porter stemming algorithm|Porter algorithm",
+    3
+   ],
+   [
+    "Snowball stemmer|Snowball|Porter2 stemmer",
+    4
+   ],
+   [
+    "Lancaster stemmer|Paice-Husk stemmer",
+    5
+   ],
+   [
+    "Lovins stemmer|Lovins algorithm",
+    5
+   ],
+   [
+    "Wagner–Fischer algorithm|Wagner-Fischer|Wagner-Fischer dynamic programming",
+    4
+   ],
+   [
+    "Landau–Vishkin algorithm|Landau-Vishkin",
+    5
+   ],
+   [
+    "Four Russians algorithm|Method of Four Russians|Four Russians",
+    5
+   ],
+   [
+    "Gotoh's algorithm|Gotoh affine gap|Gotoh",
+    4
+   ],
+   [
+    "Sellers algorithm|Sellers approximate string matching",
+    5
+   ],
+   [
+    "Bitap algorithm approximate|Wu-Manber bitap",
+    5
+   ],
+   [
+    "Simhash|SimHash|Charikar simhash",
+    4
+   ],
+   [
+    "MinHash|Min-hash|Broder's MinHash",
+    3
+   ],
+   [
+    "Locality-sensitive hashing|LSH",
+    3
+   ],
+   [
+    "Bloom filter|Bloom filters",
+    2
+   ],
+   [
+    "Cuckoo filter|Cuckoo hashing filter",
+    4
+   ],
+   [
+    "Trie|Prefix tree|Radix tree",
+    1
+   ],
+   [
+    "Radix tree|Patricia trie|Patricia tree|Compressed trie",
+    3
+   ],
+   [
+    "Patricia trie|PATRICIA|Morrison's PATRICIA",
+    4
+   ],
+   [
+    "Ternary search tree|TST",
+    4
+   ],
+   [
+    "Suffix automaton|DAWG|Directed acyclic word graph|Blumer's algorithm",
+    4
+   ],
+   [
+    "Compact DAWG|CDAWG",
+    5
+   ],
+   [
+    "Lempel–Ziv–Storer–Szymanski|LZSS|Storer-Szymanski",
+    4
+   ],
+   [
+    "LZMA|Lempel-Ziv-Markov chain algorithm",
+    4
+   ],
+   [
+    "LZ4|LZ4 compression",
+    4
+   ],
+   [
+    "Deflate|DEFLATE algorithm",
+    3
+   ],
+   [
+    "Run-length encoding|RLE|Run length encoding",
+    2
+   ],
+   [
+    "Move-to-front transform|MTF|Move-to-front encoding",
+    4
+   ],
+   [
+    "Bentley–Sleator algorithm|Bentley-Sleator",
+    5
+   ],
+   [
+    "Prediction by partial matching|PPM|PPMd",
+    4
+   ],
+   [
+    "Arithmetic coding|Arithmetic encoding|Range coder",
+    3
+   ],
+   [
+    "Shannon–Fano coding|Shannon-Fano|Shannon–Fano algorithm",
+    4
+   ],
+   [
+    "Golomb coding|Golomb-Rice coding|Golomb",
+    4
+   ],
+   [
+    "Elias gamma coding|Elias coding|Elias delta",
+    5
+   ],
+   [
+    "Re-Pair|Re-Pair grammar compression",
+    5
+   ],
+   [
+    "Sequitur|Nevill-Manning Sequitur|Sequitur algorithm",
+    4
+   ],
+   [
+    "Grammar compression|Context-free grammar compression",
+    5
+   ],
+   [
+    "Lempel–Ziv factorization|LZ factorization",
+    4
+   ],
+   [
+    "Runs algorithm|Runs theorem|Runs computation",
+    5
+   ],
+   [
+    "Main–Lorentz algorithm|Main-Lorentz",
+    5
+   ],
+   [
+    "Crochemore's repetition algorithm|Crochemore repetitions",
+    5
+   ],
+   [
+    "Kolmogorov string compression|Kolmogorov complexity compression",
+    5
+   ],
+   [
+    "Lempel–Ziv complexity|LZ complexity",
+    5
+   ],
+   [
+    "Brute force string search|Naive string search|Naive matching",
+    1
+   ],
+   [
+    "Finite automaton string matching|DFA string matching",
+    3
+   ],
+   [
+    "Shift-Or|Baeza-Yates–Gonnet",
+    4
+   ],
+   [
+    "Baeza-Yates–Gonnet algorithm|Baeza-Yates Gonnet",
+    4
+   ],
+   [
+    "Bit-parallel LCS|Allison-Dix|Allison–Dix algorithm",
+    5
+   ],
+   [
+    "Crochemore–Hancart algorithm|Crochemore-Hancart",
+    5
+   ],
+   [
+    "Horspool bad-character rule|Bad-character rule",
+    5
+   ],
+   [
+    "Good-suffix rule|Boyer-Moore good suffix",
+    4
+   ],
+   [
+    "Karp–Miller–Rosenberg algorithm|KMR algorithm|Karp-Miller-Rosenberg",
+    4
+   ],
+   [
+    "Doubling algorithm|Prefix doubling suffix array",
+    4
+   ],
+   [
+    "Manber–Myers algorithm|Manber-Myers",
+    3
+   ],
+   [
+    "Kärkkäinen–Sanders algorithm|Kärkkäinen-Sanders",
+    5
+   ],
+   [
+    "Blumer's algorithm|Blumer suffix automaton",
+    4
+   ],
+   [
+    "Hashing with rolling hash|Rolling hash|Polynomial rolling hash",
+    3
+   ],
+   [
+    "Rolling hash|Karp–Rabin fingerprint|Rabin fingerprinting",
+    3
+   ],
+   [
+    "Rabin fingerprint|Rabin fingerprinting",
+    4
+   ],
+   [
+    "Pattern matching with don't cares|Fischer-Paterson algorithm|Fischer–Paterson",
+    5
+   ],
+   [
+    "Fischer–Paterson algorithm|Fischer-Paterson",
+    5
+   ],
+   [
+    "Abrahamson's algorithm|Abrahamson wildcard matching",
+    5
+   ],
+   [
+    "Kangaroo method|Landau-Vishkin kangaroo",
+    5
+   ],
+   [
+    "Parametric string matching|Parameterized matching|Baker parameterized matching",
+    5
+   ],
+   [
+    "Order-preserving matching|Order-preserving pattern matching",
+    5
+   ],
+   [
+    "Cartesian tree matching|Cartesian tree pattern matching",
+    5
+   ],
+   [
+    "Approximate pattern matching|k-mismatch problem",
+    4
+   ],
+   [
+    "Aho–Corasick automaton|AC automaton",
+    4
+   ],
+   [
+    "Dictionary matching|Multiple pattern matching",
+    4
+   ],
+   [
+    "Hashing approximate matching|q-gram filtering|q-gram lemma",
+    4
+   ],
+   [
+    "Ukkonen's q-gram|q-gram distance",
+    4
+   ],
+   [
+    "Jaccard similarity|Jaccard index",
+    3
+   ],
+   [
+    "Cosine similarity|Cosine text similarity",
+    4
+   ],
+   [
+    "Smith-Waterman-Gotoh|SWG",
+    5
+   ],
+   [
+    "BLAST|Basic Local Alignment Search Tool|BLAST algorithm",
+    2
+   ],
+   [
+    "FASTA algorithm|FASTA|FASTA alignment",
+    3
+   ],
+   [
+    "Bowtie|Bowtie aligner",
+    4
+   ],
+   [
+    "Burrows–Wheeler aligner|BWA",
+    3
+   ],
+   [
+    "Bowtie2|Bowtie 2",
+    4
+   ],
+   [
+    "Minimap2|minimap2",
+    4
+   ],
+   [
+    "MUMmer|Maximal Unique Match",
+    4
+   ],
+   [
+    "Maximal exact match|MEM",
+    4
+   ],
+   [
+    "Ferragina–Manzini compressed index|Compressed suffix array|Compressed suffix tree",
+    5
+   ],
+   [
+    "Wavelet tree|Wavelet tree string index",
+    4
+   ],
+   [
+    "Huffman-shaped wavelet tree|Huffman wavelet tree",
+    5
+   ],
+   [
+    "Rank-select data structure|Rank and select|Rank/select",
+    4
+   ],
+   [
+    "Elias–Fano coding|Elias-Fano|Elias–Fano encoding",
+    4
+   ],
+   [
+    "Suffix tree construction in linear time|Weiner's algorithm|Weiner suffix tree",
+    4
+   ],
+   [
+    "Weiner's algorithm|Weiner link tree|Weiner",
+    4
+   ],
+   [
+    "Edit distance with moves|Shapira-Storer edit distance",
+    5
+   ],
+   [
+    "Shortest common superstring|Shortest common supersequence",
+    4
+   ],
+   [
+    "Longest common subsequence|LCS|Wagner-Fischer LCS",
+    2
+   ],
+   [
+    "Longest common substring|LCSubstring|Generalized LCS",
+    3
+   ],
+   [
+    "Longest increasing subsequence|LIS|Patience sorting LIS",
+    3
+   ],
+   [
+    "Longest palindromic substring|Palindrome search|Longest palindrome",
+    3
+   ],
+   [
+    "Eertree|Palindromic tree|Eertree algorithm",
+    5
+   ],
+   [
+    "Palindromic tree|Eertree",
+    5
+   ],
+   [
+    "Lyndon word|Lyndon words",
+    4
+   ],
+   [
+    "De Bruijn sequence|Lyndon-based de Bruijn",
+    4
+   ],
+   [
+    "Lexicographic minimal rotation|Least rotation|Minimal rotation",
+    4
+   ],
+   [
+    "Boyer–Moore–Horspool|BMH|Horspool",
+    3
+   ],
+   [
+    "Knuth–Morris–Pratt failure function|KMP failure function|Prefix function",
+    4
+   ],
+   [
+    "Prefix function|Failure function",
+    5
+   ],
+   [
+    "Border array|Border of a string",
+    5
+   ],
+   [
+    "Quicksort for strings|Multikey quicksort|Burstsort",
+    5
+   ],
+   [
+    "Burstsort|Burst trie",
+    5
+   ],
+   [
+    "Burst trie|Burst sort",
+    5
+   ],
+   [
+    "Ternary quicksort|Bentley-Sedgewick|Multikey quicksort Bentley-Sedgewick",
+    4
+   ],
+   [
+    "Radix sort|LSD radix sort|MSD radix sort",
+    2
+   ],
+   [
+    "American flag sort|American flag sorting",
+    5
+   ],
+   [
+    "Suffix sorting|Suffix sort",
+    4
+   ],
+   [
+    "Sorting strings|String sorting|String sort",
+    4
+   ],
+   [
+    "Unicode normalization|NFC normalization",
+    5
+   ],
+   [
+    "Pattern matching in compressed text|Compressed matching|Compressed pattern matching",
+    5
+   ],
+   [
+    "Regular expression matching|Thompson's NFA algorithm|Thompson construction",
+    3
+   ],
+   [
+    "Thompson's construction|Thompson's NFA",
+    3
+   ],
+   [
+    "Glushkov construction|Glushkov automaton",
+    5
+   ],
+   [
+    "Brzozowski derivatives|Brzozowski's derivative",
+    5
+   ],
+   [
+    "Hopcroft's DFA minimization algorithm|Hopcroft's algorithm",
+    4
+   ],
+   [
+    "Moore's algorithm|Moore DFA minimization",
+    5
+   ],
+   [
+    "Rabin–Scott subset construction|Subset construction|Powerset construction",
+    4
+   ],
+   [
+    "Earley parser|Earley algorithm",
+    4
+   ],
+   [
+    "CYK algorithm|Cocke-Younger-Kasami|CKY algorithm",
+    3
+   ],
+   [
+    "GLR parser|GLR",
+    5
+   ],
+   [
+    "Packrat parsing|Packrat parser",
+    5
+   ],
+   [
+    "Pika parsing|Pika",
+    5
+   ],
+   [
+    "Shunting-yard algorithm|Dijkstra shunting-yard",
+    3
+   ],
+   [
+    "Chart parsing|Chart parser",
+    4
+   ],
+   [
+    "Fast Fourier transform string matching|FFT string matching",
+    5
+   ],
+   [
+    "Fischer-Paterson FFT|Pattern matching by FFT",
+    5
+   ],
+   [
+    "Zhu–Takaoka algorithm|Zhu-Takaoka",
+    5
+   ],
+   [
+    "Tarhio–Ukkonen algorithm|Tarhio-Ukkonen",
+    5
+   ],
+   [
+    "Apostolico–Crochemore algorithm|Apostolico-Crochemore",
+    5
+   ],
+   [
+    "Berry–Ravindran algorithm|Berry-Ravindran",
+    5
+   ],
+   [
+    "Wilbur–Lipman algorithm|Wilbur-Lipman",
+    5
+   ],
+   [
+    "FASTP|Pearson-Lipman FASTP",
+    5
+   ],
+   [
+    "Myers–Miller algorithm|Myers-Miller linear space alignment",
+    5
+   ],
+   [
+    "Waterman–Smith–Beyer algorithm|Waterman-Smith-Beyer",
+    5
+   ],
+   [
+    "Zuker's algorithm|Zuker folding|Zuker-Stiegler",
+    4
+   ],
+   [
+    "Nussinov algorithm|Nussinov-Jacobson",
+    4
+   ],
+   [
+    "Viterbi algorithm|Viterbi decoding",
+    3
+   ],
+   [
+    "Baum–Welch algorithm|Baum-Welch",
+    3
+   ],
+   [
+    "Sadakane's compressed suffix array|Sadakane compressed suffix array",
+    5
+   ],
+   [
+    "Ferragina–Muthukrishnan suffix tree algorithm|Ferragina-Muthukrishnan",
+    5
+   ],
+   [
+    "Pattern matching with suffix automata|Suffix automaton matching",
+    4
+   ],
+   [
+    "Hunt–Szymanski algorithm|Hunt-Szymanski",
+    4
+   ],
+   [
+    "Zhang–Shasha algorithm|Zhang-Shasha tree edit distance",
+    4
+   ],
+   [
+    "Hyyrö's bit-parallel edit distance|Hyyrö algorithm",
+    5
+   ],
+   [
+    "Raita algorithm|Raita",
+    5
+   ],
+   [
+    "Turbo-BM algorithm|Turbo Boyer-Moore",
+    5
+   ],
+   [
+    "Franek–Jennings–Smyth algorithm|FJS algorithm|Franek-Jennings-Smyth",
+    5
+   ],
+   [
+    "Suffix trie|Suffix tries",
+    3
+   ],
+   [
+    "Lowest common ancestor|LCA|Harel–Tarjan",
+    3
+   ],
+   [
+    "Range minimum query|RMQ|Fischer–Heun",
+    4
+   ],
+   [
+    "Bender–Farach-Colton LCA algorithm|Bender-Farach-Colton",
+    5
+   ],
+   [
+    "Cartesian tree|Vuillemin's Cartesian tree",
+    4
+   ],
+   [
+    "Tandem Repeats Finder|TRF",
+    5
+   ],
+   [
+    "Gapped BLAST|PSI-BLAST",
+    3
+   ],
+   [
+    "Progressive multiple sequence alignment|Clustal|ClustalW|Clustal Omega",
+    4
+   ],
+   [
+    "MUSCLE|MUSCLE alignment",
+    4
+   ],
+   [
+    "MAFFT|MAFFT alignment",
+    4
+   ],
+   [
+    "T-Coffee",
+    5
+   ],
+   [
+    "DIALIGN|Lagrangian multiple alignment",
+    5
+   ],
+   [
+    "Farrar's striped algorithm|Farrar striped Smith-Waterman|Striped SIMD alignment",
+    5
+   ],
+   [
+    "Tunstall coding|Tunstall",
+    5
+   ],
+   [
+    "Adaptive Huffman coding|FGK algorithm|Vitter's algorithm",
+    4
+   ],
+   [
+    "Canonical Huffman code|Canonical Huffman",
+    4
+   ],
+   [
+    "Package-merge algorithm|Length-limited Huffman coding|Length-limited Huffman",
+    5
+   ],
+   [
+    "Asymmetric numeral systems|ANS|tANS|rANS",
+    4
+   ],
+   [
+    "Finite state entropy|FSE",
+    5
+   ],
+   [
+    "Lempel–Ziv–Oberhumer|LZO",
+    4
+   ],
+   [
+    "Brotli",
+    3
+   ],
+   [
+    "Zstandard|zstd|Zstd",
+    3
+   ],
+   [
+    "Snappy compression|Snappy",
+    4
+   ],
+   [
+    "gzip|gzip DEFLATE",
+    2
+   ],
+   [
+    "bzip2|BZip2",
+    3
+   ],
+   [
+    "Context mixing|PAQ|paq8",
+    4
+   ],
+   [
+    "Context tree weighting|CTW|Willems-Shtarkov-Tjalkens",
+    5
+   ],
+   [
+    "Byte pair encoding|BPE|Byte-pair encoding",
+    3
+   ],
+   [
+    "Levenshtein automaton|Schulz–Mihov automaton|Schulz-Mihov",
+    5
+   ],
+   [
+    "Caverphone|Caverphone algorithm",
+    5
+   ],
+   [
+    "Beider–Morse phonetic matching|Beider-Morse",
+    5
+   ],
+   [
+    "Kölner Phonetik|Cologne phonetic|Cologne phonetics",
+    5
+   ],
+   [
+    "Daitch–Mokotoff Soundex|Daitch-Mokotoff",
+    5
+   ],
+   [
+    "Phonex|Phonex algorithm",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Name a Unix command",
+  "a": [
+   [
+    "ls|ls -l",
+    1
+   ],
+   [
+    "cat|concatenate",
+    1
+   ],
+   [
+    "grep|egrep|fgrep",
+    1
+   ],
+   [
+    "sed|stream editor",
+    1
+   ],
+   [
+    "awk|gawk|mawk|nawk",
+    1
+   ],
+   [
+    "find|locate",
+    1
+   ],
+   [
+    "xargs",
+    2
+   ],
+   [
+    "sort",
+    1
+   ],
+   [
+    "uniq",
+    1
+   ],
+   [
+    "cut",
+    1
+   ],
+   [
+    "paste",
+    2
+   ],
+   [
+    "join",
+    2
+   ],
+   [
+    "tr",
+    1
+   ],
+   [
+    "wc",
+    1
+   ],
+   [
+    "head",
+    1
+   ],
+   [
+    "tail",
+    1
+   ],
+   [
+    "tee",
+    2
+   ],
+   [
+    "chmod",
+    1
+   ],
+   [
+    "chown",
+    1
+   ],
+   [
+    "chgrp",
+    2
+   ],
+   [
+    "cp",
+    1
+   ],
+   [
+    "mv",
+    1
+   ],
+   [
+    "rm",
+    1
+   ],
+   [
+    "mkdir",
+    1
+   ],
+   [
+    "rmdir",
+    2
+   ],
+   [
+    "touch",
+    1
+   ],
+   [
+    "ln",
+    2
+   ],
+   [
+    "df",
+    1
+   ],
+   [
+    "du",
+    1
+   ],
+   [
+    "ps",
+    1
+   ],
+   [
+    "kill",
+    1
+   ],
+   [
+    "top",
+    1
+   ],
+   [
+    "htop",
+    2
+   ],
+   [
+    "nice",
+    3
+   ],
+   [
+    "renice",
+    3
+   ],
+   [
+    "bg",
+    2
+   ],
+   [
+    "fg",
+    2
+   ],
+   [
+    "jobs",
+    2
+   ],
+   [
+    "nohup",
+    2
+   ],
+   [
+    "cron",
+    2
+   ],
+   [
+    "crontab",
+    2
+   ],
+   [
+    "at",
+    3
+   ],
+   [
+    "batch",
+    4
+   ],
+   [
+    "tar",
+    1
+   ],
+   [
+    "gzip",
+    2
+   ],
+   [
+    "gunzip",
+    2
+   ],
+   [
+    "bzip2",
+    2
+   ],
+   [
+    "xz",
+    2
+   ],
+   [
+    "zip",
+    2
+   ],
+   [
+    "unzip",
+    2
+   ],
+   [
+    "ssh",
+    1
+   ],
+   [
+    "scp",
+    2
+   ],
+   [
+    "rsync",
+    2
+   ],
+   [
+    "sftp",
+    3
+   ],
+   [
+    "ftp",
+    2
+   ],
+   [
+    "telnet",
+    2
+   ],
+   [
+    "nc|netcat",
+    3
+   ],
+   [
+    "curl",
+    1
+   ],
+   [
+    "wget",
+    2
+   ],
+   [
+    "ping",
+    1
+   ],
+   [
+    "traceroute|tracert",
+    2
+   ],
+   [
+    "netstat",
+    2
+   ],
+   [
+    "ss",
+    3
+   ],
+   [
+    "ifconfig",
+    2
+   ],
+   [
+    "ip",
+    2
+   ],
+   [
+    "route",
+    3
+   ],
+   [
+    "arp",
+    3
+   ],
+   [
+    "dig",
+    2
+   ],
+   [
+    "nslookup",
+    2
+   ],
+   [
+    "host",
+    3
+   ],
+   [
+    "whois",
+    2
+   ],
+   [
+    "hostname",
+    2
+   ],
+   [
+    "uname",
+    2
+   ],
+   [
+    "date",
+    1
+   ],
+   [
+    "cal",
+    2
+   ],
+   [
+    "uptime",
+    2
+   ],
+   [
+    "who",
+    2
+   ],
+   [
+    "w",
+    3
+   ],
+   [
+    "whoami",
+    2
+   ],
+   [
+    "id",
+    2
+   ],
+   [
+    "groups",
+    3
+   ],
+   [
+    "su",
+    2
+   ],
+   [
+    "sudo",
+    1
+   ],
+   [
+    "passwd",
+    2
+   ],
+   [
+    "useradd",
+    3
+   ],
+   [
+    "usermod",
+    3
+   ],
+   [
+    "userdel",
+    4
+   ],
+   [
+    "groupadd",
+    4
+   ],
+   [
+    "login",
+    2
+   ],
+   [
+    "logout",
+    3
+   ],
+   [
+    "exit",
+    1
+   ],
+   [
+    "env",
+    2
+   ],
+   [
+    "export",
+    2
+   ],
+   [
+    "set",
+    2
+   ],
+   [
+    "unset",
+    3
+   ],
+   [
+    "alias",
+    2
+   ],
+   [
+    "unalias",
+    4
+   ],
+   [
+    "history",
+    2
+   ],
+   [
+    "which",
+    2
+   ],
+   [
+    "whereis",
+    3
+   ],
+   [
+    "type",
+    3
+   ],
+   [
+    "file",
+    2
+   ],
+   [
+    "stat",
+    2
+   ],
+   [
+    "readlink",
+    3
+   ],
+   [
+    "realpath",
+    3
+   ],
+   [
+    "basename",
+    2
+   ],
+   [
+    "dirname",
+    2
+   ],
+   [
+    "pwd",
+    1
+   ],
+   [
+    "cd",
+    1
+   ],
+   [
+    "pushd",
+    3
+   ],
+   [
+    "popd",
+    3
+   ],
+   [
+    "dirs",
+    4
+   ],
+   [
+    "source|.",
+    3
+   ],
+   [
+    "echo",
+    1
+   ],
+   [
+    "printf",
+    2
+   ],
+   [
+    "read",
+    2
+   ],
+   [
+    "test|[",
+    2
+   ],
+   [
+    "expr",
+    3
+   ],
+   [
+    "bc",
+    3
+   ],
+   [
+    "dc",
+    4
+   ],
+   [
+    "seq",
+    2
+   ],
+   [
+    "yes",
+    3
+   ],
+   [
+    "true",
+    2
+   ],
+   [
+    "false",
+    2
+   ],
+   [
+    "sleep",
+    2
+   ],
+   [
+    "timeout",
+    3
+   ],
+   [
+    "watch",
+    3
+   ],
+   [
+    "time",
+    2
+   ],
+   [
+    "command",
+    4
+   ],
+   [
+    "man",
+    1
+   ],
+   [
+    "info",
+    3
+   ],
+   [
+    "apropos",
+    3
+   ],
+   [
+    "whatis",
+    3
+   ],
+   [
+    "less",
+    2
+   ],
+   [
+    "more",
+    2
+   ],
+   [
+    "most",
+    4
+   ],
+   [
+    "vi",
+    2
+   ],
+   [
+    "vim",
+    1
+   ],
+   [
+    "nano",
+    2
+   ],
+   [
+    "emacs",
+    2
+   ],
+   [
+    "ed",
+    4
+   ],
+   [
+    "ex",
+    4
+   ],
+   [
+    "pico",
+    4
+   ],
+   [
+    "joe",
+    5
+   ],
+   [
+    "mg",
+    5
+   ],
+   [
+    "diff",
+    2
+   ],
+   [
+    "cmp",
+    3
+   ],
+   [
+    "comm",
+    3
+   ],
+   [
+    "patch",
+    2
+   ],
+   [
+    "sdiff",
+    4
+   ],
+   [
+    "diff3",
+    5
+   ],
+   [
+    "make",
+    1
+   ],
+   [
+    "gcc",
+    2
+   ],
+   [
+    "cc",
+    3
+   ],
+   [
+    "clang",
+    2
+   ],
+   [
+    "ld",
+    3
+   ],
+   [
+    "as",
+    3
+   ],
+   [
+    "ar",
+    3
+   ],
+   [
+    "nm",
+    4
+   ],
+   [
+    "objdump",
+    4
+   ],
+   [
+    "strip",
+    4
+   ],
+   [
+    "ldd",
+    3
+   ],
+   [
+    "size",
+    4
+   ],
+   [
+    "strings",
+    3
+   ],
+   [
+    "od",
+    3
+   ],
+   [
+    "hexdump",
+    3
+   ],
+   [
+    "xxd",
+    3
+   ],
+   [
+    "base64",
+    2
+   ],
+   [
+    "md5sum",
+    2
+   ],
+   [
+    "sha1sum",
+    3
+   ],
+   [
+    "sha256sum",
+    3
+   ],
+   [
+    "cksum",
+    4
+   ],
+   [
+    "sum",
+    4
+   ],
+   [
+    "shasum",
+    3
+   ],
+   [
+    "openssl",
+    2
+   ],
+   [
+    "gpg",
+    2
+   ],
+   [
+    "ssh-keygen",
+    3
+   ],
+   [
+    "ssh-agent",
+    4
+   ],
+   [
+    "ssh-add",
+    4
+   ],
+   [
+    "mount",
+    2
+   ],
+   [
+    "umount",
+    2
+   ],
+   [
+    "fsck",
+    3
+   ],
+   [
+    "mkfs",
+    3
+   ],
+   [
+    "fdisk",
+    3
+   ],
+   [
+    "parted",
+    4
+   ],
+   [
+    "lsblk",
+    3
+   ],
+   [
+    "blkid",
+    4
+   ],
+   [
+    "dd",
+    2
+   ],
+   [
+    "sync",
+    3
+   ],
+   [
+    "lsof",
+    3
+   ],
+   [
+    "strace",
+    3
+   ],
+   [
+    "ltrace",
+    4
+   ],
+   [
+    "gdb",
+    2
+   ],
+   [
+    "valgrind",
+    3
+   ],
+   [
+    "iconv",
+    4
+   ],
+   [
+    "locale",
+    3
+   ],
+   [
+    "lsattr",
+    5
+   ],
+   [
+    "chattr",
+    5
+   ],
+   [
+    "getfacl",
+    4
+   ],
+   [
+    "setfacl",
+    4
+   ],
+   [
+    "umask",
+    3
+   ],
+   [
+    "ulimit",
+    4
+   ],
+   [
+    "tput",
+    4
+   ],
+   [
+    "stty",
+    3
+   ],
+   [
+    "clear",
+    2
+   ],
+   [
+    "reset",
+    3
+   ],
+   [
+    "script",
+    3
+   ],
+   [
+    "screen",
+    2
+   ],
+   [
+    "tmux",
+    2
+   ],
+   [
+    "xterm",
+    3
+   ],
+   [
+    "expect",
+    4
+   ],
+   [
+    "cmake",
+    3
+   ],
+   [
+    "install",
+    3
+   ],
+   [
+    "cpio",
+    3
+   ],
+   [
+    "pax",
+    5
+   ],
+   [
+    "shar",
+    5
+   ],
+   [
+    "uuencode",
+    5
+   ],
+   [
+    "uudecode",
+    5
+   ],
+   [
+    "iostat",
+    4
+   ],
+   [
+    "vmstat",
+    3
+   ],
+   [
+    "free",
+    2
+   ],
+   [
+    "sar",
+    4
+   ],
+   [
+    "mpstat",
+    4
+   ],
+   [
+    "pmap",
+    5
+   ],
+   [
+    "pgrep",
+    3
+   ],
+   [
+    "pkill",
+    3
+   ],
+   [
+    "killall",
+    3
+   ],
+   [
+    "fuser",
+    4
+   ],
+   [
+    "disown",
+    4
+   ],
+   [
+    "wait",
+    3
+   ],
+   [
+    "tac",
+    3
+   ],
+   [
+    "rev",
+    3
+   ],
+   [
+    "nl",
+    3
+   ],
+   [
+    "fold",
+    3
+   ],
+   [
+    "fmt",
+    4
+   ],
+   [
+    "pr",
+    4
+   ],
+   [
+    "column",
+    4
+   ],
+   [
+    "expand",
+    4
+   ],
+   [
+    "unexpand",
+    5
+   ],
+   [
+    "split",
+    3
+   ],
+   [
+    "csplit",
+    5
+   ],
+   [
+    "look",
+    5
+   ],
+   [
+    "shuf",
+    3
+   ],
+   [
+    "tsort",
+    5
+   ],
+   [
+    "factor",
+    4
+   ],
+   [
+    "numfmt",
+    5
+   ],
+   [
+    "printenv",
+    4
+   ],
+   [
+    "nproc",
+    4
+   ],
+   [
+    "arch",
+    4
+   ],
+   [
+    "hostid",
+    5
+   ],
+   [
+    "logname",
+    5
+   ],
+   [
+    "tty",
+    3
+   ],
+   [
+    "mktemp",
+    4
+   ],
+   [
+    "chroot",
+    3
+   ],
+   [
+    "pathchk",
+    5
+   ],
+   [
+    "dircolors",
+    5
+   ],
+   [
+    "stdbuf",
+    5
+   ],
+   [
+    "ncal",
+    5
+   ],
+   [
+    "units",
+    5
+   ],
+   [
+    "perl",
+    2
+   ],
+   [
+    "python",
+    1
+   ],
+   [
+    "ruby",
+    2
+   ],
+   [
+    "tclsh",
+    4
+   ],
+   [
+    "lua",
+    3
+   ],
+   [
+    "bash",
+    1
+   ],
+   [
+    "zsh",
+    2
+   ],
+   [
+    "ksh",
+    4
+   ],
+   [
+    "csh",
+    4
+   ],
+   [
+    "tcsh",
+    4
+   ],
+   [
+    "dash",
+    3
+   ],
+   [
+    "fish",
+    2
+   ],
+   [
+    "sh",
+    1
+   ],
+   [
+    "rc",
+    5
+   ],
+   [
+    "es",
+    5
+   ],
+   [
+    "rlwrap",
+    5
+   ],
+   [
+    "mosh",
+    3
+   ],
+   [
+    "lftp",
+    5
+   ],
+   [
+    "rclone",
+    3
+   ],
+   [
+    "aria2c",
+    4
+   ],
+   [
+    "axel",
+    5
+   ],
+   [
+    "lynx",
+    3
+   ],
+   [
+    "links",
+    4
+   ],
+   [
+    "w3m",
+    4
+   ],
+   [
+    "elinks",
+    5
+   ],
+   [
+    "mutt",
+    4
+   ],
+   [
+    "mail|mailx",
+    3
+   ],
+   [
+    "sendmail",
+    3
+   ],
+   [
+    "postfix",
+    4
+   ],
+   [
+    "pbcopy",
+    2
+   ],
+   [
+    "pbpaste",
+    2
+   ],
+   [
+    "open",
+    2
+   ],
+   [
+    "defaults",
+    3
+   ],
+   [
+    "diskutil",
+    3
+   ],
+   [
+    "launchctl",
+    3
+   ],
+   [
+    "osascript",
+    3
+   ],
+   [
+    "say",
+    2
+   ],
+   [
+    "caffeinate",
+    4
+   ],
+   [
+    "mdfind",
+    4
+   ],
+   [
+    "mdls",
+    5
+   ],
+   [
+    "dscl",
+    4
+   ],
+   [
+    "networksetup",
+    4
+   ],
+   [
+    "scutil",
+    4
+   ],
+   [
+    "airport",
+    4
+   ],
+   [
+    "softwareupdate",
+    3
+   ],
+   [
+    "brew",
+    1
+   ],
+   [
+    "port",
+    4
+   ],
+   [
+    "plutil",
+    4
+   ],
+   [
+    "codesign",
+    3
+   ],
+   [
+    "hdiutil",
+    4
+   ],
+   [
+    "ditto",
+    4
+   ],
+   [
+    "xattr",
+    4
+   ],
+   [
+    "sips",
+    4
+   ],
+   [
+    "afplay",
+    4
+   ],
+   [
+    "screencapture",
+    3
+   ]
+  ]
+ }
+]

@@ -1,0 +1,497 @@
+[
+ {
+  "q": "Name a sorting algorithm",
+  "hint": "Serious or silly.",
+  "t": [
+   [
+    "Quicksort|quick sort",
+    "Merge sort|mergesort",
+    "Bubble sort",
+    "Insertion sort",
+    "Heapsort|heap sort",
+    "Selection sort"
+   ],
+   [
+    "Radix sort",
+    "Counting sort",
+    "Bucket sort",
+    "Timsort",
+    "Shell sort|shellsort"
+   ],
+   [
+    "Introsort",
+    "Bogosort|bogo sort|random sort",
+    "Cocktail shaker sort|cocktail sort|shaker sort",
+    "Comb sort",
+    "Tree sort",
+    "Gnome sort",
+    "Cycle sort",
+    "Stooge sort",
+    "Pancake sort|pancake sorting",
+    "Sleep sort"
+   ],
+   [
+    "Smoothsort",
+    "Bitonic sort",
+    "Odd-even sort|odd-even transposition sort|brick sort",
+    "Patience sort|patience sorting",
+    "Library sort|gapped insertion sort",
+    "Strand sort",
+    "Block sort|wikisort",
+    "Pigeonhole sort",
+    "Bead sort|gravity sort",
+    "Slowsort",
+    "Topological sort"
+   ],
+   [
+    "Spreadsort",
+    "Flashsort",
+    "Burstsort",
+    "Samplesort|sample sort",
+    "Batcher odd-even mergesort|batcher sort",
+    "Cubesort",
+    "Pdqsort|pattern-defeating quicksort",
+    "Dual-pivot quicksort",
+    "AKS sorting network|aks network",
+    "Spaghetti sort",
+    "Stalin sort",
+    "Quantum bogosort",
+    "Bozosort",
+    "Pairwise sorting network"
+   ]
+  ]
+ },
+ {
+  "q": "Name a model of computation",
+  "hint": "Machines, calculi, systems.",
+  "t": [
+   [
+    "Turing machine|tm",
+    "Finite automaton|dfa|nfa|finite state machine|fsm|finite automata|deterministic finite automaton",
+    "Lambda calculus|λ-calculus|λ calculus",
+    "Pushdown automaton|pda",
+    "Boolean circuit|circuit|circuits"
+   ],
+   [
+    "RAM|random access machine|ram model|word ram",
+    "Cellular automaton|cellular automata",
+    "Quantum circuit|quantum turing machine|quantum computer",
+    "Register machine",
+    "Context-free grammar|cfg",
+    "PRAM|parallel ram",
+    "Nondeterministic Turing machine|ntm"
+   ],
+   [
+    "Linear bounded automaton|lba",
+    "Oracle Turing machine|oracle machine",
+    "Alternating Turing machine|alternating tm|atm",
+    "Probabilistic Turing machine",
+    "Branching program",
+    "Decision tree|decision trees",
+    "μ-recursive functions|mu recursive|general recursive functions|partial recursive functions|recursive functions",
+    "Communication protocol|communication complexity"
+   ],
+   [
+    "Combinatory logic|ski calculus|ski combinator",
+    "Tag system|post tag system",
+    "Post canonical system|post system",
+    "Counter machine|minsky machine",
+    "Pointer machine",
+    "Petri net",
+    "BSP|bulk synchronous parallel",
+    "Interactive proof system|interactive proof",
+    "Wang tiles|wang tiling",
+    "Markov algorithm",
+    "Primitive recursive functions",
+    "Cell probe|cell-probe model"
+   ],
+   [
+    "Fractran",
+    "Rule 110",
+    "Game of Life|conway's game of life|life",
+    "Blum–Shub–Smale machine|bss machine|bss",
+    "Kolmogorov–Uspensky machine|kolmogorov uspensky",
+    "Abacus machine",
+    "Queue automaton",
+    "Two-way DFA|2dfa|two way finite automaton",
+    "Infinite time Turing machine|ittm",
+    "Pi-calculus|π-calculus|pi calculus",
+    "Chemical reaction network|crn",
+    "Arithmetic circuit|algebraic circuit"
+   ]
+  ]
+ },
+ {
+  "q": "Name a TCS conference",
+  "hint": "Acronyms are fine.",
+  "t": [
+   [
+    "STOC",
+    "FOCS",
+    "SODA"
+   ],
+   [
+    "ICALP",
+    "CCC|computational complexity conference",
+    "ITCS",
+    "CRYPTO",
+    "COLT"
+   ],
+   [
+    "APPROX",
+    "RANDOM",
+    "SoCG",
+    "ESA",
+    "STACS",
+    "PODC",
+    "EUROCRYPT",
+    "QIP",
+    "LICS",
+    "EC|economics and computation"
+   ],
+   [
+    "MFCS",
+    "SPAA",
+    "TCC",
+    "ISAAC",
+    "FSTTCS",
+    "LATIN",
+    "IPCO",
+    "DISC",
+    "CSL",
+    "SAT|sat conference",
+    "ICDT",
+    "PODS"
+   ],
+   [
+    "SWAT",
+    "WADS",
+    "CPM",
+    "TQC",
+    "FCT",
+    "CiE|computability in europe",
+    "SOSA",
+    "FUN|fun with algorithms",
+    "ALENEX",
+    "SAGT",
+    "WINE",
+    "MFPS",
+    "CONCUR",
+    "DLT",
+    "CIAC",
+    "SIROCCO",
+    "ANALCO"
+   ]
+  ]
+ },
+ {
+  "q": "Name a package manager",
+  "hint": "Any language or OS.",
+  "g": 1,
+  "t": [
+   [
+    "npm",
+    "pip",
+    "apt|apt-get",
+    "Homebrew|brew"
+   ],
+   [
+    "conda",
+    "yarn",
+    "cargo",
+    "pnpm",
+    "RubyGems|gem",
+    "Maven",
+    "Gradle",
+    "NuGet",
+    "Chocolatey|choco",
+    "winget",
+    "Docker"
+   ],
+   [
+    "pacman",
+    "dnf",
+    "yum",
+    "Composer",
+    "CPAN",
+    "CocoaPods",
+    "Poetry",
+    "uv",
+    "opam",
+    "Cabal",
+    "Stack",
+    "Go modules|go mod|go get",
+    "vcpkg",
+    "Conan",
+    "Snap",
+    "Flatpak",
+    "rpm",
+    "dpkg"
+   ],
+   [
+    "Nix",
+    "Guix",
+    "Portage|emerge",
+    "Spack",
+    "pkgsrc|pkg",
+    "MacPorts|port",
+    "zypper",
+    "apk",
+    "Scoop",
+    "Hex",
+    "pub",
+    "LuaRocks",
+    "Quicklisp",
+    "Bower",
+    "Leiningen",
+    "Swift Package Manager|spm",
+    "pipx",
+    "Bun"
+   ],
+   [
+    "opkg",
+    "xbps",
+    "elan|lake",
+    "Nimble",
+    "zef",
+    "dub",
+    "shards",
+    "Alire",
+    "Paket",
+    "Carthage",
+    "slackpkg",
+    "Pkg.jl|julia pkg|pkg jl",
+    "Spago",
+    "esy",
+    "Bundler",
+    "Hackage",
+    "tlmgr",
+    "CRAN",
+    "mamba|micromamba"
+   ]
+  ]
+ },
+ {
+  "q": "Name a network or distributed protocol",
+  "hint": "Consensus protocols count.",
+  "g": 1,
+  "t": [
+   [
+    "HTTP",
+    "HTTPS",
+    "TCP",
+    "IP|internet protocol",
+    "UDP",
+    "DNS",
+    "Wi-Fi|wifi|802.11"
+   ],
+   [
+    "FTP",
+    "SSH",
+    "SMTP",
+    "TLS|ssl",
+    "DHCP",
+    "ARP",
+    "ICMP",
+    "Bluetooth",
+    "IPv6",
+    "WebSocket|websockets",
+    "Ethernet"
+   ],
+   [
+    "BGP",
+    "OSPF",
+    "IMAP",
+    "POP3|pop",
+    "QUIC",
+    "SNMP",
+    "NTP",
+    "Telnet",
+    "RIP",
+    "MQTT",
+    "gRPC",
+    "SIP",
+    "LDAP",
+    "Kerberos",
+    "HTTP/2|http2",
+    "Paxos",
+    "Raft"
+   ],
+   [
+    "Two-phase commit|2pc",
+    "Gossip|gossip protocol|epidemic protocol",
+    "PBFT|practical byzantine fault tolerance|byzantine agreement",
+    "Chord",
+    "Kademlia",
+    "BitTorrent",
+    "IPsec",
+    "SCTP",
+    "Tor|onion routing",
+    "WireGuard",
+    "Noise|noise protocol",
+    "PPP",
+    "Gopher",
+    "Zab|zookeeper atomic broadcast",
+    "Spanning Tree Protocol|stp"
+   ],
+   [
+    "Three-phase commit|3pc",
+    "Ben-Or|ben-or's protocol",
+    "Dolev-Strong",
+    "HotStuff",
+    "Bracha broadcast|reliable broadcast|bracha",
+    "Chandy-Lamport|snapshot algorithm|chandy lamport snapshot",
+    "Lamport clocks|vector clocks|logical clocks",
+    "Alternating bit protocol|alternating bit",
+    "Viewstamped replication|vr",
+    "Dining philosophers",
+    "Bakery algorithm|lamport's bakery",
+    "Peterson's algorithm|peterson",
+    "Dekker's algorithm|dekker",
+    "Ricart-Agrawala",
+    "Tendermint",
+    "Avalanche|snowball"
+   ]
+  ]
+ },
+ {
+  "q": "Name a type of keyboard switch",
+  "hint": "Colours, brands, mechanisms.",
+  "g": 1,
+  "t": [
+   [
+    "Cherry MX Blue|blue|mx blue|clicky",
+    "Cherry MX Red|red|mx red|linear",
+    "Cherry MX Brown|brown|mx brown|tactile",
+    "Membrane|rubber dome",
+    "Mechanical",
+    "Scissor switch|scissor"
+   ],
+   [
+    "Butterfly|butterfly switch",
+    "Cherry MX Black|black|mx black",
+    "Cherry MX Silent Red|silent red",
+    "Cherry MX Speed Silver|speed silver|silver",
+    "Gateron Yellow|gateron",
+    "Kailh Box|kailh",
+    "Topre|electrostatic capacitive|ec",
+    "Optical|optical switch",
+    "Hall effect|magnetic|hall-effect"
+   ],
+   [
+    "Buckling spring|ibm model m|model m",
+    "Cherry MX Clear|clear",
+    "Cherry MX Green|green",
+    "Holy Panda",
+    "Alps|alps skcm|complicated alps",
+    "Razer Green|razer",
+    "Romer-G|logitech romer-g",
+    "Zealios|zeal",
+    "Outemu",
+    "Box Jade|kailh box jade",
+    "Gateron Ink|ink black"
+   ],
+   [
+    "Beam spring|ibm beam spring|capacitive buckling spring",
+    "Matias|matias click",
+    "Kailh Choc|choc|low profile",
+    "Boba U4T|boba",
+    "NovelKeys Cream|nk cream|cream",
+    "Tealios",
+    "Durock",
+    "JWK",
+    "Gazzew",
+    "TTC",
+    "Cherry MX Nature White|nature white",
+    "Cherry MX Grey|grey"
+   ],
+   [
+    "Micro Switch|honeywell micro switch|micro switch sd",
+    "Alps SKBM|white alps|skbm",
+    "Futaba",
+    "Hi-Tek",
+    "Fujitsu Leaf Spring|leaf spring",
+    "Cherry ML|ml",
+    "Cherry MY|my",
+    "Reed switch|reed",
+    "Omron",
+    "Hirose"
+   ]
+  ]
+ },
+ {
+  "q": "Name a cryptographic hash function",
+  "hint": "",
+  "g": 1,
+  "t": [
+   [
+    "MD5",
+    "SHA-1",
+    "SHA-256",
+    "SHA-512",
+    "SHA-3|Keccak",
+    "BLAKE2"
+   ],
+   [
+    "BLAKE3",
+    "RIPEMD-160",
+    "SHA-384",
+    "SHA-224",
+    "Whirlpool",
+    "Tiger",
+    "SM3",
+    "Streebog",
+    "Skein",
+    "Groestl",
+    "Poseidon"
+   ],
+   [
+    "MD4",
+    "MD2",
+    "HAVAL",
+    "Snefru",
+    "RadioGatun",
+    "BLAKE",
+    "BMW|Blue Midnight Wish",
+    "CubeHash",
+    "ECHO",
+    "Fugue",
+    "Shabal",
+    "JH",
+    "Panama",
+    "MD6",
+    "Kupyna"
+   ],
+   [
+    "N-Hash",
+    "SHAvite-3",
+    "Hamsi",
+    "Luffa",
+    "LANE",
+    "SIMD",
+    "MiMC",
+    "Pedersen hash",
+    "Rescue",
+    "GOST hash|GOST R 34.11-94",
+    "Grindahl",
+    "Ascon-Hash",
+    "KangarooTwelve|K12",
+    "TurboSHAKE",
+    "ParallelHash"
+   ],
+   [
+    "Edon-R",
+    "Blender",
+    "Maraca",
+    "Cheetah",
+    "Boole",
+    "DCH",
+    "Sarmal",
+    "Twister",
+    "Tiger2",
+    "SWIFFT",
+    "TupleHash"
+   ]
+  ]
+ }
+]

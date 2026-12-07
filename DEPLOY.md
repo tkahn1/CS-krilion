@@ -1,0 +1,16 @@
+# Deploy Hardness
+
+GitHub Pages serves the game. A Cloudflare Worker checks guesses the local matcher cannot resolve. It uses Groq's `openai/gpt-oss-20b` with structured verdicts. Valid unlisted answers earn 50 points. Explicit rejections leave the player on the same question with the original countdown still running.
+
+1. Create a public GitHub repository and push this project to its `main` branch. In that repository, choose **Settings → Pages → Source → GitHub Actions**.
+2. Create a Groq API key. In this directory, run `npx wrangler login` and then `npx wrangler deploy`. Set the Worker secrets using the interactive prompts below. The site origin is the GitHub Pages hostname with `https://` and without the repository path or trailing slash, for example `https://octocat.github.io`.
+
+   ```sh
+   npx wrangler secret put GROQ_API_KEY
+   npx wrangler secret put HARDNESS_SITE_ORIGIN
+   ```
+
+3. In GitHub, go to **Settings → Secrets and variables → Actions → Variables** and set `HARDNESS_JUDGE_URL` to the Worker URL ending in `/api/judge`. This URL is public. Keep the Groq key in Cloudflare only.
+4. Run **Deploy Hardness** from the repository's **Actions** tab. The workflow publishes only `index.html`, `questions.json`, and the generated judge configuration.
+
+Without a configured judge, the static game still works and offers the existing claim option. The same fallback is used when Groq is unavailable, uncertain, or rate-limited. No answer text is stored by the Worker.

@@ -1,0 +1,2881 @@
+[
+  {
+    "q": "Name a SAT-solving technique or SAT solver",
+    "hint": "",
+    "person": false,
+    "a": [
+      [
+        "Conflict-driven clause learning|CDCL",
+        1
+      ],
+      [
+        "DPLL|Davis-Putnam-Logemann-Loveland",
+        1
+      ],
+      [
+        "Davis-Putnam algorithm|DP",
+        1
+      ],
+      [
+        "Unit propagation|Boolean constraint propagation|BCP",
+        1
+      ],
+      [
+        "Pure literal elimination",
+        1
+      ],
+      [
+        "MiniSat",
+        1
+      ],
+      [
+        "Glucose",
+        1
+      ],
+      [
+        "Kissat",
+        1
+      ],
+      [
+        "CaDiCaL",
+        1
+      ],
+      [
+        "CryptoMiniSat",
+        1
+      ],
+      [
+        "WalkSAT",
+        1
+      ],
+      [
+        "Z3",
+        2
+      ],
+      [
+        "PicoSAT",
+        2
+      ],
+      [
+        "Lingeling",
+        2
+      ],
+      [
+        "Plingeling",
+        2
+      ],
+      [
+        "Treengeling",
+        2
+      ],
+      [
+        "MapleSAT",
+        2
+      ],
+      [
+        "MapleLCMDistChronoBT",
+        2
+      ],
+      [
+        "Riss",
+        2
+      ],
+      [
+        "RSat",
+        2
+      ],
+      [
+        "Chaff",
+        2
+      ],
+      [
+        "zChaff",
+        2
+      ],
+      [
+        "GRASP",
+        2
+      ],
+      [
+        "BerkMin",
+        2
+      ],
+      [
+        "SATO",
+        2
+      ],
+      [
+        "SAT4J",
+        2
+      ],
+      [
+        "Satz",
+        2
+      ],
+      [
+        "PrecoSAT",
+        2
+      ],
+      [
+        "Siege",
+        2
+      ],
+      [
+        "PeneLoPe",
+        2
+      ],
+      [
+        "ManySAT",
+        2
+      ],
+      [
+        "Dimetheus",
+        2
+      ],
+      [
+        "Sparrow",
+        2
+      ],
+      [
+        "YalSAT",
+        2
+      ],
+      [
+        "ProbSAT",
+        2
+      ],
+      [
+        "GSAT",
+        2
+      ],
+      [
+        "Survey propagation",
+        2
+      ],
+      [
+        "Belief propagation",
+        2
+      ],
+      [
+        "Random restart",
+        2
+      ],
+      [
+        "Clause learning",
+        2
+      ],
+      [
+        "Watched literals",
+        2
+      ],
+      [
+        "VSIDS|Variable state independent decaying sum",
+        2
+      ],
+      [
+        "Backjumping",
+        2
+      ],
+      [
+        "Chronological backtracking",
+        3
+      ],
+      [
+        "Nonchronological backtracking",
+        3
+      ],
+      [
+        "First UIP|First unique implication point",
+        3
+      ],
+      [
+        "Conflict analysis",
+        3
+      ],
+      [
+        "Resolution",
+        3
+      ],
+      [
+        "Recursive clause minimization",
+        3
+      ],
+      [
+        "Self-subsuming resolution",
+        3
+      ],
+      [
+        "Asymmetric branching",
+        3
+      ],
+      [
+        "Forward subsumption",
+        3
+      ],
+      [
+        "Backward subsumption",
+        3
+      ],
+      [
+        "Bounded variable elimination|BVE",
+        3
+      ],
+      [
+        "Blocked clause elimination|BCE",
+        3
+      ],
+      [
+        "Hidden literal elimination|HLE",
+        3
+      ],
+      [
+        "Hidden tautology elimination|HTE",
+        3
+      ],
+      [
+        "Vivification",
+        3
+      ],
+      [
+        "Clause distillation",
+        3
+      ],
+      [
+        "Variable probing",
+        3
+      ],
+      [
+        "Failed literal probing",
+        3
+      ],
+      [
+        "Equivalence reasoning",
+        3
+      ],
+      [
+        "Gaussian elimination for XOR clauses",
+        3
+      ],
+      [
+        "Hyper-binary resolution",
+        3
+      ],
+      [
+        "Covered clause elimination|CCE",
+        3
+      ],
+      [
+        "Tseitin transformation",
+        3
+      ],
+      [
+        "Plaisted-Greenbaum transformation",
+        3
+      ],
+      [
+        "Structural hashing",
+        3
+      ],
+      [
+        "Preprocessing",
+        3
+      ],
+      [
+        "Inprocessing",
+        3
+      ],
+      [
+        "Gate extraction",
+        3
+      ],
+      [
+        "Binary implication graph",
+        3
+      ],
+      [
+        "Implication graph",
+        3
+      ],
+      [
+        "Cube and conquer",
+        3
+      ],
+      [
+        "Portfolio solving",
+        3
+      ],
+      [
+        "Incremental SAT solving",
+        3
+      ],
+      [
+        "Assumption-based SAT solving",
+        3
+      ],
+      [
+        "Unsatisfiable core extraction",
+        3
+      ],
+      [
+        "Deletion-based core minimization",
+        3
+      ],
+      [
+        "Lookahead SAT solving",
+        3
+      ],
+      [
+        "Stochastic local search|SLS",
+        3
+      ],
+      [
+        "Focused random walk",
+        3
+      ],
+      [
+        "Clause weighting",
+        3
+      ],
+      [
+        "Break count",
+        3
+      ],
+      [
+        "Luby restart sequence",
+        4
+      ],
+      [
+        "Geometric restarts",
+        4
+      ],
+      [
+        "Dynamic restarts",
+        4
+      ],
+      [
+        "Glucose LBD|Literal block distance",
+        4
+      ],
+      [
+        "Clause activity",
+        4
+      ],
+      [
+        "Learnt clause database reduction",
+        4
+      ],
+      [
+        "Phase saving",
+        4
+      ],
+      [
+        "Random polarity",
+        4
+      ],
+      [
+        "Jeroslow-Wang heuristic",
+        4
+      ],
+      [
+        "MOMS heuristic",
+        4
+      ],
+      [
+        "DLIS|Dynamic largest individual sum",
+        4
+      ],
+      [
+        "DLCS|Dynamic largest combined sum",
+        4
+      ],
+      [
+        "CHB|Conflict history based branching",
+        4
+      ],
+      [
+        "LRB|Learning rate branching",
+        4
+      ],
+      [
+        "EVSIDS",
+        4
+      ],
+      [
+        "VMTF|Variable move to front",
+        4
+      ],
+      [
+        "Decision level",
+        4
+      ],
+      [
+        "Failed assumptions",
+        4
+      ],
+      [
+        "Selector variables",
+        4
+      ],
+      [
+        "Symmetry breaking predicates",
+        4
+      ],
+      [
+        "Lex-leader constraints",
+        4
+      ],
+      [
+        "Blocked clause decomposition",
+        4
+      ],
+      [
+        "Bounded variable addition|BVA",
+        4
+      ],
+      [
+        "Extended resolution",
+        4
+      ],
+      [
+        "Clause lifting",
+        4
+      ],
+      [
+        "Backbone detection",
+        4
+      ],
+      [
+        "Autarky detection",
+        4
+      ],
+      [
+        "Variable reordering",
+        4
+      ],
+      [
+        "Tree-like resolution",
+        4
+      ],
+      [
+        "DAG-like resolution",
+        4
+      ],
+      [
+        "DRAT proof logging",
+        4
+      ],
+      [
+        "LRAT proof logging",
+        4
+      ],
+      [
+        "DRUP proof logging",
+        4
+      ],
+      [
+        "LPR proof logging",
+        4
+      ],
+      [
+        "SAT sweeping",
+        4
+      ],
+      [
+        "Sequential SAT solving for safety verification",
+        4
+      ],
+      [
+        "Unrolling for bounded model checking",
+        4
+      ],
+      [
+        "Clausal encodings of cardinality constraints",
+        4
+      ],
+      [
+        "Sequential counter encoding",
+        4
+      ],
+      [
+        "Totalizer encoding",
+        4
+      ],
+      [
+        "Cardinality networks",
+        4
+      ],
+      [
+        "Sorting network encoding",
+        4
+      ],
+      [
+        "Commander encoding",
+        4
+      ],
+      [
+        "Binary decision diagram SAT solving",
+        4
+      ],
+      [
+        "CSP backtracking",
+        4
+      ],
+      [
+        "Clasp",
+        4
+      ],
+      [
+        "Relsat",
+        4
+      ],
+      [
+        "March",
+        4
+      ],
+      [
+        "ParaFROST",
+        4
+      ],
+      [
+        "Mallob",
+        4
+      ],
+      [
+        "HordeSat",
+        4
+      ],
+      [
+        "COMiniSatPS",
+        4
+      ],
+      [
+        "MergeSAT",
+        4
+      ],
+      [
+        "IsaSAT",
+        4
+      ]
+    ]
+  },
+  {
+    "q": "Name a graph class or graph parameter",
+    "hint": "Planar, chordal, treewidth...",
+    "person": false,
+    "a": [
+      [
+        "Planar graph",
+        1
+      ],
+      [
+        "Tree",
+        1
+      ],
+      [
+        "Bipartite graph",
+        1
+      ],
+      [
+        "Complete graph",
+        1
+      ],
+      [
+        "Clique number",
+        1
+      ],
+      [
+        "Treewidth",
+        1
+      ],
+      [
+        "Graph diameter",
+        1
+      ],
+      [
+        "Chromatic number",
+        1
+      ],
+      [
+        "Directed acyclic graph|DAG",
+        1
+      ],
+      [
+        "Connected graph",
+        1
+      ],
+      [
+        "Chordal graph",
+        1
+      ],
+      [
+        "Regular graph",
+        1
+      ],
+      [
+        "Vertex degree|Graph degree",
+        1
+      ],
+      [
+        "Independent set number|Independence number",
+        1
+      ],
+      [
+        "Path graph",
+        2
+      ],
+      [
+        "Star graph",
+        2
+      ],
+      [
+        "Wheel graph",
+        2
+      ],
+      [
+        "Forest",
+        2
+      ],
+      [
+        "Multigraph",
+        2
+      ],
+      [
+        "Simple graph",
+        2
+      ],
+      [
+        "Directed graph|Digraph",
+        2
+      ],
+      [
+        "Undirected graph",
+        2
+      ],
+      [
+        "Tournament",
+        2
+      ],
+      [
+        "Complete bipartite graph",
+        2
+      ],
+      [
+        "Complete multipartite graph",
+        2
+      ],
+      [
+        "Eulerian graph",
+        2
+      ],
+      [
+        "Hamiltonian graph",
+        2
+      ],
+      [
+        "Outerplanar graph",
+        2
+      ],
+      [
+        "Interval graph",
+        2
+      ],
+      [
+        "Circular-arc graph",
+        2
+      ],
+      [
+        "Perfect graph",
+        2
+      ],
+      [
+        "Split graph",
+        2
+      ],
+      [
+        "Cograph",
+        2
+      ],
+      [
+        "Comparability graph",
+        2
+      ],
+      [
+        "Permutation graph",
+        2
+      ],
+      [
+        "Line graph",
+        2
+      ],
+      [
+        "Complement graph",
+        2
+      ],
+      [
+        "Trivially perfect graph",
+        2
+      ],
+      [
+        "Threshold graph",
+        2
+      ],
+      [
+        "Claw-free graph",
+        2
+      ],
+      [
+        "Cubic graph",
+        2
+      ],
+      [
+        "Strongly connected digraph",
+        2
+      ],
+      [
+        "Expander graph",
+        2
+      ],
+      [
+        "Ramanujan graph",
+        2
+      ],
+      [
+        "Hypercube graph",
+        2
+      ],
+      [
+        "Grid graph",
+        2
+      ],
+      [
+        "Lattice graph",
+        2
+      ],
+      [
+        "Cayley graph",
+        2
+      ],
+      [
+        "Graph girth",
+        2
+      ],
+      [
+        "Graph radius",
+        2
+      ],
+      [
+        "Maximum degree",
+        2
+      ],
+      [
+        "Minimum degree",
+        2
+      ],
+      [
+        "Average degree",
+        2
+      ],
+      [
+        "Vertex connectivity",
+        2
+      ],
+      [
+        "Edge connectivity",
+        2
+      ],
+      [
+        "Domination number",
+        2
+      ],
+      [
+        "Matching number",
+        2
+      ],
+      [
+        "Vertex cover number",
+        2
+      ],
+      [
+        "Degeneracy",
+        2
+      ],
+      [
+        "Pathwidth",
+        2
+      ],
+      [
+        "Cutwidth",
+        2
+      ],
+      [
+        "Tree depth",
+        2
+      ],
+      [
+        "Genus",
+        2
+      ],
+      [
+        "Graph thickness",
+        2
+      ],
+      [
+        "Proper interval graph",
+        3
+      ],
+      [
+        "Unit interval graph",
+        3
+      ],
+      [
+        "Unit disk graph",
+        3
+      ],
+      [
+        "Disk graph",
+        3
+      ],
+      [
+        "Intersection graph",
+        3
+      ],
+      [
+        "Circle graph",
+        3
+      ],
+      [
+        "Trapezoid graph",
+        3
+      ],
+      [
+        "Tolerance graph",
+        3
+      ],
+      [
+        "Probe interval graph",
+        3
+      ],
+      [
+        "Chordal bipartite graph",
+        3
+      ],
+      [
+        "Distance-hereditary graph",
+        3
+      ],
+      [
+        "Block graph",
+        3
+      ],
+      [
+        "Block-cactus graph",
+        3
+      ],
+      [
+        "Cactus graph",
+        3
+      ],
+      [
+        "Series-parallel graph",
+        3
+      ],
+      [
+        "Partial 2-tree",
+        3
+      ],
+      [
+        "Partial k-tree",
+        3
+      ],
+      [
+        "Apollonian graph",
+        3
+      ],
+      [
+        "Maximal planar graph",
+        3
+      ],
+      [
+        "Triangulated planar graph",
+        3
+      ],
+      [
+        "Wheel-free graph",
+        3
+      ],
+      [
+        "Triangle-free graph",
+        3
+      ],
+      [
+        "Berge graph",
+        3
+      ],
+      [
+        "Weakly chordal graph",
+        3
+      ],
+      [
+        "Co-chordal graph",
+        3
+      ],
+      [
+        "Co-bipartite graph",
+        3
+      ],
+      [
+        "Indifference graph",
+        3
+      ],
+      [
+        "Pseudoforest",
+        3
+      ],
+      [
+        "Pseudotree",
+        3
+      ],
+      [
+        "Unicyclic graph",
+        3
+      ],
+      [
+        "Bicyclic graph",
+        3
+      ],
+      [
+        "Bipartite tournament",
+        3
+      ],
+      [
+        "Semicomplete digraph",
+        3
+      ],
+      [
+        "Locally semicomplete digraph",
+        3
+      ],
+      [
+        "Split digraph",
+        3
+      ],
+      [
+        "Threshold digraph",
+        3
+      ],
+      [
+        "Strongly regular graph",
+        3
+      ],
+      [
+        "Distance-regular graph",
+        3
+      ],
+      [
+        "Distance-transitive graph",
+        3
+      ],
+      [
+        "Vertex-transitive graph",
+        3
+      ],
+      [
+        "Edge-transitive graph",
+        3
+      ],
+      [
+        "Cage graph",
+        3
+      ],
+      [
+        "Moore graph",
+        3
+      ],
+      [
+        "Snark",
+        3
+      ],
+      [
+        "Levi graph",
+        3
+      ],
+      [
+        "Incidence graph",
+        3
+      ],
+      [
+        "Median graph",
+        3
+      ],
+      [
+        "Partial cube",
+        3
+      ],
+      [
+        "Antipodal graph",
+        3
+      ],
+      [
+        "Distance degree regular graph",
+        3
+      ],
+      [
+        "Arithmetic graph",
+        3
+      ],
+      [
+        "Circulant graph",
+        3
+      ],
+      [
+        "Kneser graph",
+        3
+      ],
+      [
+        "Johnson graph",
+        3
+      ],
+      [
+        "Grassmann graph",
+        3
+      ],
+      [
+        "Hamming graph",
+        3
+      ],
+      [
+        "De Bruijn graph",
+        3
+      ],
+      [
+        "Kautz graph",
+        3
+      ],
+      [
+        "Hanoi graph",
+        3
+      ],
+      [
+        "Butterfly graph",
+        3
+      ],
+      [
+        "Boolean lattice graph",
+        3
+      ],
+      [
+        "Bipartite double cover",
+        3
+      ],
+      [
+        "Graph power",
+        3
+      ],
+      [
+        "Graph square",
+        3
+      ],
+      [
+        "Graph subdivision",
+        3
+      ],
+      [
+        "Graph minor class",
+        3
+      ],
+      [
+        "Clique-width",
+        4
+      ],
+      [
+        "Rank-width",
+        4
+      ],
+      [
+        "Linear rank-width",
+        4
+      ],
+      [
+        "Boolean-width",
+        4
+      ],
+      [
+        "Mim-width",
+        4
+      ],
+      [
+        "Twin-width",
+        4
+      ],
+      [
+        "Branchwidth",
+        4
+      ],
+      [
+        "Carving width",
+        4
+      ],
+      [
+        "Bandwidth",
+        4
+      ],
+      [
+        "Track number",
+        4
+      ],
+      [
+        "Queue number",
+        4
+      ],
+      [
+        "Stack number|Book thickness",
+        4
+      ],
+      [
+        "Geometric thickness",
+        4
+      ],
+      [
+        "Arboricity",
+        4
+      ],
+      [
+        "Linear arboricity",
+        4
+      ],
+      [
+        "Pseudoarboricity",
+        4
+      ],
+      [
+        "Acyclic chromatic number",
+        4
+      ],
+      [
+        "List chromatic number|Choice number",
+        4
+      ],
+      [
+        "Fractional chromatic number",
+        4
+      ],
+      [
+        "Chromatic index",
+        4
+      ],
+      [
+        "List chromatic index",
+        4
+      ],
+      [
+        "Star chromatic number",
+        4
+      ],
+      [
+        "Total chromatic number",
+        4
+      ],
+      [
+        "Circular chromatic number",
+        4
+      ],
+      [
+        "Hadwiger number",
+        4
+      ],
+      [
+        "Colin de Verdière invariant",
+        4
+      ],
+      [
+        "Metric dimension",
+        4
+      ],
+      [
+        "Locating domination number",
+        4
+      ],
+      [
+        "Total domination number",
+        4
+      ],
+      [
+        "Independent domination number",
+        4
+      ],
+      [
+        "Roman domination number",
+        4
+      ],
+      [
+        "Zero forcing number",
+        4
+      ],
+      [
+        "Power domination number",
+        4
+      ],
+      [
+        "Feedback vertex number",
+        4
+      ],
+      [
+        "Feedback edge number",
+        4
+      ],
+      [
+        "Cyclomatic number",
+        4
+      ],
+      [
+        "Edge clique cover number",
+        4
+      ],
+      [
+        "Vertex clique cover number",
+        4
+      ],
+      [
+        "Biclique partition number",
+        4
+      ],
+      [
+        "Shannon capacity",
+        4
+      ],
+      [
+        "Lovász theta number",
+        4
+      ],
+      [
+        "Core number",
+        4
+      ],
+      [
+        "H-index of a graph",
+        4
+      ],
+      [
+        "Algebraic connectivity",
+        4
+      ],
+      [
+        "Spectral radius",
+        4
+      ],
+      [
+        "Graph energy",
+        4
+      ],
+      [
+        "Cheeger constant",
+        4
+      ],
+      [
+        "Conductance",
+        4
+      ],
+      [
+        "Expansion",
+        4
+      ],
+      [
+        "Dilation",
+        4
+      ],
+      [
+        "Congestion",
+        4
+      ],
+      [
+        "Crossing number",
+        4
+      ],
+      [
+        "Odd crossing number",
+        4
+      ],
+      [
+        "Pair crossing number",
+        4
+      ],
+      [
+        "Planar slope number",
+        4
+      ],
+      [
+        "Sphericity",
+        4
+      ],
+      [
+        "Boxicity",
+        4
+      ],
+      [
+        "Cubicity",
+        4
+      ],
+      [
+        "Euler genus",
+        4
+      ],
+      [
+        "Orientable genus",
+        4
+      ],
+      [
+        "Nonorientable genus",
+        4
+      ],
+      [
+        "Maximum genus",
+        4
+      ],
+      [
+        "Graph circumference",
+        4
+      ],
+      [
+        "Odd girth",
+        4
+      ],
+      [
+        "Odd cycle transversal number",
+        4
+      ],
+      [
+        "Cluster deletion number",
+        4
+      ],
+      [
+        "Neighborhood diversity",
+        4
+      ],
+      [
+        "Modular width",
+        4
+      ],
+      [
+        "Vertex integrity",
+        4
+      ],
+      [
+        "Edge integrity",
+        4
+      ],
+      [
+        "Cop number",
+        4
+      ],
+      [
+        "Signed graph",
+        4
+      ],
+      [
+        "Gain graph",
+        4
+      ],
+      [
+        "Voltage graph",
+        4
+      ],
+      [
+        "Temporal graph",
+        4
+      ],
+      [
+        "Graphon",
+        4
+      ]
+    ]
+  },
+  {
+    "q": "Name a famous named graph",
+    "hint": "Petersen and company.",
+    "person": false,
+    "a": [
+      [
+        "Petersen graph",
+        1
+      ],
+      [
+        "Utility graph|K3,3",
+        1
+      ],
+      [
+        "Heawood graph",
+        1
+      ],
+      [
+        "Dürer graph",
+        1
+      ],
+      [
+        "Tutte graph",
+        1
+      ],
+      [
+        "Dodecahedral graph",
+        1
+      ],
+      [
+        "Icosahedral graph",
+        1
+      ],
+      [
+        "Cube graph|Cubical graph",
+        1
+      ],
+      [
+        "Octahedral graph",
+        1
+      ],
+      [
+        "Tetrahedral graph",
+        1
+      ],
+      [
+        "Desargues graph",
+        2
+      ],
+      [
+        "Möbius-Kantor graph",
+        2
+      ],
+      [
+        "Hoffman-Singleton graph",
+        2
+      ],
+      [
+        "Robertson graph",
+        2
+      ],
+      [
+        "Robertson-Wegner graph",
+        2
+      ],
+      [
+        "McGee graph",
+        2
+      ],
+      [
+        "Tutte-Coxeter graph|Tutte 8-cage",
+        2
+      ],
+      [
+        "Foster graph",
+        2
+      ],
+      [
+        "Biggs-Smith graph",
+        2
+      ],
+      [
+        "Gray graph",
+        2
+      ],
+      [
+        "Frucht graph",
+        2
+      ],
+      [
+        "Herschel graph",
+        2
+      ],
+      [
+        "Chvátal graph",
+        2
+      ],
+      [
+        "Grötzsch graph",
+        2
+      ],
+      [
+        "Moser spindle",
+        2
+      ],
+      [
+        "Shrikhande graph",
+        2
+      ],
+      [
+        "Clebsch graph",
+        2
+      ],
+      [
+        "Paley graph",
+        2
+      ],
+      [
+        "Higman-Sims graph",
+        2
+      ],
+      [
+        "Gewirtz graph",
+        2
+      ],
+      [
+        "Cameron graph",
+        2
+      ],
+      [
+        "Hamming graph",
+        2
+      ],
+      [
+        "Johnson graph",
+        2
+      ],
+      [
+        "Kneser graph",
+        2
+      ],
+      [
+        "Wagner graph",
+        2
+      ],
+      [
+        "Franklin graph",
+        2
+      ],
+      [
+        "Bidiakis cube",
+        2
+      ],
+      [
+        "Goldner-Harary graph",
+        2
+      ],
+      [
+        "Zachary karate club graph",
+        2
+      ],
+      [
+        "Dolphin social network graph",
+        2
+      ],
+      [
+        "Coxeter graph",
+        3
+      ],
+      [
+        "Klein cubic graph",
+        3
+      ],
+      [
+        "Folkman graph",
+        3
+      ],
+      [
+        "F26A graph",
+        3
+      ],
+      [
+        "F38A graph",
+        3
+      ],
+      [
+        "Dejter graph",
+        3
+      ],
+      [
+        "Harries graph",
+        3
+      ],
+      [
+        "Harries-Wong graph",
+        3
+      ],
+      [
+        "Szekeres snark",
+        3
+      ],
+      [
+        "Watkins snark",
+        3
+      ],
+      [
+        "Loupekine snark",
+        3
+      ],
+      [
+        "Blanuša snarks",
+        3
+      ],
+      [
+        "Flower snark",
+        3
+      ],
+      [
+        "Double-star snark",
+        3
+      ],
+      [
+        "Tietze graph",
+        3
+      ],
+      [
+        "Celmins-Swart snark",
+        3
+      ],
+      [
+        "Goldberg snark",
+        3
+      ],
+      [
+        "Balaban 10-cage",
+        3
+      ],
+      [
+        "Balaban 11-cage",
+        3
+      ],
+      [
+        "Wells graph",
+        3
+      ],
+      [
+        "Perkel graph",
+        3
+      ],
+      [
+        "Livingstone graph",
+        3
+      ],
+      [
+        "Sylvester graph",
+        3
+      ],
+      [
+        "McLaughlin graph",
+        3
+      ],
+      [
+        "Schläfli graph",
+        3
+      ],
+      [
+        "Hoffman graph",
+        3
+      ],
+      [
+        "Brinkmann graph",
+        3
+      ],
+      [
+        "Brouwer-Haemers graph",
+        3
+      ],
+      [
+        "Doro graph",
+        3
+      ],
+      [
+        "Conway-Smith graph",
+        3
+      ],
+      [
+        "Gosset graph",
+        3
+      ],
+      [
+        "Schur graph",
+        3
+      ],
+      [
+        "Schrijver graph",
+        3
+      ],
+      [
+        "Andrásfai graph",
+        3
+      ],
+      [
+        "Sierpinski graph",
+        3
+      ],
+      [
+        "Apollonian network",
+        3
+      ],
+      [
+        "Wiener-Araya graph",
+        3
+      ],
+      [
+        "Ellingham-Horton graph",
+        3
+      ],
+      [
+        "Georges graph",
+        3
+      ],
+      [
+        "Holt graph",
+        3
+      ],
+      [
+        "Leech lattice contact graph",
+        4
+      ],
+      [
+        "G2(4) graph",
+        4
+      ],
+      [
+        "Fi22 graph",
+        4
+      ],
+      [
+        "Fi23 graph",
+        4
+      ],
+      [
+        "Fi24 graph",
+        4
+      ],
+      [
+        "Tits graph",
+        4
+      ],
+      [
+        "Tits generalized octagon incidence graph",
+        4
+      ],
+      [
+        "Kittell graph",
+        4
+      ],
+      [
+        "Meredith graph",
+        4
+      ],
+      [
+        "Horton graph",
+        4
+      ],
+      [
+        "Owens graph",
+        4
+      ],
+      [
+        "Sousselier graph",
+        4
+      ],
+      [
+        "Möbius ladder M8",
+        4
+      ],
+      [
+        "Grinberg graph",
+        4
+      ],
+      [
+        "Markström graph",
+        4
+      ],
+      [
+        "Meringer graph",
+        4
+      ],
+      [
+        "Euclid-Mullin graph",
+        4
+      ]
+    ]
+  },
+  {
+    "q": "Name a concept from information theory",
+    "hint": "",
+    "person": false,
+    "a": [
+      [
+        "Entropy|Shannon entropy",
+        1
+      ],
+      [
+        "Mutual information|MI",
+        1
+      ],
+      [
+        "Kullback-Leibler divergence|KL divergence|Relative entropy",
+        1
+      ],
+      [
+        "Channel capacity",
+        1
+      ],
+      [
+        "Conditional entropy",
+        1
+      ],
+      [
+        "Cross entropy",
+        1
+      ],
+      [
+        "Source coding",
+        1
+      ],
+      [
+        "Channel coding",
+        1
+      ],
+      [
+        "Rate-distortion theory",
+        1
+      ],
+      [
+        "Information content|Self-information|Surprisal",
+        1
+      ],
+      [
+        "Noisy channel coding theorem|Shannon channel coding theorem",
+        1
+      ],
+      [
+        "Data processing inequality|DPI",
+        1
+      ],
+      [
+        "Huffman coding",
+        1
+      ],
+      [
+        "Information bottleneck",
+        1
+      ],
+      [
+        "Joint entropy",
+        2
+      ],
+      [
+        "Chain rule for entropy",
+        2
+      ],
+      [
+        "Chain rule for mutual information",
+        2
+      ],
+      [
+        "Conditional mutual information|CMI",
+        2
+      ],
+      [
+        "Differential entropy",
+        2
+      ],
+      [
+        "Rényi entropy",
+        2
+      ],
+      [
+        "Min-entropy",
+        2
+      ],
+      [
+        "Max-entropy",
+        2
+      ],
+      [
+        "Collision entropy",
+        2
+      ],
+      [
+        "Hartley entropy",
+        2
+      ],
+      [
+        "Tsallis entropy",
+        2
+      ],
+      [
+        "Jensen-Shannon divergence|JSD",
+        2
+      ],
+      [
+        "Total variation distance|TV distance",
+        2
+      ],
+      [
+        "Fisher information",
+        2
+      ],
+      [
+        "Fisher information matrix",
+        2
+      ],
+      [
+        "Cramér-Rao bound|CRLB",
+        2
+      ],
+      [
+        "Fano's inequality",
+        2
+      ],
+      [
+        "Pinsker's inequality",
+        2
+      ],
+      [
+        "Kraft-McMillan inequality|Kraft inequality",
+        2
+      ],
+      [
+        "Typical set",
+        2
+      ],
+      [
+        "Asymptotic equipartition property|AEP",
+        2
+      ],
+      [
+        "Source coding theorem",
+        2
+      ],
+      [
+        "Shannon-Fano coding",
+        2
+      ],
+      [
+        "Arithmetic coding",
+        2
+      ],
+      [
+        "Lempel-Ziv coding",
+        2
+      ],
+      [
+        "Entropy rate",
+        2
+      ],
+      [
+        "Ergodic source",
+        2
+      ],
+      [
+        "Memoryless channel",
+        2
+      ],
+      [
+        "Discrete memoryless channel|DMC",
+        2
+      ],
+      [
+        "Binary symmetric channel|BSC",
+        2
+      ],
+      [
+        "Binary erasure channel|BEC",
+        2
+      ],
+      [
+        "Additive white Gaussian noise channel|AWGN channel",
+        2
+      ],
+      [
+        "Binary asymmetric channel|BAC",
+        2
+      ],
+      [
+        "Channel dispersion",
+        2
+      ],
+      [
+        "Capacity-achieving input distribution",
+        2
+      ],
+      [
+        "Shannon-Hartley theorem",
+        2
+      ],
+      [
+        "Zero-error capacity",
+        2
+      ],
+      [
+        "Error exponent",
+        2
+      ],
+      [
+        "Redundancy",
+        2
+      ],
+      [
+        "Information gain",
+        2
+      ],
+      [
+        "Conditional independence",
+        2
+      ],
+      [
+        "Markov chain",
+        2
+      ],
+      [
+        "Markov source",
+        2
+      ],
+      [
+        "Blahut-Arimoto algorithm|BA algorithm",
+        3
+      ],
+      [
+        "Gallager bound",
+        3
+      ],
+      [
+        "Gallager E0 function",
+        3
+      ],
+      [
+        "Random coding exponent",
+        3
+      ],
+      [
+        "Expurgated exponent",
+        3
+      ],
+      [
+        "Sphere-packing bound",
+        3
+      ],
+      [
+        "Meta-converse",
+        3
+      ],
+      [
+        "Dependence testing bound",
+        3
+      ],
+      [
+        "Moderate deviations",
+        3
+      ],
+      [
+        "Second-order coding rate",
+        3
+      ],
+      [
+        "Finite-blocklength coding",
+        3
+      ],
+      [
+        "Mismatched decoding",
+        3
+      ],
+      [
+        "Generalized mutual information|GMI",
+        3
+      ],
+      [
+        "Information density",
+        3
+      ],
+      [
+        "Information spectrum",
+        3
+      ],
+      [
+        "Spectral sup-mutual information rate",
+        3
+      ],
+      [
+        "Spectral inf-mutual information rate",
+        3
+      ],
+      [
+        "Verdú-Han lemma",
+        3
+      ],
+      [
+        "Feinstein's lemma",
+        3
+      ],
+      [
+        "Strong converse",
+        3
+      ],
+      [
+        "Weak converse",
+        3
+      ],
+      [
+        "Shannon lower bound",
+        3
+      ],
+      [
+        "Successive refinement",
+        3
+      ],
+      [
+        "Reverse water-filling",
+        3
+      ],
+      [
+        "Operational rate-distortion function",
+        3
+      ],
+      [
+        "Distortion measure",
+        3
+      ],
+      [
+        "Excess distortion probability",
+        3
+      ],
+      [
+        "Slepian-Wolf coding",
+        3
+      ],
+      [
+        "Wyner-Ziv coding",
+        3
+      ],
+      [
+        "Berger-Tung coding",
+        3
+      ],
+      [
+        "CEO problem",
+        3
+      ],
+      [
+        "Multiple-description coding",
+        3
+      ],
+      [
+        "Distributed source coding",
+        3
+      ],
+      [
+        "Network information theory",
+        3
+      ],
+      [
+        "Relay channel",
+        3
+      ],
+      [
+        "Multiple access channel|MAC",
+        3
+      ],
+      [
+        "Broadcast channel",
+        3
+      ],
+      [
+        "Interference channel",
+        3
+      ],
+      [
+        "Wiretap channel",
+        3
+      ],
+      [
+        "Cut-set bound",
+        3
+      ],
+      [
+        "Decode-and-forward",
+        3
+      ],
+      [
+        "Compress-and-forward",
+        3
+      ],
+      [
+        "Amplify-and-forward",
+        3
+      ],
+      [
+        "Superposition coding",
+        3
+      ],
+      [
+        "Dirty paper coding|Costa coding",
+        3
+      ],
+      [
+        "Gel'fand-Pinsker coding",
+        3
+      ],
+      [
+        "Marton region",
+        3
+      ],
+      [
+        "Han-Kobayashi region",
+        3
+      ],
+      [
+        "Ahlswede dichotomy",
+        3
+      ],
+      [
+        "Entropy power inequality|EPI",
+        4
+      ],
+      [
+        "de Bruijn identity",
+        4
+      ],
+      [
+        "Stam inequality",
+        4
+      ],
+      [
+        "I-MMSE relationship",
+        4
+      ],
+      [
+        "Minimum mean-square error|MMSE",
+        4
+      ],
+      [
+        "Donsker-Varadhan variational formula",
+        4
+      ],
+      [
+        "Data processing equality",
+        4
+      ],
+      [
+        "Strong data processing inequality|SDPI",
+        4
+      ],
+      [
+        "Dobrushin coefficient",
+        4
+      ],
+      [
+        "Channel contraction coefficient",
+        4
+      ],
+      [
+        "Hypercontractivity ribbon",
+        4
+      ],
+      [
+        "Gray-Wyner network",
+        4
+      ],
+      [
+        "Wyner common information",
+        4
+      ],
+      [
+        "Gács-Körner common information",
+        4
+      ],
+      [
+        "Total correlation|Multi-information",
+        4
+      ],
+      [
+        "Dual total correlation|Binding information",
+        4
+      ],
+      [
+        "Interaction information",
+        4
+      ],
+      [
+        "Partial information decomposition|PID",
+        4
+      ],
+      [
+        "Directed information",
+        4
+      ],
+      [
+        "Transfer entropy",
+        4
+      ],
+      [
+        "Effective information",
+        4
+      ],
+      [
+        "Relative entropy rate",
+        4
+      ],
+      [
+        "Rényi divergence",
+        4
+      ],
+      [
+        "Csiszár f-divergence|Ali-Silvey divergence",
+        4
+      ],
+      [
+        "Hellinger distance",
+        4
+      ],
+      [
+        "Bhattacharyya distance",
+        4
+      ],
+      [
+        "Chernoff information",
+        4
+      ],
+      [
+        "Bretagnolle-Huber inequality",
+        4
+      ],
+      [
+        "Information radius",
+        4
+      ],
+      [
+        "Augustin information",
+        4
+      ],
+      [
+        "Sibson mutual information",
+        4
+      ],
+      [
+        "Arimoto mutual information",
+        4
+      ],
+      [
+        "Maximal leakage",
+        4
+      ],
+      [
+        "Maximal correlation|Hirschfeld-Gebelein-Rényi correlation",
+        4
+      ],
+      [
+        "Channel resolvability",
+        4
+      ],
+      [
+        "Soft covering",
+        4
+      ],
+      [
+        "Channel synthesis",
+        4
+      ],
+      [
+        "Privacy funnel",
+        4
+      ],
+      [
+        "Semantic security",
+        4
+      ],
+      [
+        "Perfect secrecy",
+        4
+      ],
+      [
+        "Secrecy capacity",
+        4
+      ],
+      [
+        "Secret key agreement",
+        4
+      ],
+      [
+        "Information reconciliation",
+        4
+      ],
+      [
+        "Privacy amplification",
+        4
+      ],
+      [
+        "Leftover hash lemma",
+        4
+      ],
+      [
+        "Smooth min-entropy",
+        4
+      ],
+      [
+        "Conditional guessing entropy",
+        4
+      ],
+      [
+        "Guesswork",
+        4
+      ],
+      [
+        "Quantum relative entropy",
+        4
+      ],
+      [
+        "Von Neumann entropy",
+        4
+      ],
+      [
+        "Holevo bound",
+        4
+      ],
+      [
+        "Entanglement-assisted classical capacity",
+        4
+      ],
+      [
+        "Coherent information",
+        4
+      ],
+      [
+        "Degradable channel",
+        4
+      ],
+      [
+        "Quantum capacity",
+        4
+      ],
+      [
+        "Schumacher compression",
+        4
+      ],
+      [
+        "Quantum data processing inequality",
+        4
+      ],
+      [
+        "Quantum state merging",
+        4
+      ],
+      [
+        "Entropy accumulation theorem",
+        4
+      ],
+      [
+        "Entropic uncertainty relation",
+        4
+      ]
+    ]
+  },
+  {
+    "q": "Name a cryptographic hardness assumption",
+    "hint": "",
+    "person": false,
+    "a": [
+      [
+        "Integer factorization assumption",
+        1
+      ],
+      [
+        "Discrete logarithm assumption|DLP",
+        1
+      ],
+      [
+        "Decisional Diffie-Hellman assumption|DDH",
+        1
+      ],
+      [
+        "Computational Diffie-Hellman assumption|CDH",
+        1
+      ],
+      [
+        "RSA assumption",
+        1
+      ],
+      [
+        "Learning with errors assumption|LWE",
+        1
+      ],
+      [
+        "Learning parity with noise assumption|LPN",
+        1
+      ],
+      [
+        "Shortest vector problem assumption|SVP hardness",
+        1
+      ],
+      [
+        "Quadratic residuosity assumption|QR assumption",
+        1
+      ],
+      [
+        "One-way functions exist|OWF assumption",
+        1
+      ],
+      [
+        "Strong RSA assumption",
+        2
+      ],
+      [
+        "Ring learning with errors assumption|Ring-LWE|RLWE",
+        2
+      ],
+      [
+        "Module learning with errors assumption|Module-LWE|MLWE",
+        2
+      ],
+      [
+        "Short integer solution assumption|SIS",
+        2
+      ],
+      [
+        "Ring short integer solution assumption|Ring-SIS|RSIS",
+        2
+      ],
+      [
+        "Module short integer solution assumption|Module-SIS|MSIS",
+        2
+      ],
+      [
+        "Learning with rounding assumption|LWR",
+        2
+      ],
+      [
+        "Ring learning with rounding assumption|Ring-LWR|RLWR",
+        2
+      ],
+      [
+        "Module learning with rounding assumption|Module-LWR|MLWR",
+        2
+      ],
+      [
+        "RSA subgroup decision assumption",
+        2
+      ],
+      [
+        "Decisional composite residuosity assumption|DCRA",
+        2
+      ],
+      [
+        "Computational composite residuosity assumption|CCRA",
+        2
+      ],
+      [
+        "Gap Diffie-Hellman assumption|GDH",
+        2
+      ],
+      [
+        "Bilinear Diffie-Hellman assumption|BDH",
+        2
+      ],
+      [
+        "Decisional bilinear Diffie-Hellman assumption|DBDH",
+        2
+      ],
+      [
+        "Computational bilinear Diffie-Hellman assumption|CBDH",
+        2
+      ],
+      [
+        "Symmetric external Diffie-Hellman assumption|SXDH",
+        2
+      ],
+      [
+        "External Diffie-Hellman assumption|XDH",
+        2
+      ],
+      [
+        "Knowledge of exponent assumption|KEA",
+        2
+      ],
+      [
+        "Collision-resistant hash functions exist|CRHF assumption",
+        2
+      ],
+      [
+        "McEliece assumption",
+        2
+      ],
+      [
+        "Syndrome decoding assumption",
+        2
+      ],
+      [
+        "Random code indistinguishability",
+        2
+      ],
+      [
+        "One-more RSA assumption",
+        3
+      ],
+      [
+        "One-more discrete logarithm assumption",
+        3
+      ],
+      [
+        "One-more Diffie-Hellman assumption",
+        3
+      ],
+      [
+        "Square Diffie-Hellman assumption",
+        3
+      ],
+      [
+        "Gap bilinear Diffie-Hellman assumption|GBDH",
+        3
+      ],
+      [
+        "Decisional linear assumption|DLIN",
+        3
+      ],
+      [
+        "Decision 3-linear assumption|3-LIN",
+        3
+      ],
+      [
+        "Decision k-linear assumption|k-LIN",
+        3
+      ],
+      [
+        "Matrix Diffie-Hellman assumption|MDDH",
+        3
+      ],
+      [
+        "k-Linear Diffie-Hellman assumption",
+        3
+      ],
+      [
+        "Subgroup decision assumption",
+        3
+      ],
+      [
+        "Composite-order subgroup hiding assumption",
+        3
+      ],
+      [
+        "q-Strong Diffie-Hellman assumption|q-SDH",
+        3
+      ],
+      [
+        "q-Bilinear Diffie-Hellman exponent assumption|q-BDHE",
+        3
+      ],
+      [
+        "q-Decisional Diffie-Hellman inversion assumption|q-DDHI",
+        3
+      ],
+      [
+        "q-Diffie-Hellman inversion assumption|q-DHI",
+        3
+      ],
+      [
+        "q-Diffie-Hellman exponent assumption|q-DHE",
+        3
+      ],
+      [
+        "q-Power Diffie-Hellman assumption|q-PDH",
+        3
+      ],
+      [
+        "q-Parallel bilinear Diffie-Hellman exponent assumption|q-parallel BDHE",
+        3
+      ],
+      [
+        "Linear-only encryption assumption",
+        3
+      ],
+      [
+        "Linear hidden shift assumption",
+        3
+      ],
+      [
+        "Approximate greatest common divisor assumption|AGCD",
+        3
+      ],
+      [
+        "Decisional approximate GCD assumption",
+        3
+      ],
+      [
+        "Binary LWE assumption",
+        3
+      ],
+      [
+        "Small-secret LWE assumption",
+        3
+      ],
+      [
+        "Sparse LPN assumption",
+        3
+      ],
+      [
+        "Ring-LPN assumption",
+        3
+      ],
+      [
+        "Module-LPN assumption",
+        3
+      ],
+      [
+        "Bounded distance decoding assumption|BDD hardness",
+        3
+      ],
+      [
+        "Unique shortest vector assumption|uSVP hardness",
+        3
+      ],
+      [
+        "GapSVP hardness",
+        3
+      ],
+      [
+        "Shortest independent vectors assumption|SIVP hardness",
+        3
+      ],
+      [
+        "Closest vector assumption|CVP hardness",
+        3
+      ],
+      [
+        "Inhomogeneous SIS assumption|ISIS",
+        3
+      ],
+      [
+        "Ring inhomogeneous SIS assumption",
+        3
+      ],
+      [
+        "NTRU assumption",
+        3
+      ],
+      [
+        "Approximate ideal lattice SVP assumption",
+        3
+      ],
+      [
+        "Quasi-cyclic syndrome decoding assumption|QCSD",
+        4
+      ],
+      [
+        "Quasi-cyclic codeword finding assumption",
+        4
+      ],
+      [
+        "Decisional quasi-cyclic syndrome decoding assumption|DQCSD",
+        4
+      ],
+      [
+        "Quasi-dyadic syndrome decoding assumption",
+        4
+      ],
+      [
+        "Rank syndrome decoding assumption|RSD",
+        4
+      ],
+      [
+        "Rank support learning assumption|RSL",
+        4
+      ],
+      [
+        "Rank support recovery assumption|RSR",
+        4
+      ],
+      [
+        "Ideal rank syndrome decoding assumption",
+        4
+      ],
+      [
+        "Regular syndrome decoding assumption",
+        4
+      ],
+      [
+        "Lee metric syndrome decoding assumption",
+        4
+      ],
+      [
+        "Isogeny path finding assumption",
+        4
+      ],
+      [
+        "Supersingular isogeny problem|SSI assumption",
+        4
+      ],
+      [
+        "Commutative supersingular isogeny Diffie-Hellman assumption|CSIDH assumption",
+        4
+      ],
+      [
+        "Group action vectorization assumption",
+        4
+      ],
+      [
+        "Group action parallelization assumption",
+        4
+      ],
+      [
+        "Endomorphism ring computation assumption|EndRing assumption",
+        4
+      ],
+      [
+        "Supersingular endomorphism ring assumption",
+        4
+      ],
+      [
+        "Claw-free functions exist|Claw-free assumption",
+        4
+      ],
+      [
+        "Trapdoor permutations exist|TDP assumption",
+        4
+      ],
+      [
+        "Pseudorandom functions exist|PRF assumption",
+        4
+      ],
+      [
+        "Pseudorandom generators exist|PRG assumption",
+        4
+      ],
+      [
+        "One-way permutations exist|OWP assumption",
+        4
+      ],
+      [
+        "Target collision-resistant hashing exists|TCR assumption",
+        4
+      ],
+      [
+        "Correlation-intractable hashing assumption",
+        4
+      ],
+      [
+        "Indistinguishability obfuscation exists|iO assumption",
+        4
+      ],
+      [
+        "Circular security assumption",
+        4
+      ],
+      [
+        "Key-dependent message security assumption|KDM assumption",
+        4
+      ],
+      [
+        "Multivariate quadratic assumption|MQ assumption",
+        4
+      ],
+      [
+        "Isomorphism of polynomials assumption|IP assumption",
+        4
+      ],
+      [
+        "MinRank assumption",
+        4
+      ],
+      [
+        "Tensor isomorphism assumption",
+        4
+      ],
+      [
+        "Alternating trilinear form equivalence assumption",
+        4
+      ],
+      [
+        "Lattice isomorphism assumption",
+        4
+      ],
+      [
+        "Group action discrete logarithm assumption",
+        4
+      ]
+    ]
+  }
+]

@@ -1,0 +1,27 @@
+[
+ {
+  "q": "Name a SAT-solving technique or SAT solver",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a graph class or graph parameter",
+  "hint": "Planar, chordal, treewidth...",
+  "person": false
+ },
+ {
+  "q": "Name a famous named graph",
+  "hint": "Petersen and company.",
+  "person": false
+ },
+ {
+  "q": "Name a concept from information theory",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a cryptographic hardness assumption",
+  "hint": "",
+  "person": false
+ }
+]

@@ -1,0 +1,719 @@
+[
+  {
+    "q": "Name a number-theory concept used in CS",
+    "a": [
+      [
+        "Binary Exponentiation|Binary exponentiation",
+        1
+      ],
+      [
+        "Euclidean algorithm for computing the greatest common divisor|Euclidean algorithm|Euclid's algorithm",
+        1
+      ],
+      [
+        "Extended Euclidean Algorithm|Extended Euclidean algorithm",
+        1
+      ],
+      [
+        "Sieve of Eratosthenes|Sieve of Eratosthenes",
+        1
+      ],
+      [
+        "Primality tests|Primality testing",
+        1
+      ],
+      [
+        "Integer factorization|Integer factorization",
+        1
+      ],
+      [
+        "Euler's totient function|Euler totient function|Totient function",
+        1
+      ],
+      [
+        "Number of divisors / sum of divisors|Divisor count|Sum of divisors",
+        1
+      ],
+      [
+        "Modular Inverse|Modular inverse",
+        1
+      ],
+      [
+        "Chinese Remainder Theorem|CRT",
+        1
+      ],
+      [
+        "Garner's Algorithm|Garner algorithm",
+        1
+      ],
+      [
+        "Factorial modulo p|Factorial modulo prime",
+        1
+      ],
+      [
+        "Discrete Log|Discrete logarithm",
+        1
+      ],
+      [
+        "Primitive Root|Primitive root",
+        1
+      ],
+      [
+        "Discrete Root|Discrete root",
+        2
+      ],
+      [
+        "Montgomery Multiplication|Montgomery multiplication",
+        2
+      ],
+      [
+        "Continued fractions|Continued fraction",
+        2
+      ],
+      [
+        "Factoring Exponentiation|Factoring exponentiation",
+        2
+      ]
+    ]
+  },
+  {
+    "q": "Name a computational geometry algorithm or problem",
+    "a": [
+      [
+        "Linear Diophantine Equations|Linear Diophantine equation",
+        1
+      ],
+      [
+        "Linear Sieve|Linear sieve|Euler sieve",
+        1
+      ],
+      [
+        "Linear Congruence Equation|Linear congruence",
+        1
+      ],
+      [
+        "Basic Geometry|Computational geometry basics",
+        3
+      ],
+      [
+        "Finding the equation of a line for a segment|Line equation",
+        3
+      ],
+      [
+        "Intersection Point of Lines|Line intersection",
+        3
+      ],
+      [
+        "Check if two segments intersect|Segment intersection test",
+        3
+      ],
+      [
+        "Intersection of Segments|Segment intersection",
+        3
+      ],
+      [
+        "Circle-Line Intersection|Circle-line intersection",
+        3
+      ],
+      [
+        "Circle-Circle Intersection|Circle-circle intersection",
+        3
+      ],
+      [
+        "Common tangents to two circles|Common circle tangents",
+        3
+      ],
+      [
+        "Length of the union of segments|Union of segments",
+        3
+      ],
+      [
+        "Area of simple polygon|Polygon area",
+        3
+      ],
+      [
+        "Check if points belong to the convex polygon in O(log N)|Point-in-convex-polygon",
+        3
+      ],
+      [
+        "Minkowski sum of convex polygons|Minkowski sum",
+        3
+      ],
+      [
+        "Pick's Theorem - area of lattice polygons|Pick's theorem",
+        3
+      ],
+      [
+        "Lattice points of non-lattice polygon|Lattice points in polygon",
+        3
+      ],
+      [
+        "Convex hull construction|Convex hull",
+        3
+      ],
+      [
+        "Convex hull trick and Li Chao tree|Convex hull trick|Li Chao tree",
+        3
+      ],
+      [
+        "Search for a pair of intersecting segments|Sweep line segment intersection",
+        3
+      ],
+      [
+        "Finding faces of a planar graph|Planar graph faces",
+        3
+      ],
+      [
+        "Point location in O(log N)|Point location",
+        3
+      ],
+      [
+        "Finding the nearest pair of points|Closest pair of points",
+        3
+      ],
+      [
+        "Delaunay triangulation and Voronoi diagram|Delaunay triangulation|Voronoi diagram",
+        3
+      ],
+      [
+        "Vertical decomposition|Vertical decomposition",
+        3
+      ],
+      [
+        "Half-plane intersection - S&I Algorithm in O(N log N)|Half-plane intersection|Shamos-Hoey algorithm",
+        3
+      ],
+      [
+        "Manhattan Distance|Manhattan distance",
+        3
+      ],
+      [
+        "Minimum Enclosing Circle|Minimum enclosing circle",
+        3
+      ],
+      [
+        "Finding Bridges Online|Online bridge finding",
+        4
+      ],
+      [
+        "Lowest Common Ancestor - Tarjan's off-line algorithm|Tarjan offline LCA",
+        4
+      ],
+      [
+        "Search the subsegment with the maximum/minimum sum|Maximum subarray sum|Kadane's algorithm",
+        4
+      ],
+      [
+        "Optimal schedule of jobs given their deadlines and durations|Deadline scheduling",
+        4
+      ]
+    ]
+  },
+  {
+    "q": "Name an algorithm (any)",
+    "a": [
+      [
+        "Fibonacci Numbers|Fibonacci numbers",
+        1
+      ],
+      [
+        "Balanced Ternary|Balanced ternary",
+        2
+      ],
+      [
+        "Binary Search|Binary search",
+        3
+      ],
+      [
+        "Ternary Search|Ternary search",
+        3
+      ],
+      [
+        "Newton's method for finding roots|Newton's method|Newton-Raphson method",
+        3
+      ],
+      [
+        "Simulated Annealing|Simulated annealing",
+        3
+      ],
+      [
+        "Integration by Simpson's formula|Simpson's rule|Simpson integration",
+        3
+      ],
+      [
+        "Oriented area of a triangle|Oriented triangle area",
+        3
+      ],
+      [
+        "Number of paths of fixed length / Shortest paths of fixed length|Fixed-length paths",
+        4
+      ],
+      [
+        "Bipartite Graph Check|Bipartite graph test",
+        4
+      ],
+      [
+        "K-th order statistic in O(N)|Selection algorithm|Kth order statistic",
+        4
+      ],
+      [
+        "Games on arbitrary graphs|Games on graphs",
+        4
+      ],
+      [
+        "15 Puzzle Game: Existence Of The Solution|15-puzzle solvability",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name an algebraic or numeric algorithm",
+    "a": [
+      [
+        "Gray code|Gray code",
+        2
+      ],
+      [
+        "Bit manipulation|Bit manipulation",
+        2
+      ],
+      [
+        "Enumerating submasks of a bitmask|Submask enumeration",
+        2
+      ],
+      [
+        "Arbitrary-Precision Arithmetic|Big integer arithmetic|Arbitrary precision arithmetic",
+        2
+      ],
+      [
+        "Fast Fourier transform|FFT",
+        2
+      ],
+      [
+        "Operations on polynomials and series|Polynomial operations|Formal power series",
+        2
+      ],
+      [
+        "Finding Power of Factorial Divisor|Factorial prime valuation",
+        3
+      ]
+    ]
+  },
+  {
+    "q": "Name a combinatorial object",
+    "a": [
+      [
+        "Minimum Stack / Minimum Queue|Minimum stack|Minimum queue",
+        2
+      ],
+      [
+        "Binomial Coefficients|Binomial coefficient",
+        3
+      ],
+      [
+        "Catalan Numbers|Catalan numbers",
+        3
+      ],
+      [
+        "The Inclusion-Exclusion Principle|Inclusion-exclusion",
+        3
+      ],
+      [
+        "Burnside's lemma / Pólya enumeration theorem|Burnside lemma|Pólya enumeration theorem",
+        3
+      ],
+      [
+        "Stars and bars|Stars and bars",
+        3
+      ],
+      [
+        "Generating all K-combinations|K-combinations",
+        3
+      ],
+      [
+        "Placing Bishops on a Chessboard|Bishops on a chessboard",
+        3
+      ],
+      [
+        "Balanced bracket sequences|Balanced parentheses",
+        3
+      ],
+      [
+        "Counting labeled graphs|Labeled graph counting",
+        3
+      ],
+      [
+        "Minimum Spanning Tree - Prim's Algorithm|Prim's algorithm|Prim",
+        4
+      ],
+      [
+        "Minimum Spanning Tree - Kruskal|Kruskal's algorithm|Kruskal",
+        4
+      ],
+      [
+        "Second best Minimum Spanning Tree - Using Kruskal and Lowest Common Ancestor|Second-best minimum spanning tree",
+        4
+      ],
+      [
+        "Kirchhoff Theorem|Kirchhoff's theorem|Matrix-tree theorem",
+        4
+      ],
+      [
+        "Prüfer code|Prüfer sequence",
+        4
+      ],
+      [
+        "Minimum cut - Stoer-Wagner algorithm|Stoer-Wagner algorithm|Stoer-Wagner",
+        4
+      ],
+      [
+        "MEX task (Minimal Excluded element in an array)|MEX",
+        4
+      ],
+      [
+        "Sprague-Grundy theorem. Nim|Sprague-Grundy theorem|Nim",
+        4
+      ],
+      [
+        "Josephus problem|Josephus problem",
+        5
+      ],
+      [
+        "The Stern-Brocot Tree and Farey Sequences|Stern-Brocot tree|Farey sequence",
+        5
+      ]
+    ]
+  },
+  {
+    "q": "Name a data structure",
+    "a": [
+      [
+        "Sparse Table|Sparse table",
+        2
+      ],
+      [
+        "Disjoint Set Union|DSU|Union-find",
+        2
+      ],
+      [
+        "Fenwick Tree|Fenwick tree|Binary indexed tree",
+        2
+      ],
+      [
+        "Sqrt Decomposition|Square root decomposition",
+        2
+      ],
+      [
+        "Segment Tree|Segment tree",
+        2
+      ],
+      [
+        "Treap|Treap",
+        2
+      ],
+      [
+        "Sqrt Tree|Sqrt tree",
+        2
+      ],
+      [
+        "Randomized Heap|Randomized heap",
+        2
+      ],
+      [
+        "Deleting from a data structure in O(T(n) log n)|Offline deletion from data structures",
+        2
+      ],
+      [
+        "Minimum Spanning Tree - Kruskal with Disjoint Set Union|Kruskal with DSU",
+        4
+      ],
+      [
+        "Solve RMQ by finding LCA|RMQ via LCA",
+        4
+      ],
+      [
+        "Heavy-light decomposition|Heavy-light decomposition|HLD",
+        4
+      ],
+      [
+        "Centroid decomposition|Centroid decomposition",
+        4
+      ],
+      [
+        "RMQ task (Range Minimum Query - the smallest element in an interval)|Range minimum query|RMQ",
+        4
+      ]
+    ]
+  },
+  {
+    "q": "Name a classic dynamic programming problem",
+    "a": [
+      [
+        "Introduction to Dynamic Programming|Dynamic programming",
+        2
+      ],
+      [
+        "Knapsack Problem|Knapsack",
+        2
+      ],
+      [
+        "Longest increasing subsequence|LIS",
+        2
+      ],
+      [
+        "Divide and Conquer DP|Divide-and-conquer DP",
+        2
+      ],
+      [
+        "Knuth's Optimization|Knuth optimization",
+        2
+      ],
+      [
+        "Dynamic Programming on Broken Profile. Problem Parquet|Broken-profile DP|Profile DP",
+        2
+      ],
+      [
+        "Finding the largest zero submatrix|Largest zero submatrix",
+        2
+      ],
+      [
+        "Prefix function - Knuth-Morris-Pratt|Prefix function|Knuth-Morris-Pratt|KMP",
+        2
+      ]
+    ]
+  },
+  {
+    "q": "Name a string algorithm",
+    "a": [
+      [
+        "String Hashing|Rolling hash|String hash",
+        2
+      ],
+      [
+        "Rabin-Karp for String Matching|Rabin-Karp",
+        2
+      ],
+      [
+        "Z-function|Z algorithm",
+        2
+      ],
+      [
+        "Suffix Array|Suffix array",
+        2
+      ],
+      [
+        "Aho-Corasick algorithm|Aho-Corasick",
+        2
+      ],
+      [
+        "Suffix Tree|Suffix tree",
+        2
+      ],
+      [
+        "Suffix Automaton|Suffix automaton",
+        2
+      ],
+      [
+        "Lyndon factorization|Lyndon factorization",
+        2
+      ],
+      [
+        "Expression parsing|Expression parsing",
+        3
+      ],
+      [
+        "Manacher's Algorithm - Finding all sub-palindromes in O(N)|Manacher's algorithm|Manacher",
+        3
+      ],
+      [
+        "Finding repetitions|String repetitions",
+        3
+      ]
+    ]
+  },
+  {
+    "q": "Name a numerical linear algebra algorithm",
+    "a": [
+      [
+        "Gauss & System of Linear Equations|Gaussian elimination|Gauss elimination",
+        3
+      ],
+      [
+        "Gauss & Determinant|Gaussian determinant",
+        3
+      ],
+      [
+        "Kraut & Determinant|Kraut determinant",
+        3
+      ],
+      [
+        "Rank of a matrix|Matrix rank",
+        3
+      ]
+    ]
+  },
+  {
+    "q": "Name a graph algorithm",
+    "a": [
+      [
+        "Breadth First Search|BFS",
+        3
+      ],
+      [
+        "Depth First Search|DFS",
+        3
+      ],
+      [
+        "Finding Connected Components|Connected components",
+        4
+      ],
+      [
+        "Finding Bridges in O(N+M)|Bridges in graph",
+        4
+      ],
+      [
+        "Finding Articulation Points in O(N+M)|Articulation points|Cut vertices",
+        4
+      ],
+      [
+        "Strongly Connected Components and Condensation Graph|Strongly connected components|SCC",
+        4
+      ],
+      [
+        "Strong Orientation|Strong orientation",
+        4
+      ],
+      [
+        "Checking a graph for acyclicity and finding a cycle in O(M)|Cycle detection",
+        4
+      ],
+      [
+        "Finding a Negative Cycle in the Graph|Negative cycle detection",
+        4
+      ],
+      [
+        "Eulerian Path|Eulerian path|Eulerian trail",
+        4
+      ],
+      [
+        "Lowest Common Ancestor|LCA",
+        4
+      ],
+      [
+        "Lowest Common Ancestor - Binary Lifting|Binary lifting LCA",
+        4
+      ],
+      [
+        "Lowest Common Ancestor - Farach-Colton and Bender algorithm|Farach-Colton-Bender algorithm",
+        4
+      ],
+      [
+        "Topological Sorting|Topological sort",
+        4
+      ],
+      [
+        "Edge connectivity / Vertex connectivity|Edge connectivity|Vertex connectivity",
+        4
+      ],
+      [
+        "Tree painting|Tree painting",
+        4
+      ],
+      [
+        "2-SAT|2-SAT",
+        4
+      ],
+      [
+        "Tortoise and Hare Algorithm (Linked List cycle detection)|Tortoise and hare|Floyd's cycle-finding algorithm",
+        4
+      ]
+    ]
+  },
+  {
+    "q": "Name a shortest-path algorithm",
+    "a": [
+      [
+        "Dijkstra - finding shortest paths from given vertex|Dijkstra's algorithm|Dijkstra",
+        4
+      ],
+      [
+        "Dijkstra on sparse graphs|Sparse Dijkstra",
+        4
+      ],
+      [
+        "Bellman-Ford - finding shortest paths with negative weights|Bellman-Ford algorithm",
+        4
+      ],
+      [
+        "0-1 BFS|Zero-one BFS",
+        4
+      ],
+      [
+        "D´Esopo-Pape algorithm|D'Esopo-Pape algorithm|Pape algorithm",
+        4
+      ],
+      [
+        "Floyd-Warshall - finding all shortest paths|Floyd-Warshall algorithm|Floyd-Warshall",
+        4
+      ]
+    ]
+  },
+  {
+    "q": "Name a max-flow or matching algorithm",
+    "a": [
+      [
+        "Maximum flow - Ford-Fulkerson and Edmonds-Karp|Ford-Fulkerson|Edmonds-Karp",
+        4
+      ],
+      [
+        "Maximum flow - Push-relabel algorithm|Push-relabel",
+        4
+      ],
+      [
+        "Maximum flow - Push-relabel algorithm improved|Improved push-relabel",
+        4
+      ],
+      [
+        "Maximum flow - Dinic's algorithm|Dinic's algorithm|Dinic",
+        4
+      ],
+      [
+        "Maximum flow - MPM algorithm|MPM algorithm",
+        4
+      ],
+      [
+        "Flows with demands|Flow with demands",
+        4
+      ],
+      [
+        "Minimum-cost flow|Min-cost flow",
+        4
+      ],
+      [
+        "Assignment problem|Assignment problem",
+        4
+      ],
+      [
+        "Kuhn's Algorithm - Maximum Bipartite Matching|Kuhn's algorithm",
+        4
+      ],
+      [
+        "Hungarian Algorithm|Hungarian algorithm",
+        4
+      ]
+    ]
+  },
+  {
+    "q": "Name a scheduling algorithm or scheduling problem",
+    "a": [
+      [
+        "Scheduling jobs on one machine|Single-machine scheduling",
+        4
+      ],
+      [
+        "Scheduling jobs on two machines|Two-machine scheduling",
+        4
+      ]
+    ]
+  }
+]

@@ -1,0 +1,1197 @@
+[
+  {
+    "q": "Name an algorithm (any)",
+    "hint": "From binary search to a research algorithm.",
+    "person": false,
+    "a": [
+      [
+        "Binary search",
+        1
+      ],
+      [
+        "Quicksort",
+        1
+      ],
+      [
+        "Merge sort",
+        1
+      ],
+      [
+        "Bubble sort",
+        1
+      ],
+      [
+        "Insertion sort",
+        1
+      ],
+      [
+        "Selection sort",
+        1
+      ],
+      [
+        "Heap sort",
+        1
+      ],
+      [
+        "Breadth-first search|BFS",
+        1
+      ],
+      [
+        "Depth-first search|DFS",
+        1
+      ],
+      [
+        "Dijkstra’s algorithm",
+        1
+      ],
+      [
+        "Euclidean algorithm|Euclid’s algorithm",
+        1
+      ],
+      [
+        "A* search|A star",
+        1
+      ],
+      [
+        "Kruskal’s algorithm",
+        1
+      ],
+      [
+        "Prim’s algorithm",
+        1
+      ],
+      [
+        "Bellman–Ford algorithm",
+        1
+      ],
+      [
+        "Linear search|Sequential search",
+        1
+      ],
+      [
+        "Counting sort",
+        2
+      ],
+      [
+        "Radix sort",
+        2
+      ],
+      [
+        "Bucket sort",
+        2
+      ],
+      [
+        "Timsort",
+        2
+      ],
+      [
+        "Topological sort",
+        2
+      ],
+      [
+        "Floyd–Warshall algorithm",
+        2
+      ],
+      [
+        "Ford–Fulkerson algorithm",
+        2
+      ],
+      [
+        "Karger’s algorithm|Karger’s min-cut algorithm",
+        2
+      ],
+      [
+        "Knuth–Morris–Pratt algorithm|KMP",
+        2
+      ],
+      [
+        "Rabin–Karp algorithm|Rabin Karp string search",
+        2
+      ],
+      [
+        "Aho–Corasick algorithm|Aho–Corasick string matching",
+        2
+      ],
+      [
+        "Fast Fourier transform|FFT",
+        2
+      ],
+      [
+        "Cooley–Tukey FFT algorithm",
+        2
+      ],
+      [
+        "Strassen algorithm",
+        2
+      ],
+      [
+        "Karatsuba algorithm",
+        2
+      ],
+      [
+        "Shor’s algorithm",
+        2
+      ],
+      [
+        "Grover’s algorithm",
+        2
+      ],
+      [
+        "PageRank",
+        2
+      ],
+      [
+        "Gradient descent",
+        2
+      ],
+      [
+        "Newton’s method|Newton–Raphson",
+        2
+      ],
+      [
+        "Simplex algorithm",
+        2
+      ],
+      [
+        "K-means clustering",
+        2
+      ],
+      [
+        "Huffman coding",
+        2
+      ],
+      [
+        "Sieve of Eratosthenes",
+        2
+      ],
+      [
+        "Kosaraju’s algorithm",
+        3
+      ],
+      [
+        "Tarjan’s strongly connected components algorithm|Tarjan SCC",
+        3
+      ],
+      [
+        "Hopcroft–Karp algorithm",
+        3
+      ],
+      [
+        "Wagner–Fischer algorithm",
+        3
+      ],
+      [
+        "Edmonds–Karp algorithm",
+        3
+      ],
+      [
+        "Dinic’s algorithm|Dinitz’s algorithm",
+        3
+      ],
+      [
+        "Push–relabel algorithm|Preflow push",
+        3
+      ],
+      [
+        "Gale–Shapley algorithm|Deferred acceptance",
+        3
+      ],
+      [
+        "Blossom algorithm|Edmonds’ blossom algorithm",
+        3
+      ],
+      [
+        "Kahn’s algorithm",
+        3
+      ],
+      [
+        "Borůvka’s algorithm",
+        3
+      ],
+      [
+        "Union–find with path compression",
+        3
+      ],
+      [
+        "Dancing links|Algorithm X with Dancing Links",
+        3
+      ],
+      [
+        "Alpha–beta pruning",
+        3
+      ],
+      [
+        "Minimax search",
+        3
+      ],
+      [
+        "Monte Carlo tree search|MCTS",
+        3
+      ],
+      [
+        "Bidirectional search",
+        3
+      ],
+      [
+        "Iterative deepening depth-first search|IDDFS",
+        3
+      ],
+      [
+        "Beam search",
+        3
+      ],
+      [
+        "Stoer–Wagner algorithm",
+        3
+      ],
+      [
+        "Christofides algorithm",
+        3
+      ],
+      [
+        "Boyer–Moore string-search algorithm",
+        3
+      ],
+      [
+        "IntroSort",
+        3
+      ],
+      [
+        "Shellsort",
+        3
+      ],
+      [
+        "Patience sorting",
+        3
+      ],
+      [
+        "Cycle sort",
+        3
+      ],
+      [
+        "Cocktail shaker sort",
+        3
+      ],
+      [
+        "Odd–even transposition sort",
+        3
+      ],
+      [
+        "Bitonic mergesort",
+        3
+      ],
+      [
+        "Fisher–Yates shuffle|Knuth shuffle",
+        3
+      ],
+      [
+        "Floyd’s cycle-finding algorithm|Tortoise and hare algorithm",
+        3
+      ],
+      [
+        "Reservoir sampling",
+        3
+      ],
+      [
+        "Quickselect",
+        3
+      ],
+      [
+        "Median of medians|BFPRT",
+        3
+      ],
+      [
+        "Exponentiation by squaring|Binary exponentiation",
+        3
+      ],
+      [
+        "Lehmer’s GCD algorithm",
+        3
+      ],
+      [
+        "Pollard’s rho factorization algorithm",
+        3
+      ],
+      [
+        "Baby-step giant-step",
+        3
+      ],
+      [
+        "Extended Euclidean algorithm",
+        3
+      ],
+      [
+        "Buchberger’s algorithm",
+        3
+      ],
+      [
+        "Berlekamp–Massey algorithm",
+        3
+      ],
+      [
+        "Lempel–Ziv–Welch|LZW",
+        3
+      ],
+      [
+        "Run-length encoding|RLE",
+        3
+      ],
+      [
+        "Burrows–Wheeler transform|BWT",
+        3
+      ],
+      [
+        "Viterbi algorithm",
+        3
+      ],
+      [
+        "Baum–Welch algorithm",
+        3
+      ],
+      [
+        "Expectation–maximization algorithm|EM algorithm",
+        3
+      ],
+      [
+        "AdaBoost",
+        3
+      ],
+      [
+        "ID3 algorithm",
+        3
+      ],
+      [
+        "Perceptron learning algorithm",
+        3
+      ],
+      [
+        "Gibbs sampling",
+        3
+      ],
+      [
+        "Metropolis–Hastings algorithm",
+        3
+      ],
+      [
+        "DBSCAN",
+        3
+      ],
+      [
+        "DPLL algorithm",
+        3
+      ],
+      [
+        "CDCL|Conflict-driven clause learning",
+        3
+      ],
+      [
+        "Chandy–Lamport algorithm",
+        3
+      ],
+      [
+        "Paxos algorithm",
+        3
+      ],
+      [
+        "Raft consensus algorithm",
+        3
+      ],
+      [
+        "Lamport’s bakery algorithm",
+        3
+      ],
+      [
+        "Dekker’s algorithm",
+        3
+      ],
+      [
+        "Peterson’s algorithm",
+        3
+      ],
+      [
+        "Soundex",
+        3
+      ],
+      [
+        "Blelloch scan",
+        3
+      ],
+      [
+        "Bresenham’s line algorithm",
+        3
+      ],
+      [
+        "Buchheim tree layout algorithm",
+        3
+      ],
+      [
+        "Graham scan",
+        3
+      ],
+      [
+        "Jarvis march|Gift wrapping algorithm",
+        3
+      ],
+      [
+        "Quickhull",
+        3
+      ],
+      [
+        "Chan’s algorithm",
+        3
+      ],
+      [
+        "Andrew’s monotone chain algorithm",
+        3
+      ],
+      [
+        "Bowyer–Watson algorithm",
+        3
+      ],
+      [
+        "K-means++ initialization",
+        3
+      ],
+      [
+        "CYK algorithm|Cocke–Younger–Kasami algorithm",
+        3
+      ],
+      [
+        "K-nearest neighbors|KNN",
+        3
+      ],
+      [
+        "Regression by gradient descent",
+        3
+      ],
+      [
+        "Dijkstra–Scholten algorithm",
+        3
+      ],
+      [
+        "A-law algorithm",
+        5
+      ],
+      [
+        "AC-3 algorithm",
+        5
+      ],
+      [
+        "Actor-critic algorithm",
+        5
+      ],
+      [
+        "Adaptive-additive algorithm",
+        5
+      ],
+      [
+        "Aharonov–Jones–Landau algorithm",
+        5
+      ],
+      [
+        "Alpha max plus beta min algorithm",
+        5
+      ],
+      [
+        "Apriori algorithm",
+        5
+      ],
+      [
+        "BCJR algorithm",
+        5
+      ],
+      [
+        "BHT algorithm",
+        5
+      ],
+      [
+        "BKM algorithm",
+        5
+      ],
+      [
+        "Banker's algorithm",
+        5
+      ],
+      [
+        "Bees algorithm",
+        5
+      ],
+      [
+        "Benson's algorithm",
+        4
+      ],
+      [
+        "Bentley–Ottmann algorithm",
+        5
+      ],
+      [
+        "Berkeley algorithm",
+        5
+      ],
+      [
+        "Berlekamp's root finding algorithm",
+        5
+      ],
+      [
+        "Bernstein–Vazirani algorithm",
+        5
+      ],
+      [
+        "Binary GCD algorithm",
+        5
+      ],
+      [
+        "Bitap algorithm",
+        5
+      ],
+      [
+        "Bluestein's FFT algorithm",
+        5
+      ],
+      [
+        "Booth's multiplication algorithm",
+        5
+      ],
+      [
+        "Borwein's algorithm",
+        5
+      ],
+      [
+        "Boyer–Moore–Horspool algorithm",
+        4
+      ],
+      [
+        "Bron–Kerbosch algorithm",
+        5
+      ],
+      [
+        "Bruss algorithm",
+        5
+      ],
+      [
+        "Bruun's FFT algorithm",
+        5
+      ],
+      [
+        "Bug algorithm",
+        5
+      ],
+      [
+        "Bully algorithm",
+        5
+      ],
+      [
+        "Buzen's algorithm",
+        5
+      ],
+      [
+        "C4.5 algorithm",
+        5
+      ],
+      [
+        "CN2 algorithm",
+        5
+      ],
+      [
+        "Cannon's algorithm",
+        4
+      ],
+      [
+        "Canopy clustering algorithm",
+        5
+      ],
+      [
+        "Cantor–Zassenhaus algorithm",
+        4
+      ],
+      [
+        "Chaitin's algorithm",
+        5
+      ],
+      [
+        "Chandra–Toueg consensus algorithm",
+        5
+      ],
+      [
+        "Cheney's algorithm",
+        5
+      ],
+      [
+        "Chew's second algorithm",
+        5
+      ],
+      [
+        "Chudnovsky algorithm",
+        4
+      ],
+      [
+        "Cipolla's algorithm",
+        5
+      ],
+      [
+        "Coppersmith–Winograd algorithm",
+        4
+      ],
+      [
+        "Cristian's algorithm",
+        5
+      ],
+      [
+        "Cuthill–McKee algorithm",
+        5
+      ],
+      [
+        "Damm algorithm",
+        5
+      ],
+      [
+        "Davis–Putnam algorithm",
+        5
+      ],
+      [
+        "De Boor algorithm",
+        5
+      ],
+      [
+        "De Casteljau's algorithm",
+        5
+      ],
+      [
+        "Deutsch–Jozsa algorithm",
+        5
+      ],
+      [
+        "Difference map algorithm",
+        5
+      ],
+      [
+        "Dixon's algorithm",
+        5
+      ],
+      [
+        "Doomsday algorithm",
+        5
+      ],
+      [
+        "ESC algorithm",
+        5
+      ],
+      [
+        "Eclat algorithm",
+        5
+      ],
+      [
+        "Edmonds' algorithm",
+        4
+      ],
+      [
+        "Elevator algorithm",
+        5
+      ],
+      [
+        "False nearest neighbor algorithm",
+        5
+      ],
+      [
+        "Fast folding algorithm",
+        5
+      ],
+      [
+        "Faugère F4 algorithm",
+        5
+      ],
+      [
+        "Featherstone's algorithm",
+        5
+      ],
+      [
+        "Forward–backward algorithm",
+        5
+      ],
+      [
+        "Frank–Wolfe algorithm",
+        5
+      ],
+      [
+        "Freivalds' algorithm",
+        4
+      ],
+      [
+        "Fürer's algorithm",
+        5
+      ],
+      [
+        "Gauss–Legendre algorithm",
+        5
+      ],
+      [
+        "Gauss–Newton algorithm",
+        5
+      ],
+      [
+        "Generalized Hebbian algorithm",
+        5
+      ],
+      [
+        "Genetic algorithm",
+        5
+      ],
+      [
+        "Gerchberg–Saxton algorithm",
+        5
+      ],
+      [
+        "Gilbert–Johnson–Keerthi distance algorithm",
+        4
+      ],
+      [
+        "Girvan–Newman algorithm",
+        5
+      ],
+      [
+        "Goertzel algorithm",
+        4
+      ],
+      [
+        "Gosper's algorithm",
+        4
+      ],
+      [
+        "GrowCut algorithm",
+        5
+      ],
+      [
+        "HHL algorithm",
+        5
+      ],
+      [
+        "Heap's algorithm",
+        5
+      ],
+      [
+        "Hirschberg's algorithm",
+        4
+      ],
+      [
+        "Huang's algorithm",
+        5
+      ],
+      [
+        "Hungarian algorithm",
+        5
+      ],
+      [
+        "Index calculus algorithm",
+        5
+      ],
+      [
+        "Inside-outside algorithm",
+        5
+      ],
+      [
+        "Jacobi eigenvalue algorithm",
+        4
+      ],
+      [
+        "Johnson's algorithm",
+        4
+      ],
+      [
+        "Jump-and-Walk algorithm",
+        5
+      ],
+      [
+        "K-way merge algorithm",
+        5
+      ],
+      [
+        "KHOPCA clustering algorithm",
+        5
+      ],
+      [
+        "Kabsch algorithm",
+        5
+      ],
+      [
+        "Kadane's algorithm",
+        4
+      ],
+      [
+        "Kahan summation algorithm",
+        4
+      ],
+      [
+        "Karmarkar's algorithm",
+        4
+      ],
+      [
+        "Karn's algorithm",
+        4
+      ],
+      [
+        "Kirkpatrick–Seidel algorithm",
+        5
+      ],
+      [
+        "Knuth–Bendix completion algorithm",
+        5
+      ],
+      [
+        "Krauss matching wildcards algorithm",
+        5
+      ],
+      [
+        "Lempel–Ziv–Markov chain algorithm",
+        5
+      ],
+      [
+        "Lenstra–Lenstra–Lovász lattice basis reduction algorithm",
+        5
+      ],
+      [
+        "Lesk algorithm",
+        5
+      ],
+      [
+        "Levenberg–Marquardt algorithm",
+        5
+      ],
+      [
+        "Liang–Barsky algorithm",
+        5
+      ],
+      [
+        "Linde–Buzo–Gray algorithm",
+        5
+      ],
+      [
+        "Lloyd's algorithm",
+        5
+      ],
+      [
+        "Luhn algorithm",
+        4
+      ],
+      [
+        "Luhn mod N algorithm",
+        4
+      ],
+      [
+        "Luleå algorithm",
+        5
+      ],
+      [
+        "MISER algorithm",
+        5
+      ],
+      [
+        "Maekawa's algorithm",
+        5
+      ],
+      [
+        "Mark-compact algorithm",
+        5
+      ],
+      [
+        "Marr–Hildreth algorithm",
+        5
+      ],
+      [
+        "Marzullo's algorithm",
+        5
+      ],
+      [
+        "MaxCliqueDyn maximum clique algorithm",
+        5
+      ],
+      [
+        "Memetic algorithm",
+        5
+      ],
+      [
+        "Merge algorithm",
+        5
+      ],
+      [
+        "Midpoint circle algorithm",
+        5
+      ],
+      [
+        "Min conflicts algorithm",
+        5
+      ],
+      [
+        "Minimum degree algorithm",
+        5
+      ],
+      [
+        "Mu-law algorithm",
+        5
+      ],
+      [
+        "Multivariate division algorithm",
+        5
+      ],
+      [
+        "Nagle's algorithm",
+        5
+      ],
+      [
+        "Needleman–Wunsch algorithm",
+        5
+      ],
+      [
+        "Nested sampling algorithm",
+        5
+      ],
+      [
+        "Neville's algorithm",
+        5
+      ],
+      [
+        "Newell's algorithm",
+        5
+      ],
+      [
+        "OPTICS algorithm",
+        5
+      ],
+      [
+        "Odds algorithm",
+        5
+      ],
+      [
+        "Odlyzko–Schönhage algorithm",
+        4
+      ],
+      [
+        "PPM compression algorithm",
+        5
+      ],
+      [
+        "Package-merge algorithm",
+        5
+      ],
+      [
+        "Painter's algorithm",
+        5
+      ],
+      [
+        "Path-based strong component algorithm",
+        5
+      ],
+      [
+        "Peterson–Gorenstein–Zierler algorithm",
+        5
+      ],
+      [
+        "Pohlig–Hellman algorithm",
+        5
+      ],
+      [
+        "Pollard's kangaroo algorithm",
+        5
+      ],
+      [
+        "Pollard's p − 1 algorithm",
+        5
+      ],
+      [
+        "Prime-factor FFT algorithm",
+        5
+      ],
+      [
+        "QR algorithm",
+        5
+      ],
+      [
+        "Quantum counting algorithm",
+        5
+      ],
+      [
+        "Quantum phase estimation algorithm",
+        5
+      ],
+      [
+        "Quine–McCluskey algorithm",
+        4
+      ],
+      [
+        "Rader's FFT algorithm",
+        5
+      ],
+      [
+        "Rainflow-counting algorithm",
+        5
+      ],
+      [
+        "Ramer–Douglas–Peucker algorithm",
+        4
+      ],
+      [
+        "Random walker algorithm",
+        5
+      ],
+      [
+        "Randomized weighted majority algorithm",
+        5
+      ],
+      [
+        "Raymond's algorithm",
+        5
+      ],
+      [
+        "Reverse-delete algorithm",
+        5
+      ],
+      [
+        "Ricart–Agrawala algorithm",
+        5
+      ],
+      [
+        "Risch algorithm",
+        4
+      ],
+      [
+        "Ruppert's algorithm",
+        5
+      ],
+      [
+        "Ruzzo–Tompa algorithm",
+        5
+      ],
+      [
+        "SEQUITUR algorithm",
+        5
+      ],
+      [
+        "Schensted algorithm",
+        4
+      ],
+      [
+        "Schreier–Sims algorithm",
+        4
+      ],
+      [
+        "Schönhage–Strassen algorithm",
+        5
+      ],
+      [
+        "Sethi-Ullman algorithm",
+        5
+      ],
+      [
+        "Shoelace algorithm",
+        5
+      ],
+      [
+        "Shunting-yard algorithm",
+        4
+      ],
+      [
+        "Smith–Waterman algorithm",
+        5
+      ],
+      [
+        "Spigot algorithm",
+        5
+      ],
+      [
+        "Steinhaus–Johnson–Trotter algorithm",
+        5
+      ],
+      [
+        "Sukhotin's algorithm",
+        5
+      ],
+      [
+        "Tarjan's off-line lowest common ancestors algorithm",
+        5
+      ],
+      [
+        "Tarski–Kuratowski algorithm",
+        5
+      ],
+      [
+        "Todd–Coxeter algorithm",
+        5
+      ],
+      [
+        "Tomasulo algorithm",
+        4
+      ],
+      [
+        "Tonelli–Shanks algorithm",
+        5
+      ],
+      [
+        "Top-nodes algorithm",
+        5
+      ],
+      [
+        "Tridiagonal matrix algorithm",
+        5
+      ],
+      [
+        "Ukkonen's algorithm",
+        4
+      ],
+      [
+        "Unicode collation algorithm",
+        5
+      ],
+      [
+        "VEGAS algorithm",
+        5
+      ],
+      [
+        "Vatti clipping algorithm",
+        5
+      ],
+      [
+        "Verhoeff algorithm",
+        5
+      ],
+      [
+        "WACA clustering algorithm",
+        5
+      ],
+      [
+        "Wake-sleep algorithm",
+        5
+      ],
+      [
+        "Wang and Landau algorithm",
+        5
+      ],
+      [
+        "Warnock algorithm",
+        5
+      ],
+      [
+        "Winnow algorithm",
+        4
+      ],
+      [
+        "Xiaolin Wu's line algorithm",
+        5
+      ],
+      [
+        "Xor swap algorithm",
+        5
+      ],
+      [
+        "Yarrow algorithm",
+        5
+      ],
+      [
+        "Zhu–Takaoka string matching algorithm",
+        5
+      ],
+      [
+        "Ziggurat algorithm",
+        5
+      ]
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "q": "Name a shortest-path algorithm",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a max-flow or matching algorithm",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a self-balancing search tree",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a heap or priority queue",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a classic dynamic programming problem",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a greedy algorithm",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a divide-and-conquer algorithm",
+  "hint": "",
+  "person": false
+ }
+]

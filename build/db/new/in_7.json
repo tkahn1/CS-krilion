@@ -1,0 +1,31 @@
+[
+ {
+  "q": "Name a random graph model",
+  "hint": "",
+  "person": false
+ },
+ {
+  "q": "Name a version control system",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a cloud platform or cloud service",
+  "hint": "",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a DevOps or container tool",
+  "hint": "Docker, Kubernetes, Terraform...",
+  "g": 1,
+  "person": false
+ },
+ {
+  "q": "Name a file system",
+  "hint": "",
+  "g": 1,
+  "person": false
+ }
+]
