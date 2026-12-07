@@ -401,7 +401,7 @@ function ask(roundDeadline=performance.now()+SECS*1000,previous=""){checking=fal
   timerId=setInterval(()=>{const left=(deadline-performance.now())/1000;tb.style.transform=`scaleX(${Math.max(0,left/SECS)})`;if(left<=0)answer(inp.value.trim(),true);},100);}
 const UNL={n:"Unlisted",p:50};const tierOf=ti=>ti<0?UNL:TIERS[ti];
 async function judgeUnlisted(prompt,answer){
-  if(answer.length>200)return "uncertain";
+  if(answer.length>200)return {verdict:"uncertain"};
   const key=JSON.stringify([prompt,answer.trim().toLowerCase()]);
   if(judgmentCache.has(key))return judgmentCache.get(key);
   try{
@@ -409,13 +409,17 @@ async function judgeUnlisted(prompt,answer){
       method:"POST",headers:{"Content-Type":"application/json"},
       body:JSON.stringify({prompt,answer}),signal:AbortSignal.timeout(6500)
     });
-    if(!response.ok)return "uncertain";
-    const {verdict}=await response.json();
-    if(verdict!=="valid"&&verdict!=="invalid")return "uncertain";
+    if(!response.ok)return {verdict:"uncertain"};
+    const {verdict,rarity}=await response.json();
+    if(verdict!=="valid"&&verdict!=="invalid")return {verdict:"uncertain"};
+    if(verdict==="valid"&&rarity!==undefined&&(!Number.isInteger(rarity)||rarity<1||rarity>TIERS.length)){
+      return {verdict:"uncertain"};
+    }
+    const judgment={verdict,rarity};
     if(judgmentCache.size>=500)judgmentCache.delete(judgmentCache.keys().next().value);
-    judgmentCache.set(key,verdict);
-    return verdict;
-  }catch{return "uncertain";}
+    judgmentCache.set(key,judgment);
+    return judgment;
+  }catch{return {verdict:"uncertain"};}
 }
 async function answer(raw,timeout){
   if(checking)return;
@@ -429,12 +433,12 @@ async function answer(raw,timeout){
     const input=document.getElementById("ans"),status=document.getElementById("answer-status");
     input.readOnly=true;
     status.textContent="Checking answer…";
-    const verdict=await judgeUnlisted(P.q,raw);
+    const {verdict,rarity}=await judgeUnlisted(P.q,raw);
     if(G!==game||G.i!==round)return;
     checking=false;
     input.readOnly=false;
     if(verdict==="valid"){
-      hit={name:raw,ti:-1};
+      hit={name:raw,ti:rarity===undefined?-1:rarity-1,unlisted:true};
     }else if(verdict==="invalid"){
       if(!timeout&&performance.now()<deadline){
         status.textContent="Invalid";
@@ -459,7 +463,7 @@ function reveal(P,r,timeout,deeper,suggestions=[],remaining=0){const {raw,hit,pt
   <div class="timer"><div style="transform:scaleX(0)"></div></div>
   <h2 class="q">${esc(P.q)}</h2>
   <div class="reveal ${hit?"":"bad"}">
-   ${hit?`<div class="big">“${esc(hit.name)}” · ${tierOf(hit.ti).n} · +${pts}</div>${hit.ti<0?`<p>Accepted as a valid unlisted answer.</p>`:corrected?`<p>Matched from “${esc(raw)}”.</p>`:""}`:
+   ${hit?`<div class="big">“${esc(hit.name)}” · ${tierOf(hit.ti).n} · +${pts}</div>${hit.unlisted||hit.ti<0?`<p>Accepted as a valid unlisted answer.</p>`:corrected?`<p>Matched from “${esc(raw)}”.</p>`:""}`:
      `<div class="big">${raw?`“${esc(raw)}” · unlisted`:timeout?"Time ran out · +0":"Passed · +0"}</div><p>${unresolved?(remaining>0?"Couldn’t verify this answer.":"Time ran out."):"Plenty of people said "+esc(common)+"."}</p>`}
    ${!unresolved&&deeper.length?`<p>Deep cuts: ${deeper.map(esc).join(", ")}.</p>`:""}
    ${suggestions.length?`<p>Did you mean?</p><div class="row">${suggestions.map((s,i)=>`<button id="suggest-${i}" type="button">${esc(s.name)}</button>`).join("")}</div>`:""}
